@@ -1,0 +1,117 @@
+{
+  "schema": "CodexAIGC.weighted-three-layer-nm.theorem-certificate.v1",
+  "theorem_id": "WEIGHTED-THREE-LAYER-NM",
+  "rating": {
+    "importance": 5,
+    "relevance_to_Q002": 5,
+    "proof_confidence": "A"
+  },
+  "quantifiers": {
+    "base": "every field k",
+    "m": "integer m>=3",
+    "n": "integer n>=2",
+    "generator_spaces": "finite-dimensional",
+    "isomorphism": "strict degree-preserving unital DG-algebra isomorphism"
+  },
+  "category": {
+    "objects": "connected cochain associative tensor DG algebras T(V)",
+    "generator_support": "contained in {m,nm-1,nm}",
+    "coproduct": "amalgamated free product over k"
+  },
+  "weight_audit": {
+    "T_m": "X",
+    "T_nm_minus_1": "Z",
+    "T_nm": "Y direct-sum X^{tensor n}",
+    "T_m_plus_1": "0",
+    "T_nm_plus_1": "0",
+    "consequence": "dX=dY=0 and dZ=L+q with L:Z->Y and q:Z->X^{tensor n}"
+  },
+  "complete_graded_automorphism": {
+    "formula": "X->PX, Z->QZ, Y->RY+H(Y)",
+    "parameters": "P in GL(X), Q in GL(Z), R in GL(Y), H in Hom(Y,X^{tensor n})",
+    "no_omitted_same_weight_words": true
+  },
+  "strict_action": {
+    "L_prime": "R L Q^{-1}",
+    "q_prime": "P^{tensor n} q Q^{-1} + H L Q^{-1}"
+  },
+  "complete_invariant": [
+    "strict isoclass [(X,ker L,q restricted to ker L)]",
+    "rank L",
+    "dim coker L"
+  ],
+  "normal_form": "A is isomorphic to M(X,ker L,q|ker L) * D_{nm-1}^{rank L} * S_{nm}^{dim coker L}",
+  "coproduct_result": {
+    "isoclass_monoid": "M({m,nm-1}) times N[D_{nm-1}] times N[S_nm]",
+    "ambient_factor_heredity": true,
+    "krull_schmidt": true,
+    "cancellation_quantifier": "A,B,C must all lie in the same {m,nm-1,nm}-supported factor-closed family"
+  },
+  "proof_obligations": [
+    {
+      "name": "weight arithmetic",
+      "status": "proved",
+      "evidence": "A word containing Z and another positive generator has weight at least nm+m-1, which is greater than nm+1 exactly when m>=3; all-X words have weights divisible by m."
+    },
+    {
+      "name": "square-zero",
+      "status": "proved",
+      "evidence": "X and Y are closed, so d(Lz)=d(qz)=0; Koszul signs multiply zero terms."
+    },
+    {
+      "name": "complete triangular group",
+      "status": "proved",
+      "evidence": "The three audited homogeneous pieces are X, Z, and Y direct-sum X^{tensor n}; invertibility on indecomposables forces P,Q,R invertible."
+    },
+    {
+      "name": "necessity of invariant",
+      "status": "proved",
+      "evidence": "L'Q=RL sends ker L to ker L', while the H L term vanishes on ker L."
+    },
+    {
+      "name": "sufficiency of invariant",
+      "status": "proved",
+      "evidence": "Choose Z=ker L direct-sum U and Y=L(U) direct-sum coker complement, then set H(Lu)=-q(u) to eliminate q on U."
+    },
+    {
+      "name": "Krull--Schmidt dependency",
+      "status": "proved-by-frozen-dependency",
+      "evidence": "The reduced support {m,nm-1} is generator-separated and therefore satisfies the previously proved multioperator Krull--Schmidt theorem."
+    },
+    {
+      "name": "ambient factor heredity",
+      "status": "proved",
+      "evidence": "Q(A*B)=Q(A) direct-sum Q(B), so every ambient factor has support contained in the same three weights."
+    }
+  ],
+  "frozen_dependency": {
+    "path": "..\\CodexAIGC.weighted_cancellation_frontier2\\CodexAIGC.generator_separated_krull_schmidt.zh-CN.md",
+    "sha256": "c5c8641be260a214839a0fbe05f13330b34a901027144c5d5bfa8b814134c2b7"
+  },
+  "sharp_boundary": {
+    "normal_form_extension_to_m_equals_2": false,
+    "cancellation_at_m_equals_2": "open/not addressed",
+    "counterexample_for_every_n_at_least_2": "dx=dz=0, dy=xz with weights |x|=2, |z|=2n-1, |y|=2n",
+    "additional_corner_counterexample": "at (m,n)=(2,2), dx=z and dz=dy=0"
+  },
+  "finite_regression": {
+    "field": "F2",
+    "parameters": {
+      "m": 3,
+      "n": 3,
+      "support": [
+        3,
+        8,
+        9
+      ]
+    },
+    "profiles": 22,
+    "raw_square_zero_differentials": 66374,
+    "strict_orbits": 2074,
+    "atom_multiset_ambiguities": 0,
+    "cancellation_collisions": 0,
+    "primary_payload_sha256": "26369fcce7fa259a680088fb7a9574290604fab1c413880fa183336de9f95549",
+    "independent_literal_certificate_sha256": "00b15ef110060fdf4a5cfd919b42759ecc7bca3bc73ebde7580b2231d520c130",
+    "general_theorem_inferred_from_finite_regression": false
+  }
+}

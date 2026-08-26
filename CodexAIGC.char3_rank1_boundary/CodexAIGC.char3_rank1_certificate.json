@@ -1,0 +1,151 @@
+{
+  "chart_overlap_F3": {
+    "stratum_transition_checks": 162,
+    "tensor_transition_checks": 162
+  },
+  "complete_F3_zero_block": {
+    "all_tensors": 6561,
+    "effective_GL2_order": 48,
+    "orbit_size_histograms": {
+      "0": {
+        "1": 1,
+        "8": 2,
+        "16": 1,
+        "24": 2
+      },
+      "1": {
+        "8": 3,
+        "16": 3,
+        "24": 33,
+        "48": 36
+      },
+      "2": {
+        "48": 81
+      }
+    },
+    "orbits_by_contraction_rank": {
+      "0": 6,
+      "1": 75,
+      "2": 81
+    },
+    "rank_one_orbits_by_row_direction": {
+      "(0, 1)": 18,
+      "(1, 0)": 18,
+      "(1, 1)": 18,
+      "(1, 2)": 21
+    },
+    "tensors_by_contraction_rank": {
+      "0": 81,
+      "1": 2592,
+      "2": 3888
+    },
+    "total_orbits": 162
+  },
+  "local_F3_audits": [
+    {
+      "action_formula_checks": 486,
+      "d_equals_r0_plus_r1": 1,
+      "fiber_points": 81,
+      "orbit_size_histogram": {
+        "3": 9,
+        "6": 9
+      },
+      "orbits": 18,
+      "row_direction": [
+        1,
+        0
+      ],
+      "stabilizer_group_order": 6,
+      "stratum_histogram": {
+        "E!=0,K!=0": 6,
+        "E!=0,K=0": 6,
+        "E=0,C!=0": 3,
+        "E=C=0,d!=0": 3
+      }
+    },
+    {
+      "action_formula_checks": 486,
+      "d_equals_r0_plus_r1": 2,
+      "fiber_points": 81,
+      "orbit_size_histogram": {
+        "3": 9,
+        "6": 9
+      },
+      "orbits": 18,
+      "row_direction": [
+        1,
+        1
+      ],
+      "stabilizer_group_order": 6,
+      "stratum_histogram": {
+        "E!=0,K!=0": 6,
+        "E!=0,K=0": 6,
+        "E=0,C!=0": 3,
+        "E=C=0,d!=0": 3
+      }
+    },
+    {
+      "action_formula_checks": 486,
+      "d_equals_r0_plus_r1": 0,
+      "fiber_points": 81,
+      "orbit_size_histogram": {
+        "1": 3,
+        "2": 3,
+        "3": 6,
+        "6": 9
+      },
+      "orbits": 21,
+      "row_direction": [
+        1,
+        2
+      ],
+      "stabilizer_group_order": 6,
+      "stratum_histogram": {
+        "E!=0,K!=0": 6,
+        "E!=0,K=0": 6,
+        "E=0,C!=0": 3,
+        "E=C=d=0": 6
+      }
+    },
+    {
+      "action_formula_checks": 486,
+      "d_equals_r0_plus_r1": 1,
+      "fiber_points": 81,
+      "orbit_size_histogram": {
+        "3": 9,
+        "6": 9
+      },
+      "orbits": 18,
+      "row_direction": [
+        0,
+        1
+      ],
+      "stabilizer_group_order": 6,
+      "stratum_histogram": {
+        "E!=0,K!=0": 6,
+        "E!=0,K=0": 6,
+        "E=0,C!=0": 3,
+        "E=C=0,d!=0": 3
+      }
+    }
+  ],
+  "not_formalized": [
+    "the arbitrary-field orbit proof beyond the displayed algebraic normalizations",
+    "the quotient-stack gluing over the full projective row line",
+    "the rank-zero characteristic-three classification"
+  ],
+  "schema": "CodexAIGC.char3-rank1-boundary.v1",
+  "status": "prose_proof_supported_by_complete_F3_regression",
+  "theorem": {
+    "field": "arbitrary field of characteristic 3",
+    "generic_row_strata": [
+      "E!=0,K!=0: (I,J), J!=0",
+      "E!=0,K=0: (I,[E] in k*/(k*)^2)",
+      "E=0,C!=0: H=AC-dB",
+      "E=C=0,d!=0: B"
+    ],
+    "scope": "rank(W)=1 in the zero-product minimal (1,1,2) block",
+    "special_row": "[r0:r1]=[1:-1] where d=r0+r1=0",
+    "special_row_extra": "for every B, A=0 and A!=0 are distinct"
+  }
+}

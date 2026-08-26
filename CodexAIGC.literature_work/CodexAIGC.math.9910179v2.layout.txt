@@ -1,0 +1,1565 @@
+                                              INTRODUCTION TO A-INFINITY ALGEBRAS AND MODULES
+arXiv:math/9910179v2 [math.RA] 12 Jan 2001
+
+
+
+
+                                                                                BERNHARD KELLER
+
+                                                           Dedicated to H. Keller on the occasion of his seventy fifth birthday
+
+
+                                                      Abstract. These are expanded notes of four introductory talks on A∞ -algebras,
+                                                      their modules and their derived categories.
+
+
+
+
+                                                                                      Contents
+                                                1. Introduction                                                                         1
+                                                2. Motivation and topological origin                                                    2
+                                                3. A∞ -algebras and their morphisms                                                     5
+                                                4. A∞ -modules and the derived category                                                12
+                                                5. Triangulated structure                                                              15
+                                                6. Standard functors                                                                   16
+                                                7. Twisted objects                                                                     19
+                                                8. On the proofs                                                                       26
+                                                References                                                                             29
+
+
+
+                                                                                 1. Introduction
+                                             1.1. These notes. These are expanded notes of a minicourse of three lectures given
+                                             at the Euroconference ‘Homological Invariants in Representation Theory’ in Ioan-
+                                             nina, Greece, March 16 to 21, 1999, and of a talk at the Instituto de Matemáticas,
+                                             UNAM, México, on April 28, 1999. They present basic results on A∞ -algebras,
+                                             their modules and their derived categories.
+                                             1.2. History. A∞ -spaces and A∞ -algebras (= sha algebras = strongly homotopy
+                                             associative algebras) were invented at the beginning of the sixties by J. Stasheff
+                                             [45] [46] as a tool in the study of ‘group-like’ topological spaces. In the subsequent
+                                             two decades, A∞ -structures found applications and developments [30] [3] [1] in ho-
+                                             motopy theory; their use remained essentially confined to this subject (cf. however
+                                             [34], [42]). This changed at the beginning of the nineties when the relevance of
+                                             A∞ -structures in algebra, geometry and mathematical physics became more and
+                                             more apparent (cf. e.g. [11], [48], [31]). Of special influence was M. Kontsevich’s
+                                             talk [23] at the International Congress in 1994: Inspired by K. Fukaya’s preprint [8]
+                                             Kontsevich gave a conjectural interpretation of mirror symmetry as the ‘shadow’ of
+                                               Date: May 23, 1999, last modified on January 10, 2001.
+                                               1991 Mathematics Subject Classification. 18E30, 16D90, 18G40, 18G10, 55U35.
+                                               Key words and phrases. A-infinity algebra, Derived category.
+                                               Partially supported by the European Network ‘Algebraic Lie Representations’, Contract ERB-
+                                             FMRX-CT97-0100.
+                                                                                            1
+2                                 BERNHARD KELLER
+
+
+an equivalence between two triangulated categories associated with A∞ -categories.
+His conjecture was proved in the case of elliptic curves by A. Polishchuk and E. Za-
+slow [37].
+1.3. Scope and sources. In these notes, we aim at presenting some basic theorems
+on A∞ -algebras, their modules and their derived categories. The notes may serve as
+an introduction to a (very) small part of Kontsevich’s lectures [25]. Besides these,
+our main sources were [38], [46], [43], [15], [16], [18]. Some of the results we state
+are not proved in this form in the literature. Complete proofs will be given in [28].
+1.4. Contents. In section 2, we motivate the introduction of A∞ -algebras and
+modules by two basic problems from homological algebra:
+   1. the reconstruction of a complex from its homology,
+   2. the reconstruction of the category of iterated selfextensions of a module from
+      its extension algebra.
+Then we briefly present the topological origin of A∞ -structures. Section 3 is devoted
+to A∞ -algebras and their morphisms. The central result is the theorem on the
+existence of minimal models. In sections 4 and 5, we introduce the derived category
+of an A∞ -algebra and we present the natural framework for the solution of problem
+1. In section 6, we sketch the formalism of standard functors and arrive at the
+solution of problem 2. Section 7 presents the category of twisted objects, which is
+of importance because it is ‘computable’.
+1.5. Omissions. The links with Morita theory for derived categories [39] or dg
+categories [21] have not been made explicit, cf. however [22].
+   The relevance of A∞ -algebras to boxes and matrix problems was discovered by
+S. Ovsienko [34] (cf. also [35]). We only give a hint of this important development
+in example 7.9.
+   The notions of A∞ -equivalence and of A∞ -enhanced triangulated categories,
+crucial for [25], will be treated in [28].
+
+Acknowledgments. The author is grateful to N. Marmaridis and C. M. Ringel for
+the organization of the Euroconference in Ioannina, Greece, where the material of
+sections 2 to 6 was first presented. He expresses his sincere thanks to J. A. de la Peña
+and C. Geiss for the hospitality he enjoyed at the Instituto de Matemáticas, UNAM,
+México, where the material of section 7 was first presented and a first draft of these
+notes completed.
+
+                    2. Motivation and topological origin
+2.1. Motivation. Let k be a field. The following two problems will guide us in
+our exploration of the world of A∞ -algebras and modules.
+    Problem 1. Let A be an associative k-algebra with 1, let
+                                            dp
+                          M = (. . . → M p → M p+1 → . . . )
+be a complex of (unital right) A-modules and let
+                            H ∗ M = ker d∗ / im d∗ , ∗ ∈ Z ,
+be its homology. It is a naive but natural question to ask whether, up to quasi-
+isomorphism, we can reconstruct the complex M from its homology H ∗ M . This is
+of course impossible, except under very restrictive hypotheses, for example when
+              INTRODUCTION TO A-INFINITY ALGEBRAS AND MODULES                           3
+
+
+A is an hereditary algebra (i.e. an algebra such that submodules of projective A-
+modules are projective, see [6]). So we ask what additional structure is needed if we
+want to reconstruct M from its homology. The answer is that H ∗ M carries a unique
+(up to isomorphism) A∞ -module structure over A (viewed as an A∞ -algebra) which
+encodes exactly the additional information needed for this task.
+   Problem 2. Let B be an associative k-algebra with 1, let M1 , . . . , Mn be
+B-modules and let filt(Mi ) denote the full subcategory of the category of right B-
+modules whose objects admit finite filtrations with subquotients among the Mi . In
+other words, filt(Mi ) is the closure under extensions of the Mi . A natural question
+to ask is whether filt(Mi ) is determined by the extension algebra
+                                                     M
+                         Ext∗B (M, M ) , where M =       Mi ,
+
+together with its idempotents corresponding to the Mi . Again, the answer is no.
+This time, it is no even if we assume that B is hereditary. Again, we ask what
+additional structure on the extension algebra is needed to reconstruct the category
+of iterated extensions. The answer is that the extension algebra admits an A∞ -
+structure which encodes the additional information needed for this task.
+  The aim of these lectures is to explain the answers to the two problems and to
+show how they fit into a general theory.
+
+2.2. Topological origin. At the beginning of the sixties, J. Stasheff invented A∞ -
+spaces and A∞ -algebras [45], [46] as a tool in the study of ‘group-like’ spaces. Let
+us consider the basic example:
+   Let (X, ∗) be a topological space with a base point ∗ and let ΩX denote the
+space of based loops in X: a point of ΩX is thus a continuous map f : S 1 → X
+taking the base point of the circle to the base point ∗. We have the composition
+map
+
+                                m2 : ΩX × ΩX → ΩX
+
+sending a pair of loops (f1 , f2 ) to the loop f1 ∗ f2 = m2 (f1 , f2 ) obtained by running
+through f1 on the first half of the circle and through f2 on the second half
+
+
+                                                 f1
+
+
+
+                         f1 ∗ f2
+
+
+
+                                                 f2
+
+
+This composition is non associative: for three loops f1 , f2 , f3 , the composition
+(f1 ∗f2 )∗f3 runs through f1 on the first quarter of the circle whereas the composition
+f1 ∗ (f2 ∗ f3 ) runs through f1 on the first half of the circle. We symbolize the two
+4                                   BERNHARD KELLER
+
+
+possibilities by the two binary trees with three leaves
+
+                                                        f1                f2                 f3
+                          f2                  f1
+
+
+(f1 ∗ f2 ) ∗ f3
+
+
+
+                                     f3
+
+
+                                      f1                f1                f2                f3
+
+
+f1 ∗ (f2 ∗ f3 )
+
+
+                          f2                     f3
+
+
+Clearly, there is an homotopy
+                               m3 : [0, 1] × ΩX × ΩX → ΩX.
+joining the two possibilities of composing three loops. When we want to com-
+pose 4 factors, there are 5 possibilities corresponding to the 5 binary trees with
+4 leaves. Using m3 , we obtain two paths of homotopies joining the composi-
+tion (f1 , f2 , f3 , f4 ) 7→ ((f1 ∗ f2 ) ∗ f3 ) ∗ f4 to the composition (f1 , f2 , f3 , f4 ) 7→
+f1 ∗ (f2 ∗ (f3 ∗ f4 )).
+
+
+
+
+                                            K4
+              INTRODUCTION TO A-INFINITY ALGEBRAS AND MODULES                        5
+
+
+These two paths are clearly homotopic. Let us denote an homotopy by
+                              m4 : K4 × (ΩX)4 → ΩX
+where K4 denotes the pentagon bounded by the two paths. When we want to
+compose 5 factors, there are 14 possibilities corresponding to the 14 binary trees
+with 5 leaves. Using m4 and m3 , we obtain paths linking the compositions and
+faces linking the paths. The resulting sphere is the boundary of the polytope K5
+depicted [48] below.
+
+
+
+
+The pentagonal faces are copies of K4 .
+   More generally, Stasheff [45] defined polytopes Kn of dimension n−2 for all n ≥ 2
+(we have K2 = ∗, K3 = [0, 1]) and he defined an A∞ -space to be a topological space
+Y endowed with maps mn : Kn × Y n → Y , n ≥ 2, satisfying suitable compatibility
+conditions and admitting a ‘strict unit’. The loop space ΩX is the prime example of
+such a space Y . Conversely [1, 2.2], a topological space that admits the structure of
+an A∞ -space and whose connected components form a group is homotopy equivalent
+to a loop space.
+   If Y is an A∞ -space, the singular chain complex of Y is the paradigmatic example
+of an A∞ -algebra [46].
+
+                    3. A∞ -algebras and their morphisms
+3.1. Definition of an A∞ -algebra. Let k be a field. An A∞ -algebra over k (also
+called a ‘strongly homotopy associative algebra’ or an ‘sha algebra’) is a Z-graded
+vector space
+                                        M
+                                   A=       Ap
+                                          p∈Z
+
+endowed with graded maps (=homogeneous k-linear maps)
+                              mn : A⊗n → A , n ≥ 1 ,
+of degree 2 − n satisfying the following relations
+   • We have m1 m1 = 0, i.e. (A, m1 ) is a differential complex.
+6                                      BERNHARD KELLER
+
+
+    • We have
+                              m1 m2 = m2 (m1 ⊗ 1 + 1 ⊗ m1 )
+      as maps A⊗2 → A. Here 1 denotes the identity map of the space A. So m1
+      is a (graded) derivation with respect to the multiplication m2 .
+    • We have
+       m2 (1 ⊗ m2 − m2 ⊗ 1)
+                              = m1 m3 + m3 (m1 ⊗ 1 ⊗ 1 + 1 ⊗ m1 ⊗ 1 + 1 ⊗ 1 ⊗ m1 )
+                  ⊗3
+      as maps A       → A. Note that the left hand side is the associator for m2
+      and that the right hand side may be viewed as the boundary of m3 in the
+      morphism complex Hom• k (A⊗3 , A) (the definition of the morphism complex
+      is recalled below). This implies that m2 is associative up to homotopy.
+    • More generally, for n ≥ 1, we have
+                       X
+                           (−1)r+st mu (1⊗r ⊗ ms ⊗ 1⊗t ) = 0
+      where the sum runs over all decompositions n = r + s + t and we put u =
+      r + 1 + t.
+We have adopted the sign conventions of Getzler-Jones [11]. Note that when these
+formulas are applied to elements, additional signs appear because of the Koszul
+sign rule:
+                         (f ⊗ g)(x ⊗ y) = (−1)|g||x| f (x) ⊗ g(y)
+where f, g are graded maps, x,y homogeneous elements and the vertical bars denote
+the degree. For example, we have
+            (m1 ⊗ 1 + 1 ⊗ m1 )(x ⊗ y) = m1 (x) ⊗ y + (−1)|x| x ⊗ m1 (y)
+so that m1 ⊗ 1 + 1 ⊗ m1 is the usual differential on the tensor product. The defining
+identities are pictorially represented [25] by
+
+                                 a_3
+
+
+                        a_2
+          X
+              ±                              m_j                       = 0.
+                  a_1
+
+
+                                             m_l
+
+We note three immediate consequences of the definition:
+ (1) In general, an A∞ -algebra A is not associative but its homology H ∗ A =
+     H ∗ (A, m1 ) is an associative graded algebra for the multiplication induced by
+     m2 .
+ (2) If Ap = 0 for all p 6= 0, then A = A0 is an ordinary associative algebra.
+     Indeed, since mn is of degree 2 − n, all mn other than m2 have to vanish.
+ (3) If mn vanishes for all n ≥ 3, then A is an associative dg (=differential Z-
+     graded) algebra and conversely each dg algebra yields an A∞ -algebra with
+     mn = 0 for all n ≥ 3.
+              INTRODUCTION TO A-INFINITY ALGEBRAS AND MODULES                        7
+
+
+Note that we have not defined unitality for A∞ -algebras. Cf. however 3.5 below.
+
+3.2. Link with deformation theory. The following class of examples, due to
+Penkava-Schwarz [36], shows the close link between deformation theory and A∞ -
+algebras (cf. also [26]): Let B be an ordinary associative algebra, n ≥ 1 an integer
+and ε an indeterminate of degree 2 − n and with ε2 = 0. An infinitesimal n-
+deformation of B is a k[ε]-multilinear A∞ -algebra structure on B ⊗ k[ε] which lifts
+the multiplication of B. Thus an infinitesimal 2-deformation is just an algebra de-
+formation of B. It is well-known and easy to check that infinitesimal 2-deformations
+are in natural bijection with Hochschild 2-cocycles c : B ⊗2 → B. Analogously, infin-
+itesimal n-deformations are in natural bijection with Hochschild n-cocycles. Thus,
+by working in the class of A∞ -algebras, we may interpret Hochschild cocycles of
+arbitrary degree ≥ 1 as deformations.
+
+3.3. Minimal models. Let us recall the dg algebra which is implicit in problem 2:
+Let B be an ordinary associative k-algebra with 1 and and M a B-module. Choose
+an injective resolution
+                              0 → M → I0 → I1 → . . .
+of M and denote by I the complex
+                                0 → I0 → I1 → . . . .
+Let Hom• B (I, I) be the morphism complex: recall that its nth component is the
+group of graded B-linear maps f : I → I of degree n (no compatibility with dI ) and
+its differential is defined by d(f ) = dI ◦ f − (−1)n f ◦ dI . Then A = Hom• B (I, I)
+endowed with its differential becomes a dg algebra for the natural composition of
+graded maps and its homology algebra is the extension algebra of M :
+                                H ∗ A = Ext∗B (M, M ).
+We claim that this has a canonical (up to equivalence) structure of A∞ -algebra
+with m1 = 0 and m2 the usual multiplication. Indeed, more generally, we have the
+Theorem (Kadeishvili [15], see also [14], [43], [38], [12], [13], [32]). Let A be an A∞ -
+algebra. Then the homology H ∗ A has an A∞ -algebra structure such that
+  1) we have m1 = 0 and m2 is induced by mA  2 and
+  2) there is a quasi-isomorphism of A∞ -algebras H ∗ A → A lifting the identity of
+     H ∗ A.
+Moreover, this structure is unique up to (non unique) isomorphism of A∞ -algebras.
+    The notion of morphism and quasi-isomorphism of A∞ -algebras will be defined
+below (3.4). The most explicit construction of the A∞ -structure on H ∗ A can be
+found in Merkulov’s [32]. His construction is explained in terms of trees in [27, 6.4].
+    Let us introduce some terminology: An A∞ -algebra with vanishing m1 is called
+minimal. In the situation of the theorem, the A∞ -algebra H ∗ A is called a minimal
+model for A. The A∞ -algebra A is called formal if its minimal model can be chosen
+to be an ordinary associative graded algebra, i.e. such that mn = 0 for all n ≥ 3.
+A graded algebra B is intrinsically formal if each A∞ -algebra A whose homology
+is isomorphic to B is formal. A sufficient condition for B to be intrinsically formal
+in terms of its Hochschild homology is given in [19], cf. also [41, 4.7].
+8                                  BERNHARD KELLER
+
+
+   It was shown in [7] that the dg algebra of smooth real forms on a compact
+Kähler manifold is formal. In particular, this holds for smooth, complex projective
+manifolds.
+   In contrast to the statement of the above theorem, one can also show that each
+A∞ -algebra A admits an ‘anti-minimal’ model, i.e. there is a dg algebra C and
+a quasi-isomorphism of A∞ -algebras A → C. Thus, passing from dg algebras to
+A∞ -algebras does not yield new quasi-isomorphism classes. What it does yield is
+a new description of these classes by minimal models.
+   If, in the above example, we choose B to be a finite-dimensional algebra and
+M to be the sum of the simple B-modules, one can show that the dg algebra A is
+formal iff B is a Koszul algebra. The smallest examples where A is not formal is
+the algebra B defined by the quiver with relations (cf. [40], [9], [2])
+                               α       β   γ
+                            • → • → • → • , γ β α = 0.
+Here the extension algebra H ∗ A is given by the quiver with relations
+                     a             b           c
+
+                                                      , ab = 0 , bc = 0 ,
+                                   e
+where the arrows a, b, c are of degree 1 and the arrow e is of degree 2. We have
+mn = 0 for n 6= 2, 3, m3 (a, b, c) = e and all other products vanish (the method
+for computing this is given at the end of section 3.4). This example illustrates the
+fact that the higher products of the A∞ -algebra H ∗ A lift the Massey products [46]
+whenever these are defined.
+
+3.4. Morphisms of A∞ -algebras. A morphism of A∞ -algebras f : A → B is a
+family
+                                       fn : A⊗n → B
+of graded maps of degree 1 − n such that
+    • we have f1 m1 = m1 f1 , i.e. f1 is a morphism of complexes,
+    • we have
+              f1 m2 = m2 (f1 ⊗ f1 ) + m1 f2 + f2 (m1 ⊗ 1 + 1 ⊗ m1 ) ,
+      which means that f1 commutes with the multiplication m2 up to a homotopy
+      given by f2 ,
+    • more generally, for n ≥ 1, we have
+       X                                  X
+          (−1)r+st fu (1⊗r ⊗ ms ⊗ 1⊗t ) =   (−1)s mr (fi1 ⊗ fi2 ⊗ . . . ⊗ fir )
+
+      where the first sum runs over all decompositions n = r + s + t, we put u =
+      r + 1 + t, and the second sum runs over all 1 ≤ r ≤ n and all decompositions
+      n = i1 + · · · + ir ; the sign on the right hand side is given by
+       s = (r − 1)(i1 − 1) + (r − 2)(i2 − 1) + · · · + 2(ir−2 − 1) + (ir−1 − 1).
+The morphism f is a quasi-isomorphism if f1 is a quasi-isomorphism. It is strict if
+fi = 0 for all i 6= 1. The identity morphism is the strict morphism f such that f1
+                INTRODUCTION TO A-INFINITY ALGEBRAS AND MODULES                                   9
+
+
+is the identity of A. The composition of two morphisms f : B → C and g : A → B
+is given by
+                                 X
+                      (f ◦ g)n =   (−1)s fr ◦ (gi1 ⊗ · · · ⊗ gir )
+where the sum and the sign are as in the defining identity. Here is a (slightly
+stylized) pictorial representation of the defining identity for a morphism of A∞ -
+algebras
+
+
+   X                  m                             X                  f
+       ±                                        =       ±                       f             .
+                                                                f                      f
+                           f                                               m
+A∞ -algebras may be viewed as algebras over an operad (cf. e.g. [29]). However,
+only strict morphisms of A∞ -algebras may then be viewed as morphisms of algebras.
+   As an illustration of the notion of morphism, suppose that A is a dg algebra
+and let us construct the multiplication m3 on H ∗ A and, at the same time, the first
+three terms of a quasi-isomorphism f : H ∗ A → A lifting the identity of H ∗ A. For
+this, we view H ∗ A as a complex with zero differential and we choose a morphism
+of complexes f1 : H ∗ A → A inducing the identity in homology. Then f1 commutes
+with the multiplication up to boundaries, i.e. there exists a graded map f2 : H ∗ A ⊗
+H ∗ A → A degree −1 such that
+                               f1 m2 = m2 (f1 ⊗ f1 ) + m1 f2 .
+Now we look for f3 and m3 such that
+                    f1 ◦ m3 + f2 ◦ (m2 ⊗ 1 − 1 ⊗ m2 )
+                     +f3 ◦ (m1 ⊗ 1⊗2 + 1 ⊗ m1 ⊗ 1 + 1⊗2 ⊗ m1 )
+               =    m3 ◦ (f1 ⊗ f1 ⊗ f1 ) + m2 ◦ (f1 ⊗ f2 − f2 ⊗ f1 ) + m1 f3 .
+In our situation, this simplifies into
+                    f1 ◦ m3 = m2 ◦ (f1 ⊗ f2 − f2 ⊗ f1 ) + m1 f3 .
+Now it is easy to check that the map m2 (f1 ⊗ f2 − f2 ⊗ f1 ) has its image in the
+cycles of A. So there is indeed a map f3 : (H ∗ A)⊗3 → A of degree −2 and a map
+m3 : (H ∗ A)⊗3 → H ∗ A of degree −1 such that the identity holds.
+3.5. Augmented A∞ -algebras. If an A∞ -algebra A has a unital homology alge-
+bra H ∗ A, one can often simplify the computation of the minimal model for A by
+passing to the category of augmented A∞ -algebras. Here are the relevant defini-
+tions:
+    A strictly unital A∞ -algebra is an A∞ -algebra A endowed with an element 1A of
+degree 0 such that we have m1 (1A ) = 0, m2 (1A , a) = a = m2 (a, 1A ) for all a ∈ A
+and such that, for all i > 2, and all a1 , . . . , ai in A, the product mi (a1 , . . . , ai )
+vanishes if one of the aj equals 1A . If A and B are strictly unital A∞ -algebras, a
+morphism of A∞ -algebras f : A → B is strictly unital if we have f1 (1A ) = 1B and
+if for all i > 1 and all a1 , . . . , ai , the element fi (a1 , . . . , ai ) vanishes if one of the
+aj equals 1. Each strictly unital A∞ -algebra is canonically endowed with a strict
+(hence strictly unital) morphism η : k → A mapping 1k to 1A . It is augmented
+if it is moreover endowed with a strictly unital morphism ε : A → k such that
+10                                    BERNHARD KELLER
+
+
+ε ◦ η = 1k . A morphism of augmented A∞ -algebras is a strictly unital morphism
+f : A → B such that εB ◦f = εA . It is then easy to check that the functor A 7→ ker ε
+is an equivalence from the category of augmented A∞ -algebras to the category of
+A∞ -algebras. The quasi-inverse functor sends an A∞ -algebra B to k ⊕ B endowed
+with the unique strictly unital structure extending the structure of B.
+   Let A be an augmented A∞ -algebra and let A = ker ε. Clearly we obtain a
+                                       ′          ′
+minimal model for A by taking k ⊕ A , where A is a minimal model for A in the
+category of A∞ -algebras. The computation of the minimal model for A is simpler
+than that of A, because we do not have to deal with the ‘loop’ 1.
+   The construction of minimal models and the above discussion extend to the case
+where the ground ring k is no longer a field but a semi-simple ring R, for example
+a product of fields. We then consider A∞ -algebras in the monoidal category of
+R-R-bimodules.
+   For example, suppose that A is an ordinary algebra augmented over a semi-
+simple ring R, say A = R ⊕ A. Then the standard complex computing ExtA (R, R)
+is of the form
+                        0
+                0 → R → HomR (A, A) → HomR (A ⊗R A, A) → . . .
+It has a canonical structure of dg algebra augmented over R. Thus the A∞ -algebra
+ExtA (R, R) may be chosen to be augmented over R and, in particular, strictly
+unital.
+   Let us consider another example: Suppose that k is a field and that A is a unital
+dg k-algebra endowed with a decomposition
+                                      1 A = e1 + . . . + eN
+of 1A into idempotents ei = e2i such that the complexes ej Aei are acyclic for i < j
+and that ei Aei is quasi-isomorphic to k ei . Clearly A is isomorphic to the matrix
+algebra
+                                           N
+                                           M
+                                                  ej Aei
+                                          i,j=1
+
+and this algebra is quasi-isomorphic to its subalgebra of upper triangular matrices
+                                                 M
+                         B = ke1 ⊕ . . . ⊕ keN ⊕    ej Aei .
+                                                           i<j
+
+Clearly B is an augmented algebra over R = k × . . . × k (N factors). So we obtain
+a minimal model for A as the sum of R with a minimal model for
+                                     M
+                                B=      ej Aei .
+                                              i<j
+                                                  ′
+viewed as an A∞ -algebra over R. Let B be this minimal model. Then we have a
+decomposition
+                       ′   M                   M
+                     B =       H ∗ (ej Aei ) =   ej H ∗ (A)ei
+                                i<j                    i<j
+
+of R-R-bimodules and the tensor power
+                            ′         ′                ′
+                       B ⊗R B ⊗R . . . ⊗R B                (n factors)
+              INTRODUCTION TO A-INFINITY ALGEBRAS AND MODULES                              11
+
+
+is isomorphic to the sum of the
+              ein+1 H ∗ (A)ein ⊗k ein H ∗ (A)ein−1 ⊗ . . . ⊗k ei2 H ∗ (A)ei1
+taken over all sequences i1 < i2 < . . . < in+1 . These spaces vanish for n ≥ N
+so that in the minimal model we automatically have mn = 0 for n ≥ N . For
+                                                                                   ′
+example, if N = 3, i.e. if the unit of A decomposes into 1 = e1 + e2 + e3 , then B
+is automatically formal. Hence B and A are also formal in this case.
+   The following lemma presents another case where the passage to the category
+of augmented A∞ -algebras is easy. A subalgebra of an A∞ -algebra A is a graded
+subspace B such that mi maps B ⊗i to B for all i ≥ 1.
+Lemma. Let A be a strictly unital A∞ -algebra (for example a unital dg algebra).
+Suppose that H i A = 0 for i < 0 and that H 0 A = k. Then there is a subalgebra
+B ⊂ A whose inclusion is a quasi-isomorphism and which is augmented.
+3.6. The bar construction. Following [46] and [16] we will restate the definitions
+of A∞ -algebras and their morphisms in a more efficient way. Let V be a Z-graded
+vector space and let
+                                   T V = V ⊕ V ⊗2 ⊕ · · ·
+be the reduced tensor algebra (in the category of graded spaces). We make T V
+into a graded coalgebra via the comultiplication
+                                    ∆ : TV → TV ⊗ TV
+defined by
+                                         X
+                ∆(v1 , . . . , vn ) =        (v1 , . . . , vi ) ⊗ (vi+1 , . . . , vn ) .
+                                        1≤i≤n
+
+Note that ∆(v) = 0 and ∆(v1 , v2 ) = v1 ⊗ v2 . It is then easy to see that each graded
+map b : T V → V of degree 1 uniquely lifts to a graded coderivation b : T V → T V
+of degree 1, where coderivation means that we have
+                                  ∆b = (b ⊗ 1 + 1 ⊗ b) ∆.
+To see that this is plausible, one should remember that algebra derivations T V →
+T V are in bijection with maps V → T V . The component of b that maps V ⊗n to
+V ⊗u is
+                                         1⊗r ⊗ bs ⊗ 1⊗t
+where r + 1 + t = u. Thus we have a bijection between coderivations b : T V → T V
+of degree 1 and families of maps bn : V ⊗n → V , n ≥ 1, of degree 1.
+   Now let A be another Z-graded space and let SA be its suspension: (SA)p =
+A . Define a bijection between the families of maps bn : (SA)⊗n → SA of degree
+  p+1
+
+1 and maps mn : A⊗n → A, n ≥ 1, by the commutative square
+                                                  b
+                                    (SA)⊗n        n
+                                                  →      SA
+                                      s⊗n ↑              ↑s ,
+                                                  mn
+                                       A⊗n        →      A
+where s : A → SA is the canonical map a 7→ a of degree −1. Note that mn is of
+degree −n + 1 − (−1) = 2 − n. Then we have the following easy
+Lemma. The following are equivalent
+ (i) The maps mn : A⊗n → A yield an A∞ -algebra structure on A.
+12                               BERNHARD KELLER
+
+
+ (ii) The coderivation b : T SA → T SA satisfies b2 = 0.
+(iii) For each n ≥ 1, we have
+                           X
+                               bu (1⊗r ⊗ bs ⊗ 1⊗t ) = 0 ,
+       where the sum runs over all decompositions n = r + s + t and we put u =
+       r + 1 + t.
+   Note that no signs appear in the last formula. The lemma yields a bijection
+between A∞ -algebra structures on A and coalgebra differentials on T SA. It is also
+easy to check that if A and B are A∞ -algebras, then morphisms of A∞ -algebras
+f : A → B are in bijection with morphisms of dg coalgebras T SA → T SB.
+
+3.7. Homotopy equivalences and quasi-isomorphisms. Let A and B be A∞ -
+algebras and f, g morphisms from A to B. Let F, G denote the corresponding
+morphisms of dg coalgebras T SA → T SB. One defines f and g to be homotopic if
+there is a homogeneous map H : T SA → T SB of degree −1 such that
+               ∆H = F ⊗ H + H ⊗ G        and F − G = b ◦ H + H ◦ b.
+It is easy to translate this into the existence of a family of maps hn : A⊗n → B
+satisfying suitable conditions.
+Theorem (Prouté [38], cf. also [18]). (a) Homotopy is an equivalence relation
+     on the set of morphisms of A∞ -algebras A → B.
+ (b) A morphism of A∞ -algebras s : A → B is a quasi-isomorphism iff it is an
+     homotopy equivalence (i.e. it becomes an isomorphism in the category obtained
+     by dividing the category of A∞ -algebras by the homotopy relation).
+
+                  4. A∞ -modules and the derived category
+4.1. Reminder on the derived category. We refer to [20, Ch. I] for a concise
+presentation of derived categories and to [51] and [10] for more leisurely intro-
+ductions. We refer to [44] for foundational material on resolutions of unbounded
+complexes.
+   Let A be an associative k-algebra with 1 and denote by Mod A the category of
+unital right A-modules. The derived category DA is classically constructed [49] [50]
+in three steps:
+
+     1st step: We define the category CA to be the category of complexes
+                              . . . → M p → M p+1 → . . .
+with morphisms of complexes as morphisms.
+
+   2nd step: We define the homotopy category HA. Its objects are the same as
+those of CA. The group of morphisms M → N in HA is the group of morphisms
+of complexes divided by the subgroup of null homotopic morphisms.
+
+   3rd step: We define the derived category DA to be the localization of the homo-
+topy category HA with respect to all quasi-isomorphisms. Thus the objects of DA
+are the same as those of HA and its morphisms are obtained from morphisms in
+the homotopy category by formally inverting all quasi-isomorphisms.
+             INTRODUCTION TO A-INFINITY ALGEBRAS AND MODULES                      13
+
+
+   To get an idea of what the morphisms in the derived category are it is helpful
+to consider the following special case: Let M and N be two A-modules. Identify
+M with the complex
+                               ... → 0 → M → 0 → ...
+concentrated in degree 0. For any complex K and any n ∈ Z, denote by K[n] the
+complex K shifted by n degrees to the left: K[n]p = K n+p and dK[n] = (−1)n dK .
+Then there is a canonical quasi-isomorphism
+                           HomDA (M, N [n]) = ExtnA (M, N )
+valid for any n ∈ Z if we take the right hand side to vanish for negative n.
+4.2. Generalization to A∞ -algebras. Let A be an A∞ -algebra. We generalize
+the above step by step.
+
+  1st step: An A∞ -module over A (cf. [17]) is a Z-graded space M endowed with
+maps
+                                   ⊗n−1
+                           mM
+                            n :M ⊗A     →M , n≥1,
+of degree 2 − n such that an identity of the same form as the one in the definition
+(3.1) of an A∞ -algebra holds. However, the term
+                                mu (1⊗r ⊗ ms ⊗ 1⊗t )
+has to be interpreted as
+                                      ⊗r
+                                mM
+                                 u (1    ⊗ ms ⊗ 1⊗t )
+if r > 0 and as
+                                            ⊗t
+                                  mM   M
+                                   u (ms ⊗ 1 )
+
+if r = 0. Equivalently, the datum of an A∞ -structure on a graded space M is the
+datum of a differential mM1 on M and of a morphism of A∞ -algebras from A to the
+opposite of the dg algebra Hom• k (M, M ) (cf. 3.3). A morphism of A∞ -modules
+f : L → M is a sequence of graded morphisms
+(4.1)                           fn : L ⊗ A⊗n−1 → M
+of degree 1 − n such that for each n ≥ 1, we have
+         X                                    X
+(4.2)       (−1)r+st fu ◦ (1⊗r ⊗ ms ⊗ 1⊗t ) =     (−1)(r+1)s mu ◦ (fr ⊗ 1⊗s ) ,
+where the left hand sum is taken over all decompositions n = r+s+t, r, t ≥ 0, s ≥ 1
+and we put u = r + 1 + t; and the right hand sum is taken over all decompositions
+n = r + s, r ≥ 1, s ≥ 0 and we put u = 1 + s. The morphism f is a quasi-
+isomorphism if f1 is a quasi-isomorphism. The identical morphism f : M → M is
+given by f1 = 1M , fi = 0, for all i > 0. The composition f g is given by
+                                 X
+                        (f g)n =     (−1)(r−1) s fu (gr ⊗ 1⊗s )
+where the sum runs over all decompositions n = r + s and we put u = 1 + s.
+  In analogy with (3.6), one can easily check that A∞ -structures on a graded space
+M are in bijection with comodule differentials on SM ⊗ T SA, where T SA is the
+coaugmented tensor coalgebra on SA :
+                                  T SA = k ⊕ T SA.
+14                              BERNHARD KELLER
+
+
+The comultiplication on T SA is given by
+                        ∆(x) = 1 ⊗ x + ∆T SA (x) + x ⊗ 1.
+The differential of T SA is induced by b on T SA and maps k to zero. The comodule
+structure on SM ⊗ T SA is induced from the coalgebra structure on T SA. Mor-
+phisms of A∞ -modules then correspond bijectively to morphisms of dg comodules.
+   We define C∞ A to be the category of A∞ -modules. If A is an ordinary associative
+algebra, we have a faithful functor
+                                    CA → C∞ A
+but C∞ A has more objects and more morphisms than CA. A typical example of
+an A∞ -module over A is obtained as follows: Suppose that A is the endomorphism
+algebra of a module M ′ over an ordinary algebra B and let M be a projective
+resolution of M ′ over B. Then it is well-known that each element of A lifts to an
+endomorphism of the complex M and this endomorphism is unique up to homotopy.
+The resulting ‘action up to homotopy’ of A on M may be shown to arise from a
+structure of A∞ -module, cf. [22, 6.1].
+
+    2nd step: By definition, a morphism f : L → M of A∞ -modules is nullhomotopic
+if there is a family of graded maps
+                          hn : L ⊗ A⊗n−1 → M , n ≥ 1 ,
+homogeneous of degree −n such that
+                        X
+                fn =       (−1)rs m1+s ◦ (hr ⊗ 1⊗s )
+                          X
+                        +    (−1)r+st hu ◦ (1⊗r ⊗ ms ⊗ 1⊗t ) ,
+where the first sum runs over all decompositions n = r + s, r ≥ 1, s ≥ 0 and
+the second sum over all decompositions n = r + s + t, r, t ≥ 0, s ≥ 1 and we put
+u = r + 1 + t.
+   The homotopy category H∞ A has the same objects as C∞ A and morphisms from
+L to M are morphisms of A∞ -modules modulo nullhomotopic morphisms.
+
+   3rd step: To define the derived category, we should formally invert all quasi-
+isomorphisms. This turns out not to be necessary:
+Theorem. Each quasi-isomorphism of A∞ -modules is an homotopy equivalence.
+We therefore define the derived category D∞ A to be equal to the homotopy category
+H∞ A. If k is only assumed to be a commutative ring, the assertion of the theorem
+is no longer true in general and the derived category is different from the homotopy
+category.
+
+4.3. Solution of problem 1.
+Theorem. Let A be an A∞ -algebra.
+ a) If A is an ordinary associative algebra with 1, the canonical functor
+                                   DA → D∞ A
+     is an equivalence onto the full subcategory of homologically unital A∞ -modules,
+     i.e. A∞ -modules M such that 1 ∈ A acts by the identity on H ∗ M .
+              INTRODUCTION TO A-INFINITY ALGEBRAS AND MODULES                        15
+
+
+  b) For each A∞ -module M , the graded space H ∗ M admits an A∞ -module struc-
+     ture such that m1 = 0 and M is isomorphic to H ∗ M in D∞ A. It is unique
+     up to (non unique, non strict) isomorphism of A∞ -modules.
+   The A∞ -module H ∗ M of b) is called the minimal model of M . The theorem
+explains the answer to problem 1: Indeed, if M is a complex over an algebra A as in
+(2.1), then we may view it as an A∞ -module, or, in other words, consider its image
+in D∞ A. By b), the image is isomorphic to H ∗ M endowed with its canonical A∞ -
+structure m1 = 0, m2 , m3 , . . . . The full faithfulness of the functor DA → D∞ A then
+shows that (H ∗ M, m1 = 0, m2 , . . . ) determines the complex M up to isomorphism
+in the derived category DA.
+   In fact the theorem tells us more: If we also use the essential surjectivity of the
+functor DA → D∞ A onto its image, we see that if V is a graded vector space, then
+we have a bijection between complexes of A-modules M with H ∗ M →         ∼
+                                                                            V (as graded
+vector spaces) up to isomorphism in DA, and homologically unital A∞ -structures
+m1 = 0, m2 , m3 , m4 , . . . on V up to isomorphism of such structures in C∞ A. Note
+that the latter set is naturally the set of orbits under the action of a group, namely
+the group of families fi , i ≥ 1, as in (4.1) acting on the set of homologically
+unital module structures by a conjugation action deduced from (4.2). If the total
+dimensions of V and A are finite, we even obtain an algebraic group acting on an
+algebraic variety.
+
+                          5. Triangulated structure
+5.1. Towards problem 2. Consider problem 2 of (2.1) for the special case n = 1:
+We then have an ordinary associative algebra B with 1 and a B-module M and
+we wish to reconstruct the category filt M ⊂ Mod B of iterated extensions of M by
+itself from the extension algebra
+                                  E = Ext∗B (M, M )
+with its canonical A∞ -structure. The basic idea is to realize filt M as a subcat-
+egory of the derived category of E. In fact, this subcategory will simply be the
+subcategory of iterated extensions of the free E-module of rank one by itself. Now
+the derived category is not abelian in general so that a priori it makes no sense to
+speak of extensions. However, like the derived category of an ordinary associative
+algebra, the derived category of an A∞ -algebra does admit a triangulated structure
+and this suffices for our purposes.
+
+5.2. Triangulated structure on D∞ A. Recall that a triangulated category is an
+additive category T endowed with an additive endofunctor S : T → T called its
+suspension (or shift) and with a class of sequences of the form
+                              X → Y → Z → SX          (∗)
+called triangles (or distinguished triangles). These have to satisfy a number of
+axioms (see the references at the beginning of 4.1). If Y occurs in a triangle (∗), it
+is called an extension of Z by X.
+   For example, if A is an ordinary associative algebra with 1, the derived category
+DA is triangulated: The suspension of a complex K is defined by
+                            (SK)p = K p+1 , dSK = −dK .
+16                                BERNHARD KELLER
+
+
+Each short exact sequence of complexes
+                               0→K→L→M →0
+gives rise to a canonical triangle
+                                  K → L → M → SK
+and (up to isomorphism) all triangles are obtained in this way. This generalizes to
+A∞ -algebras as follows
+Proposition. Let A be an A∞ -algebra. Then the derived category D∞ A admits a
+triangulated structure with suspension functor S defined by
+                         (SM )p = M p+1 , mSM
+                                           n  = (−1)n mM
+                                                       n
+
+and such that each short exact sequence
+                                              i   p
+                               0→K→L→M →0
+of A∞ -modules with strict morphisms i and p gives rise to a canonical triangle. Up
+to isomorphism in D∞ A, all triangles are obtained in this way.
+
+                             6. Standard functors
+6.1. More on problem 2. If T is a triangulated category and M an object of T ,
+we denote by filt M = filtT M the full subcategory of T whose objects are iterated
+extensions of M by itself. We denote by tria M the closure of M under suspension,
+desuspension and forming extensions. Thus tria M is the smallest triangulated
+subcategory of T containing M and filt M is a full subcategory of tria M .
+   If S and T are triangulated categories a triangle functor S → T is an additive
+functor F : S → T together with an isomorphism of functors ϕ : F S → SF such
+that for each triangle (X, u, Y, v, Zw) of S, the sequence
+                             Fu          Fv       (ϕX)(F w)
+                         F X → F Y → F Z −−−−−−→ SF X
+is a triangle of T . If M is an object of T and F a triangle functor then clearly
+F tria M ⊂ tria F M and similarly for filt M .
+   In the situation of (5.1), consider the subcategory filt E ⊂ D∞ E obtained by
+taking the closure under extensions of the free E-module of rank one (also denoted
+by E). We would like to show that the subcategory filt E is equivalent to filtMod B M .
+For this, we first observe that the inclusion
+                                     Mod B → DB
+induces an equivalence
+                                           ∼
+                               filtMod B M → filtDB M.
+It will thus suffice to construct a triangle functor DB → D∞ E inducing an equiv-
+alence from filt M onto filt E. The following diagram summarizes the setup:
+                         Mod B       −
+                                     →        DB       → D∞ E
+                                                       −
+                            ↑                  ↑            ↑
+                                     ∼                 ∼
+                         filt M      →    filtDB M     → filt E
+The triangle functor DB → D∞ E is constructed as a composition of standard
+functors.
+              INTRODUCTION TO A-INFINITY ALGEBRAS AND MODULES                  17
+
+
+6.2. Restriction. Let f : A → B be a morphism of A∞ -algebras and let M be a
+module over B. Define
+                                   ⊗n−1
+                          mA
+                           n : M ⊗A     →M , n≥1,
+by
+                             X
+                      mA
+                       n =       (−1)s mr+1 (1 ⊗ fi1 ⊗ · · · ⊗ fir )
+where the sum runs over all 1 ≤ r ≤ n−1 and all decompositions n−1 = i1 +· · ·+ir
+and the sign is like in (3.4). Then it is not hard to check that the mA
+                                                                      n define an
+A∞ -module f ∗ M over A. The assignment M → f ∗ M becomes a functor
+                                       C∞ B → C∞ A
+and induces a triangle functor
+                                       D∞ B → D∞ A
+which will still be denoted by f ∗ .
+Proposition. The functor f ∗ : D∞ A → D∞ B is an equivalence if f is a quasi-
+isomorphism.
+6.3. Hom and Tensor. Let B be an A∞ -algebra and X and M two B-modules.
+                ∞ n
+For n ∈ Z, let HomB (X, M ) be the space of graded comodule maps f : SX⊗T SB →
+SM ⊗ T SB of degree n and define
+                              d(f ) = b ◦ f − (−1)n f ◦ b.
+        ∞ •
+Then HomB (X, M ) is a complex which is bifunctorial in X and M . If B is an
+                                                          ∞ •
+ordinary algebra and X, M are ordinary modules, then HomB (X, M ) computes
+   ∗
+ExtB (X, M ).
+   Now suppose that A is another A∞ -algebra and that the B-module structure on
+X comes from an A-B-bimodule structure, i.e. X is endowed with graded maps
+                    mt,u : A⊗t−1 ⊗ X ⊗ B ⊗u−1 → X , t, u ≥ 1 ,
+of degree 3 − t − u such that we have the associativity identity of (3.1), where
+the terms 1⊗r ⊗ ms ⊗ 1⊗t have to be interpreted according to the type of their
+                   ∞ •
+arguments. Then HomB (X, M ) becomes a (right) A∞ -module over A and we have
+the Hom-functor
+                               ∞ •
+                             HomB (X, ?) : C∞ B → C∞ A
+Proposition. The Hom-functor admits a left adjoint
+                                   ∞
+                               ? ⊗A X : C∞ A → C∞ B.
+We have an induced pair of adjoint triangle functors
+                                       D∞ A
+                            ∞                   ∞ •
+                          ? ⊗A X        ↓↑    HomB (X, ?)      .
+                                       D∞ B
+                               ∞
+   It is not hard to make L ⊗A X explicit. Its underlying graded space is L ⊗k
+T SA ⊗k X. If A is an ordinary associative algebra with 1 and L, X are ordinary
+                 ∞
+modules, then L ⊗A X is a complex computing TorA  ∗ (L, X).
+18                                BERNHARD KELLER
+
+
+6.4. Application to problem 2. Let B be an A∞ -algebra and M a B-module.
+Then
+                                        ∞ •
+                                  A = HomB (M, M )
+is a dg algebra and in particular an A∞ -algebra. The module M becomes an A-B-
+bimodule.
+Proposition. The functor
+                                 ∞ •
+                        F = HomB (M, ?) : D∞ B → D∞ A
+induces a triangle equivalence
+                                           ∼
+                                    tria M → tria A
+                                             ∼
+taking M to A and thus an equivalence filt M → filt A.
+  Now consider the situation of (5.1). In this case, A is a dg algebra whose homol-
+ogy is the extension algebra of M . Let us simply write
+                                   E = Ext∗B (M, M )
+for the extension algebra endowed with its canonical structure of A∞ -algebra. Then
+we know by Theorem 3.3 that we have a quasi-isomorphism E → A. This yields
+the restriction functor
+                                  res : D∞ A → D∞ E
+which is an equivalence by Proposition 6.2. Consider the square
+                                        ∞•
+                                       HomB (M,?)
+                            D∞ B       −−−−−−−→       D∞ A
+                            can ↑                     ↓ res
+                             DB         −−−→          D∞ E
+The left vertical arrow induces an equivalence onto its image and maps M to M .
+                                                                                 ∼
+By the above proposition, the top horizontal arrow induces an equivalence filt M →
+filt A. The right vertical arrow is an equivalence mapping the free module A to
+                                                              ∼
+the free module E and hence induces an equivalence filt A →      filt E. It follows
+                                                         ∼
+that the bottom arrow induces an equivalence filtDB M → filt E. Finally, we know
+that filtDB M is equivalent to filt M ⊂ Mod B so that we do obtain the required
+equivalence between filt E ⊂ D∞ E and filt M ⊂ Mod B.
+
+6.5. Solution of the original problem 2. In order to treat problem 2 as it is
+                                            Ln , let ei be the idempotent of E corre-
+stated in (2.1) with n modules M1 , . . . , M
+sponding to the direct factor Mi of M =        Mi . There is a canonical isomorphism
+                                 E0 →
+                                    ∼
+                                      HomD∞ E (E, E)
+and thus ei yields an idempotent endomorphism of E in the derived category. Now
+the derived category is a triangulated category with infinite sums so that by a well-
+known trick [4], the idempotent ei splits in D∞ E. Let Xi denote its image. We
+have
+                                       ∼
+                                          M
+                                    E→       Xi
+in D∞ E. The functor constructed in 6.4 sends Xi to Mi and thus induces an
+                    ∼
+equivalence filt Xi → filt Mi .
+              INTRODUCTION TO A-INFINITY ALGEBRAS AND MODULES                      19
+
+
+                                 7. Twisted objects
+7.1. Motivation. Let A be an associative algebra with 1 and tria A the triangu-
+lated subcategory of DA generated by the free A-module of rank one (as in 6.1).
+Up to isomorphism, the objects of tria A are the bounded complexes of finitely
+generated free A-modules and the morphisms between two such complexes are in
+bijection with the homotopy classes of morphisms of complexes. In other words,
+tria A is triangle equivalent to the bounded homotopy category of finitely generated
+free A-modules. The advantage of this description of tria A is that morphisms and
+objects are readily computable. The aim of this section is to generalize this de-
+scription to any A∞ -algebra A with a strict unit (cf. below). The generalization
+will be of the form
+                                           ∼
+                                    tria A → H 0 tw A
+where tw A is the A∞ -category of twisted objects over A. An A∞ -category is an
+‘A∞ -algebra with several objects’ analogous to a ‘ring with several objects’ [33].
+The above equivalence illustrates the general fact that working with several objects
+is natural and useful. From the outset, we will therefore replace the A∞ -algebra A
+by an A∞ -category with strict identities A. We will then have more generally
+                                          ∼
+                                   tria A → H 0 tw A.
+The material in this section is adapted from [23], [25]. The special case of dg
+categories goes back to Bondal-Kapranov’s article [5].
+
+7.2. A∞ -categories. Let k be a field. An A∞ -category A is the datum of
+    • a class of objects obj(A),
+    • for all A, B ∈ A (we write A ∈ A instead of A ∈ obj(A)), a Z-graded vector
+      space HomA (A, B), often denoted by (A, B),
+    • for all n ≥ 1 and all A0 , . . . , An ∈ A, a graded map
+           mn : (An−1 , An ) ⊗ (An−2 , An−1 ) ⊗ · · · ⊗ (A0 , A1 ) → (A0 , An )
+      of degree 2 − n
+such that for each n ≥ 1 and all A0 , . . . , An ∈ A, we have the identity
+                      X
+                         (−1)r+st mu (1⊗r ⊗ ms ⊗ 1⊗t ) = 0
+of maps
+             (An−1 , An ) ⊗ (An−2 , An−1 ) ⊗ · · · ⊗ (A0 , A1 ) → (A0 , An ) ,
+where the sum runs over all decompositions n = r + s + t and we put u = r + 1 + t.
+   For example, the datum of an A∞ -category A with one object ∗ is equivalent
+to the datum of the endomorphism A∞ -algebra HomA (∗, ∗). Another class of
+examples is provided by dg categories : these are exactly the A∞ -categories whose
+composition maps mn vanish for all n ≥ 3.
+   Note that for two reasons, an A∞ -category is not a category in general : firstly,
+the composition m2 may not be associative; secondly, there may not be identity
+morphisms.
+   Let A be an A∞ -category and A ∈ A. A morphism eA ∈ Hom0A (A, A) is a strict
+identity if we have
+                            m2 (f, eA ) = f , m2 (eA , g) = g
+20                                  BERNHARD KELLER
+
+
+whenever these make sense and
+                                  mn (. . . , eA , . . . ) = 0
+for all n 6= 2. In particular, eA is then a cycle of the complex (HomA (A, A), m1 ).
+Clearly, if eA exists, it is unique. The A∞ -category A has strict identities if there
+is a strict identity eA for each object A ∈ A.
+
+7.3. A∞ -functors. Let A, B be two A∞ -categories. An A∞ -functor F : A → B is
+the datum of
+     • a map F : obj(A) → obj(B),
+     • for all n ≥ 1 and all A0 , . . . , An ∈ A a graded map
+       Fn : (An−1 , An ) ⊗ (An−2 , An−1 ) ⊗ · · · ⊗ (A0 , A1 ) → HomB (F A0 , F An )
+       of degree 1 − n
+such that conditions analogous to those of (3.4) hold. The A∞ -functor F is strict if
+we have Fn = 0 for all n ≥ 2. This implies that F1 ‘commutes with all compositions’.
+
+7.4. Modules. We leave it as an exercise to the reader to generalize (4.2) to A∞ -
+categories. In particular, if A is an A∞ -category, he may
+     • define the category C∞ A of A-modules
+     • define the derived category D∞ A
+     • define a structure of dg category
+                                ∞
+                              Hom (L, M ) , L, M ∈ C∞ A
+       on C∞ A as in 6.3
+     • define the Yoneda functor
+                             Y : A → C∞ A , A 7→ A (?, A).
+       Here we view C∞ A as a dg category (and hence an A∞ -category) and the
+       Yoneda functor is to be an A∞ -functor.
+
+7.5. Factorization of the Yoneda functor. Let A be an A∞ -category and let
+tria A denote the triangulated subcategory of D∞ A generated by the image of the
+Yoneda functor.
+Theorem. Suppose that A has strict identities. Then there is an A∞ -category
+tw A and a factorization
+                                             Y1
+                                      AD      / tw A
+                                        DD
+                                          DD
+                                            D       Y2
+                                         Y DD
+                                                " 
+                                                C∞ A
+of the Yoneda functor Y such that Y1 is a strict fully faithful A∞ -functor and Y2 is
+an A∞ -functor inducing an equivalence
+                               H 0 tw A →
+                                        ∼
+                                          tria A ⊂ D∞ A.
+   The theorem may be enhanced so as to characterize the category tw A of twisted
+objects by a universal property.
+              INTRODUCTION TO A-INFINITY ALGEBRAS AND MODULES                           21
+
+
+7.6. Explicit description of tw A. Let A be an A∞ -category with strict identi-
+ties. We will explicitly construct the category of twisted objects tw A in two steps.
+First, we construct the A∞ -category ZA, which is the ‘closure under shifts’ of A:
+the objects of ZA are the pairs (A, n) of an object A ∈ A and an integer n ∈ Z.
+The morphisms from (A, n) to (A′ , n′ ) are in bijection with the elements of the
+graded space
+
+                                    HomA (A, A′ )[n′ − n].
+
+We will identify A with the full sub-A∞ -category of ZA on the objects (A, 0). The
+compositions of ZA are obtained by shifting the compositions of A. The reader is
+invited to write down an explicit formula with correct signs.
+   In a second step, we construct tw A as the ‘closure under extensions’ of ZA:
+Objects of tw A are pairs (B, δ), where B is a sequence (A1 , . . . , Ar ) of objects of
+ZA, and δ = (δij ) a matrix of morphisms of degree 1
+
+                                    δij ∈ Hom1ZA (Aj , Ai )
+
+such that we have δij = 0 for all i ≥ j and
+                           ∞
+                           X             t(t−1)
+(7.1)                             (−1)      2     mt (δ, δ, . . . , δ) = 0.
+                            t=1
+
+Here we denote by mn the extension of mZA     n    to matrices. Note that since δ is
+strictly upper triangular, the sum contains only finitely many non zero terms. The
+strange sign in the formula disappears in the bn -language (3.6).
+   Alternatively, we can view an object (B, δ) as the datum of an object B of the
+additive hull of ZA endowed with a finite split filtration and with an endomorphism
+δ of degree 1 which strictly decreases the filtration.
+   The space of morphisms from (B, δ) to (B ′ , δ ′ ) is defined as
+                                 M
+                                    HomZA (Ai , A′j ).
+                                     i,j
+
+Let n ≥ 1 and let (B0 , δ0 ), . . . , (Bn , δn ) be objects of tw A. We will define the
+composition map (where the δi are suppressed from the notation)
+
+                    mn : (Bn−1 , Bn ) ⊗ · · · ⊗ (B0 , B1 ) → (B0 , Bn ).
+
+In the following formula, we write δ for all δi
+             ∞ X
+             X
+       A                         ⊗i1
+   mtw
+    n    =            ±mZA
+                        n+t ◦ (1     ⊗ δ ⊗j1 ⊗ 1⊗i2 ⊗ δ ⊗j2 ⊗ . . . ⊗ 1⊗ir ⊗ δ ⊗jr ).
+             t=0
+
+Here the terms of the second sum are in bijection with the non-commutative mono-
+mials
+
+                                     X i1 Y j1 . . . X ir Y jr
+
+of degree n in X and degree t in Y and the sign is given by the identity
+
+            (SX)i1 (SY )j1 . . . (SX)ir (SY )jr = ±S n+t X i1 Y j1 . . . X ir Y jr
+22                                          BERNHARD KELLER
+
+
+in the algebra k < X, Y, S > /(SX − XS, SY + Y S). The pictorial version of the
+formula is
+
+
+                                 X
+                        A
+                    mtw
+                     n    =           ±                                                      .
+
+
+                                                              m
+Here the fat edges symbolize tensor powers of δ’s to be inserted in all possible places
+and in any number. The concatenation of the thin edges represents a given tensor
+fn ⊗ fn−1 ⊗ · · · ⊗ f1 .
+   It is worthwile to make the formula explicit for m1 . If f is a morphism of even
+degree from (B, δ) to (B ′ , δ ′ ), we have
+         A
+     mtw
+      1    (f ) = m1 (f ) − m2 (δ ′ , f ) + m2 (f, δ)
+                             − m3 (δ ′ , δ ′ , f ) + m3 (δ ′ , f, δ) − m3 (f, δ, δ)
+              + m4 (δ ′ , δ ′ , δ ′ , f ) − m4 (δ ′ , δ ′ , f, δ) + m4 (δ ′ , f, δ, δ) − m4 (f, δ, δ, δ) + . . .
+If f is of odd degree, we have
+         A
+     mtw
+      1    (f ) = m1 (f ) − m2 (δ ′ , f ) − m2 (f, δ)
+                             − m3 (δ ′ , δ ′ , f ) − m3 (δ ′ , f, δ) − m3 (f, δ, δ)
+              + m4 (δ ′ , δ ′ , δ ′ , f ) + m4 (δ ′ , δ ′ , f, δ) + m4 (δ ′ , f, δ, δ) + m4 (f, δ, δ, δ) + . . .
+In the sequel, we identify A with the subcategory of the objects (A, 0) of ZA.
+With this convention, the functor Y1 of (7.5) sends an object A ∈ A to (A, δ = 0).
+The functor Y2 sends B = (A1 , . . . , An ) to Y A1 ⊕ · · · ⊕ Y An (where Y denotes the
+canonical extension of the Yoneda functor to ZA) endowed with the multiplications
+                               ∞
+                               X            t(t−1)
+                      mn =           (−1)      2     mn+t ◦ (δ ⊗t ⊗ 1⊗n ) , n ≥ 1 ,
+                               t=0
+where the mn+t on the right hand side denote the multiplications of the direct sum
+of the Y Ai .
+7.7. Description of filtered modules by twisted objects. Let B be an asso-
+ciative k-algebra with 1, let M1 , . . . , Mn be B-modules and let filt(Mi ) denote the
+full subcategory of the category of right B-modules whose objects admit finite fil-
+trations with subquotients among the Mi . Let A be the A∞ -category with objects
+1, . . . , n and with morphism spaces
+                                        A (i, j) = Ext∗B (Mi , Mj ).
+The composition maps of A are defined as follows: The differential m1 vanishes, the
+composition m2 is the Yoneda composition, and the mi , i > 3, are the canonical
+higher compositions constructed as in (3.3, 3.4). We assume that these may be
+chosen so as to make A strictly unital. For example, this holds if Ext∗B (Mi , Mi )
+is one-dimensional and Ext∗B (Mi , Mj ) = 0 for i > j (cf. 3.5) or if the Mi are the
+simple modules over a finite-dimensional basic algebra B. Indeed, in the latter case,
+both B and the dg algebra computing the extensions are augmented over a product
+of fields (cf. 3.5).
+             INTRODUCTION TO A-INFINITY ALGEBRAS AND MODULES                      23
+
+
+   Let filt A denote the full subcategory of H 0 tw A whose objects are the (B, δ)
+such that B is a filtered direct sum of (non shifted) copies of objects of A (we use
+the alternative description of tw A and identify A with a subcategory of ZA).
+Theorem. There is an equivalence of categories
+                                             ∼
+                                      filt A → filt(Mi ).
+   Although the category filt A ⊂ H 0 tw A looks complicated, it is often quite easy
+to describe in practice. We illustrate this in two examples below.
+   The theorem is a consequence of (7.5) and (6.5). Indeed, by its construction, the
+category A is the A∞ -Ext-category of the B-modules M1 , . . . , Mn in the sense of
+problem 2 of (2.1). So by (6.4) and (6.5), there is a triangle functor
+                                      F : D∞ A → DB
+inducing an equivalence
+                                             ∼
+                      tria(Y 1, . . . , Y n) → tria(M1 , . . . , Mn ).
+By (7.5), the Yoneda functor induces an equivalence
+                              H 0 tw A → tria(Y 1, . . . , Y n).
+Thus we get an equivalence
+                              H 0 tw A → tria(M1 , . . . , Mn )
+which takes the object i to the corresponding module Mi and therefore induces an
+equivalence
+                                             ∼
+                                      filt A → filt(Mi ).
+
+7.8. Example: Reconstruction from simple modules. Let B be a finite-
+dimensional basic algebra. Theorem 7.7 allows us in particular to reconstruct the
+category mod B of finite-dimensional B-modules from the A∞ -Ext-category of the
+simple B-modules.
+   We illustrate this by an example. Let B be the algebra given by the quiver with
+relations
+                                  α     β     γ
+                               x →y →z →t, γβα =0
+and let M1 = Sx , . . . , M4 = St be the four simple B-modules. The A∞ -category A
+of (7.7) is then given by the quiver with relations
+                          x      a      y         b   z     c      t
+
+
+                                                  e
+where the arrows a, b, c are of degree 1, the arrow e is of degree 2, and all compo-
+sitions other than m3 (a, b, c) = e are defined to be zero (this example has already
+appeared in 3.3). We would like to determine the subcategory filt A of H 0 tw A
+whose objects are the (A, δ) where A is a filtered sum of objects of A (we use the
+alternative description and identify A with a subcategory of ZA). By an obvious
+abuse of notation, we have
+                                A = Vx ⊗ x ⊕ . . . ⊕ Vt ⊗ t
+24                                    BERNHARD KELLER
+
+
+where Vx , . . . , Vt are finite-dimensional vector spaces and the datum of
+                                      δ ∈ Hom1ZA (A, A)
+corresponds to the datum of three linear maps Va , Vb , Vc :
+                                      V           V     V
+                                Vx ←−a− Vy ←−b− Vz ←−c− Vt .
+The condition
+                        m1 (δ) + m2 (δ, δ) − m3 (δ, δ, δ) − . . . = 0
+translates into Va Vb Vc = 0. By definition, morphisms from (A, δ) to (A′ , δ ′ ) are in
+bijection with
+                               H 0 Homtw A ((A, δ), (A′ , δ ′ )).
+Now Hom−1
+       A and hence
+                                    −1              ′ ′
+                                 Homtw A ((A, δ), (A , δ ))
+
+vanishes so that the homology classes in degree zero are exactly the zero cycles.
+Now it is easy to see that the elements f of Hom0tw A ((A, δ), (A′ , δ ′ )) correspond
+exactly to the quadruples of linear maps
+                            fx : Vx → Vx′ , . . . , ft : Vt → Vt′
+and the condition
+                  m1 (f ) − m2 (δ ′ , f ) + m2 (f, δ) − m3 (. . . ) + . . . = 0
+translates into
+                            fx Va = Va′ fy , . . . , fz Vc = Vc′ ft .
+Hence, as expected, the category filt A is equivalent to the category of contravariant
+representations of the quiver with relations
+                                  α       β   γ
+                              x →y →z →t, γβα= 0,
+i.e. to the category mod B of finite-dimensional right modules over the algebra B.
+This confirms theorem 7.7 in this example.
+
+7.9. Example: Classifying filtered modules. This example arose from an
+email exchange with T. Brüstle. Consider the following quiver Q of type D4
+                                                              2
+
+
+
+
+                                3                 1
+
+
+
+
+                                                               4
+              INTRODUCTION TO A-INFINITY ALGEBRAS AND MODULES                                    25
+
+
+Denote by Si its simple (covariant) representation associated with the point i, 1 ≤
+i ≤ 4. Let ∆1 = S1 , ∆2 = S2 , ∆4 = S4 and let ∆3 be the following indecomposable
+representation
+                                                                           k
+
+
+
+
+                                   k                 k                             .
+
+
+
+                                                                           0
+
+
+We are interested in the category filt(∆1 , . . . , ∆4 ) of representations of Q admitting
+a filtration with subquotients among the ∆i . The A∞ -Ext-category A of the ∆i is
+given by the quiver
+                               a                     f                         b
+                        1                    2                   3                           4
+
+
+                                                         c
+where a, b, c are of degree 1, f is of degree 0 and all multiplications other than
+m3 (b, f, a) = c are defined to be zero. As in example 7.8, the subcategory filt A of
+H 0 tw A can be described as follows: Its objects are the finite-dimensional (covari-
+ant) representations V of the quiver
+                                                 a   c       b
+                                             2←1→4←3
+
+of type A4 . Its morphisms f : V → V ′ are the quintuples of linear maps fi : Vi → Vi′
+and ϕ : V2 → V3′
+                                    Va          Vc
+                              V2 oUUUU V1            / V4 o     V3
+                                       UUUU                 Vb
+                                             UUUUϕ
+                            f2          f1        UUUU f4          f3
+                                                        UUUU
+                                                         UUU* 
+                             V′ o
+                               2         V′      1
+                                                    / V′ o
+                                                             4  V′                     3
+                                       Va′           Vc′             Vb′
+
+
+satisfying
+
+                            0 = Va′ f1 − f2 Va , 0 = Vb′ f3 − f4 Vb
+                                0 = Vc′ f1 − f4 Vc + Vb′ ϕ Va                          (∗)
+
+Thanks to theorem 7.7, we have an equivalence
+                                          ∼
+                                   filt A → filt(∆1 , . . . , ∆4 ).
+
+The term Vb′ ϕ Va in (∗) is essential: If it is omitted, the problem is that of classifying
+the representations of the quiver of type A4 above. Then we find 10 isoclasses of
+indecomposables instead of the 9 isoclasses present on the right hand side.
+26                                 BERNHARD KELLER
+
+
+                                  8. On the proofs
+8.1. The minimality theorem 3.3. The article [13] gives a detailed account of
+various approaches to this theorem (for the case of connected dg algebras A). For
+the case where A is a Z-graded dg algebra, it is proved in [32]. Here one also finds
+new explicit formulas for the higher multiplication maps on H ∗ A.
+    In the general case, one may proceed as follows [28]: Let A and B be two
+A∞ -algebras and (f1 , . . . , fs ) an As -morphism (i.e. the defining equation from 3.4
+holds for n ≤ s). One can then define a morphism of complexes c = c(f1 , . . . , fs ) :
+A⊗s+1 → B such that (f1 , . . . , fs ) extends to an As+1 -morphism (f1 , . . . , fs+1 )
+iff c is null homotopic and in this case, the homotopy is given by fs+1 . Here, A
+and B are endowed with the differentials given by m1 . It follows that if (B, m1 ) is
+contractible, each As -morphism with target B extends to an A∞ -morphism.
+    Now suppose that A is an A∞ -algebra and A = A′ ⊕ N a decomposition of the
+complex (A, m1 ) with contractible N . We wish to make A′ into an A∞ -algebra
+quasi-isomorphic to A. For this, we make N into an A∞ -algebra by taking all mn ,
+n ≥ 2, to vanish. Since N is contractible, the morphism of complexes A → N
+extends to an A∞ -morphism. We thus obtain a dg coalgebra morphism p : T SA →
+T SN (cf. 3.6). It is easy to check that its kernel in the category of graded coalgebras
+is isomorphic to T SA′ . Thanks to 3.6, this yields an A∞ -algebra structure on A′
+and an A∞ -morphism A′ → A extending the inclusion.
+    It is easy to see that an A∞ -morphism f between minimal A∞ -algebras is in-
+vertible iff f1 is invertible. This yields the uniqueness assertion of the theorem.
+
+8.2. The theorem on homotopies 3.7. The theorem results from the facts,
+proved in [28], that
+     1) the bar construction functor (3.6) is an equivalence from the category of
+        A∞ -algebras onto the full subcategory of fibrant-cofibrant objects of a closed
+        model category of coalgebras and
+     2) the intrinsic homotopy relation of this closed model category induces the
+        explicit relation given in 3.7.
+  Alternatively, one can prove b) by the following argument taken from [24, 4.5]:
+One shows that the quasi-isomorphism iA : H ∗ A → A constructed above is actually
+an homotopy equivalence. The given morphism s : A → B thus fits into a diagram
+                                            s    /B
+                                     AO            O
+                                   iA               iB
+
+                                    H ∗A        / H ∗B
+                                           s′
+
+of A∞ -algebras which is commutative up to homotopy. The first component s′1
+identifies with H ∗ s. So H ∗ s is invertible iff s′ is an isomorhism iff s is a homotopy
+equivalence.
+
+8.3. A∞ -modules (section 4). Theorem 4.2 on A∞ -modules has an analogous
+(but simpler) proof as the corresponding theorem 3.7 on A∞ -algebras, cf. [28].
+   Part a) of theorem 6.5 is proved in [22, section 7]. The existence of the minimal
+model in b) is shown in [12]. Uniqueness is easy (as in the case of A∞ -algebras).
+              INTRODUCTION TO A-INFINITY ALGEBRAS AND MODULES                         27
+
+
+8.4. Triangulated structure (section 5). The following argument is taken from
+[28]: The category of A∞ -modules over an A∞ -algebra A is equivalent to a full
+subcategory C ′ of the category C of differential counital comodules over the counital
+dg coalgebra T SA (cf. 4.2). We endow the category C with the class of exact
+sequences whose underlying sequences of graded comodules split. As in [21, 2.2],
+one shows that C is a Frobenius category. The associated stable category is thus
+triangulated. This category equals the homotopy category H of the category of
+dg counital comodules. It is easy to check that the essential image H′ of C ′ in
+H is a triangulated subcategory. By theorem 4.2, H′ is equivalent to the derived
+category D∞ A. Exact sequences of strict morphisms of A∞ -modules give rise to
+exact sequences of coinduced graded T SA-comodules. Such sequences split in the
+graded category (coinduced modules are injective). Thus each exact sequence of
+strict morphisms of A∞ -modules gives rise to a canonical triangle. When we have
+an arbitrary triangle (K, L, M ) of H′ , we can form a mapping cylinder over the
+morphism M → SK to obtain an isomorphic triangle K → L′ → M → SK.
+By the construction of the mapping cylinder, the sequence of graded comodules
+K → L′ → M identifies with the canonical sequence K → K ⊕ M → M . So the
+sequence K → L′ → M does come from a sequence of strict A∞ -morphisms.
+
+8.5. Standard functors (section 6). The assertions in this section are based
+on the following description [28] of the derived category D∞ A : The functor M 7→
+M ⊗T SA is an equivalence of the category of A∞ -modules onto the full subcategory
+of fibrant-cofibrant objects of a closed model category of counital dg comodules over
+T SA. Thus it induces an equivalence of D∞ A onto the corresponding homotopy
+category.
+
+8.6. Twisted objects (section 7). We follow [28]. Below, we will prove that
+tw A is an A∞ -category. The proof that Y2 is an A∞ -functor follows the same lines.
+It remains to be proved that Y2 induces an equivalence of H 0 tw A onto its image in
+the homotopy category (=derived category) of A∞ -modules. For this, let B1 and
+B2 be two twisted objects and consider the map
+                                                ∞
+                     H ∗ tw A(B1 , B2 ) → H ∗ HomA (Y2 B1 , Y2 B2 )
+induced by Y2 . We have to show it is an isomorphism. Using the canonical filtrations
+of B1 and B2 , one easily reduces this to the special case where the Bi are objects
+Ai of A (and thus the corresponding twisting elements δ vanish). Then one has to
+show that the map
+                                               ∞
+                       H ∗ A(A1 , A2 ) → H ∗ HomA (Y A1 , Y A2 )
+is bijective. Now using the strict identity of A1 , it is not hard to construct an
+explicit inverse of this map.
+    Let us show that tw A is an A∞ -category. Let B be the datum of
+    • the same class of objects as tw A,
+    • the same graded morphism spaces as tw A,
+    • the natural composition maps m′n obtained by extending the maps mZA          n   to
+       matrices.
+It is clear that B is an A∞ -category. For each sequence B0 , . . . , Bn of objects of B,
+let b′n be the map
+          S(Bn−1 , Bn ) ⊗ S(Bn−2 , Bn−1 ) ⊗ . . . ⊗ S(B0 , B1 ) → S(B0 , Bn )
+28                               BERNHARD KELLER
+
+
+deduced from m′n as in the bar construction (3.6). Here, S(Bi−1 , Bi ) denotes the
+suspension of the morphism space (Bi−1 , Bi ). For each 0 ≤ i ≤ n, let α : k →
+S(Bi , Bi ) be the composition of the degree 1 map
+                                k → (Bi , Bi ) , 1 7→ δ
+with the canonical morphism s : (Bi , Bi ) → S(Bi , Bi ) of degree −1. Note that α is
+of degree 0. A sign check shows that the identity 7.1 translates into
+                                     X
+                                0=        b′i ◦ α⊗i .
+                                        i≥1
+
+Now for each t ≥ 0, let ϕn,t be the sum of the maps
+                          1⊗i1 ⊗ α⊗j1 ⊗ . . . ⊗ 1⊗ir ⊗ α⊗jr
+defined on
+                           S(Bn−1 , Bn ) ⊗ . . . ⊗ S(B0 , B1 )
+where i1 +· · ·+ir = n and j1 +· · ·+jr = t as in 7.6. Note that for each decomposition
+n = n1 + n2 , we have
+                                       X
+(8.1)                       ϕn,t =          ϕn1 ,t1 ⊗ ϕn2 ,t2 .
+                                   t=t1 +t2
+
+Define
+                                        X
+                                 bn =         b′n+t ◦ ϕn,t .
+                                        t≥0
+
+                                                                      A
+A sign check shows that bn corresponds to the twisted composition mtw
+                                                                   n    defined
+in 7.6. We have to show that
+                          X                    ′
+                             bl (1⊗i ⊗ bj ⊗ 1⊗k ) = 0 ,
+
+where the sum runs over the decompositions n = i + j + k ′ and we put l = i + 1 + k ′ .
+Now we have
+         X                    ′    X                                          ′
+            bl (1⊗i ⊗ bj ⊗ 1⊗k ) =   b′l+s ϕl,s (1⊗i ⊗ (b′j+t ϕj,t ) ⊗ 1⊗k )
+                                   X
+                                 =   b′l+s (ϕi,s1 ⊗ (b′j+t ϕj,t ) ⊗ ϕk′ ,s2 )
+the indices run trough the integers ≥ 0 such that s = s1 + s2 . Here, we have used
+the decomposition formula 8.1 and the fact that α is of degree 0. Let Σ1 denote
+the last sum. Graphically, the terms of Σ1 correspond to diagrams
+
+
+
+
+                                          b’
+                                                                 ,
+
+
+                                        b’
+
+where the fat edges symbolize α’s to be inserted in any number and in all positions
+such that the arc above the upper b′ is not entirely fat (it must always contain a
+               INTRODUCTION TO A-INFINITY ALGEBRAS AND MODULES                               29
+
+
+thin piece symbolizing the j ≥ 1 arguments of bj ). To show that Σ1 vanishes, we
+compare it to
+                        XX
+(8.2)                          b′L (1⊗I ⊗ b′J ⊗ , 1⊗K ) ϕn,r
+                            r≥0
+
+where the inner sum runs over all decompositions of N = n + r into N = I + J + K
+and we put L = I + 1 + K. Since B is an A∞ -category, the inner sum vanishes for
+each r. On the other hand, the whole expression equals
+                    X
+                       b′L (ϕI ′ ,r1 ⊗ (b′J ′ +r2 ϕJ ′ ,r2 ) ⊗ ϕK ′ ,r3 ) ,
+where the sum runs over the non negative integers r, r1 , r2 , r3 , I ′ , J ′ , K ′ satisfying
+r = r1 + r2 + r3 , I ′ + J ′ + K ′ = n, and we put L = (I ′ + r1 ) + 1 + (K ′ + r3 ). Let us
+denote the last sum by Σ2 . Each term of Σ1 appears exactly once in Σ2 but not all
+terms of Σ2 appear in Σ1 . Those that do not appear are precisely the terms where
+J ′ = 0, i.e. the terms
+                             b′L (ϕI ′ ,r1 ⊗ (b′r2 ϕ0,r2 ) ⊗ ϕK ′ ,r3 ).
+Graphically, they correspond to diagrams
+
+
+
+
+                                                   b’                      .
+
+
+                                             b’
+
+Now we have b′r2 ϕ0,r2 = b′r2 ◦ α⊗r2 so that the sum over all r2 ≥ 0 of these terms
+vanishes. Thus we have Σ1 = Σ2 = 0.
+
+                                         References
+ [1] J. F. Adams, Infinite loop spaces, Ann. of Math. Stud., Vol. 90, Princeton Univ. Press,
+     Princeton, N.J., 1978.
+ [2] M. Auslander, I. Reiten, S. Smalø, Representation theory of Artin algebras, Cambridge Stud-
+     ies in Adv. Math., Vol. 36, Cambridge University Press, 1995.
+ [3] J. M. Boardman, R. M. Vogt, Homotopy Invariant Algebraic Structures on Topological
+     Spaces, Lecture Notes in Mathematics 347, Springer, 1973.
+ [4] M. Bökstedt, A. Neeman, Homotopy limits in triangulated categories, Compositio Math. 86
+     (1993), 209–234.
+ [5] A. I. Bondal, M. M. Kapranov, Enhanced triangulated categories (Russian) Mat. Sb. 181
+     (1990), 669–683. Translated in Math. USSR, Sb. 70, (1991), 93–107.
+ [6] H. Cartan, S. Eilenberg, Homological Algebra, Princeton University Press, 1956.
+ [7] P. Deligne, P. Griffiths, J. Morgan, D. Sullivan, Real Homotopy Theory of Kähler Manifols,
+     Invent. math. 29, 1975, 245–274.
+ [8] K. Fukaya, Morse homotopy, A∞ -category and Floer homologies, MSRI preprint No. 020–94
+     (1993).
+ [9] P. Gabriel, A. V. Roiter, Representations of finite-dimensional algebras, Algebra VIII, En-
+     cyclopaedia Math. Sci., Vol. 73, Springer Verlag, 1992.
+[10] S. I. Gelfand, Yu. I. Manin, Methods of homological algebra, Transl. from the Russian,
+     Springer, Berlin, 1996.
+[11] E. Getzler, J. D. S. Jones, A∞ -algebras and the cyclic bar complex, Illinois J. Math. 34
+     (1990), 256–283.
+30                                    BERNHARD KELLER
+
+
+[12] V. K. A. M. Gugenheim, L. A. Lambe, J. D. Stasheff, Perturbation theory in differential
+     homological algebra II, Illinois J. Math. 35 (1991), 357–373.
+[13] L. Johansson, L. Lambe, Transferring Algebra Structures Up to Homology Equivalence,
+     Preprint, 1996, to appear in Math. Scand.
+[14] T. V. Kadeishvili, On the theory of homology of fiber spaces (Russian), Uspekhi Mat. Nauk
+     35 (1980), 183–188. Translated in Russ. Math. Surv. 35 (1980), 231–238.
+[15] T. V. Kadeishvili, The algebraic structure in the homology of an A(∞)-algebra (Russian),
+     Soobshch. Akad. Nauk Gruzin. SSR 108 (1982), 249–252.
+[16] T. V. Kadeishvili, The category of differential coalgebras and the category of A(∞)-algebras
+     (Russian), Trudy Tbiliss. Mat. Inst. Razmadze Akad. Nauk Gruzin. SSR 77 (1985), 50–70.
+[17] T. V. Kadeishvili, Twisted tensor products for the category of A(∞)-algebras and A(∞)-
+     modules (Russian, English summary), Trudy Tbiliss. Mat. Inst. Razmadze Akad. Nauk
+     Gruzin. SSR 83 (1986), 26–45.
+[18] T. V. Kadeishvili, The functor D for a category of A(∞)-algebras (Russian), Soobshch. Akad.
+     Nauk Gruzin. SSR 125 (1987), 273–276.
+[19] T. V. Kadeishvili, The structure of the A(∞)-algebra, and the Hochschild and Harrison
+     cohomologies (Russian), Trudy Tbiliss. Mat. Inst. Razmadze Akad. Nauk Gruzin. SSR 91
+     (1988), 19–27.
+[20] M. Kashiwara, P. Schapira, Sheaves on Manifolds, Grundlehren 292, Springer-Verlag, Berlin
+     Heidelberg, 1990.
+[21] B. Keller, Deriving DG categories, Ann. Scient. Ec. Norm. Sup. 27 (1994), 63–102.
+[22] B. Keller, Bimodule complexes via strong homotopy actions, Preprint, 1999, 15 pages. Avail-
+     able at http://www.math.jussieu.fr/∼keller/recent.html
+[23] M. Kontsevich, Homological algebra of Mirror Symmetry, Proceedings of the International
+     Congress of Mathematicians, Zürich, Switzerland 1994, Vol. 1, Birkhäuser Basel, 1995, 120–
+     139.
+[24] M. Kontsevich, Deformation Quantization of Poisson manifolds, I, available at
+     http://xxx.lanl.gov/abs/q-alg/9709040.
+[25] M. Kontsevich, Triangulated categories and geometry, Course at the Ecole Normale
+     Supérieure, Paris, March and April 1998.
+[26] M. Kontsevich, Y. Soibelman, Deformations of algebras over operads and Deligne’s conjec-
+     ture, available at http://xxx.lanl.gov/abs/math.QA/0001151.
+[27] M. Kontsevich, Y. Soibelman, Homological mirror symmetry and torus fibrations, available
+     at http://xxx.lanl.gov/abs/math.SG/0011041.
+[28] K. Lefèvre, On A∞ -categories, in preparation.
+[29] M. Markl, Simplex, Associahedron, and Cyclohedron, Contemp. Math. 227 (1999), 235–265.
+[30] J. P. May, The Geometry of Iterated Loop Spaces, Lecture Notes in Mathematics 271,
+     Springer, 1972.
+[31] J. McCleary (Ed.), Higher homotopy structures in topology and mathematical physics, Con-
+     temp. Math., 227, Amer. Math. Soc., Providence, RI, 1999.
+[32] S. A. Merkulov, Strong homotopy algebras of a Kähler manifold, available at
+     http://xxx.lanl.gov/abs/math.AG/9809172.
+[33] B. Mitchell, Rings with several objects, Adv. in Math. 8 (1972), 1–161.
+[34] S. Ovsienko, On derived categories of representations categories, in: “XVIII Allunion alge-
+     braic conference”, Proceedings, Part II, Kishinev, (1985), 71.
+[35] S. Ovsienko, Bimodule and matrix problems, Preprint, 1998.
+[36] M. Penkava, A. Schwarz, A∞ Algebras and the Cohomology of Moduli Spaces, in: Gindikin,
+     S. G. (ed.) et al., Lie groups and Lie algebras: E. B. Dynkin’s seminar. American Math-
+     ematical Society. Transl., Ser. 2, Am. Math. Soc. 169, 91-107 (1995), also available at
+     http://xxx.lanl.gov/abs/hep-th/9408064
+[37] A. Polishchuk, E. Zaslow, Categorical Mirror Symmetry:                  The Elliptic Curve,
+     http://xxx.lanl.gov/abs/math/9801119.
+[38] A. Prouté, Algèbres différentielles fortement homotopiquement associatives, Thèse d’Etat,
+     Université Paris VII, 1984.
+[39] J. Rickard, Morita theory for derived categories, J. London Math. Soc. (2) 39 (1989), 436–456.
+[40] C. M. Ringel, Tame algebras and integral quadratic forms, Lecture Notes in Mathematics,
+     Vol. 1099, Springer Verlag, 1984.
+                INTRODUCTION TO A-INFINITY ALGEBRAS AND MODULES                                     31
+
+
+[41] P. Seidel, R. Thomas, Braid group actions on derived categories of coherent sheaves, to
+     appear in Duke Math. J., http://xxx.lanl.gov/abs/math.AG/0001043
+[42] E. Sköldberg, (Co)homology of monomial algebras, Ph. D. Thesis, Stockholm University,
+     1997.
+[43] V. A. Smirnov, Homology of fiber spaces (Russian), Uspekhi Mat. Nauk 35 (1980), 227–230.
+     Translated in Russ. Math. Surveys 35 (1980), 294–298.
+[44] N. Spaltenstein, Resolutions of unbounded complexes, Compositio Math. 65 (1988), 121–154.
+[45] J. D. Stasheff, Homotopy associativity of H-spaces, I, Trans. Amer. Math. Soc. 108 (1963),
+     275–292.
+[46] J. D. Stasheff, Homotopy associativity of H-spaces, II, Trans. Amer. Math. Soc. 108 (1963),
+     293–312.
+[47] J. D. Stasheff, H-spaces from a homotopy point of view, Lecture notes in Mathematics 161,
+     Springer, 1970.
+[48] J. D. Stasheff, Differential graded Lie algebras, Quasi-Hopf algebras, and higher homotopy
+     algebras, Quantum Groups, Proc. workshops, Euler Int. Math. Inst., Leningrad 1990, Lecture
+     Notes in Mathematics 1510, Springer 1992, 120–137.
+[49] J.-L. Verdier, Catégories dérivées, état 0, SGA 4 1/2, Springer LNM 569 (1977), 262–311.
+[50] J.-L. Verdier, Des catégories dérivées des catégories abéliennes, Astérisque 239, Soc. Math.
+     France, 1997.
+[51] C. A. Weibel, Introduction to homological algebra, Cambridge Studies in Advanced Mathe-
+     matics 38, Cambridge University Press, 1994.
+[52] M. Wodzicki, Excision in cyclic homology and in rational algebraic K-theory, Ann. of Math.
+     129 (1989), 591–639.
+
+   UFR de Mathématiques, UMR 7586 du CNRS, Case 7012, Université Paris 7, 2, place
+Jussieu, 75251 Paris Cedex 05, France
+   E-mail address:   keller@math.jussieu.fr
+                     www.math.jussieu.fr/ e keller
+

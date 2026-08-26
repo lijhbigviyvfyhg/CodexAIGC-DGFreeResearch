@@ -1,0 +1,13 @@
+{
+  "representative_count": 80,
+  "sha256": {
+    "CodexAIGC.README.md": "36e150e3ed4715c0c6ce8abd618ee92a5365b9c11ed0b75919e1ff14c8210ea7",
+    "CodexAIGC.automorphism_group.json": "e2b8a3179d3c2b6e64df2cb4b6521c46b409ba5b33a0b50acc884b6bdab40e89",
+    "CodexAIGC.coefficient_equations.md": "d351ee4cd0e3511fb57b32f7e15c2cd751ca88020fb8b919aca5948ee8c3ffb8",
+    "CodexAIGC.enumerate_f2_112.py": "9d49105a67446ee5f0d17941ac1945828746a01c705512774a70e73d420f9f83",
+    "CodexAIGC.orbit_summary.csv": "d5b88888bb608de156d6ce5a485bbc5549b3a9e479cfae0557549de9c167abe4",
+    "CodexAIGC.representatives.jsonl": "4e04126e0e1218ff9927a13f2487f33e30f7b4001450a7fc591e29354afd5246",
+    "CodexAIGC.summary.json": "a5f35aa5ebb1e7a8b69c7eb1c978a6faa01ab46f0562eede284f77c91a17e17c"
+  },
+  "valid_differential_count": 1096
+}

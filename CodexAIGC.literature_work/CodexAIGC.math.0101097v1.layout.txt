@@ -1,0 +1,1432 @@
+                                              DEFORMATION THEORY OF INFINITY ALGEBRAS
+arXiv:math/0101097v1 [math.RT] 11 Jan 2001
+
+
+
+
+                                                            ALICE FIALOWSKI AND MICHAEL PENKAVA
+
+                                                     Abstract. This work explores the deformation theory of alge-
+                                                     braic structures in a very general setting. These structures include
+                                                     commutative, associative algebras, Lie algebras, and the infinity
+                                                     versions of these structures, the strongly homotopy associative and
+                                                     Lie algebras. In all these cases the algebra structure is determined
+                                                     by an element of a certain graded Lie algebra which plays the role
+                                                     of a differential on this algebra. We work out the deformation the-
+                                                     ory in terms of the Lie algebra of coderivations of an appropriate
+                                                     coalgebra structure and construct a universal infinitesimal defor-
+                                                     mation as well as a miniversal formal deformation. By working
+                                                     at this level of generality, the main ideas involved in deformation
+                                                     theory stand out more clearly.
+
+
+
+
+                                                                           1. Introduction
+                                                In this paper we explore the notion of deformations of algebraic
+                                             structures, in a very general setting, which is applicable to any al-
+                                             gebraic structure determined by a differential on a graded Lie algebra.
+                                             Examples of such structures include associative algebras, which are de-
+                                             termined by a differential on the Lie algebra of coderivations of the
+                                             tensor coalgebra, Lie algebras, which are determined by a coderivation
+                                             on the coderivations of the exterior coalgebra, as well as the infinity
+                                             versions of these structures, which are determined by more general dif-
+                                             ferentials than the quadratic ones which give the usual associative and
+                                             Lie algebras.
+                                                Hochschild cohomology of associative algebras was first described in
+                                             [15], and used to study the infinitesimal deformations of associative
+                                             algebras in [9], [10]. In [9] the Gerstenhaber bracket was defined on the
+                                             space of cochains of an associative algebra, which equips the space of
+                                                1991 Mathematics Subject Classification. 14D15, 13D10, 14B12, 16S80, 16E40,
+                                             17B55, 17B70.
+                                                Key words and phrases. Differential graded Lie algebra, infinity algebra, Harri-
+                                             son cohomology, infinitesimal deformation, versal deformation.
+                                                The research of the first author was partially supported by the grants OTKA
+                                             T030823, T23434, T29535 and FKFP 0170/1999, and the second author by an NRC
+                                             grant, as well as grants from the University of Wisconsin-Eau Claire.
+                                                                                      1
+2              ALICE FIALOWSKI AND MICHAEL PENKAVA
+
+cochains with the structure of a graded Lie algebra. Moreover, it was
+shown that the cochain determining the associative algebra structure
+is a differential on this Lie algebra, whose homology coincides with the
+Hochschild cohomology of the associative algebra. Jim Stasheff discov-
+ered (see [32]) that this construction could be understood more simply
+by means of a natural identification of the space of cochains of an as-
+sociative algebra with the coderivations of the tensor coalgebra on the
+underlying vector space. With this identification, the Gerstenhaber
+bracket coincides with the bracket of coderivations. Thus the initially
+mysterious existence of a Lie algebra structure on the space of cochains
+of an associative algebra was unraveled. In Stasheff’s construction, the
+associative algebra structure is determined by a 2-cochain, i.e., a qua-
+dratic coderivation, which has square zero, so that it is a codifferential
+on the tensor coalgebra. Infinitesimal deformations of the algebra are
+determined by quadratic cocycles with respect to the homology deter-
+mined by the codifferential, in other words, by the second cohomology
+group. The connection between deformation theory and cohomology is
+completely transparent in this framework. It also turned out (see [29])
+that replacing the quadratic codifferential by a more general codifferen-
+tial determines an interesting algebraic structure, which is called an A∞
+algebra, or strongly homotopy associative algebra. A∞ algebras first
+were described in [29], [30], and have appeared in both mathematics
+and physics. (See [11], [17], [21], [26], [16], [13].)
+   In a parallel manner, the notion of a Lie algebra can be described in
+terms of the coderivations of the exterior coalgebra of a vector space,
+with the Lie algebra structure being given by a quadratic codifferen-
+tial, and the Eilenberg-Chevalley cohomology of the Lie algebra being
+given by the homology determined by this codifferential. In addition,
+the homology of a Lie algebra inherits the structure of a graded Lie
+algebra from the bracket of coderivations. Lie algebras generalize to
+L∞ algebras (strongly homotopy Lie algebras). They first appeared in
+[28], and also have applications in both mathematics and physics. (See
+[19], [31], [18], [25], [23], [24], [1].)
+   The main feature of this description is that in the cases described
+above, the algebraic structure is determined by an element of a certain
+graded Lie algebra, which plays the role of the differential on this al-
+gebra, and the cohomology of the algebra is simply the homology of
+this differential. Infinitesimal deformations of the algebraic structure
+are completely determined by the cohomology, which has the structure
+of a graded Lie algebra. There are many other algebraic structures
+which fit this basic framework. For example, commutative algebras
+            DEFORMATION THEORY OF INFINITY ALGEBRAS                      3
+
+are determined by a quadratic codifferential in the space of coderiva-
+tions of the Lie coalgebra associated to the tensor coalgebra. Similarly,
+deformations of associative or Lie algebras preserving an invariant in-
+ner product, are determined by cyclic cohomology, which is given by a
+differential graded Lie algebra on a space of cyclic cochains (see [20],
+[25],[22]).
+   The notion of deformations of a Lie algebra with base given by a
+commutative algebra was described in [2] and used in [4] in order to
+study some examples of singular deformations (see also [3]). In [5] a
+universal infinitesimal deformation of a Lie algebra was constructed, as
+well as a miniversal formal deformation.Our purpose in this article is to
+generalize these two constructions to the general setting of an algebraic
+structure which is determined by a differential on a graded Lie algebra,
+as in the structures described above.
+   First, we will give a description of deformation theory in terms of
+the Lie algebra of coderivations of an appropriate coalgebra structure.
+In this general setting we will construct a universal infinitesimal defor-
+mation, as well as a miniversal formal deformation. By working at this
+level of generality, the main ideas involved in the construction stand
+out more clearly.
+
+                        2. Infinity algebras
+   As a preliminary exercise, we first translate the notions of Lie alge-
+bras and associative algebras into descriptions in terms of the language
+of codifferentials on symmetric and tensor algebras, which allows us to
+give simple definitions of their generalizations into L∞ and A∞ alge-
+bras, as well as making it possible to describe deformation theory in a
+uniform manner.
+   Let K be a field and V be a Z2 -graded K-vector space. V (Some may
+prefer a Z-grading on V.) Then by the exterior algebra V we mean
+                                                          M∞
+the quotient of the (restricted) tensor algebra T (V ) =      V n by the
+                                                                  n=1
+graded ideal generated by elements of the form u ⊗ v + (−1)uv v ⊗ u
+for homogeneous elements u, v ∈ V (where (−1)uv is an abbreviation
+for (−1)|u||v| , with |u| denoting the parity of u). The exterior algebra
+may also be considered as the symmetric algebra arising from a natural
+Z2 × Z-grading on T (V ), and it is Z2 × Z-graded commutative in this
+sense.
+   If σ is a permutation in Σn , then
+              vσ(1) ∧ · · · ∧ vσ(n) = (−1)σ ǫ(σ)v1 ∧ · · · ∧ vn
+4                 ALICE FIALOWSKI AND MICHAEL PENKAVA
+
+where (−1)σ is the sign of σ, and ǫ(σ) is a sign depending on both σ
+and v1 , · · · , vn which satisfies ǫ(τ ) = (−1)vk vk+1 when τ = (k, k + 1) is
+a transposition.                               V
+  In addition to the algebra structure, V also possesses a natural
+Z2 × Z-cocommutative coalgebra structure given by
+
+∆(v1 ∧ · · · ∧ vn ) =
+       X n      X
+                           (−1)σ ǫ(σ)vσ(1) ∧ · · · ∧ vσ(k) ⊗ vσ(k+1) ∧ · · · ∧ vσ(n) ,
+          k=1 σ∈Sh(k,n−k)
+
+where Sh(k, n − k) is the set of all unshuffles of type (k, n − k), that is,
+permutations which are increasing on 1 . . . k, and on k + 1 . . . n.
+   Note that in our definition of the V exterior algebra, we begin with
+elements of degree 1, so that K = 0 V is not considered part of the
+exterior algebra. Therefore, in our construction ∆ is not injective,
+because ∆(v) = 0 for any v ∈ V ; in fact, ker ∆ = V .
+   In order to generalize Lie algebras to L∞ algebras, it is convenient
+to replace the space V with its parity reversion W = ΠV , and the
+exterior coalgebra on V with the symmetric coalgebra on W . One
+advantage of this construction is that the symmetric coalgebra S(W ) is
+Z2 -graded, rather than Z2 × Z-graded, and the coderivations on S(W )
+determine a Z2 -graded Lie algebra, which is better behaved in terms of
+V properties of the bracket than the Z2 × Z-graded coderivations on
+the
+   V . In case the space V is not a Z2 -graded space, that is to say that
+all elements in V have even parity, then W becomes a space consisting
+of only odd elements, and the symmetric algebra on W coincides in a
+straightforward manner with the exteriorV algebra on V , in the sense
+that the exterior degree of an element in V is the same as the parity
+           V in S(W ). Thus in the classical picture one studies simply
+of its image
+the space V equipped with the induced Z2 -grading given by the Z-
+grading inherited from the tensor algebra.
+   Let us denote the product in S(W ) by juxtaposition. Then the
+coalgebra structure on S(W ) is given by the rule
+
+                        n
+                        X      X
+    ∆(w1 · · · wn ) =                     ǫ(σ)wσ(1) · · · wσ(k) ⊗ wσ(k+1) · · · wσ(n) .
+                        k=1 σ∈Sh(k,n−k)
+
+Again the kernel of ∆ is simply W , and it is injective on elements of
+higher degree.
+  There is a natural correspondence between Hom(S(W ), W ) and the
+Z2 - graded Lie algebra of coderivations Coder(W ), which is given by
+               DEFORMATION THEORY OF INFINITY ALGEBRAS                                  5
+
+extending a map ϕ : S k (W ) → W to a Z2 -graded coderivation by the
+rule
+                        X
+     ϕ(w1 · · · wn ) =        ǫ(σ)ϕ(wσ(1) · · · wσ(k) )wσ(k+1) · · · wσ(n) .
+                           σ∈Sh(k,n−k)
+
+Moreover, if ϕ is any coderivation, and ϕk : S k (W ) → W denotes the
+induced maps, then ϕ can be recovered from these maps by the formula
+
+                       X       X
+ϕ(w1 · · · wn ) =                        ǫ(σ)ϕk (wσ(1) · · · wσ(k) )wσ(k+1) · · · wσ(n) .
+                    1≤k≤n σ∈Sh(k,n−k)
+
+We thus can express ϕ = ∞
+                             P
+                               n=1 ϕn , and say that ϕn is the degree n
+part of ϕ. Note that Coder(W ) is actually a direct product, rather than
+direct sum, of its graded subspaces. In the case of Lie and associative
+algebras, it is conventional to consider the direct sum of the subspaces
+instead, but we shall not make that convention here.
+  If ϕ and ψ are two coderivations, then their Lie bracket is given by
+                           [ϕ, ψ] = ϕ ◦ ψ − (−1)ϕψ ψ ◦ ϕ.
+In terms of the identification of Coder(W ) with Hom(S(W ), W ), this
+bracket takes the form
+
+[ϕ, ψ]n (w1 · · · wn ) =
+                X
+                        ǫ(σ)[ϕl (ψk (wσ(1) · · · wσ(k) )wσ(k+1) · · · wσ(n) )
+             k+l=n+1
+            σ∈Sh(k,n−k)
+
+                              − (−1)ϕψ ψl (ϕk (wσ(1) · · · wσ(k) )wσ(k+1) · · · wσ(n) ].
+  A codifferential d is a coderivation whose square is zero, and in case
+d is odd, this is equivalent to the property [d, d] = 0, which can be
+expressed in the form
+          X
+                 ǫ(σ)[dl (dk (wσ(1) · · · wσ(k) )wσ(k+1) · · · wσ(n) )] = 0.
+          k+l=n+1
+         σ∈Sh(k,n−k)
+
+
+  Let Ln = Hom(S n (W ), W ), and L = ∞
+                                         Q
+                                            n=1 Ln = Coder(W ). An odd
+codifferential d2 in L1 , called a quadratic codifferential, determines a
+Z2 -graded Lie algebra structure on V . The reader can check that the
+codifferential property is precisely the requirement that the induced
+map l2 : V ∧ V → V satisfies the Z2 -graded Jacobi identity. In order
+to define a L∞ algebra, one simply takes an arbitrary codifferential in
+L. This codifferential d is given by a series of maps dk : S k (W ) → W ,
+which determine maps lk : k V → V , satisfying some relations which
+                              V
+6                   ALICE FIALOWSKI AND MICHAEL PENKAVA
+
+are the defining relations of the L∞ algebra. Details of this construction
+can be obtained in [25].
+   It is easy to see that the map D : L → L given by D(ϕ) = [d, ϕ] is a
+differential, equipping L with the structure of a differential graded Lie
+algebra. When d is quadratic, the homology given by this differential is
+essentially the Eilenberg-Chevalley cohomology of the Lie algebra (with
+coefficients in the adjoint representation). In general, the homology
+given by d is called the cohomology of the L∞ algebra V . Thus both
+Lie and L∞ algebras are structures on a Z2 -graded vector space, which
+are determined as odd codifferentials on the symmetric coalgebra of
+the parity reversion of the space, and the cohomology of these algebras
+is simply the homology on the graded Lie algebra of coderivations of
+this coalgebra determined by this codifferential.
+   A similar picture applies for associative algebras, except that this
+time, we form the tensor coalgebra T (W ) of the parity reversion W
+of the underlying vector space V , for which we take the Z2 -grading
+corresponding to the grading of W , instead of the Z2 × Z-grading which
+would be necessary if we were to consider the coalgebra structure on
+T (V ). The coproduct is given by
+
+                                         n−1
+                                         X
+            ∆(w1 , · · · , wn ) =              (w1 , · · · , wk ) ⊗ (wk+1, · · · , wn ).
+                                         k=1
+
+
+  There is a natural correspondence between Hom(T (W ), W ) and the
+Z2 - graded Lie algebra of coderivations Coder(W ), which is given by
+extending a map ϕ : T k (W ) → W to a Z2 -graded coderivation by the
+rule
+
+                           X
+ϕ(w1 , · · · , wn ) =                [
+                        0≤i≤n−k
+                 (w1 +···+wi )ϕ
+          (−1)                    (w1 , · · · , wi , ϕ(wi+1, · · · , wi+k ), wi+k+1, · · · , wn )].
+
+Moreover, if ϕ is any coderivation, and ϕk : T k (W ) → W denotes the
+induced maps, then ϕ can be recovered from these maps by the formula
+
+ϕ(w1 , · · · , wn ) =
+  X
+         (−1)(w1 +···+wi )ϕ (w1 , · · · , wi , ϕk (wi+1 , · · · , wi+k ), wi+k+1, · · · , wn ).
+ 1≤k≤n
+0≤i≤n−k
+               DEFORMATION THEORY OF INFINITY ALGEBRAS                                        7
+
+If ϕ and ψ are two coderivations, then their Lie bracket, in terms of
+the identification of Coder(W ) with Hom(T (W ), W ), takes the form
+                             X
+[ϕ, ψ]n (w1 , · · · , wn ) =   [
+                             k+l=n+1
+                             0≤i≤n−k
+
+ (−1)(w1 +···+wi )ψ ϕl (w1 , · · · , wi , ψk (wi+1 , · · · , wi+k ), wi+k+1, · · · , wn ) −
+ (−1)(ψ+w1 +···+wi )ϕ ψl (w1 , · · · , wi , ϕk (wi+1 , · · · , wi+k ), wi+k+1, · · · , wn )].
+  An odd codifferential d on T (W ) satisfies the relations
+  X
+      (−1)w1 +···+wi dl (w1 , · · · , wi , dk (wi+1 , · · · , wi+k ), wi+k+1, · · · , wn )
+k+l=n+1
+0≤i≤n−k
+
+                                                                                       = 0.
+The relations satisfied by the induced maps mk : V k → V determine the
+structure of an A∞ algebra on V . When d is a quadratic codifferential,
+one can show that the induced map m is simply an associative algebra
+                  Q∞in the case of an L∞ algebra,
+structure on V . As                                  one forms the graded
+                                                 n
+Lie algebra L = n=1 Ln , where Ln = Hom(T (V ), V ) is the subspace
+consisting of degree n elements in L. The differential D(ϕ) = [ϕ, d]
+equips L with the structure of a differential graded Lie algebra, and
+the homology given by D is called the cohomology of the A∞ algebra.
+For an associative algebra, the cohomology is simply the Hochschild
+cohomology of the algebra, and the bracket is the Gerstenhaber bracket.
+   At this point, it should be clear to the reader that from an abstract
+point of view there is not much difference between the construction
+of L∞ and A∞ algebras. In both cases we have a graded Lie algebra
+L consisting of Z2 -graded coderivations of an appropriate coalgebra,
+which can be expressed as a direct product of subspaces Ln , for n ≥
+0. It is easy to see that [Ln , Lm ] ⊆ Lm+n−1 . From this it follows
+that if d is a quadratic codifferential, then D(LnQ    ) ⊆ Ln+1 , so that
+the homology H(L) has a decomposition H(L) = ∞           n=1 Hn (L), where
+Hn (L) = ker(d : Ln → Ln+1 )/ Im(d : Ln−1 → Ln ). When d is not
+quadratic, no such decomposition exists; instead we need to consider
+a natural filtration on H(L). QThe filtration arises from the natural
+filtration on L given by Ln = ∞   i=n Li , which is respected by D in the
+                n       n
+sense that D(L ) ⊆ L . We shall discuss how the filtration on L gives
+rise to a natural filtration on H(L) in the next section.
+   For Lie and associative algebras, infinitesimal deformations are de-
+termined by the second cohomology group H 2 (L). For infinity algebras,
+the entire cohomology governs the infinitesimal deformations. In fact,
+one interpretation of the cohomology of a Lie or associative algebra is
+8              ALICE FIALOWSKI AND MICHAEL PENKAVA
+
+that it governs the infinitesimal deformations of the algebra into the
+appropriate infinity algebra.
+   Suppose now that A is a Z2 -graded commutative algebra over a
+ground field K equipped with a fixed augmentation ǫ : A → K, with
+augmentation ideal m = ker(ǫ). For simplicity, denote WA = W ⊗ A.
+Let TA (WA ) be the tensor algebra of WA over A. Then TA (WA ) ∼       =
+T (W ) ⊗ A. Similarly, if SA (WA ) is the symmetric algebra of WA
+over A, then SA (WA ) ∼    = S(W ) ⊗ A. These natural isomorphisms
+respect the algebra and coalgebra structures of both sides. In what
+follows, let us assume for sake of definiteness that we are working with
+the symmetric coalgebra, and thus with the deformation theory for
+L∞ algebras, but the statements and results hold true for A∞ algebras
+as well, by simply replacing the symmetric coalgebra with the tensor
+coalgebra.
+                 ˆ = ∞
+                       Q
+   Let LA = L⊗A           n=1 Ln ⊗ A be the completed tensor product of
+L and A. There is a natural identification of LA with the space of A-
+algebra coderivations of S(W ) ⊗ A. Both LA and L have the structure
+of Z2 -graded A-Lie algebras, where the augmentation determines the
+A-Lie algebra structure on L. The projection LA → L induced by the
+augmentation is an A-Lie algebra homomorphism.
+   A deformation of a L∞ structure d with base A, or more simply an
+A-deformation of d, is defined to be an odd codifferential d˜ ∈ LA ,
+which maps to d under the natural projection. When d ∈ L2 , so that
+the structure is a Lie algebra, then an A-deformation of the Lie algebra
+structure is given by an odd codifferential in (LA )2 .
+   The algebra A splits canonically in the form A = K ⊕ m, which
+induces a splitting LA = L ⊗ K ⊕ L⊗m    ˆ = L ⊕ L⊗m;  ˆ    moreover, the
+map LA → L is simply the projection on the first factor. Thus if d˜ is
+an A-deformation of L then d˜ = d + δ where δ ∈ L⊗m.  ˆ    In order for d˜
+to be an A-deformation, we must have [d,      ˜ = 0, which is equivalent
+                                            ˜ d]
+to δ satisfying the Maurer-Cartan formula
+(1)                         D(δ) = − 12 [δ, δ],
+where D(δ) = [d, δ].
+  If λ : W → W ′ is even, then it extends uniquely to a coalgebra
+homomorphism S(λ) : S(W ) → S(W ′) by
+                  S(λ)(w1 · · · wn ) = λ(w1 ) · · · λ(wn ).
+If W and W ′ are equipped with Lie algebra structures d and d′ respec-
+tively, then λ determines a Lie algebra homomorphism if d′ ◦ S(λ) =
+S(λ) ◦ d. For the L∞ case, a homomorphism is given by an arbitrary
+coalgebra morphism f : S(W ) → S(W ′ ) satisfying d′ ◦ f = f ◦ d, where
+             DEFORMATION THEORY OF INFINITY ALGEBRAS                       9
+
+d and d′ are now L∞ algebra structures. It is not possible to translate
+the definition of homomorphism of L∞ or Lie algebras into a state-
+ment about the algebras L(W ) and L(W ′ ), but this is not surprising
+since homomorphisms of Lie algebras do not induce morphisms on the
+cohomology level.
+   If f : S(W ) → S(W ) is a coalgebra automorphism, then f induces an
+automorphism f ∗ of L, given by f ∗ (ϕ) = f −1 ◦ ϕ ◦ f , so that df = f ∗ (d)
+is a codifferential in L if d is a codifferential. If f = S(τ ) for some
+isomorphism τ : W → W , then f ∗ (Ln ) = Ln . In particular, df is a
+quadratic codifferential when d is. For Lie algebras, we restrict our
+consideration of automorphisms to these degree zero maps, but for L∞
+algebras we require merely that f be even, so that it may mix the
+exterior degrees of elements.
+   Two A-deformations d˜ and d˜′ of an L∞ algebra are said to be equiv-
+alent when there is an A-coalgebra automorphism f of S(W ) ⊗ A such
+           ˜ = d˜′ , compatible with the projection S(W ) ⊗ A → S(W ).
+that f ∗ (d)
+For the Lie algebra case, one requires in addition that f = S(γ) for
+some isomorphism γL: WA → WA . In terms of the decomposition
+S(W ) ⊗ A = S(W ) S(W ) ⊗ m we can express an equivalence in the
+form f = Id +λ, for some map λ : S(W ) → S(W ) ⊗ m. Since f must
+satisfy the condition
+                           ∆ ◦ f = f ⊗ f ◦ ∆,
+and Id is an automorphism, λ must satisfy the condition
+(2)              ∆ ◦ λ = (λ ⊗ Id + Id ⊗λ + λ ⊗ λ) ◦ ∆.
+                                                         ˆ
+We can also express f ∗ = Id +λ̃, for some map λ̃ : L → L⊗m, and we
+obtain the condition
+(3)              λ̃[ϕ, ψ] = [λ̃ϕ, ψ] + [ϕ, λ̃ψ] + [λ̃ϕ, λ̃ψ].
+
+   We next define the notion of a change of base of a deformation. Sup-
+pose that A and A′ are two augmented K-algebras with augmentation
+ideals m and m′ resp. and τ : A → A′ is a K-algebra morphism. Then
+τ induces an A-linear map τ∗ = 1 ⊗ τ : S(W ) ⊗ A → S(W ) ⊗ A′ which
+is an A-coalgebra morphism, that is
+                         ∆′ ◦ τ∗ = (τ∗ ⊗ τ∗ ) ◦ ∆.
+Similarly, the induced map τ∗ : LA → LA ′ is a homomorphism of
+                                                                    ˆ
+                                                               L
+graded A-Lie algebras. In terms of the decompositions LA = L L⊗m
+                      ′
+and LA ′ = L L⊗m   ˆ , it is clear that τ∗ (ϕ) = ϕ for any ϕ ∈ L, and
+              L
+                 ′
+     ˆ
+τ∗ (L⊗m)      ˆ . If d˜ = d + δ is an A-deformation of d, then the push
+          ⊆ L⊗m
+10             ALICE FIALOWSKI AND MICHAEL PENKAVA
+
+         ˜ = d + τ∗ (δ) is an A′ -deformation of d. Furthermore, if two
+out τ∗ (d)
+A-deformations of d are equivalent, then τ∗ maps them to equivalent
+deformations, so that τ∗ induces a map between equivalence classes of
+A-deformations and equivalence classes of A′ -deformations.
+     Two special cases of deformations with base arise, the infinitesi-
+mal deformations and the formal deformations. If A is a local alge-
+bra and m2 = 0 then we shall call A an infinitesimal algebra, and
+an A-deformation will be called an infinitesimal deformation. Espe-
+cially interesting is the classical notion of an infinitesimal deforma-
+tion, determined by the algebra A = K[t]/(t2 ), where t is taken as
+an even parameter, which may be generalized to the dual algebra
+A = K[t, θ]/(t2 , tθ, θ2 ), where θ is taken as an odd parameter.
+     A formal deformation is given by taking A to be a complete lo-
+                                                     ←------
+cal algebra, or a formal algebra, so that A = limn→∞ A/mn . Then
+a formal deformation with base A is given by a codifferential d˜ on
+←------    ˆ       n
+limn→∞ L⊗A/m         , the classical example being A = K[[t]], the ring of
+formal power series in the even parameter t.
+     The main purpose of this section was to show how the notion of an
+A-deformation can be given in terms of the Lie algebra LA . Defor-
+mations with base A are given by certain classes of codifferentials in
+LA , depending on the type of structure being deformed. Equivalences
+of deformations are given by certain classes of automorphisms of the
+Lie algebra structure of LA , again depending on the type of structure
+being deformed. We will show later how the homology of L determined
+by the codifferential d relates the notion of infinitesimal deformation
+with that of infinitesimal equivalence.
+
+           3. Filtered Topological Vector Spaces
+   Because we will need some topological results, we include a brief ex-
+planation of properties of filtered topological modules. A filtered topo-
+logical space is a natural generalization of a direct product, and arises
+in our construction because the space L of cocycles does not have a
+natural decomposition as a sub-direct product of the space of cochains.
+The natural direct product decomposition of L does induce a filtration
+on the space of cocycles, which descends to a filtration on the homol-
+ogy. The topology of a filtered space allows the natural introduction of
+a dual space, the continuous dual, which is small enough to be useful
+in our construction.
+   A (decreasing) filtration on a module F isT a sequence  of submodules
+F n satisfying F = F 0 , F n+1 ⊆ F n and ∞     n=1 F n
+                                                       =  0.  A sequence
+{xi } is said to be Cauchy if given any n, there is some m such that if
+             DEFORMATION THEORY OF INFINITY ALGEBRAS                       11
+
+i, j ≥ m, then xi − xj ∈ F n . The space F is said to be complete if
+every Cauchy sequence converges, that is if there is some x such that
+for any n there is some m such that x − xi ∈ F n if i ≥ m. This x
+is unique, and is called the limit of the sequence {xi }. This notion of
+convergence, whether or not F is complete, determines a topology on
+F , which we will call the filtered topology. The order of an element x
+is the largest k such that x ∈ F k . The only element which has infinite
+order is zero.
+    A map f : F → G of two filtered topological spaces is continuous iff
+for given n there is some m such that f (x) ∈ Gn whenever x ∈ F m .
+To see this, note that f is continuous iff {f (xi )} is a Cauchy sequence
+whenever {xi } is Cauchy.
+    Let Fi be aQsubspace of F i which projects isomorphically
+                                                          Q∞ to F /F .
+                                                                      i   i+1
+                 ∞                                   n
+Then F̄ = i=0 Fi has a natural filtration F̄ = i=n Fi , and is a
+complete filtered topological space. There is a natural map ι : F →
+F̄ defined as follows. Let x ∈ F . Then there is a unique x0 ∈ F0
+whose image in F0 /F1 coincides with that of x. Then x − x0 ∈ F 1 .
+Continuing, one obtains a sequenceQof elements xi ∈ Fi such that x −
+P   n           n+1
+    i=0 xi ∈ F      . Define ι(x) =        xi ∈ F̄ . The natural map ι is
+injective, order preserving, and continuous, and is surjective precisely
+when F is complete. In this case, the inverse map ι−1 is also continuous,
+so that F ∼  = F̄ . From this we see that a complete filtered topological
+space is essentially  the same as a direct product.
+    If F = Fi is complete, and {xni } is a subset of F n which projects
+            Q
+to a basis of F n /F n+1, then any element x in F has a unique expression
+as an infinite sum x = ain xni where ain ∈ K and for fixed n, only finitely
+many of the coefficients ain are non zero. Note that xni has order n. An
+ordered set {yi } which satisfies the property that every element of F
+can be written uniquely as an infinite sum ai yi will be called a basis of
+F , it is increasing if o(yn ) ≥ o(yn+1 ), and strictly increasing if for any
+n there is some m such that {yi }i≥m is a basis of F n . The basis xni can
+be ordered in a strictly increasing manner.
+    If B is a subspace of F then it inherits a natural filtration B i =
+B ∩ F i . If F is complete then the subspace B is closed in F precisely
+when it is complete as a filtered space. The space H = F/B can be
+given a filtration by H i = ρ(F i ) where ρ : F → F/B is the canonical
+map.
+T∞ One        obtains H i = F i /B i in a natural way. The requirement
+          i
+   i=0 H = 0 is satisfied precisely when B is closed in F . For suppose
+that B is not closed, and {bi } is a sequence in B converging to some
+b 6∈ B. Let xi = b − bi , so that ρ(xi ) = ρ(b) for all i, but this implies
+that ρ(b) ∈ H i for all i. On the other hand, suppose that h 6= 0 ∈ H i
+for all i. Then h = f (xi ) for some xi ∈ F i . Let yi = x0 − xi . Then
+12             ALICE FIALOWSKI AND MICHAEL PENKAVA
+
+ρ(yi ) = 0 for all i, so yi ∈ B, but the sequence yi converges to x0 ,
+which does not lie in B. Thus the quotient space F/B is a filtered
+space precisely when B is closed in F . Suppose that F is complete and
+B is closed in F . Then we claim that H = F/B is also complete. For
+suppose that hi is a Cauchy sequence in H, and by taking a subsequence
+if necessary, we may assume that hi − hi+1 ∈ H i . Choose xi ∈ F i
+such that P ρ(xi ) = hi − hi+1 , and a ∈ F such that ρ(a) = h0 . Let
+yn = a − ni=0 xi . Then yn − yn+1 = xn+1 ∈ F n , so yn converges to
+some y. Note that ρ(yn ) = hn+1 , so it follows that hi converges to ρ(y).
+   Next, suppose that f : F → G is a continuous map of filtered spaces,
+Z = ker f and B = Im f . Then both Z and B inherit the structure
+of filtered spaces. It is easy to see that Z is closed in F , but it may
+happen that B is not closed in G. For example, if F is a filtered
+space which is not complete, then its image in its completion under
+the canonical injection is not closed. Completeness of F is also not
+sufficient to guarantee that the image is closed, as can be seen from
+the following example. Let F0 have a countably infinite basis xi , and
+           Q F is complete for trivial reasons. Let yi be a basis for Gi
+F1 = 0. Then
+and G = Gi with the natural filtration. Then G is complete. Define
+a map f : F → G by f (xi ) = yi . Then f is continuous, but its image
+is not closed in G. Let us say that a filtered space is of finite type if
+dim(F n /F n+1) < ∞ for all n.
+Lemma 3.1. If F is a complete filtered space of finite type, and f :
+F → G is continuous, then B = Im f is closed in G.
+                                               Q
+Proof. We may as well assume that F =             Fi with the standard fil-
+tration, where each Fi is finite dimensional. If we take a basis {xni }
+of Fn , we can obtain a strictly increasing basis of F , and by throwing
+out unnecessary elements, we can choose a subsequence which spans a
+subspace mapping injectively to B. Let {yi } be the subset of B so ob-
+tained, ordered in a strictly increasing manner, because by continuity,
+given any n, there can only be a finite number of the xm     i whose image
+has order smaller than n. Next we claim that an element y lies in B
+precisely if it can be written as an infinite sum of the form y = ak yk .
+To see this fact, first note that because the order of the xni ’s are in-
+creasing, and yk is the image of some xnikk , we can form the element
+ak xinkk which is well defined in F since it is complete, and the image
+of this element must be y. On the other hand, by our construction,
+if y = f (ain xni ), then by using the fact that for any finite combination
+of the f (xni ) can be expressed in terms of the yi , we can subtract off
+a linear combination bi yi from y such that y − bi yi is expressed as an
+image of terms of high order in F . This therefore must have high order
+             DEFORMATION THEORY OF INFINITY ALGEBRAS                      13
+
+in G, and thus we can express y as the limit of a Cauchy sequence in
+the yi .
+
+   Now let us suppose that F has a coboundary operator d which re-
+spects the filtration, that is to say that d2 = 0 and d(F n ) ⊆ F n for
+all n. Then if F is of finite type, the homology H(F ) has the natural
+structure of a filtered space, and is complete if F is complete. In the
+case where F is a direct product of finite dimensional vector spaces, one
+immediately obtains that the homology is a complete filtered space.
+   Consider K as a filtered space with K1 = 0. Then we can form the
+continuous dual space F ∗ . It consists of all continuous linear func-
+tionals, that is all λ : F → K such that there is some n such that
+λ(x) = 0 for all x ∈ F n . The (continuous) dual of a filtered space
+is not filtered in the sense we have described above, but does possess
+an increasing filtration. To distinguish this type of space from the fil-
+tered spaces given by decreasing filtrations, let us say that a space E
+is graded if thereSis a sequence Ei of subspaces satisfying E0 = {0},
+En ⊆ En+1 , and En = E. If F is filtered, then F ∗ is graded, with
+(F ∗ )n = {λ ∈ F ∗ |λ(F n ) = 0}. As a filtered space is a model of a direct
+product, a graded space is a model of a direct sum. For suppose that
+we choose subspaces E k ⊆ Ek+1 such that E k projects isomorphically
+to Ek+1 /Ek . Then there is a natural isomorphism E → ⊕E k . (This
+accounts for our terminology. The usual definition of a graded space
+is one given by a decomposition as a direct sum as above. Our defini-
+tion generalizes the usual one.) We do not equip a graded space with
+any topology, but still, its dual space has a natural filtration given by
+(E ∗ )n = {λ ∈ E ∗ |λ(En ) = 0}. Moreover, the dual of a graded space is
+complete.
+   Let us say that a f : E → D map between two graded spaces respects
+the grading if given n, there is some m such that f (En ) ⊆ Em . A graded
+space is said to be of finite type if all the En are finite dimensional, in
+which case every map from E to a graded space respects the grading.
+If f : F → G is a continuous map of filtered spaces, then it induces a
+map f ∗ : G∗ → F ∗ , which respects the grading, giving a contravariant
+functor from the category of filtered spaces with continuous maps to
+the category of graded spaces with maps respecting the grading. If
+f : E → D respects the grading, then f ∗ : D ∗ → E ∗ is continuous,
+so we again a contravariant functor between graded spaces and filtered
+spaces.
+   It is useful to note that if D is a subspace of a graded space, then D
+inherits a grading given by Di = D ∩ Ei , E/D is graded by (E/D)i =
+Im(Ei ), and the inclusion and projection maps respect the grading.
+14              ALICE FIALOWSKI AND MICHAEL PENKAVA
+
+Furthermore, any subspace of a graded space has a graded complemen-
+tary subspace.
+   For filtered and graded spaces, a space is of finite type precisely when
+its dual is of finite type. Moreover, if F is a finite type filtered space,
+then (F ∗ )∗ is naturally identified with F̄ . ForP  gradedspaces, the tensor
+product E ⊗ D can be graded by (E ⊗ D)n = p+q=n Ep ⊗ Eq (the sum
+is not direct). Similarly, the P     tensor product F ⊗ G of filtered spaces
+has a filtration (F ⊗ G) = p+q=n F p ⊗ Gq . Then one obtains the
+                              n
+
+useful formulae (E ⊗ D)∗ = E ∗ ⊗F      ˆ ∗ and (F ⊗ G)∗ = F ∗ ⊗ G∗ .
+   When F is a finite type filtered space, and {xi } is a strictly increasing
+basis of F , then the dual basis {λi }, given by λi (xj ) = δji , is a well
+defined basis of F ∗ . It is clear that λi is continuous, so we only need
+to show that any continuous linear functional λ can be represented as
+a sum of the λi . Let ai = λ(xi ). By continuity, the sum ai λi is well
+defined and coincides with λ.
+   Now suppose that M, N are filtered spaces, N has an increasing
+basis {yi }, while M is of finite type and has an increasing basis {xi }
+with dual basis λi of M ∗ . Let η be an element of N ⊗ M ∗ which
+can be written in the form η = aij yi ⊗ λj for some finite sequence of
+elements aij ∈ K. Clearly η determines a continuous map M → N by
+the rule η(bk xk ) = aik bk yi . Introduce the filtration on N ⊗ M ∗ induced
+by the filtration on N. Then one can form the completion N ⊗M        ˆ ∗ of
+this filtration, which will have basis {yi ⊗ λj }. Any element η of the
+completion has a unique expression in the form η = yi ⊗ β i , where
+β i ∈ M ∗ (of course, only a finite number of terms of each order can
+occur). When N is complete and of finite type, then η also determines a
+continuous map from M to N, and moreover, any continuous map is so
+obtained. Thus we can identify N ⊗ M ∗ with Hom(M, N). In general,
+this filtration will not be of finite type even when N has finite type
+and is complete. Our main interest will be in representing elements of
+Hom(M, N) by elements in N ⊗M         ˆ ∗ . When M is of finite type, and N
+is not necessarily complete, we still have
+                                  ˆ ∗ = Hom(M, N̄ ).
+                         ˆ ∗ ⊆ N̄ ⊗M
+           Hom(M, N) ⊆ N ⊗M
+
+In particular, every continuous linear map has a representation as an
+              ˆ ∗ . Finally, note that when M is of finite type, and mi
+element of N ⊗M
+                                                       ˆ ∗ can be ex-
+is an increasing basis of M ∗ , then any element of N ⊗M
+                                    i
+pressed uniquely in the form ni ⊗m , where ni is an increasing sequence
+in N.
+            DEFORMATION THEORY OF INFINITY ALGEBRAS                      15
+
+                  4. Infinitesimal Deformations
+   Let A be a Z2 -graded commutative algebra, L a differential graded
+Lie algebra and d˜ = d + δ be an infinitesimal A-deformation of L.
+Since m2 = 0, the Maurer-Cartan formula (equation 1) reduces to the
+cocycle condition D(δ) = 0. Furthermore, an infinitesimal equivalence
+is of the form f = 1 + λ where λ is a coderivation of S(W ) ⊗A, because
+equation 2 reduces to ∆ ◦ λ = (λ ⊗ Id + Id ⊗λ) ◦ ∆. Furthermore, if we
+express f ∗ = Id +λ̃, then λ̃ϕ = [ϕ, λ], since f −1 = Id −λ, so that
+     f ∗ (ϕ) = (Id −λ) ◦ ϕ ◦ (Id +λ) = ϕ + ϕ ◦ λ − λ ◦ ϕ = ϕ + [ϕ, λ].
+
+A trivial infinitesimal deformation is one of the form f ∗ (d) = d + D(λ).
+Thus the (even part of the) homology H(L) ⊗ m classifies the equiva-
+lence classes of infinitesimal A-deformations of an L∞ algebra. In the
+case of a Lie algebra, the derivations λ giving rise to infinitesimal auto-
+morphisms are all determined by linear maps, so are elements of L0 ⊗m,
+while the infinitesimal deformations are given by elements of L1 ⊗ m,
+so that H1 (L) ⊗ m classifies the equivalence classes of deformations. If
+d + δ and d + δ ′ are two A-deformations of d, then they are equivalent
+precisely if δ − δ ′ is a coboundary, while the condition for d + δ to be
+an A-deformation is simply that δ ∈ Z(L)⊗m,   ˆ    where Z(L) = ker D is
+the space of cocycles.
+    If τ : A → A′ is a morphism of infinitesimal K-algebras, then
+τ∗ : LA → LA ′ induces a morphism of equivalence classes of infini-
+tesimal deformations of some fixed codifferential d ∈ L. A universal
+infinitesimal deformation of d is an initial object in the category of such
+equivalence classes. In other words, a universal infinitesimal deforma-
+tion of d is given by some infinitesimal K-algebra A and A-deformation
+d˜ = d + δ, such that if A′ is another infinitesimal K-algebra, and
+d˜′ = d + δ ′ is an A′ -deformation of d, then there is a unique mor-
+phism τ of infinitesimal K-algebras satisfying the property that τ∗ (d)   ˜
+is equivalent to d˜′ .
+    For a Z2 -graded space, the parity reversion of the space is given by
+interchanging the parity of homogeneous elements, so even elements
+give rise to odd elements in the parity reversion and vice versa. Let
+ΠH(L) denote the parity reversion of H(L), and equip it with the
+filtration
+   L       which it inherits from H(L). Let m = (ΠH(L))∗ . Let A =
+K m, with multiplication on m defined trivially, so that A is an
+infinitesimal K-algebra. Let µ : ΠH(L) → Z(L) be a right inverse
+to the map Z(L) → ΠH(L), respecting the filtrations on ΠH(L) and
+Z(L), in other words, µ(πδ) ∈ Z(L)n if δ ∈ H(L)n . We want to
+represent µ as an element of Z(L)⊗m. ˆ
+16              ALICE FIALOWSKI AND MICHAEL PENKAVA
+
+   Let us assume that H(L) is of finite type, and choose a strictly
+increasing basis δi of H(L), Define ti ∈ (ΠH(L))∗ to be the dual basis,
+                                                        ˆ i represents the map
+i.e., ti (πδj ) = δji . If we let µi = µ(πδi ), then µi ⊗t
+µ.
+   The reason we work with the parity reversion ΠH(L) instead of H(L)
+is because we want µ to be an odd map, because we are going to define
+an A-deformation d + µ = d + µi ⊗t      ˆ i . So the parity reversion does the
+trick, because it turns an even map H(L) → Z(L) into an odd map
+ΠH(L) → Z(L). Also it is immediate that d + µ is an A-deformation,
+because D(µ) = 0, since µi ∈ Z(L) for all i.
+   Moreover, if µ′ is another inverse map of the canonical map Z(L) →
+H(L), and we express µ′ = µ′i ⊗ ti , then µi − µ′i = δ(ϕi ) for some ϕi .
+Thus we obtain that
+
+
+           µ − µ′ = (µi − µ′i ) ⊗ ti = D(ϕi ) ⊗ ti = D(ϕi ⊗ ti )
+
+   is a coboundary, so that the two A-deformations are equivalent. Note
+that since the order of µi − µ′i is increasing, we can assume that the
+sequence {ϕi } has only finitely many terms of any order, and therefore
+ϕi ⊗ ti is a well defined element of L ⊗ m.
+   Now suppose that A′ is another infinitesimal algebra with augmen-
+tation ideal m′ , and d + δ ′ is an arbitrary A′ -deformation. Then δ can
+be expressed in the form δ ′ = µi ⊗ mi + b, where b ∈ B(L), and by
+replacing it with an equivalent deformation we can assume that b = 0.
+Define the map f : A → A′ by f (ti ) = mi . Since the λi are a basis for
+m, f is completely determined by this requirement. It is obvious that
+f∗ (d + µi ⊗ ti ) = d + µi ⊗ mi . It is also evident that f is unique. Thus
+d + µ is a universal infinitesimal deformation of d.
+   Finally, suppose that A is a K-algebra which may not be infinitesimal.
+The algebra A/m2 is infinitesimal, with maximal ideal m/m2 . Let τ :
+A → A/m be the natural projection, and suppose that d˜ = d + δ is
+an A-deformation of d. Then d + τ∗ (δ) is an infinitesimal deformation,
+and thus determines an element T (δ) = [τ∗ (δ)] in H(L)⊗m/m   ˆ     2
+                                                                      , which
+we call the differential of the deformation d.  ˜
+   Suppose that m is graded, and define the tangent space of A by
+TA = (m/m2 )∗ . Note that TA is complete. When H(L) is complete
+and m is of finite type the differential can viewed as a continuous map
+T (δ̃) : TA → H(L).
+   In the case of an infinitesimal deformation, we can express δ = δi ⊗
+mi , where δi ∈ Z(L), so that its differential can be expressed as T (d̃) =
+[δ] = [δi ] ⊗ m̄i . If the deformation is not infinitesimal then we can still
+             DEFORMATION THEORY OF INFINITY ALGEBRAS                        17
+
+            ˜ = [δi ⊗ m̄i ], in terms of a decomposition δ = δi ⊗ mi , but
+express T (d)
+the expression [δi ] ⊗ m̄i may not make sense because δ 6∈ Z(L) ⊗ m.
+  Our main objective is to extend the universal infinitesimal defor-
+mation to a miniversal deformation. L        For brevity, let us denote H =
+(ΠH(L))∗ . Then the algebra A = K H corresponding to the uni-
+versal infinitesimal deformation can be expressed in the form A =
+K[[H]]/(H)2 . If we have any A′ -deformation, then there is a unique
+map from A to A′ /(m′ )2 which takes the universal infinitesimal defor-
+mation to the induced infinitesimal deformation. We can lift the map
+(non-uniquely) to a map from A to A′ , which induces a unique algebra
+morphism K[H] to A′ . When A′ is a formal algebra, this morphism
+extends uniquely to a morphism K[[H]] → A′ . A problem that arises is
+that in general, the universal infinitesimal deformation does not extend
+to a K[[H]]-deformation; instead, we will need to consider a quotient
+algebra of K[[H]].
+  The non-universality of the deformation is related to the necessity to
+choose a lift of A′ /(m′ )2 to A′ . It is precisely this point which gives rise
+to the fact that there is no universal object in the category of formal
+deformations. Note that an induced homomorphism from a quotient
+of K[[H]] to A′ is unique if it exists, and when A′ is infinitesimal,
+this homomorphism is unique, because in this case there is no lift,
+and therefore no choice to make. Thus such a quotient algebra is a
+good candidate for a miniversal deformation. In order to construct the
+appropriate algebra, we will need to analyze how to extend an algebra
+by a trivial module. This subject was studied extensively by Harrison
+[14], and we shall explore this matter in the next section.
+
+                      5. Harrison Cohomology
+   In order to understand how to construct a miniversal deformation,
+we shall have to consider commutative extensions of a commutative
+algebra by a module. We shall assume that all structures below are
+filtered spaces and all maps are continuous.
+   An extension B of an algebra A by an A-module N is a K-algebra B
+together with an exact sequence of K-modules
+                                   i     p
+(4)                       0 → N → B → A → 0,
+where p is an K-algebra homomorphism, and the B-module structure
+on i(N) is given by the A-module structure of N by i(n)b = i(n(p(b)).
+In particular, if we identify N with its image i(N), then N is an ideal in
+B satisfying N 2 = 0. Let λ : B → N ⊕ A be a K-module isomorphism
+such that λ(n) = (n, 0) for n ∈ N, and such that p = π2 ◦ λ, where π2
+18             ALICE FIALOWSKI AND MICHAEL PENKAVA
+
+denotes the projection onto the second component. Then λ determines
+a product on N ⊕ A such that λ(b)λ(b′ ) = λ(bb′ ). We have
+               (n, 0)(n′ , 0) = λ(n)λ(n′ ) = λ(nn′ ) = (0, 0).
+If λ(b) = (0, a), then p(b) = a, so we have
+          (n, 0)(0, a) = λ(n)λ(b) = λ(nb) = λ(na) = (na, 0).
+Finally
+                       (0, a)(0, a′) = (ϕ(a, a′ ), aa′ )
+for some K-linear map ϕ : a ⊗ a → N, which has degree 0, and is
+                                             ′
+graded symmetric; that is, ϕ(a, a′ ) = (−1)aa ϕ(a′ , a). Two extensions
+B and B ′ of A by N are said to be equivalent if there is an K-algebra
+isomorphism f : B → B ′ such that the diagram below commutes.
+               0 −−−→ N −−−→ B −−−→ A −−−→ 0
+                             
+                             
+                            fy
+
+                0 −−−→ N −−−→ B′ −−−→ A −−−→ 0
+   An equivalence from B to B is said to be an automorphism of Bover
+A. We use a graded version of Harrison cohomology to characterize
+the properties of extensions.
+   First, consider the map ϕ above. It is easy to show that associativity
+of the multiplication is equivalent to the cocycle condition
+              aϕ(b, c) − ϕ(ab, c) + ϕ(a, bc) − ϕ(a, b)c = 0.
+This condition immediately yields ϕ(1, a) = ϕ(1, 1)a. Next, note that
+if λ(e) = (−ϕ(1, 1), 1), then e is the multiplicative identity in B because
+if λ(b) = (n, a), then
+
+λ(eb) = (−ϕ(1, 1), 1)(n, a) =
+                             (−ϕ(1, 1)a + n + ϕ(1, a), a) = (n, a) = λ(b).
+If we define λ′ by λ′ (b) = λ(b) + (ϕ(1, 1)b, 0), then λ′ (n) = (n, 0) and
+π2 ◦λ′ = p. Furthermore, if the product in terms of the decomposition of
+B determined by λ is given by the cocycle ϕ′ , then since λ′ (e) = (0, 1),
+we have
+                   (0, 1) = (0, 1)(0, 1) = (ϕ′ (1, 1), 1),
+so ϕ′ (1, 1) = 0. Thus, if a = k + m, a′ = k ′ + m′ are elements of A given
+in terms of the decomposition A = K ⊕ m, then ϕ′ (a, a′ ) = ϕ′ (m, m′ ),
+so ϕ′ is completely determined by its restriction to m ⊗ m. We shall
+call a cocycle ϕ satisfying ϕ(1, 1) a reduced cocycle, and we have shown
+              DEFORMATION THEORY OF INFINITY ALGEBRAS                             19
+
+that every extension B can be defined by a decomposition B = N ⊕ A,
+where the product is given by a reduced cocycle.
+  In order to relate this to Harrison cohomology, define Ch2 (A, N) to
+be the submodule of Hom(m2 , N) consisting of symmetric maps, and
+define d2 : Ch2 (A, N) → Hom(m3 , N) by
+
+
+(5) d2 ϕ(m, m′ , m′′ ) =
+       (−1)mϕ mϕ(m′ , m′′ ) − ϕ(mm′ , m′′ ) + ϕ(m, m′ m′′ ) − ϕ(m, m′ )m′′ .
+Note that even though deformations are determined only by even cocy-
+cles, we do not restrict our definitions to such elements, hence the sign
+appears in this definition of the coboundary operator. Also, Ch1 (A, N) =
+Hom(m, N) is the space of Harrison 1-cochains, with d1 : Ch1 (A, N) →
+Ch2 (A, N) given by
+(6)         d1 λ(m, m′ ) = (−1)mλ mλ(m′ ) − λ(mm′ ) + λ(m)m′ .
+It is easily checked that d1 λ is graded symmetric, and that d21 = 0. The
+condition d1 λ = 0 is just the derivation property, so
+                     Ha1 (A, N) = ker(d1 ) = Der(A, N).
+Define
+                          Ha2 (A) = ker(d2 )/ Im(d1 ).
+   We show that the even part of Ha1 (A, N) classifies the automor-
+phisms of an extension, while the even part of Ha2 (A, N) classifies the
+equivalence classes of extensions. Note that the even part of Hak (A, N)
+is not determined by just the even part of Hak (A, K), which explains
+why we need to consider all of the cohomology, even though only even
+elements actually give deformations and automorphisms.
+   Next, note that we have already shown that an extension of A by N is
+given by a cocycle ϕ in Ch2 (A, N). We show that extensions B and B′ ,
+given by cocycles ϕ and ϕ′ are equivalent precisely when they differ by
+a coboundary. In terms of the decompositions of B and B ′ determined
+by the cocycles, an equivalence is given by a map f : B → B ′ satisfying
+f (n, 0) = (n, 0) and f (0, a) = (λ(a), a). If f is a homomorphism, then
+the two lines below are equal
+f ((0, a)(0, a′)) = f (ϕ(a, a′ ), aa′ ) = (λ(aa′ ) + ϕ(a, a′ ), aa′ ),
+f (0, a)f (0, a′) = (λ(a), a))(λ(a′ ), a′ ) = (λ(a)a′ + aλ(a′ ) + ϕ′ (a, a′ ), aa′ ),
+so that ϕ = ϕ′ + dλ. Conversely, if ϕ = ϕ′ + dλ for some even λ ∈
+Ch1 (A, N), then fλ (n, a) = (n + λ(a), a) defines an equivalence. Thus
+two cocycles are equivalent precisely when they differ by a coboundary,
+20                 ALICE FIALOWSKI AND MICHAEL PENKAVA
+
+and we see that the even part of Ha2 (A, N) classifies the extensions
+of A by N. Applying the analysis above to an automorphism of B
+over A, we see that it is determined by an element λ ∈ Ch1 (A, N)
+satisfying the condition dλ = 0. In other words, it is a Harrison 1-
+cocycle. Since Ha1 (A, N) is precisely the space of cocycles (there are
+no 1-coboundaries), we see that the automorphisms of B over A are
+classified by Ha1 (A, N).
+   A morphism between an extension B of A by N and an extension B′
+of A by N ′ is given by a commutative diagram
+                                                                 p
+                  0 −−−→ N −−−→ B −−−→ A −−−→ 0
+                               
+                         gy
+                               
+                               fy               ,
+                                                                 p′
+              0 −−−→ N ′ −−−→ B′ −−−→ A −−−→ 0
+where g : N → N ′ is an A-module homomorphism and f : B → B′ is an
+A algebra homomorphism. Given g, the homomorphism f , if it exists,
+is determined up to an automorphism of B′ . To see this, suppose that
+f and f ′ both satisfy the above requirements. Then f (b) − f ′ (b) = n′
+for some n′ ∈ N ′ , and if p(b) = p(b′ ), then b − b′ = n for some n ∈ N,
+so that
+
+f (b) − f ′ (b) − f (b′ ) + f ′ (b′ ) = f (b − b′ ) − f ′ (b − b′ ) = g(n) − g(n) = 0.
+Thus we can define an even λ : A → N ′ such that f (b)−f ′ (b) = λ(p(b)).
+Suppose that p(b) = a and p(b′ ) = a′ . Then we see that
+λ(aa′ ) = f (bb′ ) − f ′ (bb′ ) = f (b)f (b′ ) − f ′ (b)f ′ (b′ ) =
+                 f (b)(f (b′ ) − f ′ (b′ )) + (f (b) − f ′ (b))f ′ (b′ ) =
+                                       f (b)λ(a′ ) + λ(a)f (b′ ) = aλ(a′ ) + λ(a)a′ ,
+which shows that λ is a derivation. Now recall that the automorphism
+fλ is given by fλ (b′ ) = b′ + λ(p′ (b′ )). Finally, note that
+         fλ ◦ f ′ (b) = f ′ (b) + λ(p′ (f ′ (b))) = f ′ (b) + λ(p(b)) = f (b).
+This shows that f is uniquely defined up to an automorphism of B, so
+that the equivalence classes of such mappings are determined by the
+map g.
+   Of course, we still have to determine when such a map f exists.
+Note that g induces a map g∗ : Chn (A, N) → Chn (A, N ′ ), which com-
+mutes with the differential, and so induces a map g∗ : Hak (A, N) →
+Hak (A, N ′ ). Then we claim that f exists precisely when g∗ (ϕ) is equiv-
+alent to ϕ′ , where B and B′ are given by the 2-cocycles ϕ and ϕ′ re-
+spectively. To see this, express B = N ⊕ A and B′ = N ′ ⊕ A, with
+              DEFORMATION THEORY OF INFINITY ALGEBRAS                                       21
+
+multiplication given by the cocycles. Suppose that f : B → B′ ex-
+ists. Then f (n, a) = (g(n) + λ(a), a), and the homomorphism property
+shows that
+
+(g ◦ ϕ(a, a′ ) + λ(aa′ ), aa′ ) = f ((0, a)(0, a′)) = f (0, a)f (0, a′) =
+                    (λ(a), a)(λ(a′ ), a′ ) = (aλ(a′ ) + λ(a)a′ + ϕ′ (a, a′ ), aa′ ),
+so that g∗ ϕ = ϕ′ + dλ, and they are equivalent. Conversely, if this
+relation holds, then f (n, a) = (g(n) + λ(a), a) is a homomorphism sat-
+isfying the requirements. Thus it makes sense to define a morphism of
+extensions as a map g : N → N ′ which extends to a map f : B → B′ ,
+having the required properties, since this only depends on the equiv-
+alence classes of the extensions B and B′ . Note that in general, there
+may be many such maps g.
+   When A is an augmented algebra with augmentation ideal m, then
+an infinitesimal extension of A by a K-vector space N is one in which
+the A-module structure of N is given by the augmentation, so that in
+particular, N · m = 0.
+   Now, let us suppose that m is a graded space. Then it is natural,
+when N is also graded, to let Ch∗ (A, N) be the cochains respecting
+the grading. When m is of finite type, there is an initial object in
+the category of extensions of A by graded A-modules N, which will
+play a role in the construction of the miniversal deformation of L. The
+inclusion Hom(mk , N) ⊆ N ⊗(m ˆ k )∗ gives rise to a map
+                                      ˆ k (A, K)
+                         Ch(A, N) → N ⊗Ch
+which commutes with the differential when N is infinitesimal, and so
+induces a map
+                                      ˆ
+                       Hak (A, N) → N ⊗Hak
+                                           (A, K).
+  When N is of finite type, these maps are isomorphisms. Note that
+Hak (A, K) is a complete filtered space, which can be seen as follows.
+                                                           ∗
+First, note that Chk (A, K) is a complete subspace of (mk ) . Define a
+map b : mk+1 → mk by
+                               k
+                               X
+     b(m1 , · · · , mk+1 ) =         (−1)i (m1 , · · · , mi mi+1 , mi+2 , · · · , mk+1 ).
+                               i=1
+
+It is easy to see that the Harrison coboundary operator the dual of the
+map above, so is continuous. Thus the space of coboundaries is closed,
+and Hak (A, K) is naturally a complete filtered space.
+   Let M = Ha2 (A, K)∗ , equipped with the A-module structure de-
+termined by the augmentation, and choose some order preserving µ :
+22                       ALICE FIALOWSKI AND MICHAEL PENKAVA
+
+Ha2 (A, K) → Ch2 (A, K) such that µ(ϕ̄) ∈ ϕ̄. Then µ∗ : m ⊗ m → M,
+given by
+                                                            ′
+(7)                          µ∗ (m, m′ )(ϕ̄) = (−1)(m+m )ϕ µ(ϕ̄)(m, m′ )
+is an even, order preserving 2 cochain. It is a 2-cocycle because
+
+dµ∗(m, m′ , m′′ )(ϕ̄) =
+mµ∗ (m, m′ )(ϕ̄) − µ∗ (mm′ , m′′ )(ϕ̄) + µ∗ (m, m′ m′′ )(ϕ̄) + µ∗ (mm′ )m′′ (ϕ̄)
+                    ′    ′′                                                 ′        ′′
+     = (−1)(m +m )ϕ mµ(ϕ̄)(m′ , m′′ ) − (−1)(m+m +m )ϕ µ(ϕ̄)(mm′ , m′′ ) +
+                ′       ′′                                              ′                 ′′
+ (−1)(m+m +m )ϕ µ(ϕ̄)(m, m′ m′′ ) − (−1)(m+m )ϕ+m ϕ µ(ϕ̄)(m, m′ )m′′ =
+                                                                ′               ′′
+                                                   (−1)(m+m +m )ϕ dµ(ϕ̄)(m, m′ , m′′ ) = 0.
+Thus µ∗ determines an extension 0 → M → C → A → 0 of A by M.
+This extension does not depend, up to equivalence, on the choice of µ.
+To see this suppose that µ′ is another choice, so that µ(ϕ̄) −µ′ (ϕ̄) = dψ
+for some ψ ∈ Ch1 (A). Note that |ϕ| = |ψ|. We can define λ : m → M
+by
+                                     λ(m)(ϕ̄) = (−1)mϕ ψ(m).
+     Then
+
+dλ(m, m′ )(ϕ̄) = mλ(m′ )(ϕ̄) − λ(mm′ )(ϕ̄) + λ(m)m′ (ϕ̄) =
+            ′                                  ′                                               ′
+     (−1)m ϕ mψ(m′ ) − (−1)(m+m )ϕ ψ(mm′ ) + (−1)(m+m )ϕ ψ(m)m′ =
+                                                    ′                                              ∗
+                                      (−1)(m+m )ϕ dψ(m, m′ ) = (µ∗ − µ′ )(m, m′ )(ϕ̄).
+   Now we show that this extension, when m is of finite type, is universal
+in the set of infinitesimal extensions. Let 0 → N → B → A → 0 be an
+extension given by some (even) ϕ̄ ∈ Ha2 (A, N). Using the inclusion
+                               ∗
+Ha2 (A, N) ⊆ N ⊗ Ha2 (A, k) , we can express ϕ̄ = ni ⊗ ϕ̄i . Define the
+                                     i
+map g : M → N by g(η) = (−1)ηϕ ni η(ϕ̄i ). Let ϕi = µ(ϕ̄i ) and define
+ϕ = ni ⊗ ϕi . Then ϕ is a cocycle representing the cohomology class ϕ̄,
+and we may assume that the decomposition of B = A ⊕ N is given by
+the cocycle ϕ.
+   Let ϕ ∈ ϕ̄ be chosen so that ϕi = µ∗ (ϕ̄i ). Then in terms of the
+decompositions of B given by ϕ and C given by µ∗ , we have
+
+
+g∗ (µ∗ )(m, m′ ) = (g ◦ µ∗ )(m, m′ ) = g(µ∗(m, m′ )) =
+                                         ∗     ′
+                                 (−1)ni µ (m,m ) ni µ∗ (m, m′ )(ϕ̄i ) =
+                                              ∗         ′           ′       i
+                                     (−1)ni µ (m,m )+(m+m )ϕ ni ϕi (m, m′ ) = ϕ(m, m′ ),
+             DEFORMATION THEORY OF INFINITY ALGEBRAS                      23
+
+because the signs cancel owing to the fact that ϕ and µ∗ are even maps.
+Any other g : M → N would determine a non equivalent cocycle, so
+the morphism is unique. The extension of A by M will be called the
+universal infinitesimal extension of A. An extension of A by a module
+N is called essential when the cocycle ϕ : m ⊗ m → N is surjective. It
+is useful to note that the map µ∗ : m ⊗ m → M is surjective, so that it
+is an essential extension of A.
+   Finally, we introduce the notion of a graded algebra A, and the space
+of order preserving cochains. In the definition of a graded algebra, we
+require that Ak · Al ⊆ Ak+l , and for augmented graded algebras, we
+require that m = A1 , so that nonzero elements in the field K have order
+zero. A typical example is a polynomial algebra, where the generators
+are taken to be elements of nonzero degrees. A graded module N over
+A is required to satisfy N k · Al ⊆ N k+l . We are interested in classifying
+the graded extensions of A by a graded module N.
+   Since the augmentation ideal in the extended algebra is simply m′ =
+m ⊕ N, it is necessary that N = N 1 . Let ϕ be the cocycle determin-
+ing the extension. If (0, m) and (0, m′ ) are elements in the extended
+algebra, with m m′ ∈ m, then since ϕ(m, m′ ) = (0, m) · (0, m′ ), it
+follows that ϕ(m, m′ ) ∈ N k+l if m ∈ M k and m′ ∈ M l . Let us say
+that a map f : F → G between two graded spaces is order preserving
+if f (F n ) ⊆ Gn for all n. If we consider a 2-cochain ϕ to be a map
+ϕ : m ⊗ m → N, our requirement is simply that ϕ is order preserving.
+If ϕ ∈ Chk (A, N) is order preserving, it is easy to see that dϕ is also
+order preserving.
+   Now let us consider the universal infinitesimal extension of a graded
+algebra. Then since µ∗ is both order preserving and surjective, it follows
+that the universal extension is also a graded algebra, and is thus a
+universal object in the category of extensions of graded algebras.
+   Finally, let us suppose that 0 → M → B → A → 0 is the universal
+infinitesimal extension of A, and that f : A → A′ is an algebra homo-
+morphism. Let B ′ be an infinitesimal extension of A′ by an A′ -module
+N. Then there is a unique extension of the homomorphism f to a
+homomorphism f ′ : B → B′ . To see this, note that N inherits an A-
+module structure through f , and moreover, if B′ is decomposed in the
+form B′ = A′ ⊕N using the cocycle ϕ′ , then ϕ = ϕ′ ◦ (f ⊗f ) determines
+a cocycle in Ha2 (A, N). Thus we obtain an infinitesimal extension B ′′
+of A by N, and an obvious homomorphism A ⊕ N → A′ ⊕ N extending
+f . But there is a homomorphism from the universal extension of A
+to this extension of A, and composition of the two homomorphisms
+yields the desired map. The commutative diagram below summarizes
+this construction:
+24              ALICE FIALOWSKI AND MICHAEL PENKAVA
+
+
+               0 −−−→ M −−−→          B −−−→ A −−−→ 0
+                                     
+                                     
+                      y               y
+               0 −−−→ N −−−→ B′′ −−−→ A −−−→ 0
+                                     
+                             ′
+                            f y
+                                     
+                                     fy
+
+               0 −−−→ N −−−→ B ′ −−−→ A′ −−−→ 0
+When f is surjective and N is an essential extension of A′ , then it
+can be seen that f ′ is also surjective. Note that when the algebras are
+graded, and f is order preserving, then we obtain an order preserving
+extension of this homomorphism.
+  An example of an infinitesimal extension which will be important to
+us later arises when A is a formal algebra, with maximal ideal m, and
+we let Ak = A/mk . Then Nk = mk /mk+1 is naturally an infinitesimal
+A-module, and we have an exact sequence
+                       0 → Nk → Ak+1 → Ak → 0,
+expressing Ak+1 as an essential, infinitesimal extension of Ak by Nk ,
+when k ≥ 1. Now consider the formal algebra A′ = K[[X]], where X =
+m/m2 , and its corresponding quotient algebras A′k = A′ /[X]k ([X] is
+the maximal ideal in A′ ). By the universal properties of the algebra A′ ,
+one sees that the extension of A′k by Nk′ = [X]k /[X]k+1 is the universal
+infinitesimal extension of A′k . Moreover, A2 = K[[X]]/[X]2 = A′2 , so
+that the identity extends to a homomorphism f3 : A′3 → A3 , which
+is surjective, because both extensions are essential. Continuing on,
+we obtain a sequence of surjective homomorphisms fk : A′k → Ak ,
+compatible with the projections between these algebras. It follows
+that A is a quotient algebra of K[[X]], and moreover, we see that if
+Ak = K[[X]]/Ik for some ideal Ik , then [X]k ⊆ Ik ⊆ [X]2 .
+   A stronger characterization of the ideals Ik above can be obtained
+from some results due to Harrison, (propositions 5.1-2 in [5]).
+Theorem 5.1. Let A = K[x1 , · · · , xn ] be a polynomial algebra, and m
+be the ideal generated by x1 , · · · , xn . If I is an ideal in A contained in
+m2 , then
+                       Ha2 (A/I, K) = (I/(m · I))∗ .
+  Furthermore, the universal infinitesimal extension of A/I is given
+by the exact sequence
+                0 → I/(m · I) → A/(m · I) → A/I → 0.
+              DEFORMATION THEORY OF INFINITY ALGEBRAS                         25
+
+  The generalization of this result to the case where A = K[[X]] for
+some graded, finite type K-vector space X is straightforward.
+  Finally, let us suppose that 0 → N → B → A → 0 is an infinitesimal
+extension of A and that N ′ is a closed subspace of N. Then N ′ is an
+ideal in B, and we obtain an extension 0 → N/N ′ → B/N ′ → A → 0.
+When the extension given by N is essential, so is the extension by
+N/N ′ .
+
+                    6. Obstructions to extensions
+  Let d˜ = d + δ be a deformation of d with base A and suppose that
+0 → N → B → A → 0 is an infinitesimal extension of A. If we extend
+the base of the deformation to B, the Maurer-Cartan formula (equation
+(1)) will not hold in general, but instead we obtain that
+(8)                                              ˆ
+                         γ = D(δ) + 12 [δ, δ] ∈ L⊗N.
+
+Moreover, γ is a cocycle in L⊗N,ˆ    which can be seen as follows. First
+note that for an odd element in a Z2 -graded Lie algebra, while graded
+antisymmetry does not force the bracket of the element with itself to
+vanish, nevertheless, triple brackets do vanish, i.e.[δ, [δ, δ]] = 0. Next,
+note that [D(δ) + [δ, δ], δ] = 0 because the first term in the bracket is
+     ˆ and the second lies in L⊗m,
+in L⊗N                             ˆ    and Nm = 0. Using these facts,
+we obtain
+      D(D(δ) + 21 [δ, δ]) = 12 D[δ, δ] = [D(δ), δ] = [D(δ) + 21 [δ, δ], δ] = 0.
+
+In order to extend d˜ to LB , we still can add a term β ∈ L⊗N, ˆ   and it
+is easy to see that d˜ + β is a codifferential in LB precisely when
+                                 D(β) = −γ.
+
+Thus the cohomology class γ̄ in H(L)⊗N   ˆ determines an obstruction
+               ˜
+to extending d to a deformation of d with base B. Note that in the
+                                                               ˆ
+case of a Lie algebra, the obstruction actually lies in H 3 (L)⊗N,   but in
+general, we can only say that it is an even element in H(L)⊗N.  ˆ
+   To see that the obstruction depends only on the element f ∈ Ha2 (A)
+which determines the extension, suppose that the extension B is given
+explicitly by the Harrison cocycle ϕ : m2 → N. Writing δ = δi ⊗ mi ,
+                                      i
+it is easily seen that γ = (−1)δj m [δi , δj ] ⊗ ϕ(mi , mj ). If γ ′ is the
+cocycle determined by the extension B ′ given by ϕ′ , and we express
+ϕ − ϕ′ = δ(λ), for some λ : m → N, then it follows that
+                             i
+          γ − γ ′ = (−1)δj m [δi , δj ] ⊗ λ(mi mj ) = D(δi ⊗ λ(mi )),
+26              ALICE FIALOWSKI AND MICHAEL PENKAVA
+
+and is thus a coboundary. Thus we have shown that the obstructions
+to extending the deformation to an extension of A by N determines a
+map O : Ha2 (A, N) → H(L)⊗N.  ˆ
+   Supposing that the obstruction vanishes, the element β constructed
+above is determined only up to a cocycle ψ ∈ Z(L)⊗N.   ˆ     Moreover,
+                                       ˆ
+adding an odd coboundary in B(L)⊗N produces an equivalent de-
+formation, as in the case of infinitesimal deformations, owing to the
+fact that N 2 = 0. To see this explicitly, let λ ∈ L⊗N ˆ be an even
+coderivation. Then f = Id +λ is a coderivation of S(W ) ⊗ B (fixing
+S(W ) ⊗ A) and f −1 = Id −λ, due to the fact that N is infinitesimal.
+Then f∗ (d + δ + β) = d + δ + β + D(λ). Moreover, if d + δ + β and
+                                                                   ˆ
+d+δ +β ′ are equivalent extensions, then adding a cocycle ψ ∈ Z(L)⊗N
+to each of them produces an equivalent deformation. Thus we obtain
+                           ˆ on the equivalence classes of extensions
+a transitive action of H(L)⊗N
+of the deformation d˜ to L⊗B.
+                            ˆ     Note that we have not claimed that
+nonequivalent cocycles give rise to nonequivalent B-deformations of d,
+because we only considered equivalences arising from coderivations of
+S(W ) ⊗ B fixing S(W ) ⊗ A.
+   Now the set of automorphisms of B over A also acts on the equiv-
+alence classes of extensions of the deformation d˜ to L⊗B.
+                                                         ˆ    Let f be
+an automorphism of B over A. Then in terms of a decomposition
+B = A ⊕ N, with f (n, a) = (n + λ(a), a) for some Harrison 1-cocycle
+λ, we have f∗ (d + δ + β) = d + δ + β + λ∗ (δ). Note that
+                                               1               1
+     D(λ∗ (δ)) = λ∗ (D(δ)) = λ∗ (−D(β) − [δ, δ]) = λ∗ (− [δ, δ]) = 0,
+                                               2               2
+since D(β) ∈ L⊗N,ˆ                ˆ
+                       [δ, δ] ∈ L⊗m   2
+                                        and λ, being a cocycle, vanishes on
+  2
+m . Thus β + λ∗ (δ) determines another extension. If β and β ′ are two
+equivalent extensions, then β + λ∗ (δ) and β ′ + λ∗ (δ) are also equivalent,
+so we see that Ha1 (A, N) acts on the equivalence classes of extensions.
+We would like to show that this action is transitive, because that would
+show that up to an automorphism of B, the extension of d˜ to B is
+unique up to equivalence. To do this, we relate the transitive action
+of H(L)⊗N ˆ to the action of Ha1 (A, N). Since λ∗ (δ) ∈ Z(L)⊗N,      ˆ     it
+determines an element in H(L)⊗N.    ˆ      We investigate when this map is
+surjective.
+   The action of λ ∈ Ha1 (A, N) on δ can be thought of as an action of
+                                ˆ
+the differential T (δ) ∈ H(L)⊗m/m       2
+                                          on Ha1 (A, N), since λ vanishes on
+   2                        2
+m , and so acts on m/m . Let us say that the differential is surjective
+if we can express T (δ) = δi ⊗m  ˆ i , where δi is an increasing spanning
+subset of H(L), and m is an increasing basis of m/m2 . When m/m2 is
+                          i
+
+a dual space of a filtered space F , then this is equivalent to saying that
+             DEFORMATION THEORY OF INFINITY ALGEBRAS                       27
+
+the associated map in Hom(F, H(L)) is surjective. Then we claim that
+if N is an infinitesimal extension of d + δ, and T (δ) is surjective, then
+the differential induces a surjective map Ha1 (A, N) → H(L) ⊗ N. To
+see this, note that since {δi } spans H(L), any element H(L)⊗N ˆ can be
+written in the form δi ⊗nˆ i . Then define λ ∈ Ha (A, N) by λ(mi ) = ni
+                                                   1
+
+(using the natural identification Ha1 (A, N) = Hom(m/m2 , N)). Then
+                             ˆ i.
+it is clear that λ∗ (δ) = δi ⊗n
+   Our only application of the above result will be to a special sequence
+of extensions of the universal infinitesimal extension which satisfies
+m/m2 = (Π(H(L))∗ = H, as long as at each step of the way, the
+extensions are infinitesimal and essential. In this case, the differential
+is surjective, since it is given by the identity map Π(H(L)) → H(L).
+   One final result about the obstruction will prove useful in our con-
+struction of the miniversal deformation.
+Theorem 6.1. Suppose that d˜ = d + δ is an A-deformation of the
+codifferential d on L, and that
+               0 −−−→ M −−−→ B −−−→ A −−−→ 0
+                            
+                      gy
+                            
+                            fy
+
+               0 −−−→ N −−−→ B′ −−−→ A −−−→ 0
+is a diagram representing a morphism of extensions. If γ̄ ∈ H(L)⊗M ˆ
+                                       ˜     ˆ
+is the obstruction to the extension of d to L⊗B, then g∗ (γ) is the ob-
+                              ˜     ˆ .
+struction to the extension of d to L⊗B  ′
+
+
+Proof. If δ = δi ⊗m ˆ i , then γ = (−1)δj mi [δi , δj ]⊗ϕ(m
+                                                       ˆ   i j
+                                                            m ), where ϕ is
+the cocycle determining the extension to B. Similarly, if γ̄ ′ is the ob-
+struction to extending the deformation to B ′ , we can express γ ′ =
+        i
+                   ˆ ′ (mi mj ), where ϕ′ determines the extension B′ . Since
+(−1)δj m [δi , δj ]⊗ϕ
+g(ϕ(mi mj )) = ϕ′ (mi mj ), the result follows immediately.
+
+
+      7. Construction of the Miniversal Deformation
+   We have assembled all of the tools for constructing the miniversal
+deformation in the previous two sections, so all that remains here is
+to tie the ideas together. Suppose that L is a differential graded Lie
+algebra, d is a codifferential on L, A′ is a filtered formal algebra with
+maximal ideal m′ , and that d˜ = d + δ ′ is a formal deformation of d.
+Let A′k = A/(m′ )k , and d˜′k = d + δk′ be the induced deformation of d˜
+on A′k . We will construct a formal algebra A with maximal ideal m,
+formal deformation d˜ = d + δ with induced deformation d˜k on L⊗A   ˆ k,
+28               ALICE FIALOWSKI AND MICHAEL PENKAVA
+
+and homomorphisms fk : Ak → A′k . Here Ak = A/mk are such that
+the diagram of extensions commutes
+              0 −−−→ Nk −−−→ Ak+1 −−−→ Ak −−−→ 0
+                                       
+                    gk y    fk+1 y               ,
+                                       
+                                      fk y
+
+              0 −−−→ Nk′ −−−→ A′k+1 −−−→ A′k −−−→ 0
+
+where Nk′ = (m′ )k /(m′ )k+1 , and in addition, (fk )∗ (d˜k ) = d˜′k , so that the
+induced formal homomorphism f : A → A′ satisfies f∗ (d)         ˜ =≡ d˜′ .
+  For k = 1, A1 = A′1 = K, and d˜1 = d˜′1 = d. Next, for k = 2, we
+have N1 = H, and the extension d˜1 = d + δ1 is the universal infini-
+tesimal extension of d, which comes equipped with a homomorphism
+g2 : N1 → N1′ , since the extension of A′1 by N1′ is infinitesimal. Now
+suppose that we have constructed Ak and the map fk satisfying the
+requirements. Then consider the universal extension M of Ak given
+by Harrison cohomology. Consider the induced extension of Ak deter-
+mined by extending it by Nk′ using the homomorphism fk to define the
+extension. Then we claim that the obstruction to extending d˜k to the
+extension of Ak by Nk′ is the same as the obstruction to extending the
+deformation d˜′k to A′k+1 , and therefore vanishes. But then consider the
+morphism of extensions
+
+           0 −−−→ M −−−→ Ak ⊕ M −−−→ Ak −−−→ 0
+                                     
+                  gy                          ,
+                           
+                           fy
+                                       
+                                    fk y
+
+           0 −−−→ Nk′ −−−→ A′k ⊕ Nk′ −−−→ A′k −−−→ 0
+and suppose that γ̄ = δi ⊗n ˆ i is the obstruction to extending d˜k to
+Ak ⊕ M. Then g∗ (γ̄) = 0, so that in particular g(ni ) = 0 for all i. Let
+M ′ be the closed subspace of M generated by the elements ni . The
+map g factors through the quotient Nk = M/M ′ ,and the obstruction to
+extending the deformation to the extension 0 → Nk → Ak ⊕ M/M ′ →
+Ak → 0 clearly vanishes. Let Ak+1 = Ak ⊕ Nk . Since the extension
+of Ak by Nk′ is essential, we know that any two extensions of d˜k to an
+Ak ⊕ Nk′ are equivalent up to an automorphism. Take any extension
+d˜k+1 of d˜k to L⊗A
+                 ˆ k+1 (again such an extension is determined up to
+equivalence and automorphism). After applying an automorphism η of
+Ak ⊕N ′ , we obtain the deformation η∗ (f∗ (d˜k+1 )), which is equivalent to
+a deformation projecting to d˜′k+1 by the natural map Ak ⊕ N ′ → A′k+1 .
+Let fk+1 = η ◦ f , then (fk+1 )∗ (d˜k+1 ) ≡ d˜′k+1 .
+   We summarize our procedure in the following theorem.
+             DEFORMATION THEORY OF INFINITY ALGEBRAS                           29
+
+Theorem 7.1. Suppose that L is a complete filtered Z2 -graded Lie al-
+gebra of finite type with codifferential d. Then there is a miniversal
+deformation d˜ = d + δ of d.
+   The fact that the deformation constructed above is miniversal, rather
+than just versal, is immediate from the manner in which it is con-
+structed by extensions of the universal infinitesimal deformation. Also,
+from some remarks made before, one can see that if A is the base of
+the miniversal deformation, then it is a quotient of K[[H]] by an ideal
+contained in [H]2 , where H = (Π(H(L))∗ . Furthermore, this ideal has
+an increasing sequence of generators.
+   The proof of the existence of the miniversal deformation can be con-
+sidered constructive. In fact, at each stage one obtains an obstruction
+γk , and this gives rise to some elements in [H]k that need to be set
+equal to zero. Then one must solve the problem D(β) = γ, which is
+not such an easy problem to solve in practice. Generalized Massey
+products (see [8], [27]) play a role in this solution.
+   In a later paper, the authors will present some examples of the con-
+struction of the miniversal deformation of L∞ algebras. It should be
+mentioned that even in the case of Lie algebras, the construction of the
+miniversal deformation may not be easy. In [5], [6] miniversal defor-
+mations of the infinite dimensional vector field Lie algebras L1 and L2
+are constructed, and even though the cohomology is finite dimensional,
+the constructions are not simple. Thus, the authors feel that carrying
+out detailed computations here, while somewhat enlightening in the
+simplest cases, would overwhelm the simplicity of the general results
+we have presented in this paper.
+
+Acknowledgements
+The authors wish to thank Dmitry Fuchs for helpful discussions. The
+first author thanks the Erwin Schrödinger Institute for Mathematical
+Physics Vienna for partial support. The second author thanks the
+Eötvös Loránd University Budapest for hospitality.
+
+                                References
+1. G. Barnich, R. Fulp, T. Lada, J. Stasheff, The sh Lie structure of Poisson
+   brackets in field theory, Comm. Math. Phys. 191 (1998), no. 3, 585–601.
+2. A. Fialowski, Deformations of Lie algebras, Mathematics of the USSR-Sbornik
+   55 (1986), no. 2, 467–473.
+3.        , An example of formal deformations of Lie algebras, NATO Conference
+   on Deformation Theory of Algebras and Applications (Dordrecht), Kluwer,
+   1988, Proceedings of a NATO conference held in Il Ciocco, Italy, 1986, pp. 375–
+   401.
+30               ALICE FIALOWSKI AND MICHAEL PENKAVA
+
+ 4. A. Fialowski and D. Fuchs, Singular deformations of Lie algebras on an exam-
+    ple, Topics in Singularity Theory (Providence, RI) (A. Varchenko and V. Vas-
+    siliev, eds.), A.M.S. Translation Series 2, Vol.180, Amer. Math. Soc., 1997,
+    V. I. Arnold 60th Anniversary Collection,.
+ 5.         , Construction of miniversal deformations of Lie algebras, Journal of
+    Functional Analysis (1999), no. 161(1), 76–110.
+ 6. A Fialowski and G Post, Versal deformation of the Lie algebra L2 , Journal of
+    Algebra (To appear).
+ 7. Thomas F. Fox, Martin Markl, Distributive laws, bialgebras, and cohomol-
+    ogy, Operads: Proceedings of Renaissance Conferences (Hartford, CT/Luminy,
+    1995), 167–205, Contemp. Math., 202, Amer. Math. Soc., Providence, RI, 1997.
+ 8. D. Fuchs and L. Lang, Massey products and deformations, Preprint, 1996, q-alg
+    9602024. J. Pure and Applied Alg. (to appear)
+ 9. M. Gerstenhaber, The cohomology structure of an associative ring, Annals of
+    Mathematics 78 (1963), 267–288.
+10.         , On the deformation of rings and algebras, Annals of Mathematics 79
+    (1964), 59–103.
+11. E. Getzler and J.D.S. Jones, A∞ -algebras and the cyclic bar complex, Illinois
+    Journal of Mathematics 34 (1990), no. 2, 256–283.
+12.         , Operads, homotopy algebra, and iterated integrals for double loop
+    spaces, hep-th/9403055
+13. E. Getzler, M. M. Kapranov, Cyclic operads and cyclic homology, Geometry,
+    topology, & physics, 167–201, Conf. Proc. Lecture Notes Geom. Topology, VI,
+    Internat. Press, Cambridge, MA, 1995.
+14. D. K. Harrison, Commutative algebras and cohomology, Trans. Amer. Math.
+    Soc. 104, 1962 191–204.
+15. G. Hochschild, On the cohomology groups of an associative algebra, Annals of
+    Mathematics 46 (1945), 58–67.
+16. T. Kimura, J. Stasheff, and A. Voronov, On operad structures of moduli spaces
+    and string theory, Communications in Mathematical Physics 171, No.1 (1995),
+    1–25.
+17. Maxim Kontsevich, Feynman diagrams and low-dimensional topology, First Eu-
+    ropean Congress of Mathematics, Vol. II (Paris, 1992), 97–121, Progr. Math.,
+    120, Birkhuser, Basel, 1994.
+18. Tom Lada, Martin Markl, Strongly homotopy Lie algebras, Comm. in Algebra
+    23 (1995), no. 6, 2147–2161.
+19. T. Lada and J. Stasheff, Introduction to sh lie algebras for physicists, Intern.
+    J. Theor. Phys. 32, 1087–1103 (1993)
+20. J. Loday, Cyclic homology, Springer-Verlag, 1992.
+21. M. Markl, A cohomology theory for A(m)-algebras and applications, Journal of
+    Pure and Applied Algebra 83 (1992), no. 6, 141–175.
+22.         , Cyclic operads and the homology of graph complexes, Preprint,
+    math/9801095
+23. M. Penkava, Graded algebraic structures and the homology of graph complexes,
+    Ph.D. thesis, University of California, Davis, 1995.
+24.         , Infinity algebras and the homology of graph complexes, Preprint q-alg
+    9601018, 1996.
+25.         , L∞ algebras and their cohomology, Preprint q-alg 9512014.
+              DEFORMATION THEORY OF INFINITY ALGEBRAS                             31
+
+26. M. Penkava and A. Schwarz, A∞ algebras and the cohomology of moduli spaces,
+    Dynkin Seminar, vol. 169, American Mathematical Society, 1995, pp. 91–107.
+27. M. Penkava, L. Weldon, Infinity algebras, Massey products, and deformations,
+    Preprint math/9808058.
+28. Michael Schlessinger, James Stasheff, The Lie algebra structure of tangent co-
+    homology and deformation theory. J. Pure Appl. Algebra 38 (1985), no. 2-3,
+    313–322.
+29. J.D. Stasheff, On the homotopy associativity of H-spaces I, Transactions of the
+    AMS 108 (1963), 275–292.
+30.         , On the homotopy associativity of H-spaces II, Transactions of the AMS
+    108 (1963), 293–312.
+31.         , Closed string field theory, strong homotopy Lie algebras and the operad
+    actions of moduli spaces. Perspectives in mathematical physics, 265–288, Conf.
+    Proc. Lecture Notes Math. Phys., III, Internat. Press, Cambridge, MA, 1994.
+32.         , The intrinsic bracket on the deformation complex of an associative
+    algebra. J. Pure Appl. Algebra 89 (1993), 231–235.
+
+  The Loránd Eötvös University, Budapest, Hungary
+  E-mail address: fialowsk@cs.elte.hu
+
+  University of Wisconsin, Eau Claire, WI 54702-4004
+  E-mail address: penkavmr@uwec.edu
+

@@ -1,0 +1,63 @@
+{
+  "schema": "CodexAIGC.weighted-cancellation-frontier2.manifest.v1",
+  "created_date": "2026-08-26",
+  "task": "Q002 weighted DG free-algebra coproduct cancellation / Krull--Schmidt frontier",
+  "write_scope": "D:\\CS rival\\CodexAIGC.DGFreeResearch\\CodexAIGC.weighted_cancellation_frontier2 only",
+  "result": {
+    "branch": "B",
+    "paper_theorem": "For every field and every finite positive S with S intersect Sigma_{>=2}(S) empty, each supported object has factor heredity and Krull--Schmidt even when factorizations are sought in the full weighted category; cancellation requires A, B, and C all supported in S.",
+    "strict_extension": "Every full interval [m,2m-1], m>=2; includes the non-linearizable object dz=x^2.",
+    "three_layer_theorem": "For every field and m>=3, each object supported in {m,2m-1,2m} has full-category factor heredity and Krull--Schmidt; cancellation requires A, B, and C all in this family. Its isoclass monoid is the reduced {m,2m-1} monoid times free disk and top-sphere monoids.",
+    "finite_stress_scope": "F2, weights {3,5,6}, dimensions 0..2 in each weight, nonzero total dimension <=5; complete H:Y->X tensor X triangular group.",
+    "finite_stress_totals": {
+      "profiles": 25,
+      "raw_square_zero_differentials": 1526,
+      "strict_orbits": 96,
+      "decomposable_orbits": 78,
+      "factorization_ambiguity_orbits": 0,
+      "stabilization_maps": 241,
+      "source_class_evaluations": 368,
+      "cancellation_collisions": 0
+    },
+    "mathematical_payload_sha256": "656175b0c599650d752d165bef110218072fca118806765a891fb2ecbdb647e2",
+    "literal_certificate_sha256": "baeade54fa2b4ab13792aadc1f9ecaecd11d94e6cccc29f0df5ceb79d8a0c379"
+  },
+  "files": [
+    {
+      "path": "CodexAIGC.enumerate_frontier2.py",
+      "bytes": 17433,
+      "sha256": "201f502f6f67e8ce957c2712214384c809c7380a82916b5a39b2e6d1f1c0c736"
+    },
+    {
+      "path": "CodexAIGC.frontier2_literal_certificate.json",
+      "bytes": 1360,
+      "sha256": "42bc104e40f2efc01476438ef271cffe80b39c711e161b96c0c25d7047351956"
+    },
+    {
+      "path": "CodexAIGC.frontier2_results.json",
+      "bytes": 89806,
+      "sha256": "4c0bb960e65190d2b41e5cb5ef83e262437aea1ec8e88aff2badeb8dbb56322a"
+    },
+    {
+      "path": "CodexAIGC.generator_separated_krull_schmidt.zh-CN.md",
+      "bytes": 17704,
+      "sha256": "c5c8641be260a214839a0fbe05f13330b34a901027144c5d5bfa8b814134c2b7"
+    },
+    {
+      "path": "CodexAIGC.verify_frontier2_literal.py",
+      "bytes": 14874,
+      "sha256": "65f3fcd244da2d4b0e79a025071b661f4ee6d46a81e1d1eaa355d00b0a7e103e"
+    }
+  ],
+  "replay": [
+    "python -B CodexAIGC.enumerate_frontier2.py --check-only",
+    "python -B CodexAIGC.verify_frontier2_literal.py --check-only"
+  ],
+  "logic_boundary": [
+    "The arbitrary-field theorem is a paper proof and is not inferred from finite computation.",
+    "The F2 support {3,5,6} violates Theorem A's generator-separated hypothesis but is covered by the independently proved three-layer Theorem B; finite computation is only a nonlinear-triangular regression.",
+    "Ambient means that a family object's factors may first be sought in the full weighted category and then automatically return to the family; cancellation is asserted only when A, B, and C all belong to the corresponding support family.",
+    "All statements concern strict degree-preserving unital DG-isomorphism, not quasi-isomorphism.",
+    "No file outside this directory was modified."
+  ]
+}

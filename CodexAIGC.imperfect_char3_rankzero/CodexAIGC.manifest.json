@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-08-26T05:34:45+08:00",
+  "scope": "isolated strict-orbit classification of Gamma^3(k^2) over every characteristic-three field",
+  "action_convention": "H=GL2(k) acts by det(h)^(-1) h^(tensor 3) on divided symmetric tensors; the original GL2 x Gm action has the same orbit set through Phi",
+  "status": "proved for strict k-rational orbit sets",
+  "key_results": [
+    "with K=k^3, PGL2(K) has one orbit P^1(K) and one sharply transitive orbit L minus K for every embedded degree-3 intermediate field K subset L subset k",
+    "Q=0 has zero and one nonzero orbit",
+    "the rational-Q fiber has zero, B-nonzero/C-zero, and C squareclass branches",
+    "after choosing t_L, every nonrational-Q fiber is set-theoretically k^2 because the exact twisted-GL2(k) stabilizer is identity",
+    "the complete strict orbit set is {0,m,r0,r1} disjoint_union k^*/(k^*)^2 disjoint_union coproduct over I_3(k/K) of k^2",
+    "the stabilizer group scheme is not trivial: Q has Lie stabilizer sl2, and a full nonrational tensor has Lie stabilizer dimension at least one",
+    "for the original GL2 x Gm action, a nonrational tensor's k-point stabilizer is exactly the ineffective Gm kernel"
+  ],
+  "replay_commands": [
+    "python CodexAIGC.verify_imperfect_char3_rankzero.py"
+  ],
+  "check_commands": [
+    "python -m py_compile CodexAIGC.verify_imperfect_char3_rankzero.py",
+    "python CodexAIGC.verify_imperfect_char3_rankzero.py --check-only"
+  ],
+  "regressions": [
+    "symbolic Mobius transporter modulo t^3-s",
+    "symbolic rational-fiber and dual-number Lie formulas",
+    "exhaustive F_3 scan of all 81 tensors under all 48 GL2 elements",
+    "exact F_3(t)/F_3(t^3) rational-function samples",
+    "F_3(u,v) p-basis distinction between K(u) and K(v)",
+    "Markdown TeX delimiter, orphan-command, UTF-8, and C0-control scan"
+  ],
+  "files": {
+    "CodexAIGC.imperfect_char3_rankzero_certificate.json": {
+      "bytes": 4674,
+      "sha256": "69e64b1d0ae03ce3b6bd3abb951f9038c4672f38407b73c57bf9294f4b0702cf"
+    },
+    "CodexAIGC.imperfect_char3_rankzero_theorem.zh-CN.md": {
+      "bytes": 11882,
+      "sha256": "fe246a80ea03d5f6482e5389d8b4b3808568191a526fa186fb0f8c6a5df2bc2e"
+    },
+    "CodexAIGC.verify_imperfect_char3_rankzero.py": {
+      "bytes": 16191,
+      "sha256": "7a8fc6e006e35395174dae4d14f25f05afe8576367d19c2b952b37bab719783d"
+    }
+  },
+  "excluded_local_artifacts": [
+    "__pycache__/"
+  ],
+  "excluded_parent_state": [
+    "../CodexAIGC.README.md",
+    "../CodexAIGC.01_research_ledger.md",
+    "../CodexAIGC.research.sqlite3",
+    "../CodexAIGC.init_database.py"
+  ],
+  "proof_boundary": [
+    "The classification is for strict k-points, not an identification of a scheme quotient or quotient stack with the displayed parameter set.",
+    "Embedded intermediate fields, not only abstract isomorphism classes, index nonrational projective-Q orbits.",
+    "The full isomorphism classification of stabilizer group schemes is not attempted."
+  ]
+}

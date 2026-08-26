@@ -1,0 +1,56 @@
+{
+  "package": "CodexAIGC.lean",
+  "frozen_at": "2026-08-26T06:29:51+08:00",
+  "toolchain": "leanprover/lean4:v4.31.0",
+  "mathlib": false,
+  "files": [
+    {
+      "name": "CodexAIGC.AbstractF2FreeDerivation.lean",
+      "bytes": 21905,
+      "sha256": "1e8dc6eaf103c2ca4480949f862a6fc9ca712df2efc92c7dfa78b5448184cc5d"
+    },
+    {
+      "name": "CodexAIGC.AbstractF2FreeDerivationSpecialization.lean",
+      "bytes": 6469,
+      "sha256": "5d56e6a23029386747b6c12fc1aa4ff5c79d23f3df7e9e1d27ffdbc28d24acb5"
+    },
+    {
+      "name": "CodexAIGC.Full53CoefficientSlots.lean",
+      "bytes": 20570,
+      "sha256": "6897a7cb9a5f3f5b8a157f3f58244cb09509860b2bbf88c8eec9bad9454f7e17"
+    },
+    {
+      "name": "CodexAIGC.GeneratorSquareZeroExtension.lean",
+      "bytes": 16623,
+      "sha256": "1824c912db6689972b44d282c087c225e6f9ff528cd33d8f060465e167ff63b5"
+    },
+    {
+      "name": "CodexAIGC.StandardDualCounterexample.lean",
+      "bytes": 3848,
+      "sha256": "a198758ff2a666c88c7aeb30b4d4e363517762003aa6a4293a4819a3e1157035"
+    },
+    {
+      "name": "CodexAIGC.RankOneNormalForms.lean",
+      "bytes": 10591,
+      "sha256": "bfda7fac5e0b2ec96baedaec6335f3ef995305600bfef6ac56d0b29edcd4b948"
+    },
+    {
+      "name": "CodexAIGC.RankOneNormalization.lean",
+      "bytes": 11154,
+      "sha256": "5fd86943f63dc861fb2468253e12277372960822a02d28154db0aaf0e493cd1c"
+    },
+    {
+      "name": "CodexAIGC.README.md",
+      "bytes": 14348,
+      "sha256": "84df3f7495f42ac4b064340c49c7e0d4be1471ef8720fbcdedc9d3b02bfd20af"
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "compiled_files": 7,
+    "sorry": 0,
+    "admit": 0,
+    "axiom": 0
+  },
+  "boundary": "Arbitrary-letter F2 sparse-word coeff/polyZero semantics with existence, uniqueness, word and coefficientwise polynomial Leibniz, second-Leibniz cancellation, and generator-to-all-polynomial square-zero extension; exact specialization to the frozen three-letter 53-slot implementation. Q003 remains open for arbitrary-base coefficients, a quotient type with the tensor-algebra universal property, and the 80-orbit classification; no odd-characteristic Koszul theorem, formal series, quotient algebras, or DG-category formalization."
+}

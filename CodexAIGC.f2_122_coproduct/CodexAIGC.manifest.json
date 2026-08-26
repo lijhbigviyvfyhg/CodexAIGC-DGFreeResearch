@@ -1,0 +1,82 @@
+{
+  "schema": "CodexAIGC.exact-enumeration-manifest.v1",
+  "status": "frozen",
+  "scope": {
+    "field": "F2",
+    "generator_profile": [1, 2, 2],
+    "differential_degree": 1,
+    "classification_equivalence": "degree-preserving unital strict DG-algebra isomorphism",
+    "coproduct_category": "connected augmented DG algebras over F2",
+    "cancellation_search": "all A*C isomorphic to B*C with total profile (1,2,2), A/B/C nonempty",
+    "explicit_nonclaim": "No general cancellation theorem and no quasi-isomorphism classification is claimed."
+  },
+  "exact_results": {
+    "parameter_bits": 13,
+    "raw_candidates": 8192,
+    "d_squared_coefficient_slots": 27,
+    "nonzero_formal_equations": 27,
+    "distinct_nonzero_formal_equations": 27,
+    "square_zero_derivations": 128,
+    "graded_automorphism_group_order": 24,
+    "dg_isomorphism_classes": 18,
+    "orbit_size_histogram": {"1": 3, "3": 3, "4": 2, "6": 4, "12": 5, "24": 1},
+    "burnside_fixed_sum": 432,
+    "proper_profile_orbits": {"(1)": 2, "(2)": 1, "(2,2)": 1, "(1,2)": 7},
+    "block_witnesses": 9,
+    "decomposable_classes": 7,
+    "indecomposable_classes": 11,
+    "ambiguous_recursive_atomic_multisets": 0,
+    "bounded_cancellation_counterexamples": 0
+  },
+  "verification": {
+    "python": "3.11.0",
+    "primary_check_only_exit_code": 0,
+    "independent_check_only_exit_code": 0,
+    "py_compile_exit_code": 0,
+    "independent_implementation": "literal-word frozenset polynomials; imports no primary implementation code",
+    "independent_action_law_checks": 4718592,
+    "independent_primary_comparisons_all_pass": true,
+    "square_zero_state_sha256": "6218a086d983b4c32abf97b9a74c2da12d6a3581457ca7f231d8212fd545817a",
+    "coefficient_truth_tables_sha256": "40f9f3ad4f1d04dba7b82e659671134502255ee32484b2e41046221e587dd564"
+  },
+  "reproduction_commands": [
+    "python \"D:\\CS rival\\CodexAIGC.DGFreeResearch\\CodexAIGC.f2_122_coproduct\\CodexAIGC.enumerate_f2_122.py\" --check-only",
+    "python \"D:\\CS rival\\CodexAIGC.DGFreeResearch\\CodexAIGC.f2_122_coproduct\\CodexAIGC.verify_f2_122_independent.py\" --check-only",
+    "python -m py_compile \"D:\\CS rival\\CodexAIGC.DGFreeResearch\\CodexAIGC.f2_122_coproduct\\CodexAIGC.enumerate_f2_122.py\" \"D:\\CS rival\\CodexAIGC.DGFreeResearch\\CodexAIGC.f2_122_coproduct\\CodexAIGC.verify_f2_122_independent.py\""
+  ],
+  "files": {
+    "CodexAIGC.enumerate_f2_122.py": {
+      "bytes": 31837,
+      "sha256": "956ced17766d24f6a97d43edc756575282bb4a8527fd5d34bbc775206be9c112"
+    },
+    "CodexAIGC.f2_122_equations.json": {
+      "bytes": 10192,
+      "sha256": "40a9bf30c7cd9cfa5e586c7d281974a6968025e0474dfec3f19beac1b117cb93"
+    },
+    "CodexAIGC.f2_122_orbits.json": {
+      "bytes": 25781,
+      "sha256": "2318886cdae034310cee8d2bfd25c79ecc98abb82c1fbe812c483f3bfa0429a7"
+    },
+    "CodexAIGC.f2_122_summary.zh-CN.md": {
+      "bytes": 1774,
+      "sha256": "8261372d1eb43c40022765160f0c986eefab3cbc982ea6437f421bcccb9087b4"
+    },
+    "CodexAIGC.f2_122_theorems.zh-CN.md": {
+      "bytes": 7845,
+      "sha256": "80c7bd9d9f485ba78d7cb5da7e4ba70a9d2e26ce442669fa631292f0232e6c70"
+    },
+    "CodexAIGC.final_summary.zh-CN.md": {
+      "bytes": 1230,
+      "sha256": "9f3be4d317e4add0f0cd5b100ff1fd64e5b9b9215980d3a4adc0bc47fa29fd0d"
+    },
+    "CodexAIGC.independent_verification.json": {
+      "bytes": 4042,
+      "sha256": "a4bc7f97d764df90d004cea81ae51f0563a8d40a8d2ebc0db77e79385ffced12"
+    },
+    "CodexAIGC.verify_f2_122_independent.py": {
+      "bytes": 17252,
+      "sha256": "9ac3eefc8c979136fb5e88a5d42c1982b6dbfa65207c007dc05fa3eda5c3982b"
+    }
+  },
+  "manifest_self_hash": "intentionally omitted"
+}

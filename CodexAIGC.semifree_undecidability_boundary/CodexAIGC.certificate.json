@@ -1,0 +1,54 @@
+{
+  "download_inventory": {
+    "layout_texts_for_read_papers": 3,
+    "pdf": 5,
+    "source_file_formats": {
+      "gzip_single_tex": 2,
+      "tar_gzip": 3
+    },
+    "source_files": 5
+  },
+  "mathematical_boundaries": {
+    "anick_full_text_not_read": true,
+    "anick_official_page_has_no_abstract": true,
+    "connected_nonnegative_quasi_morita_explicitly_open_in_2607_09667v3": true,
+    "finite_field_positive_weight_strict_isomorphism_decidable_by_finite_enumeration": true,
+    "general_semifree_stable_tame_quasi_morita_undecidable": true,
+    "rivera_nonnegative_homological_not_identified_with_positive_cochain": true,
+    "stable_tame_not_identified_with_strict_isomorphism": true,
+    "surveyed_2026_reductions_use_degree_zero_generators": true
+  },
+  "page_summary_counts": {
+    "1512.03570v1": 15,
+    "2605.08122v1": 6,
+    "2607.09667v3": 2
+  },
+  "raw_layout_control_inventory": {
+    "1512.03570v1": {
+      "form_feed_page_separators": 15,
+      "raw_poppler_u0003": 8
+    },
+    "2605.08122v1": {
+      "form_feed_page_separators": 6,
+      "raw_poppler_u0003": 0
+    },
+    "2607.09667v3": {
+      "form_feed_page_separators": 2,
+      "raw_poppler_u0003": 0
+    }
+  },
+  "schema_version": 1,
+  "status_counts": {
+    "already_downloaded": 2,
+    "already_read": 3,
+    "download_failed": 1
+  },
+  "survey_counts": {
+    "download_failed": 1,
+    "downloaded": 5,
+    "found": 6,
+    "queued_unread": 2,
+    "read": 3
+  },
+  "verdict": "PASS"
+}

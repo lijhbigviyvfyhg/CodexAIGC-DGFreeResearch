@@ -1,0 +1,31 @@
+{
+  "schema": "CodexAIGC.manifest.v1",
+  "package": "CodexAIGC.zero_block_coproduct_boundary",
+  "status": "frozen",
+  "claim": "In the minimal zero-product (1,1,2) block, coproduct-decomposable means exactly zero or a pure tensor cube over every field.",
+  "evidence_boundary": "The theorem is a prose proof; the executable certificate supplies exact finite-field regression and a frozen F2 dependency check, not a formalization of the free-product universal property.",
+  "replay": "python -B .\\CodexAIGC.verify_zero_block_coproduct.py --check-only",
+  "files": [
+    {
+      "name": "CodexAIGC.verify_zero_block_coproduct.py",
+      "bytes": 7859,
+      "sha256": "fd33d913aaa1673035e818318fba149a8f41e9f902cc9d7a9dfb532231f413c6"
+    },
+    {
+      "name": "CodexAIGC.zero_block_coproduct_certificate.json",
+      "bytes": 2941,
+      "sha256": "92eb2eacf79ddecead341d62f6f384e66e5535f242cde81301c2c1788dfad437"
+    },
+    {
+      "name": "CodexAIGC.zero_block_coproduct_theorem.zh-CN.md",
+      "bytes": 5508,
+      "sha256": "8450c7d3a03a1c5b96083f7c23590bbff2a10412127c30cc959cd7f83537b938"
+    }
+  ],
+  "dependencies": [
+    {
+      "path": "D:\\CS rival\\CodexAIGC.DGFreeResearch\\CodexAIGC.coproduct_structure\\CodexAIGC.f2_coproduct_factorizations.json",
+      "sha256": "ccbca45b54d1ae9419ad8c2ff9a1d63b73d929b10f3cd97f4362fdfe98a70604"
+    }
+  ]
+}

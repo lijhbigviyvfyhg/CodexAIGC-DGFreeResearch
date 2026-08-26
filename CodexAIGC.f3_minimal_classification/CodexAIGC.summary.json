@@ -1,0 +1,82 @@
+{
+  "field": "F3",
+  "weights": [
+    1,
+    1,
+    2
+  ],
+  "search_space_for_algebra_products": 6561,
+  "literal_3_power_22_search_used": false,
+  "based_coassociative_q_count": 121,
+  "two_dimensional_associative_nonunital_algebra_isomorphism_classes": 8,
+  "raw_minimal_square_zero_parameter_points": 17865,
+  "parameter_points_after_translation_only": 7177,
+  "minimal_DG_isomorphism_classes": 188,
+  "nonminimal_DG_isomorphism_classes_from_general_field_theorem": 2,
+  "all_DG_isomorphism_classes_minimal_plus_nonminimal": 190,
+  "full_minimal_graded_automorphism_group_order": 7776,
+  "direct_legal_parameter_points_enumerated": 17865,
+  "direct_group_orbits": 188,
+  "theoretical_representatives_match_direct_orbits_bijectively": true,
+  "coassociativity_equals_dual_associativity_on_all_3_power_8_products": true,
+  "character_tensor_equation_equals_multiplicativity_on_all_blocks": true,
+  "delta3_after_delta2_zero_on_all_blocks_and_character_pairs": true,
+  "direct_action_generators_preserve_all_legal_points": true,
+  "direct_free_word_Leibniz_d_squared_zero_on_all_minimal_points": true,
+  "direct_free_word_DG_intertwining_for_all_points_and_action_generators": true,
+  "GL2_generator_subgroup_order": 48,
+  "explicit_orbitwise_stabilizer_enumeration_passed": true,
+  "direct_generator_closure_equals_full_group_orbits": true,
+  "Burnside_fixed_pair_sum_via_explicit_orbit_stabilizers": 1461888,
+  "Burnside_orbit_count": 188,
+  "contribution_by_algebra": {
+    "B00": 162,
+    "B01": 5,
+    "B02": 2,
+    "B03": 4,
+    "B04": 4,
+    "B05": 5,
+    "B06": 5,
+    "B07": 1
+  },
+  "direct_orbit_size_histogram": {
+    "1": 1,
+    "8": 5,
+    "16": 4,
+    "24": 35,
+    "48": 117,
+    "72": 5,
+    "144": 1,
+    "216": 8,
+    "432": 3,
+    "648": 6,
+    "1296": 3
+  },
+  "nonminimal_corollary": {
+    "theorem_input": "over every field the rank-one stratum has exactly the two forms dv=z,dw=0,dz=0 and dv=z,dw=w^2,dz=0",
+    "normal_form_0": {
+      "differential": {
+        "dx": "z",
+        "dy": "0",
+        "dz": "0"
+      },
+      "orbit_size": 648,
+      "stabilizer_order": 12
+    },
+    "normal_form_1": {
+      "differential": {
+        "dx": "z",
+        "dy": "yy",
+        "dz": "0"
+      },
+      "orbit_size": 1296,
+      "stabilizer_order": 6
+    },
+    "nonminimal_raw_square_zero_parameter_points": 1944,
+    "all_raw_square_zero_parameter_points": 19809,
+    "all_DG_isomorphism_classes": 190,
+    "two_computed_rank_one_orbits_are_disjoint": true,
+    "direct_free_word_d_squared_zero_on_both_full_orbits": true,
+    "direct_free_word_DG_intertwining_on_all_rank_one_group_images": true
+  }
+}

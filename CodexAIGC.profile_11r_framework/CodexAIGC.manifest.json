@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "package": "CodexAIGC.profile_11r_framework",
+  "generated_at": "2026-08-26T02:30:26.4801062+08:00",
+  "status": "verified",
+  "scope": "Uniform minimal classification and sign verification for connected DG tensor algebras of weight profile (1,1,r), r >= 2.",
+  "main_result": "Minimal strict DG-isomorphism classes are orbits of (B, chi_L, chi_R, [tau] in HH_nu^(r+1)) under Aut(B) and nonzero scalar rescaling; every differential is minimal when r >= 3.  The same data classify the corresponding marked nonunital uncurved minimal three-dimensional graded A-infinity objects, with Keller-sign triangular isomorphism tau' o phi^(tensor r+1)=gamma tau-delta h.",
+  "replay": [
+    "python CodexAIGC.verify_profile_11r_signs.py --check-only"
+  ],
+  "limitations": [
+    "The verifier proves universal coefficient and sign identities, not finite-field orbit counts.",
+    "For r = 2 the theorem covers only the minimal stratum; the two rank-one classes are handled in the separate (1,1,2) package.",
+    "No claim is made about quasi-isomorphism classes or general coproduct cancellation."
+  ],
+  "files": [
+    {
+      "path": "CodexAIGC.profile_11r_sign_checks.json",
+      "bytes": 13479,
+      "sha256": "9b8ad31fea5e1619975cc03500c36315625a9eb25b27e90a54d0042ac825ca14"
+    },
+    {
+      "path": "CodexAIGC.profile_11r_theorem.zh-CN.md",
+      "bytes": 13310,
+      "sha256": "7cf7480f9757ca2ea55f7b86efd4f067b61aafec7823a04f67076e763d5c7254"
+    },
+    {
+      "path": "CodexAIGC.verify_profile_11r_signs.py",
+      "bytes": 19944,
+      "sha256": "ade4c8814ce48866b9d03564c11039372f2b9e3e337adc9e441219043a327218"
+    }
+  ]
+}

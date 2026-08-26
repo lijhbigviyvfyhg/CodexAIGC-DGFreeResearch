@@ -1,0 +1,1877 @@
+{
+  "profile": [
+    1,
+    1,
+    3
+  ],
+  "parameter_names": [
+    "dx_xx",
+    "dx_xy",
+    "dx_yx",
+    "dx_yy",
+    "dy_xx",
+    "dy_xy",
+    "dy_yx",
+    "dy_yy",
+    "dz_xz",
+    "dz_yz",
+    "dz_zx",
+    "dz_zy",
+    "dz_xxxx",
+    "dz_xxxy",
+    "dz_xxyx",
+    "dz_xxyy",
+    "dz_xyxx",
+    "dz_xyxy",
+    "dz_xyyx",
+    "dz_xyyy",
+    "dz_yxxx",
+    "dz_yxxy",
+    "dz_yxyx",
+    "dz_yxyy",
+    "dz_yyxx",
+    "dz_yyxy",
+    "dz_yyyx",
+    "dz_yyyy"
+  ],
+  "equation_slots": 62,
+  "nonzero_equations": 56,
+  "equations": [
+    {
+      "generator": "x",
+      "word": "xxx",
+      "monomials": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "x",
+      "word": "xxy",
+      "monomials": [
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "x",
+      "word": "xyx",
+      "monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "x",
+      "word": "xyy",
+      "monomials": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "x",
+      "word": "yxx",
+      "monomials": [
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "x",
+      "word": "yxy",
+      "monomials": [
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "x",
+      "word": "yyx",
+      "monomials": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "x",
+      "word": "yyy",
+      "monomials": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "x",
+      "word": "z",
+      "monomials": [],
+      "identically_zero": true
+    },
+    {
+      "generator": "y",
+      "word": "xxx",
+      "monomials": [
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "y",
+      "word": "xxy",
+      "monomials": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "y",
+      "word": "xyx",
+      "monomials": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "y",
+      "word": "xyy",
+      "monomials": [
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "y",
+      "word": "yxx",
+      "monomials": [
+        [
+          0,
+          6
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "y",
+      "word": "yxy",
+      "monomials": [
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "y",
+      "word": "yyx",
+      "monomials": [
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "y",
+      "word": "yyy",
+      "monomials": [
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "y",
+      "word": "z",
+      "monomials": [],
+      "identically_zero": true
+    },
+    {
+      "generator": "z",
+      "word": "xxxxx",
+      "monomials": [
+        [
+          4,
+          13
+        ],
+        [
+          4,
+          14
+        ],
+        [
+          4,
+          16
+        ],
+        [
+          4,
+          20
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          10,
+          12
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "xxxxy",
+      "monomials": [
+        [
+          0,
+          13
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          4,
+          15
+        ],
+        [
+          4,
+          17
+        ],
+        [
+          4,
+          21
+        ],
+        [
+          5,
+          13
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          11,
+          12
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "xxxyx",
+      "monomials": [
+        [
+          1,
+          12
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          4,
+          18
+        ],
+        [
+          4,
+          22
+        ],
+        [
+          5,
+          14
+        ],
+        [
+          6,
+          13
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          10,
+          13
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "xxxyy",
+      "monomials": [
+        [
+          1,
+          13
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          4,
+          19
+        ],
+        [
+          4,
+          23
+        ],
+        [
+          5,
+          15
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          11,
+          13
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "xxyxx",
+      "monomials": [
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          4,
+          15
+        ],
+        [
+          4,
+          24
+        ],
+        [
+          5,
+          16
+        ],
+        [
+          6,
+          14
+        ],
+        [
+          8,
+          16
+        ],
+        [
+          10,
+          14
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "xxyxy",
+      "monomials": [
+        [
+          0,
+          17
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          14
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          4,
+          25
+        ],
+        [
+          5,
+          15
+        ],
+        [
+          5,
+          17
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          8,
+          17
+        ],
+        [
+          11,
+          14
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "xxyyx",
+      "monomials": [
+        [
+          0,
+          18
+        ],
+        [
+          1,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          4,
+          26
+        ],
+        [
+          5,
+          18
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          8,
+          18
+        ],
+        [
+          10,
+          15
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "xxyyy",
+      "monomials": [
+        [
+          0,
+          19
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          3,
+          14
+        ],
+        [
+          4,
+          27
+        ],
+        [
+          5,
+          19
+        ],
+        [
+          8,
+          19
+        ],
+        [
+          11,
+          15
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "xxz",
+      "monomials": [
+        [
+          0,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "xyxxx",
+      "monomials": [
+        [
+          1,
+          12
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          4,
+          17
+        ],
+        [
+          4,
+          18
+        ],
+        [
+          5,
+          20
+        ],
+        [
+          6,
+          16
+        ],
+        [
+          8,
+          20
+        ],
+        [
+          10,
+          16
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "xyxxy",
+      "monomials": [
+        [
+          0,
+          17
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          16
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          4,
+          19
+        ],
+        [
+          5,
+          17
+        ],
+        [
+          5,
+          21
+        ],
+        [
+          6,
+          17
+        ],
+        [
+          8,
+          21
+        ],
+        [
+          11,
+          16
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "xyxyx",
+      "monomials": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          16
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          5,
+          18
+        ],
+        [
+          5,
+          22
+        ],
+        [
+          6,
+          17
+        ],
+        [
+          6,
+          18
+        ],
+        [
+          8,
+          22
+        ],
+        [
+          10,
+          17
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "xyxyy",
+      "monomials": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          17
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          3,
+          16
+        ],
+        [
+          5,
+          19
+        ],
+        [
+          5,
+          23
+        ],
+        [
+          6,
+          19
+        ],
+        [
+          7,
+          17
+        ],
+        [
+          8,
+          23
+        ],
+        [
+          11,
+          17
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "xyyxx",
+      "monomials": [
+        [
+          0,
+          18
+        ],
+        [
+          1,
+          16
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          4,
+          19
+        ],
+        [
+          5,
+          24
+        ],
+        [
+          6,
+          18
+        ],
+        [
+          7,
+          16
+        ],
+        [
+          8,
+          24
+        ],
+        [
+          10,
+          18
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "xyyxy",
+      "monomials": [
+        [
+          1,
+          17
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          5,
+          19
+        ],
+        [
+          5,
+          25
+        ],
+        [
+          6,
+          19
+        ],
+        [
+          7,
+          17
+        ],
+        [
+          8,
+          25
+        ],
+        [
+          11,
+          18
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "xyyyx",
+      "monomials": [
+        [
+          1,
+          18
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          3,
+          14
+        ],
+        [
+          3,
+          16
+        ],
+        [
+          5,
+          26
+        ],
+        [
+          6,
+          19
+        ],
+        [
+          8,
+          26
+        ],
+        [
+          10,
+          19
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "xyyyy",
+      "monomials": [
+        [
+          1,
+          19
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          3,
+          17
+        ],
+        [
+          3,
+          18
+        ],
+        [
+          5,
+          27
+        ],
+        [
+          7,
+          19
+        ],
+        [
+          8,
+          27
+        ],
+        [
+          11,
+          19
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "xyz",
+      "monomials": [
+        [
+          1,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "xzx",
+      "monomials": [],
+      "identically_zero": true
+    },
+    {
+      "generator": "z",
+      "word": "xzy",
+      "monomials": [],
+      "identically_zero": true
+    },
+    {
+      "generator": "z",
+      "word": "yxxxx",
+      "monomials": [
+        [
+          0,
+          20
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          4,
+          21
+        ],
+        [
+          4,
+          22
+        ],
+        [
+          4,
+          24
+        ],
+        [
+          6,
+          20
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          10,
+          20
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "yxxxy",
+      "monomials": [
+        [
+          1,
+          20
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          4,
+          23
+        ],
+        [
+          4,
+          25
+        ],
+        [
+          5,
+          21
+        ],
+        [
+          6,
+          21
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          11,
+          20
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "yxxyx",
+      "monomials": [
+        [
+          0,
+          22
+        ],
+        [
+          1,
+          20
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          4,
+          26
+        ],
+        [
+          5,
+          22
+        ],
+        [
+          6,
+          21
+        ],
+        [
+          6,
+          22
+        ],
+        [
+          9,
+          14
+        ],
+        [
+          10,
+          21
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "yxxyy",
+      "monomials": [
+        [
+          0,
+          23
+        ],
+        [
+          1,
+          21
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          3,
+          20
+        ],
+        [
+          4,
+          27
+        ],
+        [
+          5,
+          23
+        ],
+        [
+          6,
+          23
+        ],
+        [
+          7,
+          21
+        ],
+        [
+          9,
+          15
+        ],
+        [
+          11,
+          21
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "yxyxx",
+      "monomials": [
+        [
+          0,
+          22
+        ],
+        [
+          1,
+          20
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          4,
+          23
+        ],
+        [
+          5,
+          24
+        ],
+        [
+          6,
+          22
+        ],
+        [
+          6,
+          24
+        ],
+        [
+          9,
+          16
+        ],
+        [
+          10,
+          22
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "yxyxy",
+      "monomials": [
+        [
+          1,
+          21
+        ],
+        [
+          1,
+          22
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          5,
+          23
+        ],
+        [
+          5,
+          25
+        ],
+        [
+          6,
+          23
+        ],
+        [
+          6,
+          25
+        ],
+        [
+          9,
+          17
+        ],
+        [
+          11,
+          22
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "yxyyx",
+      "monomials": [
+        [
+          1,
+          22
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          3,
+          20
+        ],
+        [
+          5,
+          26
+        ],
+        [
+          6,
+          23
+        ],
+        [
+          6,
+          26
+        ],
+        [
+          7,
+          22
+        ],
+        [
+          9,
+          18
+        ],
+        [
+          10,
+          23
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "yxyyy",
+      "monomials": [
+        [
+          1,
+          23
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          3,
+          21
+        ],
+        [
+          3,
+          22
+        ],
+        [
+          5,
+          27
+        ],
+        [
+          6,
+          27
+        ],
+        [
+          9,
+          19
+        ],
+        [
+          11,
+          23
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "yxz",
+      "monomials": [
+        [
+          2,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "yyxxx",
+      "monomials": [
+        [
+          2,
+          20
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          4,
+          25
+        ],
+        [
+          4,
+          26
+        ],
+        [
+          6,
+          24
+        ],
+        [
+          7,
+          20
+        ],
+        [
+          9,
+          20
+        ],
+        [
+          10,
+          24
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "yyxxy",
+      "monomials": [
+        [
+          0,
+          25
+        ],
+        [
+          1,
+          24
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          4,
+          27
+        ],
+        [
+          5,
+          25
+        ],
+        [
+          6,
+          25
+        ],
+        [
+          7,
+          21
+        ],
+        [
+          9,
+          21
+        ],
+        [
+          11,
+          24
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "yyxyx",
+      "monomials": [
+        [
+          1,
+          24
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          3,
+          14
+        ],
+        [
+          5,
+          26
+        ],
+        [
+          6,
+          25
+        ],
+        [
+          6,
+          26
+        ],
+        [
+          7,
+          22
+        ],
+        [
+          9,
+          22
+        ],
+        [
+          10,
+          25
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "yyxyy",
+      "monomials": [
+        [
+          1,
+          25
+        ],
+        [
+          2,
+          23
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          3,
+          24
+        ],
+        [
+          5,
+          27
+        ],
+        [
+          6,
+          27
+        ],
+        [
+          7,
+          23
+        ],
+        [
+          7,
+          25
+        ],
+        [
+          9,
+          23
+        ],
+        [
+          11,
+          25
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "yyyxx",
+      "monomials": [
+        [
+          0,
+          26
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          3,
+          16
+        ],
+        [
+          3,
+          20
+        ],
+        [
+          4,
+          27
+        ],
+        [
+          6,
+          26
+        ],
+        [
+          9,
+          24
+        ],
+        [
+          10,
+          26
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "yyyxy",
+      "monomials": [
+        [
+          1,
+          26
+        ],
+        [
+          2,
+          25
+        ],
+        [
+          3,
+          17
+        ],
+        [
+          3,
+          21
+        ],
+        [
+          5,
+          27
+        ],
+        [
+          6,
+          27
+        ],
+        [
+          9,
+          25
+        ],
+        [
+          11,
+          26
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "yyyyx",
+      "monomials": [
+        [
+          2,
+          26
+        ],
+        [
+          3,
+          18
+        ],
+        [
+          3,
+          22
+        ],
+        [
+          3,
+          24
+        ],
+        [
+          6,
+          27
+        ],
+        [
+          7,
+          26
+        ],
+        [
+          9,
+          26
+        ],
+        [
+          10,
+          27
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "yyyyy",
+      "monomials": [
+        [
+          3,
+          19
+        ],
+        [
+          3,
+          23
+        ],
+        [
+          3,
+          25
+        ],
+        [
+          3,
+          26
+        ],
+        [
+          9,
+          27
+        ],
+        [
+          11,
+          27
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "yyz",
+      "monomials": [
+        [
+          3,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "yzx",
+      "monomials": [],
+      "identically_zero": true
+    },
+    {
+      "generator": "z",
+      "word": "yzy",
+      "monomials": [],
+      "identically_zero": true
+    },
+    {
+      "generator": "z",
+      "word": "zxx",
+      "monomials": [
+        [
+          0,
+          10
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          10,
+          10
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "zxy",
+      "monomials": [
+        [
+          1,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "zyx",
+      "monomials": [
+        [
+          2,
+          10
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "identically_zero": false
+    },
+    {
+      "generator": "z",
+      "word": "zyy",
+      "monomials": [
+        [
+          3,
+          10
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          11,
+          11
+        ]
+      ],
+      "identically_zero": false
+    }
+  ]
+}

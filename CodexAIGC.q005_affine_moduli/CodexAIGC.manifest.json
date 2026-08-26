@@ -1,0 +1,78 @@
+{
+  "files": {
+    "CodexAIGC.literature/CodexAIGC.AOV_corrigendum_10.5802_aif.2869.clean.txt": {
+      "bytes": 4246,
+      "sha256": "5609d499e10049b0be41bc99ba1881405d5a2dff25c8cbdf1fb9a3b7a2b9422c"
+    },
+    "CodexAIGC.literature/CodexAIGC.AOV_corrigendum_10.5802_aif.2869.pdf": {
+      "bytes": 392724,
+      "sha256": "5493ab94b2061f97b39e42fdbe5bb4e90b6ff9dc460349d26fd55326b03a9f46"
+    },
+    "CodexAIGC.literature/CodexAIGC.AOV_corrigendum_10.5802_aif.2869.raw.txt": {
+      "bytes": 4365,
+      "sha256": "405920ef6b692bcffd342c6beb8d90bea90e5b2a5c9fe3b9c28b0fda5778c031"
+    },
+    "CodexAIGC.literature/CodexAIGC.AOV_tame_stacks_math.0703310v1.clean.txt": {
+      "bytes": 90604,
+      "sha256": "8630693732bbd742a2f57fd4fa00f058ffef655563368cf268bd1ba36d0914a3"
+    },
+    "CodexAIGC.literature/CodexAIGC.AOV_tame_stacks_math.0703310v1.pdf": {
+      "bytes": 349886,
+      "sha256": "081c9b056b9bd60c87393529793bdc7796134056064f79a8d7ba7b31f7b36462"
+    },
+    "CodexAIGC.literature/CodexAIGC.AOV_tame_stacks_math.0703310v1.txt": {
+      "bytes": 92102,
+      "sha256": "6960eedc877e6348398f349bea20b189fea7ed61ffa32e7d189bc36cc14db12d"
+    },
+    "CodexAIGC.literature/CodexAIGC.Alper_adequate_moduli_1005.2398v3.clean.txt": {
+      "bytes": 149804,
+      "sha256": "04f2435b861e902e99b50db230aa4bb404643a8bcb50357526f721e76c938e1f"
+    },
+    "CodexAIGC.literature/CodexAIGC.Alper_adequate_moduli_1005.2398v3.pdf": {
+      "bytes": 689544,
+      "sha256": "ce851a09e2f7e571239b96e5431f5e7661bcfe45c77d6d46ef50bc69a19282d1"
+    },
+    "CodexAIGC.literature/CodexAIGC.Alper_adequate_moduli_1005.2398v3.txt": {
+      "bytes": 152263,
+      "sha256": "8370cfc77dc946259e7e3823ff870a92712065927cbf508aeb13813f9c63a956"
+    },
+    "CodexAIGC.literature/CodexAIGC.Alper_good_moduli_0804.2242v3.clean.txt": {
+      "bytes": 142414,
+      "sha256": "e6ba33e2879dbcb68fb52c6568e578a41318e59769c0d00ac230ef8283f26acf"
+    },
+    "CodexAIGC.literature/CodexAIGC.Alper_good_moduli_0804.2242v3.pdf": {
+      "bytes": 512749,
+      "sha256": "43a920b0af82ebdf9950bc3bdddef02454945592d1d64b7adbdf1bae7a72cc0c"
+    },
+    "CodexAIGC.literature/CodexAIGC.Alper_good_moduli_0804.2242v3.txt": {
+      "bytes": 144853,
+      "sha256": "edcbcfa820403ed8d874138529710347bbfcf1b857c650c3a30dc5f3ce1d8dfd"
+    },
+    "CodexAIGC.literature/CodexAIGC.research_snapshot.sqlite3": {
+      "bytes": 217088,
+      "sha256": "924a78653dc468b74595a63d960881ea7e82dbb0d8c31205fd77c47a59065fd8"
+    },
+    "CodexAIGC.q005_affine_moduli_certificate.json": {
+      "bytes": 11451,
+      "sha256": "128eee0b86456e76e2df20345bec01f8316fee380671816c2333548f3aa4a8f7"
+    },
+    "CodexAIGC.q005_affine_moduli_theorem.zh-CN.md": {
+      "bytes": 18100,
+      "sha256": "f393463513e20fc2fc859b16af3cd368e7baff93b1575b91dc08f57073f17276"
+    },
+    "CodexAIGC.q005_literature_notes.zh-CN.md": {
+      "bytes": 8775,
+      "sha256": "5d250e67047f49929f679eb76ddd1a084447069d45eaffc18a5beeec4571efe3"
+    },
+    "CodexAIGC.verify_q005_affine_moduli.py": {
+      "bytes": 27051,
+      "sha256": "ffa695807886d0aa920f6e586133f00582a138adadb424e79689f96600d1281d"
+    }
+  },
+  "replay": [
+    "python -B CodexAIGC.verify_q005_affine_moduli.py",
+    "python -B CodexAIGC.verify_q005_affine_moduli.py --check-only"
+  ],
+  "schema": "CodexAIGC.q005-affine-moduli.manifest.v2",
+  "scope": "isolated Q005 effective/rigidified/full-DG affine/projective moduli theorem; root database untouched"
+}

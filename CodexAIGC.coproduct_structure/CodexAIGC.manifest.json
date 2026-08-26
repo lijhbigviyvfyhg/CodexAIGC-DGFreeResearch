@@ -1,0 +1,72 @@
+{
+  "package": "connected tensor DG coproduct structure",
+  "frozen_date": "2026-08-25",
+  "scope": {
+    "category": "connected cochain unital associative tensor DG algebras over a field",
+    "isomorphism": "degree-preserving unital DG-algebra isomorphism",
+    "coproduct": "free product amalgamated over the base field",
+    "finite_computation": "F2 profiles (1), (2), (1,1), (1,2), and (1,1,2)"
+  },
+  "status": {
+    "proved": [
+      "T(V) *_k T(W) is T(V direct_sum W) with block differential and satisfies the DG universal property",
+      "indecomposables, generator profile, and induced linear differential are additive",
+      "the standard degree-one monoid is free commutative via finite-dimensional nonunital associative algebra direct-product decomposition",
+      "standard degree-one cancellation and Krull-Schmidt uniqueness hold over every field",
+      "free product preserves quasi-isomorphisms of connected augmented DG algebras over a field"
+    ],
+    "computed": [
+      "proper-profile orbit counts 2, 1, 8, 7",
+      "profile (1,1,2): 18 decomposable and 62 indecomposable DG-isomorphism classes",
+      "zero ambiguous recursive atomic factor multisets among the 80 target orbits"
+    ],
+    "open": [
+      "cancellation and Krull-Schmidt for arbitrary weighted DG-isomorphism classes",
+      "cancellation and Krull-Schmidt for quasi-isomorphism classes after minimalization"
+    ]
+  },
+  "reproduction": {
+    "command": "python \"D:\\CS rival\\CodexAIGC.DGFreeResearch\\CodexAIGC.coproduct_structure\\CodexAIGC.enumerate_f2_coproduct_factorizations.py\"",
+    "check_command": "python \"D:\\CS rival\\CodexAIGC.DGFreeResearch\\CodexAIGC.coproduct_structure\\CodexAIGC.enumerate_f2_coproduct_factorizations.py\" --check-only",
+    "expected": {
+      "target_raw_square_zero": 1096,
+      "target_orbits": 80,
+      "block_witnesses": 22,
+      "decomposable_orbits": 18,
+      "indecomposable_orbits": 62,
+      "ambiguous_atomic_factorizations": 0
+    }
+  },
+  "dependencies": [
+    {
+      "path": "D:\\CS rival\\CodexAIGC.DGFreeResearch\\CodexAIGC.enumeration\\CodexAIGC.enumerate_f2_112.py",
+      "sha256": "6fd36685806cae077feda8a0e9a86486dbbdaee5da95bc6cc457b2fd633fd096"
+    },
+    {
+      "path": "D:\\CS rival\\CodexAIGC.DGFreeResearch\\CodexAIGC.enumeration\\CodexAIGC.f2_112_orbits.json",
+      "sha256": "2bf123c4fa5e29e2daacc63bbca6fa929ca28efe7a1de3b7f21b8c80100adbdd"
+    }
+  ],
+  "files": [
+    {
+      "name": "CodexAIGC.coproduct_theorems.zh-CN.md",
+      "sha256": "f0e0611903c791f62e120f4ab67bb43700abf03975d7e25a08300136373e0ad7"
+    },
+    {
+      "name": "CodexAIGC.enumerate_f2_coproduct_factorizations.py",
+      "sha256": "f29310835a84c3adc1964a8d1a942850cc90412bce3d852d091d46580bae21d9"
+    },
+    {
+      "name": "CodexAIGC.f2_coproduct_factorizations.json",
+      "sha256": "ccbca45b54d1ae9419ad8c2ff9a1d63b73d929b10f3cd97f4362fdfe98a70604"
+    },
+    {
+      "name": "CodexAIGC.f2_coproduct_factorizations.zh-CN.md",
+      "sha256": "fc52604149e8ae9ae6b687eb6aafa5f5358783ce0a6bb0b939709a5b0a83312c"
+    },
+    {
+      "name": "CodexAIGC.final_summary.zh-CN.md",
+      "sha256": "47666576215f8aa6a08eae8675351768bec33bd566d86c64a66bc4590ab05cbf"
+    }
+  ]
+}

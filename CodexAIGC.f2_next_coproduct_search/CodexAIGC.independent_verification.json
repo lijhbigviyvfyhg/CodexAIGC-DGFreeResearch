@@ -1,0 +1,163 @@
+{
+  "status": "PASS",
+  "implementation_independence": "does not import primary; literal-word frozenset polynomials and literal substitution",
+  "primary_sha256": "722102a5d2b394282a3f396ea98ed4270f59aad0c25cfb30daa87bde2afd2452",
+  "equations_sha256": "d9d9f9f081c33dd0cbad43125a4e8551eeaf84d2974504087703ebea49901187",
+  "profiles": {
+    "(1)": {
+      "raw_states_checked": 2,
+      "square_zero_states": 2,
+      "group_order": 1,
+      "action_law_ordered_group_pairs_per_state": 1,
+      "orbits": 2,
+      "burnside_fixed_sum": 2,
+      "decomposable_orbits": 0,
+      "ambiguous_atomic_factorizations": 0
+    },
+    "(2)": {
+      "raw_states_checked": 1,
+      "square_zero_states": 1,
+      "group_order": 1,
+      "action_law_ordered_group_pairs_per_state": 1,
+      "orbits": 1,
+      "burnside_fixed_sum": 1,
+      "decomposable_orbits": 0,
+      "ambiguous_atomic_factorizations": 0
+    },
+    "(3)": {
+      "raw_states_checked": 1,
+      "square_zero_states": 1,
+      "group_order": 1,
+      "action_law_ordered_group_pairs_per_state": 1,
+      "orbits": 1,
+      "burnside_fixed_sum": 1,
+      "decomposable_orbits": 0,
+      "ambiguous_atomic_factorizations": 0
+    },
+    "(1,2)": {
+      "raw_states_checked": 32,
+      "square_zero_states": 10,
+      "group_order": 2,
+      "action_law_ordered_group_pairs_per_state": 4,
+      "orbits": 7,
+      "burnside_fixed_sum": 14,
+      "decomposable_orbits": 2,
+      "ambiguous_atomic_factorizations": 0
+    },
+    "(1,3)": {
+      "raw_states_checked": 16,
+      "square_zero_states": 8,
+      "group_order": 2,
+      "action_law_ordered_group_pairs_per_state": 4,
+      "orbits": 6,
+      "burnside_fixed_sum": 12,
+      "decomposable_orbits": 2,
+      "ambiguous_atomic_factorizations": 0
+    },
+    "(2,2)": {
+      "raw_states_checked": 1,
+      "square_zero_states": 1,
+      "group_order": 6,
+      "action_law_ordered_group_pairs_per_state": 36,
+      "orbits": 1,
+      "burnside_fixed_sum": 6,
+      "decomposable_orbits": 1,
+      "ambiguous_atomic_factorizations": 0
+    },
+    "(2,3)": {
+      "raw_states_checked": 4,
+      "square_zero_states": 3,
+      "group_order": 1,
+      "action_law_ordered_group_pairs_per_state": 1,
+      "orbits": 3,
+      "burnside_fixed_sum": 3,
+      "decomposable_orbits": 1,
+      "ambiguous_atomic_factorizations": 0
+    },
+    "(3,3)": {
+      "raw_states_checked": 1,
+      "square_zero_states": 1,
+      "group_order": 6,
+      "action_law_ordered_group_pairs_per_state": 36,
+      "orbits": 1,
+      "burnside_fixed_sum": 6,
+      "decomposable_orbits": 1,
+      "ambiguous_atomic_factorizations": 0
+    },
+    "(1,2,3)": {
+      "raw_states_checked": 8192,
+      "square_zero_states": 168,
+      "group_order": 16,
+      "action_law_ordered_group_pairs_per_state": 256,
+      "orbits": 45,
+      "burnside_fixed_sum": 720,
+      "decomposable_orbits": 15,
+      "ambiguous_atomic_factorizations": 0
+    },
+    "(1,3,3)": {
+      "raw_states_checked": 2048,
+      "square_zero_states": 116,
+      "group_order": 24,
+      "action_law_ordered_group_pairs_per_state": 576,
+      "orbits": 17,
+      "burnside_fixed_sum": 408,
+      "decomposable_orbits": 6,
+      "ambiguous_atomic_factorizations": 0
+    },
+    "(2,2,3)": {
+      "raw_states_checked": 64,
+      "square_zero_states": 19,
+      "group_order": 6,
+      "action_law_ordered_group_pairs_per_state": 36,
+      "orbits": 7,
+      "burnside_fixed_sum": 42,
+      "decomposable_orbits": 3,
+      "ambiguous_atomic_factorizations": 0
+    },
+    "(2,3,3)": {
+      "raw_states_checked": 16,
+      "square_zero_states": 7,
+      "group_order": 6,
+      "action_law_ordered_group_pairs_per_state": 36,
+      "orbits": 3,
+      "burnside_fixed_sum": 18,
+      "decomposable_orbits": 3,
+      "ambiguous_atomic_factorizations": 0
+    },
+    "(3,3,3)": {
+      "raw_states_checked": 1,
+      "square_zero_states": 1,
+      "group_order": 168,
+      "action_law_ordered_group_pairs_per_state": 28224,
+      "orbits": 1,
+      "burnside_fixed_sum": 168,
+      "decomposable_orbits": 1,
+      "ambiguous_atomic_factorizations": 0
+    },
+    "(2,3,3,3)": {
+      "raw_states_checked": 64,
+      "square_zero_states": 15,
+      "group_order": 168,
+      "action_law_ordered_group_pairs_per_state": 28224,
+      "orbits": 3,
+      "burnside_fixed_sum": 504,
+      "decomposable_orbits": 3,
+      "ambiguous_atomic_factorizations": 0
+    }
+  },
+  "cancellation": {
+    "target_profiles": [
+      "(1,3)",
+      "(2,3)",
+      "(2,2,3)",
+      "(2,3,3)",
+      "(1,3,3)",
+      "(1,2,3)",
+      "(2,3,3,3)"
+    ],
+    "stabilization_maps_checked": 57,
+    "counterexample_count": 0,
+    "finite_window_only": true
+  },
+  "certificate_sha256": "c9da79c7e99cc5d000aa5c8cf59cbbc558a0ab821ac94a6e5986a0e715c03d64"
+}

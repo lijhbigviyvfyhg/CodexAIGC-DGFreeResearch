@@ -1,0 +1,1763 @@
+{
+  "field": "F2",
+  "profiles": {
+    "(1)": {
+      "parameter_names": [
+        "dx_xx"
+      ],
+      "equation_slots": 1,
+      "equations": [
+        {
+          "generator": "x",
+          "word": "xxx",
+          "monomials": [],
+          "polynomial": "0",
+          "identically_zero": true
+        }
+      ]
+    },
+    "(2)": {
+      "parameter_names": [],
+      "equation_slots": 1,
+      "equations": [
+        {
+          "generator": "x",
+          "word": "xx",
+          "monomials": [],
+          "polynomial": "0",
+          "identically_zero": true
+        }
+      ]
+    },
+    "(3)": {
+      "parameter_names": [],
+      "equation_slots": 0,
+      "equations": []
+    },
+    "(1,2)": {
+      "parameter_names": [
+        "dx_xx",
+        "dx_y",
+        "dy_xxx",
+        "dy_xy",
+        "dy_yx"
+      ],
+      "equation_slots": 8,
+      "equations": [
+        {
+          "generator": "x",
+          "word": "xxx",
+          "monomials": [
+            [
+              1,
+              2
+            ]
+          ],
+          "polynomial": "dx_y*dy_xxx",
+          "identically_zero": false
+        },
+        {
+          "generator": "x",
+          "word": "xy",
+          "monomials": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "polynomial": "dx_xx*dx_y + dx_y*dy_xy",
+          "identically_zero": false
+        },
+        {
+          "generator": "x",
+          "word": "yx",
+          "monomials": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "polynomial": "dx_xx*dx_y + dx_y*dy_yx",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "xxxx",
+          "monomials": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "polynomial": "dx_xx*dy_xxx + dy_xxx*dy_xy + dy_xxx*dy_yx",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "xxy",
+          "monomials": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "polynomial": "dx_xx*dy_xy + dx_y*dy_xxx + dy_xy^2",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "xyx",
+          "monomials": [
+            [
+              1,
+              2
+            ]
+          ],
+          "polynomial": "dx_y*dy_xxx",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "yxx",
+          "monomials": [
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "polynomial": "dx_xx*dy_yx + dx_y*dy_xxx + dy_yx^2",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "yy",
+          "monomials": [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "polynomial": "dx_y*dy_xy + dx_y*dy_yx",
+          "identically_zero": false
+        }
+      ]
+    },
+    "(1,3)": {
+      "parameter_names": [
+        "dx_xx",
+        "dy_xxxx",
+        "dy_xy",
+        "dy_yx"
+      ],
+      "equation_slots": 6,
+      "equations": [
+        {
+          "generator": "x",
+          "word": "xxx",
+          "monomials": [],
+          "polynomial": "0",
+          "identically_zero": true
+        },
+        {
+          "generator": "x",
+          "word": "y",
+          "monomials": [],
+          "polynomial": "0",
+          "identically_zero": true
+        },
+        {
+          "generator": "y",
+          "word": "xxxxx",
+          "monomials": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "polynomial": "dy_xxxx*dy_xy + dy_xxxx*dy_yx",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "xxy",
+          "monomials": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "polynomial": "dx_xx*dy_xy + dy_xy^2",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "xyx",
+          "monomials": [],
+          "polynomial": "0",
+          "identically_zero": true
+        },
+        {
+          "generator": "y",
+          "word": "yxx",
+          "monomials": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "polynomial": "dx_xx*dy_yx + dy_yx^2",
+          "identically_zero": false
+        }
+      ]
+    },
+    "(2,2)": {
+      "parameter_names": [],
+      "equation_slots": 8,
+      "equations": [
+        {
+          "generator": "x",
+          "word": "xx",
+          "monomials": [],
+          "polynomial": "0",
+          "identically_zero": true
+        },
+        {
+          "generator": "x",
+          "word": "xy",
+          "monomials": [],
+          "polynomial": "0",
+          "identically_zero": true
+        },
+        {
+          "generator": "x",
+          "word": "yx",
+          "monomials": [],
+          "polynomial": "0",
+          "identically_zero": true
+        },
+        {
+          "generator": "x",
+          "word": "yy",
+          "monomials": [],
+          "polynomial": "0",
+          "identically_zero": true
+        },
+        {
+          "generator": "y",
+          "word": "xx",
+          "monomials": [],
+          "polynomial": "0",
+          "identically_zero": true
+        },
+        {
+          "generator": "y",
+          "word": "xy",
+          "monomials": [],
+          "polynomial": "0",
+          "identically_zero": true
+        },
+        {
+          "generator": "y",
+          "word": "yx",
+          "monomials": [],
+          "polynomial": "0",
+          "identically_zero": true
+        },
+        {
+          "generator": "y",
+          "word": "yy",
+          "monomials": [],
+          "polynomial": "0",
+          "identically_zero": true
+        }
+      ]
+    },
+    "(2,3)": {
+      "parameter_names": [
+        "dx_y",
+        "dy_xx"
+      ],
+      "equation_slots": 3,
+      "equations": [
+        {
+          "generator": "x",
+          "word": "xx",
+          "monomials": [
+            [
+              0,
+              1
+            ]
+          ],
+          "polynomial": "dx_y*dy_xx",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "xy",
+          "monomials": [
+            [
+              0,
+              1
+            ]
+          ],
+          "polynomial": "dx_y*dy_xx",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "yx",
+          "monomials": [
+            [
+              0,
+              1
+            ]
+          ],
+          "polynomial": "dx_y*dy_xx",
+          "identically_zero": false
+        }
+      ]
+    },
+    "(3,3)": {
+      "parameter_names": [],
+      "equation_slots": 0,
+      "equations": []
+    },
+    "(1,2,3)": {
+      "parameter_names": [
+        "dx_xx",
+        "dx_y",
+        "dy_xxx",
+        "dy_xy",
+        "dy_yx",
+        "dy_z",
+        "dz_xxxx",
+        "dz_xxy",
+        "dz_xyx",
+        "dz_xz",
+        "dz_yxx",
+        "dz_yy",
+        "dz_zx"
+      ],
+      "equation_slots": 24,
+      "equations": [
+        {
+          "generator": "x",
+          "word": "xxx",
+          "monomials": [
+            [
+              1,
+              2
+            ]
+          ],
+          "polynomial": "dx_y*dy_xxx",
+          "identically_zero": false
+        },
+        {
+          "generator": "x",
+          "word": "xy",
+          "monomials": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "polynomial": "dx_xx*dx_y + dx_y*dy_xy",
+          "identically_zero": false
+        },
+        {
+          "generator": "x",
+          "word": "yx",
+          "monomials": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "polynomial": "dx_xx*dx_y + dx_y*dy_yx",
+          "identically_zero": false
+        },
+        {
+          "generator": "x",
+          "word": "z",
+          "monomials": [
+            [
+              1,
+              5
+            ]
+          ],
+          "polynomial": "dx_y*dy_z",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "xxxx",
+          "monomials": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "polynomial": "dx_xx*dy_xxx + dy_xxx*dy_xy + dy_xxx*dy_yx + dy_z*dz_xxxx",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "xxy",
+          "monomials": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              5,
+              7
+            ]
+          ],
+          "polynomial": "dx_xx*dy_xy + dx_y*dy_xxx + dy_xy^2 + dy_z*dz_xxy",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "xyx",
+          "monomials": [
+            [
+              1,
+              2
+            ],
+            [
+              5,
+              8
+            ]
+          ],
+          "polynomial": "dx_y*dy_xxx + dy_z*dz_xyx",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "xz",
+          "monomials": [
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              9
+            ]
+          ],
+          "polynomial": "dy_xy*dy_z + dy_z*dz_xz",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "yxx",
+          "monomials": [
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              10
+            ]
+          ],
+          "polynomial": "dx_xx*dy_yx + dx_y*dy_xxx + dy_yx^2 + dy_z*dz_yxx",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "yy",
+          "monomials": [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              5,
+              11
+            ]
+          ],
+          "polynomial": "dx_y*dy_xy + dx_y*dy_yx + dy_z*dz_yy",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "zx",
+          "monomials": [
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              12
+            ]
+          ],
+          "polynomial": "dy_yx*dy_z + dy_z*dz_zx",
+          "identically_zero": false
+        },
+        {
+          "generator": "z",
+          "word": "xxxxx",
+          "monomials": [
+            [
+              2,
+              7
+            ],
+            [
+              2,
+              8
+            ],
+            [
+              2,
+              10
+            ],
+            [
+              6,
+              9
+            ],
+            [
+              6,
+              12
+            ]
+          ],
+          "polynomial": "dy_xxx*dz_xxy + dy_xxx*dz_xyx + dy_xxx*dz_yxx + dz_xxxx*dz_xz + dz_xxxx*dz_zx",
+          "identically_zero": false
+        },
+        {
+          "generator": "z",
+          "word": "xxxy",
+          "monomials": [
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              11
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              7,
+              9
+            ]
+          ],
+          "polynomial": "dx_y*dz_xxxx + dy_xxx*dz_yy + dy_xy*dz_xxy + dz_xxy*dz_xz",
+          "identically_zero": false
+        },
+        {
+          "generator": "z",
+          "word": "xxyx",
+          "monomials": [
+            [
+              0,
+              8
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              7,
+              12
+            ],
+            [
+              8,
+              9
+            ]
+          ],
+          "polynomial": "dx_xx*dz_xyx + dx_y*dz_xxxx + dy_xy*dz_xyx + dy_yx*dz_xxy + dz_xxy*dz_zx + dz_xyx*dz_xz",
+          "identically_zero": false
+        },
+        {
+          "generator": "z",
+          "word": "xxz",
+          "monomials": [
+            [
+              0,
+              9
+            ],
+            [
+              5,
+              7
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "polynomial": "dx_xx*dz_xz + dy_z*dz_xxy + dz_xz^2",
+          "identically_zero": false
+        },
+        {
+          "generator": "z",
+          "word": "xyxx",
+          "monomials": [
+            [
+              0,
+              8
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              3,
+              10
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              8,
+              12
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "polynomial": "dx_xx*dz_xyx + dx_y*dz_xxxx + dy_xy*dz_yxx + dy_yx*dz_xyx + dz_xyx*dz_zx + dz_xz*dz_yxx",
+          "identically_zero": false
+        },
+        {
+          "generator": "z",
+          "word": "xyy",
+          "monomials": [
+            [
+              1,
+              7
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              3,
+              11
+            ],
+            [
+              9,
+              11
+            ]
+          ],
+          "polynomial": "dx_y*dz_xxy + dx_y*dz_xyx + dy_xy*dz_yy + dz_xz*dz_yy",
+          "identically_zero": false
+        },
+        {
+          "generator": "z",
+          "word": "xzx",
+          "monomials": [
+            [
+              5,
+              8
+            ]
+          ],
+          "polynomial": "dy_z*dz_xyx",
+          "identically_zero": false
+        },
+        {
+          "generator": "z",
+          "word": "yxxx",
+          "monomials": [
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              11
+            ],
+            [
+              4,
+              10
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "polynomial": "dx_y*dz_xxxx + dy_xxx*dz_yy + dy_yx*dz_yxx + dz_yxx*dz_zx",
+          "identically_zero": false
+        },
+        {
+          "generator": "z",
+          "word": "yxy",
+          "monomials": [
+            [
+              1,
+              7
+            ],
+            [
+              1,
+              10
+            ],
+            [
+              3,
+              11
+            ],
+            [
+              4,
+              11
+            ]
+          ],
+          "polynomial": "dx_y*dz_xxy + dx_y*dz_yxx + dy_xy*dz_yy + dy_yx*dz_yy",
+          "identically_zero": false
+        },
+        {
+          "generator": "z",
+          "word": "yyx",
+          "monomials": [
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              10
+            ],
+            [
+              4,
+              11
+            ],
+            [
+              11,
+              12
+            ]
+          ],
+          "polynomial": "dx_y*dz_xyx + dx_y*dz_yxx + dy_yx*dz_yy + dz_yy*dz_zx",
+          "identically_zero": false
+        },
+        {
+          "generator": "z",
+          "word": "yz",
+          "monomials": [
+            [
+              1,
+              9
+            ],
+            [
+              5,
+              11
+            ]
+          ],
+          "polynomial": "dx_y*dz_xz + dy_z*dz_yy",
+          "identically_zero": false
+        },
+        {
+          "generator": "z",
+          "word": "zxx",
+          "monomials": [
+            [
+              0,
+              12
+            ],
+            [
+              5,
+              10
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "polynomial": "dx_xx*dz_zx + dy_z*dz_yxx + dz_zx^2",
+          "identically_zero": false
+        },
+        {
+          "generator": "z",
+          "word": "zy",
+          "monomials": [
+            [
+              1,
+              12
+            ],
+            [
+              5,
+              11
+            ]
+          ],
+          "polynomial": "dx_y*dz_zx + dy_z*dz_yy",
+          "identically_zero": false
+        }
+      ]
+    },
+    "(1,3,3)": {
+      "parameter_names": [
+        "dx_xx",
+        "dy_xxxx",
+        "dy_xy",
+        "dy_xz",
+        "dy_yx",
+        "dy_zx",
+        "dz_xxxx",
+        "dz_xy",
+        "dz_xz",
+        "dz_yx",
+        "dz_zx"
+      ],
+      "equation_slots": 17,
+      "equations": [
+        {
+          "generator": "x",
+          "word": "xxx",
+          "monomials": [],
+          "polynomial": "0",
+          "identically_zero": true
+        },
+        {
+          "generator": "x",
+          "word": "y",
+          "monomials": [],
+          "polynomial": "0",
+          "identically_zero": true
+        },
+        {
+          "generator": "x",
+          "word": "z",
+          "monomials": [],
+          "polynomial": "0",
+          "identically_zero": true
+        },
+        {
+          "generator": "y",
+          "word": "xxxxx",
+          "monomials": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "polynomial": "dy_xxxx*dy_xy + dy_xxxx*dy_yx + dy_xz*dz_xxxx + dy_zx*dz_xxxx",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "xxy",
+          "monomials": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "polynomial": "dx_xx*dy_xy + dy_xy^2 + dy_xz*dz_xy",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "xxz",
+          "monomials": [
+            [
+              0,
+              3
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              8
+            ]
+          ],
+          "polynomial": "dx_xx*dy_xz + dy_xy*dy_xz + dy_xz*dz_xz",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "xyx",
+          "monomials": [
+            [
+              3,
+              9
+            ],
+            [
+              5,
+              7
+            ]
+          ],
+          "polynomial": "dy_xz*dz_yx + dy_zx*dz_xy",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "xzx",
+          "monomials": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              10
+            ],
+            [
+              5,
+              8
+            ]
+          ],
+          "polynomial": "dy_xy*dy_zx + dy_xz*dy_yx + dy_xz*dz_zx + dy_zx*dz_xz",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "yxx",
+          "monomials": [
+            [
+              0,
+              4
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              9
+            ]
+          ],
+          "polynomial": "dx_xx*dy_yx + dy_yx^2 + dy_zx*dz_yx",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "zxx",
+          "monomials": [
+            [
+              0,
+              5
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              10
+            ]
+          ],
+          "polynomial": "dx_xx*dy_zx + dy_yx*dy_zx + dy_zx*dz_zx",
+          "identically_zero": false
+        },
+        {
+          "generator": "z",
+          "word": "xxxxx",
+          "monomials": [
+            [
+              1,
+              7
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              6,
+              10
+            ]
+          ],
+          "polynomial": "dy_xxxx*dz_xy + dy_xxxx*dz_yx + dz_xxxx*dz_xz + dz_xxxx*dz_zx",
+          "identically_zero": false
+        },
+        {
+          "generator": "z",
+          "word": "xxy",
+          "monomials": [
+            [
+              0,
+              7
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              7,
+              8
+            ]
+          ],
+          "polynomial": "dx_xx*dz_xy + dy_xy*dz_xy + dz_xy*dz_xz",
+          "identically_zero": false
+        },
+        {
+          "generator": "z",
+          "word": "xxz",
+          "monomials": [
+            [
+              0,
+              8
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "polynomial": "dx_xx*dz_xz + dy_xz*dz_xy + dz_xz^2",
+          "identically_zero": false
+        },
+        {
+          "generator": "z",
+          "word": "xyx",
+          "monomials": [
+            [
+              2,
+              9
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              7,
+              10
+            ],
+            [
+              8,
+              9
+            ]
+          ],
+          "polynomial": "dy_xy*dz_yx + dy_yx*dz_xy + dz_xy*dz_zx + dz_xz*dz_yx",
+          "identically_zero": false
+        },
+        {
+          "generator": "z",
+          "word": "xzx",
+          "monomials": [
+            [
+              3,
+              9
+            ],
+            [
+              5,
+              7
+            ]
+          ],
+          "polynomial": "dy_xz*dz_yx + dy_zx*dz_xy",
+          "identically_zero": false
+        },
+        {
+          "generator": "z",
+          "word": "yxx",
+          "monomials": [
+            [
+              0,
+              9
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "polynomial": "dx_xx*dz_yx + dy_yx*dz_yx + dz_yx*dz_zx",
+          "identically_zero": false
+        },
+        {
+          "generator": "z",
+          "word": "zxx",
+          "monomials": [
+            [
+              0,
+              10
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "polynomial": "dx_xx*dz_zx + dy_zx*dz_yx + dz_zx^2",
+          "identically_zero": false
+        }
+      ]
+    },
+    "(2,2,3)": {
+      "parameter_names": [
+        "dx_z",
+        "dy_z",
+        "dz_xx",
+        "dz_xy",
+        "dz_yx",
+        "dz_yy"
+      ],
+      "equation_slots": 12,
+      "equations": [
+        {
+          "generator": "x",
+          "word": "xx",
+          "monomials": [
+            [
+              0,
+              2
+            ]
+          ],
+          "polynomial": "dx_z*dz_xx",
+          "identically_zero": false
+        },
+        {
+          "generator": "x",
+          "word": "xy",
+          "monomials": [
+            [
+              0,
+              3
+            ]
+          ],
+          "polynomial": "dx_z*dz_xy",
+          "identically_zero": false
+        },
+        {
+          "generator": "x",
+          "word": "yx",
+          "monomials": [
+            [
+              0,
+              4
+            ]
+          ],
+          "polynomial": "dx_z*dz_yx",
+          "identically_zero": false
+        },
+        {
+          "generator": "x",
+          "word": "yy",
+          "monomials": [
+            [
+              0,
+              5
+            ]
+          ],
+          "polynomial": "dx_z*dz_yy",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "xx",
+          "monomials": [
+            [
+              1,
+              2
+            ]
+          ],
+          "polynomial": "dy_z*dz_xx",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "xy",
+          "monomials": [
+            [
+              1,
+              3
+            ]
+          ],
+          "polynomial": "dy_z*dz_xy",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "yx",
+          "monomials": [
+            [
+              1,
+              4
+            ]
+          ],
+          "polynomial": "dy_z*dz_yx",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "yy",
+          "monomials": [
+            [
+              1,
+              5
+            ]
+          ],
+          "polynomial": "dy_z*dz_yy",
+          "identically_zero": false
+        },
+        {
+          "generator": "z",
+          "word": "xz",
+          "monomials": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "polynomial": "dx_z*dz_xx + dy_z*dz_xy",
+          "identically_zero": false
+        },
+        {
+          "generator": "z",
+          "word": "yz",
+          "monomials": [
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              5
+            ]
+          ],
+          "polynomial": "dx_z*dz_yx + dy_z*dz_yy",
+          "identically_zero": false
+        },
+        {
+          "generator": "z",
+          "word": "zx",
+          "monomials": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "polynomial": "dx_z*dz_xx + dy_z*dz_yx",
+          "identically_zero": false
+        },
+        {
+          "generator": "z",
+          "word": "zy",
+          "monomials": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              5
+            ]
+          ],
+          "polynomial": "dx_z*dz_xy + dy_z*dz_yy",
+          "identically_zero": false
+        }
+      ]
+    },
+    "(2,3,3)": {
+      "parameter_names": [
+        "dx_y",
+        "dx_z",
+        "dy_xx",
+        "dz_xx"
+      ],
+      "equation_slots": 9,
+      "equations": [
+        {
+          "generator": "x",
+          "word": "xx",
+          "monomials": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "polynomial": "dx_y*dy_xx + dx_z*dz_xx",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "xy",
+          "monomials": [
+            [
+              0,
+              2
+            ]
+          ],
+          "polynomial": "dx_y*dy_xx",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "xz",
+          "monomials": [
+            [
+              1,
+              2
+            ]
+          ],
+          "polynomial": "dx_z*dy_xx",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "yx",
+          "monomials": [
+            [
+              0,
+              2
+            ]
+          ],
+          "polynomial": "dx_y*dy_xx",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "zx",
+          "monomials": [
+            [
+              1,
+              2
+            ]
+          ],
+          "polynomial": "dx_z*dy_xx",
+          "identically_zero": false
+        },
+        {
+          "generator": "z",
+          "word": "xy",
+          "monomials": [
+            [
+              0,
+              3
+            ]
+          ],
+          "polynomial": "dx_y*dz_xx",
+          "identically_zero": false
+        },
+        {
+          "generator": "z",
+          "word": "xz",
+          "monomials": [
+            [
+              1,
+              3
+            ]
+          ],
+          "polynomial": "dx_z*dz_xx",
+          "identically_zero": false
+        },
+        {
+          "generator": "z",
+          "word": "yx",
+          "monomials": [
+            [
+              0,
+              3
+            ]
+          ],
+          "polynomial": "dx_y*dz_xx",
+          "identically_zero": false
+        },
+        {
+          "generator": "z",
+          "word": "zx",
+          "monomials": [
+            [
+              1,
+              3
+            ]
+          ],
+          "polynomial": "dx_z*dz_xx",
+          "identically_zero": false
+        }
+      ]
+    },
+    "(3,3,3)": {
+      "parameter_names": [],
+      "equation_slots": 0,
+      "equations": []
+    },
+    "(2,3,3,3)": {
+      "parameter_names": [
+        "dx_y",
+        "dx_z",
+        "dx_w",
+        "dy_xx",
+        "dz_xx",
+        "dw_xx"
+      ],
+      "equation_slots": 19,
+      "equations": [
+        {
+          "generator": "x",
+          "word": "xx",
+          "monomials": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          "polynomial": "dx_y*dy_xx + dx_z*dz_xx + dx_w*dw_xx",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "xy",
+          "monomials": [
+            [
+              0,
+              3
+            ]
+          ],
+          "polynomial": "dx_y*dy_xx",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "xz",
+          "monomials": [
+            [
+              1,
+              3
+            ]
+          ],
+          "polynomial": "dx_z*dy_xx",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "xw",
+          "monomials": [
+            [
+              2,
+              3
+            ]
+          ],
+          "polynomial": "dx_w*dy_xx",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "yx",
+          "monomials": [
+            [
+              0,
+              3
+            ]
+          ],
+          "polynomial": "dx_y*dy_xx",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "zx",
+          "monomials": [
+            [
+              1,
+              3
+            ]
+          ],
+          "polynomial": "dx_z*dy_xx",
+          "identically_zero": false
+        },
+        {
+          "generator": "y",
+          "word": "wx",
+          "monomials": [
+            [
+              2,
+              3
+            ]
+          ],
+          "polynomial": "dx_w*dy_xx",
+          "identically_zero": false
+        },
+        {
+          "generator": "z",
+          "word": "xy",
+          "monomials": [
+            [
+              0,
+              4
+            ]
+          ],
+          "polynomial": "dx_y*dz_xx",
+          "identically_zero": false
+        },
+        {
+          "generator": "z",
+          "word": "xz",
+          "monomials": [
+            [
+              1,
+              4
+            ]
+          ],
+          "polynomial": "dx_z*dz_xx",
+          "identically_zero": false
+        },
+        {
+          "generator": "z",
+          "word": "xw",
+          "monomials": [
+            [
+              2,
+              4
+            ]
+          ],
+          "polynomial": "dx_w*dz_xx",
+          "identically_zero": false
+        },
+        {
+          "generator": "z",
+          "word": "yx",
+          "monomials": [
+            [
+              0,
+              4
+            ]
+          ],
+          "polynomial": "dx_y*dz_xx",
+          "identically_zero": false
+        },
+        {
+          "generator": "z",
+          "word": "zx",
+          "monomials": [
+            [
+              1,
+              4
+            ]
+          ],
+          "polynomial": "dx_z*dz_xx",
+          "identically_zero": false
+        },
+        {
+          "generator": "z",
+          "word": "wx",
+          "monomials": [
+            [
+              2,
+              4
+            ]
+          ],
+          "polynomial": "dx_w*dz_xx",
+          "identically_zero": false
+        },
+        {
+          "generator": "w",
+          "word": "xy",
+          "monomials": [
+            [
+              0,
+              5
+            ]
+          ],
+          "polynomial": "dx_y*dw_xx",
+          "identically_zero": false
+        },
+        {
+          "generator": "w",
+          "word": "xz",
+          "monomials": [
+            [
+              1,
+              5
+            ]
+          ],
+          "polynomial": "dx_z*dw_xx",
+          "identically_zero": false
+        },
+        {
+          "generator": "w",
+          "word": "xw",
+          "monomials": [
+            [
+              2,
+              5
+            ]
+          ],
+          "polynomial": "dx_w*dw_xx",
+          "identically_zero": false
+        },
+        {
+          "generator": "w",
+          "word": "yx",
+          "monomials": [
+            [
+              0,
+              5
+            ]
+          ],
+          "polynomial": "dx_y*dw_xx",
+          "identically_zero": false
+        },
+        {
+          "generator": "w",
+          "word": "zx",
+          "monomials": [
+            [
+              1,
+              5
+            ]
+          ],
+          "polynomial": "dx_z*dw_xx",
+          "identically_zero": false
+        },
+        {
+          "generator": "w",
+          "word": "wx",
+          "monomials": [
+            [
+              2,
+              5
+            ]
+          ],
+          "polynomial": "dx_w*dw_xx",
+          "identically_zero": false
+        }
+      ]
+    }
+  }
+}

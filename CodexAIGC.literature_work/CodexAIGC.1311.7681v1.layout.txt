@@ -1,0 +1,1225 @@
+                                            Bar and cobar constructions for curved algebras and
+                                                                coalgebras
+                                                                         Volodymyr Lyubashenko
+arXiv:1311.7681v1 [math.KT] 29 Nov 2013
+
+
+
+
+                                                                               August 29, 2021
+
+                                                                                    Abstract
+                                                   We provide bar and cobar constructions as functors between some categories of
+                                                curved algebras and curved augmented coalgebras over a graded commutative ring.
+                                                These functors are adjoint to each other.
+
+                                             In this article we recall some notions and reproduce some results from Positselski
+                                          [Pos11, Pos12] in modified form. Our exposition differs in two aspects: firstly, we work
+                                          over a graded commutative ring k instead of a field or a topological local ring, secondly,
+                                          we modify the definitions of categories of curved algebras and curved coalgebras.
+                                             The advantage of using graded commutative rings over usual commutative rings is
+                                          that it allows to place (co)derivations of certain degree on equal footing with (co)algebra
+                                          homomorphisms. Take note of the last condition in the following
+                                          0.1 Definition. A graded strongly commutative ring is a graded ring k such that ba “
+                                          p´1q|a|¨|b|ab for all homogeneous elements a, b and c2 “ 0 for all elements c of odd degree.
+                                               The first condition implies only that 2c2 “ 0 for elements c of odd degree.
+                                               We give explicit formulae and detailed proofs. Motivations come from A8 -algebras
+                                          and A8 -coalgebras.
+                                               For any graded k-module M and an integer a denote by Mras the same module with the
+                                          grading shifted by a: Mrask “ M a`k . Denote by σ a : M Ñ Mras, M k Q x ÞÑ x P Mrask´a
+                                          the “identity map” of degree deg σ a “ ´a. Write elements of Mras as mσ a . Typically, a
+                                                                                                               f    g
+                                          map is written on the right of its argument. The composition of X Ñ Ý Y Ñ Ý Z is denoted by
+                                          f ¨ g : X Ñ Z or simply by f g. When f : V Ñ X is a homogeneous map of certain degree,
+                                          the map f ras : V ras Ñ Xras is defined as f ras “ p´1qa deg f σ ´a f σ a “ p´1qaf σ ´a f σ a .
+                                          The tensor product of homogeneous maps f , g between graded k-modules is defined on
+                                          elements x, y of certain degree as
+                                                                   px b yq.pf b gq “ p´1qdeg y¨deg f x.f b y.g.
+                                          Thus, the Koszul sign rule holds and we work in the closed symmetric monoidal category
+                                          gr of graded k-modules with the symmetry x b y ÞÑ p´1qdeg x¨deg y y b x.
+
+                                                                                        1
+1.     Curved (co)algebras
+We define curved algebras and curved coalgebras as well as their morphisms suitable for
+our purposes.
+
+1.1.    Curved algebras. We begin with curved algebras of various kinds.
+1.2 Definition. A strict-unit-complemented curved A8 -algebra pA, pbn qně0 , η, vq consists
+of a graded k-module A, degree 1 maps bn : Ar1sbn Ñ Ar1s (operations) for n ě 0, a
+degree ´1 map η : k Ñ Ar1s (strict unit) and a degree 1 map v : Ar1s Ñ k (splitting of
+the unit) such that
+               ÿ
+                    p1br b bk b 1bt qbr`1`t “ 0 : Ar1sbn Ñ Ar1s,   @ n ě 0,           (1.1)
+               r`k`t“n
+
+     p1 b ηqb2 “ 1Ar1s ,   pη b 1qb2 “ ´1Ar1s , p1ba b η b 1bc qba`1`c “ 0 if a ` c ‰ 1,
+                                         η ¨ v “ 1k .
+   For any graded k-module X the tensor k-module XT ě “ ‘ně0 X bn is equipped with
+the cut coproduct
+                                        n
+                                        ÿ
+                      px1 ¨ ¨ ¨ xn q∆ “   x1 ¨ ¨ ¨ xk b xk`1 ¨ ¨ ¨ xn .
+                                            k“0
+                                        ě
+The collection b̌ “ pbn qně0 : Ar1sT Ñ Ar1s amounts to a degree 1 coderivation b :
+Ar1sT ě Ñ Ar1sT ě of the counital coassociative coalgebra Ar1sT ě ,
+                            ÿ
+                    b| “         1br b bk b 1bt : Ar1sbn Ñ Ar1sT ě.
+                             r`k`t“n
+
+Equation (1.1) is equivalent to b2 “ 0.
+   Getting rid of the shift r1s we rewrite the above operations as in [Lyu12, (0.7)]
+            mn “ p´1qn σ bn ¨ bn ¨ σ ´1 : Abn Ñ A,   deg mn “ 2 ´ n,       n ě 0,
+                               `     η        σ´1  ˘
+                         η “ k Ñ Ar1s Ñ A ,              deg η “ 0,
+                               `      σ        v   ˘
+                         v “ A Ñ Ar1s Ñ k ,              deg v “ 0.
+In these terms Definition 1.2 becomes
+1.3 Definition. A strict-unit-complemented curved A8 -algebra pA, pmn qně0 , η, vq consists
+of a graded k-module A, maps mn : Abn Ñ A of degree 2 ´ n (operations) for n ě 0, a
+degree 0 map η : k Ñ A (strict unit) and a degree 0 map v : A Ñ k (splitting of the unit)
+such that
+         ÿ
+              p´1qjp`q p1bj b mp b 1bq q ¨ mj`1`q “ 0 : Abn Ñ A,    @ n ě 0,          (1.2)
+        j`p`q“n
+
+       p1 b ηqm2 “ 1A ,    pη b 1qm2 “ 1A , p1ba b η b 1bc qma`1`c “ 0 if a ` c ‰ 1,
+                                          η ¨ v “ 1k .
+
+                                                  2
+   Restricting the above notion we get
+
+1.4 Definition. A unit-complemented curved algebra pA, m2 , m1 , m0 , η, vq is a strict-unit-
+complemented curved A8 -algebra A with the strict unit η and with mn “ 0 for n ą 2.
+
+   For such algebra A equations (1.2) reduce to the system
+
+             p1 b m2 qm2 “ pm2 b 1qm2 ,    m2 m1 “ p1 b m1 ` m1 b 1qm2 ,
+                        2
+                      m1 “ pm0 b 1 ´ 1 b m0 qm2 ,    m0 m1 “ 0,
+              p1 b ηqm2 “ 1,    pη b 1qm2 “ 1,    ηm1 “ 0,      ηv “ 1k ,
+
+which tells that A is a unital associative graded algebra pA, m2 , ηq with a degree 1 deriva-
+tion m1 , whose square is an inner derivation – commutator with an element m0 (curvature)
+of degree 2 and m0 m1 “ 0. A direct complement Ā “ Ker v to the k-submodule η : k ֒Ñ A
+is chosen.
+    The following example of a unit-complemented curved algebra was considered by Posit-
+selski in [Pos11, Section 0.6], see also Polishchuk [Pol].
+
+1.5 Example. Let M be a smooth manifold, let E Ñ M be a smooth vector bundle,
+k “ R, denote
+                     Ωk pEq “ ΓpE b ^k T ˚ Mq,  k P N.
+Let ∇ : Ω0 pEq Ñ Ω1 pEq be a connection on E which is viewed as a covariant exterior
+derivative ∇ : Ωk pEq Ñ Ωk`1 pEq such that
+
+            @ τ P Ω‚ pEq @ ω P Ω‚ pMq       pτ ωq∇ “ p´1qω pτ ∇q ¨ ω ` τ ¨ pωdq.
+
+    The category of vector bundles on M is Cartesian closed. The evaluation map ev :
+E ˆ End E Ñ E leads to the action Ωk pEq b Ωn pEnd Eq Ñ Ωk`n pEq. Moreover, elements
+h P An “ Ωn pEnd Eq can be identified with Ω‚ pMq-linear maps h : Ωk pEq Ñ Ωk`n pEq,
+thus, pτ ωqh “ p´1qn|ω| pτ hqω. For instance, the curvature 2-form ´m0 “ ∇2 is a Ω‚ pMq-
+linear map, hence an element of Ω2 pEnd Eq.
+    The graded algebra A‚ “ Ω‚ pEnd Eq equipped with the derivation phqdA “ h ¨ ∇ ´
+p´1qh ∇ ¨ h (which is a covariant exterior derivative on the vector bundle End E) and with
+the curvature element m0 P A2 is a curved algebra since
+
+                           phqd2A “ m0 h ´ hm0 ,     pm0 qdA “ 0.
+
+The latter equation is the Bianchi identity.
+
+   A morphism between curved A8 -algebras A and B should be given by a family of
+components fn : Ar1sbn Ñ Br1s, n ě 0. The obtained matrix entries
+                        ÿ
+                 fnk “        fi1 b fi2 b ¨ ¨ ¨ b fik : Ar1sbn Ñ Br1sbk
+                        i1 `¨¨¨`ik “n
+
+
+                                               3
+define a map f : Ar1sT ě Ñ Br1sT̂ ě , which in general does not factor through Br1sT ě .
+The equation f b “ bf , which we write as
+              ÿ                                    ÿ
+                    pfi1 b fi2 b ¨ ¨ ¨ b fik qbB
+                                               k “   p1br b bA     bt
+                                                             k b 1 qfr`1`t ,
+              i1 `¨¨¨`ik “n                                r`k`t“n
+
+also makes sense under some additional assumptions (like extra filtration [FOOO09] or
+topological structure of k [Pos12]). We shall consider only curved algebras B, which
+insures that the sum in the left hand side is finite. Moreover, we assume that components
+fn vanish for n ą 1 and f0 is of the form
+                                     `    f        η       ˘
+                                f0 “ k Ñ k Ñ Br1s ,                                 (1.3)
+where deg f “ 1. The latter assumption was made in order to deal with augmented
+coalgebras in bar and cobar constructions. Which does not exclude that similar results
+could be obtained under weaker assumptions.
+1.6 Definition. A morphism of unit-complemented curved algebras f : A Ñ B is a pair
+pf1 , f q consisting of k-linear maps f1 : Ar1s Ñ Br1s of degree 0 and f : k Ñ k of degree 1
+such that
+          pf1 b f1 qbB    A
+                     2 “ b2 f1 ,         f1 bB    A
+                                             1 “ b1 f1 ,       bB    A
+                                                                0 “ b0 f1 ,      η A f1 “ η B .     (1.4)
+The composition h : A Ñ C of morphisms f : A Ñ B and g : B Ñ C is h1 “ f1 g1 ,
+h “ g ` f.
+   Under assumption (1.3) the expected conditions
+                              f1 bB              B              B    A
+                                  1 ` pf0 b f1 qb2 ` pf1 b f0 qb2 “ b1 f1 ,
+                        bB       B              B    A
+                         0 ` f0 b1 ` pf0 b f0 qb2 “ b0 f1 ,          h0 “ g0 ` f0 g1
+reduce to the given ones. In fact, f P k1 implies f 2 “ 0 due to graded commutativity of
+k, see Definition 0.1.
+    The last equation of (1.4) tells that f1 preserves the unit. These equations can be
+rewritten for conventional k-linear maps
+                  `     σ        f1        σ´1    ˘
+             f1 “ A Ñ Ar1s Ñ Br1s Ñ B ,                            deg f1 “ 0,
+                  `    f0       σ ´1   ˘   `    f       η    ˘
+             f0 “ k Ñ Br1s Ñ B “ k Ñ k Ñ B ,                       deg f0 “ 1,
+as follows.
+1.7 Definition. A morphism of unit-complemented curved algebras f : A Ñ B is a pair
+pf1 , f q consisting of k-linear maps f1 : A Ñ B of degree 0 and f : k Ñ k of degree 1 such
+that
+         pf1 b f1 qmB    A
+                    2 “ m2 f1 ,         f1 mB    A
+                                            1 “ m1 f1 ,         mB    A
+                                                                 0 “ m0 f1 ,       η A f1 “ η B .
+The composition h : A Ñ C of morphisms f : A Ñ B and g : B Ñ C is h1 “ f1 g1 ,
+h “ g ` f . The unit morphism is pid, 0q. The category of unit-complemented curved
+algebras is denoted UCCAlg.
+   In particular, f1 : A Ñ B is a morphism of unital associative graded algebras.
+
+                                                    4
+1.8.   Curved coalgebras. Now we define curved coalgebras of various kinds.
+1.9 Definition. A strict-counit-complemented curved A8 -coalgebra pC, pξn qně0 , ε, wq con-
+sists of a graded k-module C, degree 1 maps ξn : Cr´1s Ñ Cr´1sbn (cooperations) for
+n ě 0, a degree ´1 map ε : Cr´1s Ñ k (strict counit) and a degree 1 map w : k Ñ Cr´1s
+(splitting of the counit) such that
+              ÿ
+                    ξr`1`t p1br b ξk b 1bt q “ 0 : Cr´1s Ñ Cr´1sbn , @ n ě 0,         (1.5)
+           r`k`t“n
+
+  ξ2 p1 b εq “ ´1Cr´1s ,   ξ2 pε b 1q “ 1Cr´1s , ξa`1`c p1ba b ε b 1bc q “ 0 if a ` c ‰ 1,
+                               w ¨ ε “ 1k ,     wξ2 “ ´w b w.
+                                                       ě            bn
+                                             ś XTbn “ ‘ně0 X
+    For any graded k-module X its tensor algebra                       is naturally embedded
+                                        ě                         ě
+into its completed tensor algebra X T̂ “ ně0 X , ι : XT ֒Ñ X T̂ ě . An arbitrary
+ι-derivation ξ : XT ě Ñ X T̂ ě is determined by its restriction to generators ξˇ : X Ñ X T̂ ě .
+In particular, the collection pξn qně0 amounts to a degree 1 ι-derivation ξ : Cr´1sT ě Ñ
+Cr´1sT̂ ě and equations (1.5) can be interpreted as ξ 2 “ 0.
+    Getting rid of the shift r´1s we rewrite the above via maps
+           δn “ p´1qn σ ´1 ¨ ξn ¨ σ bn : C Ñ C bn ,   deg δn “ 2 ´ n,        n ě 0,
+                             ` σ´1              ε   ˘
+                       ε “ C Ñ Cr´1s Ñ k ,                 deg ε “ 0,
+                             `     w           σ    ˘
+                      w “ k Ñ Cr´1s Ñ C ,                  deg w “ 0.
+In these terms Definition 1.9 becomes
+1.10 Definition. A strict-counit-complemented curved A8 -coalgebra pC, pδn qně0 , ε, wq
+consists of a graded k-module C, maps δn : C Ñ C bn of degree 2 ´ n (cooperations) for
+n ě 0, a degree 0 map ε : C Ñ k (strict counit) and a degree 0 map w : k Ñ C (splitting
+of the counit) such that
+              ÿ
+                   p´1qr`ktδr`1`t p1br b δk b 1bt q “ 0 : C Ñ C bn , @ n ě 0,     (1.6)
+           r`k`t“n
+
+       δ2 p1 b εq “ 1C ,   δ2 pε b 1q “ 1C , δa`1`c p1ba b ε b 1bc q “ 0 if a ` c ‰ 1,
+                                  w ¨ ε “ 1k ,  wδ2 “ w b w.
+   Restricting the above notion and adding a conilpotency condition we get
+1.11 Definition. A curved augmented coalgebra pC, δ2 , δ1 , δ0 , ε, wq is a strict-counit-com-
+plemented curved A8 -coalgebra C with δn “ 0 for n ą 2 such that pC̄ “ Ker ε, δ̄2 q is
+conilpotent.
+   For such coalgebra C equations (1.6) reduce to the system
+                   δ2 p1 b δ2 q “ δ2 pδ2 b 1q,    δ1 δ2 “ δ2 p1 b δ1 ` δ1 b 1q,
+                              2
+                            δ1 “ δ2 p1 b δ0 ´ δ0 b 1q,       δ1 δ0 “ 0,
+    δ2 p1 b εq “ 1C ,     δ2 pε b 1q “ 1C ,     δ1 ε “ 0,       w ¨ ε “ 1k ,    wδ2 “ w b w,
+
+                                               5
+which tells that C is a counital coassociative graded coalgebra pC, δ2 , εq with a degree 1
+coderivation δ1 , whose square is an inner coderivation determined by a functional δ0 :
+C Ñ k (curvature) of degree 2 and δ1 δ0 “ 0. The degree 0 map w : k Ñ C is a
+homomorphism of graded coalgebras, the augmentation of C. In particular, kw ֒Ñ C is
+a direct complement to C̄ “ Ker ε. The non-counital graded coalgebra C̄ equipped with
+the comultiplication
+                          δ̄2 “ δ2 ´ 1 b w ´ w b 1 : C̄ Ñ C̄ b C̄
+is conilpotent by assumption, that is,
+                                       ¯ pnq : C̄ Ñ C̄ bn q “ C̄.
+                             ď
+                                Kerp∆
+                                  ną1
+
+   A morphism of curved A8 -coalgebras g : C Ñ D should be a dg-algebra morphism
+g : Cr´1sT ě Ñ Dr´1sT̂ ě, or, equivalently, a family of k-linear degree 0 maps gn :
+Cr´1s Ñ Dr´1sbn, n ě 0, satisfying the equation gξ “ ξg. However, to give sense to this
+equation in the form
+   ÿ                               ÿ
+        gr`1`t p1br b ξk b 1bt q “       ξk pgi1 b gi2 b ¨ ¨ ¨ b gik q : Cr´1s Ñ Dr´1sbn,
+ r`k`t“n                                   i1 `¨¨¨`ik “n
+
+one has to make additional assumptions. We shall assume that C is a curved coalgebra
+and gn vanish for n ą 1. Moreover, we assume that g1 preserves the splitting w:
+1.12 Definition. A morphism of curved augmented coalgebras g : C Ñ D is a pair pg1 , g0 q
+consisting of k-linear maps g1 : Cr´1s Ñ Dr´1s and g0 : Cr´1s Ñ k of degree 0 such
+that
+               ξ2C pg1 b g1 q “ g1 ξ2D ,         ξ1C g1 ` ξ2C pg0 b g1 ` g1 b g0 q “ g1 ξ1D ,
+            ξ0C ` ξ1C g0 ` ξ2C pg0 b g0 q “ g1 ξ0D ,           g1 εD “ εC ,       w C g1 “ w D .
+The composition h : C Ñ E of morphisms f : C Ñ D and g : D Ñ E is given by
+h1 “ f1 g1 , h0 “ f0 ` f1 g0 .
+   Rewriting this definition in terms of maps
+                    ` σ´1             g1                         σ  ˘
+              g1 “ C Ñ Cr´1s Ñ Dr´1s                              ÑD ,          deg g1 “ 0,
+                    ` σ´1             g0   ˘
+              g0 “ C Ñ Cr´1s Ñ k ,                                              deg g0 “ 1,
+we get
+1.13 Definition. A morphism of curved augmented coalgebras g : C Ñ D is a pair pg1 , g0 q
+consisting of k-linear maps g1 : C Ñ D of degree 0 and g0 : C Ñ k of degree 1 such that
+              δ2C pg1 b g1 q “ g1 δ2D ,          δ1C g1 ` δ2C pg0 b g1 ´ g1 b g0 q “ g1 δ1D ,
+            δ0C ´ δ1C g0 ´ δ2C pg0 b g0 q “ g1 δ0D ,           g1 ε D “ ε C ,     w C g1 “ w D .
+The composition h : C Ñ E of morphisms f : C Ñ D and g : D Ñ E is given by h1 “ f1 g1 ,
+h0 “ f0 `f1 g0 . The unit morphism is pid, 0q. The category of curved augmented coalgebras
+is denoted CACoalg.
+
+                                                           6
+    In particular, g1 is a morphism of augmented graded coalgebras. Actually, g0 occurs
+in the equations only as its restriction g01 “ g0 |C̄ and validity of the equations does not
+depend on g “ wg0 P k1 . In fact, with the notation
+                                              δ2            prC b prC
+                        δ̄2C “ C̄ Ă Ñ C
+                              `                                             ˘
+                                               ÑC bC               Ñ C̄ b C̄ ,
+
+we have
+                        wδ2C pg0 b 1 ´ 1 b g0 q “ pwg0 qw ´ wpwg0 q “ 0,
+which implies that
+
+               δ2C pg0 b 1 ´ 1 b g0 q “ prC pδ̄2C ` 1 b w ` w b 1qpg0 b 1 ´ 1 b g0 q
+                                                                                          (1.7)
+                                     “ prC δ̄2C pg0 b 1 ´ 1 b g0 q.
+
+Since
+                                   wδ2C pg0 b g0 q “ pwg0 q2 “ 0,
+we find that
+
+           δ2C pg0 b g0 q “ prC pδ̄2C ` 1 b w ` w b 1qpg0 b g0 q “ prC δ̄2C pg0 b g0 q.
+
+Thus Definition 1.13 can be reformulated as follows.
+
+1.14 Definition. A morphism of curved augmented coalgebras g : C Ñ D is a triple
+pg1 , g01 , gq consisting of a homomorphism of augmented graded coalgebras g1 : C Ñ D, a
+k-linear map g01 : C̄ Ñ k of degree 1 and an element g P k1 (of degree 1) such that
+
+                      δ1C g1 ` prC δ̄2C pg01 b g1 ´ g1 b g01 q “ g1 δ1D : C Ñ D̄,
+                           δ0C ´ δ1C g01 ´ prC δ̄2C pg01 b g01 q “ g1 δ0D : C Ñ k.
+
+The composition h : C Ñ E of morphisms f : C Ñ D and g : D Ñ E is given by h1 “ f1 g1 ,
+h10 “ f01 ` f1 g01 , h “ f ` g. The unit morphism is pid, 0, 0q.
+
+
+2.      Bar and cobar constructions
+We are going to prove existence of two functors between categories of curved algebras and
+curved coalgebras, generalizing the well known bar and cobar constructions.
+
+2.1. Bar-construction. Let us construct a functor Bar : UCCAlg Ñ CACoalg, the
+bar-construction. Let A “ pA, pbn qně0 , η, vq be a strict-unit-complemented curved A8 -al-
+gebra. The shift Ār1s of the k-submodule Ā “ Ker v Ă A is the image of an idempotent
+1 ´ v ¨ η : Ar1s Ñ Ar1s, which we write as the projection pr “ 1 ´ v ¨ η : Ar1s Ñ Ar1s.
+Define Bar A as Ār1sT ě equipped with the cut comultiplication δ2Bar A , the counit εBar A “
+
+
+                                                   7
+pr0 : Ār1sT ě Ñ Ār1sT 0 “ k, the splitting wBar A “ in0 : k “ Ār1sT 0 ֒Ñ Ār1sT ě , the
+degree 1 coderivation δ1Bar A “ b̄ : Ār1sT ě Ñ Ār1sT ě given by its components
+                                              bn         pr
+               b̄n “ Ār1sbn Ă Ñ Ar1sbn Ñ Ar1s Ñ Ār1s ,
+                    `                                             ˘
+                                                                         n ě 0,
+and a degree 2 functional
+                                                            b̌          v
+                   δ0Bar A “ ´ Ār1sT ě Ă Ñ Ar1sT ě
+                              `                                              ˘
+                                                             Ñ Ar1s        Ñk .
+
+Clearly, wBar A is a graded coalgebra homomorphism and the coalgebra Ār1sT ě “ Ār1sT ą
+with the cut comultiplication is conilpotent.
+   Let us verify the necessary identities. Both sides of the equation
+              pδ1Bar A q2 “ δ2Bar A p1 b δ0Bar A ´ δ0Bar A b 1q : Ār1sT ě Ñ Ār1sT ě
+are coderivations. Hence, the equation is equivalent to its composition with pr1 :
+Ār1sT ě Ñ Ār1s. That is, to
+           ÿ
+                 p1br b b̄k b 1bt qb̄r`1`t “ bn´1 v b 1 ´ 1 b bn´1 v : Ār1sbn Ñ Ār1s
+         r`k`t“n
+
+for all n ě 0. This holds true due to computation
+     ÿ
+          p1br b bk p1 ´ vηq b 1bt qbr`1`t pr
+  r`k`t“n
+
+                    “ ´p1 b bn´1 vηqb2 pr ´pbn´1 vη b 1qb2 pr “ bn´1 v b 1 ´ 1 b bn´1 v.
+   Furthermore,
+                                               b̄                b̌         v
+                δ1Bar A δ0Bar A “ ´ Ār1sT ě    Ñ Ār1sT ě
+                                   `                                           ˘
+                                                                  Ñ Ar1s     Ñk
+vanishes due to
+       ÿ
+  ´        p1br b bk p1 ´ vηq b 1bt qbr`1`t v
+    r`k`t“n
+
+     “ p1 b bn´1 vηqb2 v ` pbn´1 vη b 1qb2 v “ v b bn´1 v ´ bn´1 v b v “ 0 : Ār1sbn Ñ k,
+because Ār1sv “ 0. Thus the object Bar A of CACoalg is well-defined.
+   Let us describe the functor Bar : UCCAlg Ñ CACoalg on morphisms. It takes a
+morphism f “ pf1 , f0 q : A Ñ B to the morphism
+                         Bar f “ g “ pg1 , g0 q : Ār1sT ě Ñ B̄r1sT ě,
+where the coalgebra homomorphism Bar1 f “ g1 “ f¯ is specified by its components
+                                            f1      1´v¨η
+                     f¯1 “ Ār1s Ă Ñ Ar1s Ñ Br1s
+                          `                                    ˘
+                                                       Ñ B̄r1s ,
+                               f0      1´v¨η
+                                                                                 (2.1)
+                      ¯
+                          `                      ˘
+                     f0 “ k Ñ Br1s        Ñ B̄r1s “ 0,
+
+                                                    8
+and the degree 1 functional is
+                                                                                fˇ                v
+                   Bar0 f “ g0 “ Ār1sT ě Ă Ñ Ar1sT ě
+                                `                                                                   ˘
+                                                                                 Ñ Br1s           Ñk .        (2.2)
+
+Notice that the coalgebra homomorphism f¯ is strict, that is, it has only one non-vanishing
+component – the first. Thus, f¯ preserves the number of tensor factors,
+
+                             f¯| “ f¯1bn : Ār1sbn Ñ B̄r1sbn,                        n ě 0.
+
+In particular, wBar A f¯ “ wBar B .
+   Let us check that g is indeed a morphism of CACoalg. It is required that
+
+                                   b̄A g1 ` ∆pg0 b g1 ´ g1 b g0 q “ g1 b̄B .
+
+All terms of this equation are f¯-coderivations. Hence, the equation follows from its
+composition with pr1 :
+
+                      b̄A fˇ¯ ` ∆pg0 b fˇ¯ ´ fˇ¯ b g0 q “ f¯ˇb̄B : Ār1sT ě Ñ B̄r1s,
+
+that is, for all n ě 0
+
+  b̄n f¯1 ` f0 v b f¯n ` f1 v b f¯n´1 ´ f¯n b f0 v ´ f¯n´1 b f1 v
+                                                       pf¯i b f¯i b ¨ ¨ ¨ b f¯i qb̄k : Ār1sbn Ñ B̄r1s.
+                                                ÿ
+                                          “                             1   2                 k
+                                                    i1 `¨¨¨`ik “n
+
+In detail,
+                         ÿ `                              ˘
+  bn p1 ´ vηqf1 pr `        fi1 v b fi2 pr ´fi1 pr bfi2 v
+                       i1 `i2 “n
+                                                            ÿ
+                                                    “                 rfi1 p1 ´ vηq b ¨ ¨ ¨ b fik p1 ´ vηqsbk pr .
+                                                        i1 `¨¨¨`ik “n
+
+Cancelling the summands without v we reduce the equation to the valid identity
+   ÿ `                                ˘    ÿ “                                         ‰
+         fi1 v b fi2 pr ´fi1 pr bfi2 v “ ´    pfi1 vη b fi2 qb2 pr `pfi1 b fi2 vηqb2 pr .
+  i1 `i2 “n                                               i1 `i2 “n
+
+   Another equation to prove,
+
+                       b̌A v ` b̄A fˇv ` ∆pfˇv b fˇvq “ f¯b̌B v : Ār1sT ě Ñ k,
+
+is written explicitly as
+                                   ÿ
+  bn v ` bn p1 ´ vηqf1 v `                fi1 v b fi2 v
+                              i1 `i2 “n
+                                        ÿ
+                              “                 rfi1 p1 ´ vηq b ¨ ¨ ¨ b fik p1 ´ vηqsbk v : Ār1sbn Ñ k.
+                                    i1 `¨¨¨`ik “n
+
+
+
+                                                             9
+Cancelling the first and the third summands as well as summands that contain v only at
+the end, we obtain the valid equation
+    ÿ                               ÿ “                                                            ‰
+              fi1 v b fi2 v “ ´        pfi1 vη b fi2 qb2 v ` pfi1 b fi2 vηqb2 v ` pfi1 v b fi2 vqηv .
+  i1 `i2 “n                       i1 `i2 “n
+
+
+   The identity morphism f “ pid, 0q is mapped to the identity morphism Bar f “ pid, 0q.
+Let us verify that Bar agrees with the composition. If h “ f g in UCCAlg, h1 “ f1 g1 ,
+h0 “ g0 ` f0 g1 , then h̄ “ f¯ḡ. In fact, the equation
+
+                                        pf¯i1 b f¯i2 b ¨ ¨ ¨ b f¯ik qḡk “ h̄n
+                                 ÿ
+
+                                  i1 `¨¨¨`ik “n
+
+
+has the only non-vanishing realization f¯1 ḡ1 “ h̄1 . Furthermore,
+
+                                     Bar0 f ` pBar1 f q ¨ Bar0 g “ Bar0 h
+
+since
+                                       fˇv ` f¯ǧv “ ȟv : Ār1sT ě Ñ k.
+In fact, in arity n the left hand side is
+
+                     fn v ` fn p1 ´ vηqg1 v ` δn,0 g0 v “ pfn g1 ` δn,0 g0 qv “ hn v.
+
+The functor Bar : UCCAlg Ñ CACoalg (the bar-construction) is described.
+
+2.2. Cobar-construction. Let us construct a functor Cobar : CACoalg Ñ UCCAlg,
+the cobar-construction. Let C “ pC, pξnqně0 , ε, wq be a strict-counit-complemented
+curved A8 -coalgebra. The shift C̄r´1s of the k-submodule C̄ “ Ker ε Ă C is the im-
+age of an idempotent 1 ´ ε ¨ w : Cr´1s Ñ Cr´1s, which we write as the projection
+pr “ 1 ´ ε ¨ w : Cr´1s Ñ C̄r´1s. Define Cobar C as C̄r´1sT ě equipped with the multipli-
+cation mCobar
+         2
+               C
+                  in the tensor algebra, the unit η Cobar C “ in0 : k “ C̄r´1sT 0 ֒Ñ C̄r´1sT ě ,
+the splitting vCobar C “ pr0 : C̄r´1sT ě Ñ C̄r´1sT 0 “ k, the degree 1 derivation
+mCobar
+  1
+       C
+         “ ξ¯ : C̄r´1sT ě Ñ C̄r´1sT ě given by its components
+                                                  ξn                prbn
+               ξ¯n “ C̄r´1s Ă Ñ Cr´1s              Ñ Cr´1sbn          Ñ C̄r´1sbn ,
+                    `                                                           ˘
+                                                                                      n ě 0,
+
+and a degree 2 element
+                                                            ÿ
+                             mCobar
+                              0
+                                    C
+                                      “ ´w b w ´                  wξn P C̄r´1sT̂ ě.
+                                                            ně0
+
+
+For general curved A8 -coalgebra C the element mCobar
+                                                    0
+                                                        C
+                                                           does not belong to C̄r´1sT ě ,
+however, if C is a curved augmented coalgebra, then it does. Conilpotency of C̄ is not
+needed for existence of Cobar C. Let us verify necessary identities.
+
+                                                       10
+   If n ‰ 2, then ξ¯n “ ξn ˇC̄r´1s . Furthermore,
+                           ˇ
+
+
+              ξ¯2 “ ξ2 ˇC̄r´1s ¨ rp1 ´ εwq b p1 ´ εwqs “ ξ2 ˇC̄r´1s ` 1 b w ´ w b 1.
+                       ˇ                                    ˇ
+
+
+Extension of this map satisfies
+
+ ξ¯2 “ ξ2 rp1 ´ εwq b p1 ´ εwqs “ ξ2 ` 1 b w ´ w b 1 ´ εpw b wq : Cr´1s Ñ Cr´1sb2. (2.3)
+
+Both sides of the equation
+
+                     pmCobar
+                       1      q “ pmCobar
+                             C 2
+                                    0
+                                          C
+                                            b 1 ´ 1 b mCobar
+                                                       0
+                                                             C
+                                                               qmCobar
+                                                                 2
+                                                                       C
+
+
+are derivations. It is equivalent to its restriction to generators C̄r´1s:
+
+        ξ¯r`1`t p1br b ξ¯k b 1bt q “ pmCobar
+   ÿ
+                                       0
+                                             C
+                                               qn´1 b 1 ´ 1 b pmCobar
+                                                                0
+                                                                      C
+                                                                        qn´1 : C̄r´1s Ñ C̄r´1sbn .
+r`k`t“n
+                                                                                            (2.4)
+Let us prove this for
+
+          pmCobar
+            0
+                  C
+                    q2 “ ´w b w ´ wξ2 “ 0,          pmCobar
+                                                      0
+                                                            C
+                                                              qn´1 “ ´wξn´1     if n ‰ 3.
+
+In fact, (2.4) is obvious for n “ 0. It says for n “ 1 that
+
+ξ12 ` ξ¯2p1 b ξ0 ` ξ0 b 1q “ p1 b w ´ w b 1qp1 b ξ0 ` ξ0 b 1q “ pwξ0q ´ ξ0 w ` ξ0 w ´ pwξ0q “ 0
+
+as it has to be. If n “ 2 or n ě 4, then the left hand side of (2.4) is
+
+ ξ1 ξn ` ξ¯2 pξn´1 b 1 ` 1 b ξn´1 q ` ¨ ¨ ¨ ` ξn´1   1br b ξ¯2 b 1bt ` . . .
+                                                   ÿ
+
+                                                r`2`t“n
+
+ “ p1 b w ´ w b 1qpξn´1 b 1 ` 1 b ξn´1 q
+                        ÿ
+               ` ξn´1        p1bpr`1q b w b 1bt ´ 1br b w b 1bp1`tq q
+                           r`2`t“n
+
+ “ ´ξn´1 b w ` 1 b wξn´1 ´ wξn´1 b 1 ´ w b ξn´1 ` ξn´1 p1bpn´1q b w ´ w b 1bpn´1q q
+ “ 1 b wξn´1 ´ wξn´1 b 1,
+
+as claimed. If n “ 3, then the left hand side of (2.4) is
+
+   ξ1 ξ3 ` ξ¯2 pξ¯2 b 1 ` 1 b ξ¯2 q ` . . .
+    “ pξ2 ` 1 b w ´ w b 1qrpξ2 ´ w b 1q b 1 ` 1 b pξ2 ` 1 b wqs ´ ξ2 pξ2 b 1 ` 1 b ξ2 q
+    “ 1 b pwξ2 ` w b wq ´ pwξ2 ` w b wq b 1 “ 0,
+
+as claimed.
+
+
+
+                                               11
+   The expression mCobar
+                      0
+                           C Cobar C
+                            m1       is a well-defined element of C̄r´1sT̂ ě. Its n-th com-
+ponent is
+                                 ¯n´1 ` wξ¯n´1 b w ´           wξr`1`t p1br b ξ¯k b 1bt q
+                                                          ÿ
+ mCobar
+   0
+        C Cobar C
+          m1      pr n  “ ´w b w ξ
+                                                                   r`k`t“n
+
+  “ ´w b wξ¯n´1 ` wξ¯n´1 b w ´ wξn´1
+                                                ÿ
+                                                               bpr`1q
+                                                          p1            b w b 1bt ´ 1br b w b 1bp1`tq q
+                                            r`2`t“n
+
+  “ ´w b wξ¯n´1 ` wξ¯n´1 b w ´ wξn´1 p1bpn´1q b w ´ w b 1bpn´1q q.                                 (2.5)
+
+If n ‰ 3, then ξ¯n´1 “ ξn´1 and the obtained expression equals
+
+               ´w b wξn´1 ` wξn´1 b w ´ wξn´1 b w ` w b wξn´1 “ 0.
+
+If n “ 3, then (2.5) equals
+
+´w b rwp1 b w ´ w b 1qs ` rwp1 b w ´ w b 1qs b w “ w b w b wp´1 ´ 1 ` 1 ` 1q “ 0.
+
+Thus mCobar
+       0
+            C Cobar C
+             m1         “ 0. We obtain a map Ob CACoalg Ñ Ob UCCAlg.
+  Let us describe the functor Cobar : CACoalg Ñ UCCAlg on morphisms. It takes a
+morphism g “ pg1 , g0 q : C Ñ D to the morphism
+
+                      Cobar g “ f “ pf1 , f0 q : C̄r´1sT ě Ñ D̄r´1sT ě ,
+
+where the algebra homomorphism Cobar1 g “ f1 “ ḡ is specified by its components
+                          `                  g1             pr         ˘
+               ḡ1 “ g1 “ C̄r´1s Ă Ñ Cr´1s Ñ Dr´1s Ñ D̄r´1s ,
+                                             g0
+                                                                                 (2.6)
+               ḡ0 “ g01 “ C̄r´1s Ă Ñ Cr´1s Ñ k ,
+                          `                        ˘
+
+and the degree 1 element is
+                                  w                  ǧ                     pr T ě
+                                                      Ñ Dr´1sT ě               Ñ D̄r´1sT ě ,
+                           `                                                              ˘
+            Cobar0 g “ f0 “ k      Ñ Cr´1s
+
+which we write as wḡˇ extending the notation. This element has the only non-vanishing
+component
+                  `     w           g0   ˘
+             f00 “ k Ñ Cr´1s Ñ k “ wg0.
+
+In fact,
+                   `    w             g1                   pr          ˘
+              f01 “ k    Ñ Cr´1s       Ñ Dr´1s                 Ñ D̄r´1s “ wg1 pr “ 0.
+
+Thus,
+                                       w                   in0
+                                                           g0
+                                                     Ñ k Ă Ñ D̄r´1sT ě ,
+                                `                                     ˘
+                 Cobar0 g “ f0 “ k         Ñ Cr´1s
+                                `      w         g0  ˘
+                 Cobar g “ f “ k           ÑC     Ñ k “ g.                                         (2.7)
+
+                                                12
+   Let us check that f is indeed a morphism of UCCAlg. It is required that
+                                                                  ¯
+                                  ḡ ξ¯ ` pḡ b f0 ´ f0 b ḡqm2 “ ξḡ.
+
+The second term vanishes, but this form of equation is easier to deal with. All terms
+of this equation are ḡ-derivations. Hence, the equation is equivalent to its restriction to
+C̄r´1s:
+                                                     ˇ¯ : C̄r´1s Ñ D̄r´1sT ě ,
+                   ḡˇξ¯ ` pḡˇ b f0 ´ f0 b ḡˇqm2 “ ξḡ
+which means that for all n ě 0
+
+  ḡ1 ξ¯n ` pḡn b wg0 ` ḡn´1 b wg1 pr ´wg0 b ḡn ´ wg1 pr bḡn´1qm2
+                                             ξ¯k pḡi b ḡi b ¨ ¨ ¨ b ḡi q : C̄r´1s Ñ D̄r´1sbn .
+                                        ÿ
+                                  “                         1          2             k
+                                      i1 `¨¨¨`ik “n
+
+When written explicitly,
+
+  g1 p1 ´ εwqξn prbn
+  ` pgn prbn bwg0 ` gn´1 prbpn´1q bwg1 pr ´wg0 b gn prbn ´wg1 pr bgn´1 prbpn´1q qm2
+     ÿ                                  ÿ `
+            ξk pgi1 b¨ ¨ ¨bgik q prbn `     gi1 bwgi2 ´wgi1 bgi2 prbn : C̄r´1s Ñ D̄r´1sbn ,
+                                                                ˘
+“
+   i1 `¨¨¨`ik “n                         i1 `i2 “n
+
+it becomes obvious.
+    Another equation must hold,
+
+   ´w b w ´ wξˇ ´ wḡˇξ¯ ´ pwḡˇ b wḡˇqm2 “ ´wḡˇ b wḡˇ ´
+                                                                             ÿ
+                                                                                   wξk ḡˇbk : k Ñ D̄r´1sT ě.
+                                                                             kě0
+
+After cancelling two summands and changing the sign the equation is written as
+
+    δn,2 w b w ` wξn ` wḡ1 ξ¯n “
+                                  ÿ
+                                        wξk pḡi1 b ḡi2 b ¨ ¨ ¨ b ḡik q : k Ñ D̄r´1sbn.
+                                       i1 `¨¨¨`ik “n
+
+Explicitly:
+
+      δn,2 w b w ` wξn ` wg1 p1 ´ εwqξ¯n “
+                                                            ÿ
+                                                                       wξk pgi1 b gi2 b ¨ ¨ ¨ b gik q prbn .
+                                                       i1 `¨¨¨`ik “n
+
+
+Cancelling wg1 ξ¯n against the right hand side we come to the valid equation
+
+                           δn,2 w b w ` wξn ´ wξ¯n “ 0 : k Ñ D̄r´1sbn .
+
+In fact, ξ¯n “ ξn for n ‰ 2 and the equation is obvious. For n “ 2 we have by (2.3)
+
+                   w b w ` wξ2 ´ wξ2 ´ wp1 b wq ` wpw b 1q ` wεpw b wq “ 0.
+
+                                                       13
+    The identity morphism g “ pid, 0q is mapped to the identity morphism Cobar g “
+                                                                     ` f   g   ˘
+                                                                        Ý DÑ
+pid, 0q. Let us verify that Cobar agrees with the composition. If h “ C Ñ  Ý E in
+CACoalg, h1 “ f1 g1 , h0 “ f0 ` f1 g0 , then
+
+                             pCobar1 f q ¨ Cobar1 g “ f¯ḡ “ h̄ “ Cobar1 h.
+
+In fact, the equation
+
+                                  f¯k pḡi1 b ḡi2 b ¨ ¨ ¨ b ḡik q “ h̄n : C̄r´1s Ñ Ēr´1sbn
+                   ÿ
+
+                  i1 `¨¨¨`ik “n
+
+for n “ 1 holds due to
+
+              f¯1 ḡ1 “ f1 p1 ´ εwqg1 pr “ f1 g1 pr “ h1 pr “ h̄1 : C̄r´1s Ñ Ēr´1s,
+
+and for n “ 0 it holds due to
+
+             f¯0 ` f¯1 ḡ0 “ f0 ` f1 p1 ´ εwqg0 “ f0 ` f1 g0 “ h0 “ h̄0 : C̄r´1s Ñ k.
+
+     Furthermore,
+                             Cobar0 g ` pCobar0 f q ¨ Cobar1 g “ Cobar0 h
+since
+                                     wḡˇ ` wfˇ¯ḡ “ wh̄
+                                                      ˇ : k Ñ Ēr´1sT ě .
+
+In fact, the n-th component of the left hand side is
+
+                                wf¯k pḡi1 b ḡi2 b ¨ ¨ ¨ b ḡik q : k Ñ Ēr´1sbn ,
+                         ÿ
+                 wḡn `
+                            i1 `¨¨¨`ik “n
+
+which for n “ 1 transforms to
+
+           wḡ1 ` wf¯1 ḡ1 “ wḡ1 ` wf1 p1 ´ εwqḡ1 “ wf1 g1 pr “ wh̄1 : k Ñ Ēr´1s,
+
+and for n “ 0 equals
+
+        wḡ0 ` wf¯0 ` wf¯1 ḡ0 “ wḡ0 ` wf¯0 ` wf1 p1 ´ εwqḡ0 “ wpf0 ` f1 g0 q pr “ wh̄0 .
+
+The functor Cobar : CACoalg Ñ UCCAlg (the cobar-construction) is described.
+
+
+3.      Adjunction
+We are showing that the two (bar and cobar) constructions are functors, adjoint to each
+other. The adjunction bijection will be the top row of the following diagram. The two
+
+
+
+                                                        14
+middle rows are natural transformations defined so that the two lower squares commute:
+           UCCAlgpC̄r´1sT ě, Aq                                   Ñ CACoalgpC, Ār1sT ěq
+                         X                                                        X
+
+
+                     Ó                                                       Ó
+                    ě
+    gr -algpC̄r´1sT , Aq ˆ grpkr´1s, kq               „
+                                                       Ñ gr - nuCoalgpC̄, Ār1sT ą q ˆ grpC, kr1sq
+                     ≀                                                        ≀       ¨pr ˆ id
+                      Ó                                                         Ó 1
+        grpC̄r´1s, Aq ˆ grpkr´1s, kq                  „
+                                                                Ñ grpC̄, Ār1sq ˆ grpC, kr1sq
+                     w
+                     w                                                         w
+                                                                               w
+                     w
+                     w                                                         w
+                                                                               w
+                     w                                                         w
+                                                      r1s
+grpC̄r´1s, Āq ˆ grpC̄r´1s, kq ˆ grpkr´1s, kq         „
+                                                       Ñ grpC̄, Ār1sq ˆ grpC̄, kr1sq ˆ grpk, kr1sq
+
+Notice that the set of morphisms of augmented graded coalgebras C Ñ Ār1sT ě is in bijec-
+tion with the set of morphisms of graded non-counital coalgebras gr - nuCoalgpC̄, Ār1sT ą q.
+The functor X ÞÑ XT ą “ ‘ną0 X bn has the structure of a comonad and T ą -coalge-
+bras are precisely conilpotent non-counital coalgebras [BLM08, Section 6.7]. Since C̄
+is conilpotent, the arrow ¨ pr1 ‘ id is a bijection by the well known lemma on Kleisli
+categories (generalized to multicategories in [BLM08, Lemma 5.3]). Thus the second
+horizontal map is a bijection as well. Morphisms f : C̄r´1sT ě Ñ A P UCCAlg and
+g : C Ñ Ār1sT ě P CACoalg are related as the following diagram shows. It consists
+of elements (morphisms of degree 0) of vertices of the previous diagram. For instance,
+g11 “ ǧ1 “ pf̌1 prqr1s “ f11 r1s, etc. Equivalently,
+                                 σ ´1 f̌1 pr “ ǧ1 σ ´1 : C̄ Ñ Ā,                               (3.1a)
+                                      ´1
+                                    σ f̌1 v “ g0 |C̄ : C̄ Ñ k,                                   (3.1b)
+                                         f “ wg0 : k Ñ k,                                        (3.1c)
+where all components are listed in
+                                     f                      Ñg
+
+                                      Ó                       Ó
+                                 pf1 , σf q            Ñ pg1 , g0 σq
+                                                                                                  (3.2)
+                                       Ó                       Ó
+                                 pf̌1 , σf q           Ñ pǧ1 , g0 σq
+
+                                      Ó                         Ó
+                                                  r1s
+                             pf̌1 pr, f̌1 v, σf q Ñ pǧ1 , g0 |C̄ σ, wg0 σq
+   We are going to show that systems of equations on pairs pf1 , σf q and pg1 , g0 σq saying
+that these pairs are morphisms of UCCAlg and CACoalg are equivalent. In fact, these
+
+                                                 15
+systems are
+                                 f̌1 mA     Cobar C
+                                      1 “ m̌1       f1 : C̄r´1s Ñ A,
+                                                                                                   (3.3)
+                                   mA    Cobar C
+                                    0 “ m0       f1 : k Ñ A,
+
+                     δ1C ǧ1 ` δ2C pg0 b 1 ´ 1 b g0 qǧ1 “ g1 δ̌1Bar A : C Ñ Ār1s,
+                                                                                                   (3.4)
+                           δ0C ´ δ1C g0 ´ δ2C pg0 b g0 q “ g1 δ0Bar A : C Ñ k.
+Note that the image of any coderivation C Ñ C is contained in C̄ “ Ker ε. In more detail
+equations (3.3) and (3.4) read
+                       f̌1 mA                   ¯               A
+                            1 “ ξ0 η ` ξ1 f̌1 ` ξ2 pf̌1 b f̌1 qm2 : C̄r´1s Ñ A,
+                                                                                                   (3.5)
+                         mA         A
+                          0 “ ´wξ0 η ´ wξ1 f̌1 : k Ñ A,
+
+
+          δ1C ǧ1 ` δ2C pg0 b 1 ´ 1 b g0 qǧ1
+              “ εC bA                A             C              A
+                    0 prA ` prC ǧ1 b1 prA ` prC δ̄2 pǧ1 b ǧ1 qb2 prA : C Ñ Ār1s,               (3.6)
+     δ0C ´ δ1C g0 ´ δ2C pg0 b g0 q “ ´εC bA              A           C              A
+                                          0 v ´ prC ǧ1 b1 v ´ prC δ̄2 pǧ1 b ǧ1 qb2 v : C Ñ k.
+
+Let us rewrite systems (3.5) and (3.6) splitting each equation in two accordingly to split-
+ting the target A or the source C in two summands
+                    f̌1 mA                        ¯                A
+                           1 prA “ ξ1 f̌1 prA `ξ2 pf̌1 b f̌1 qm2 prA : C̄r´1s Ñ Ā,              (3.7a)
+                         f̌1 mA v “ ξ0 ` ξ1 f̌1 v ` ξ¯2 pf̌1 b f̌1 qmA v : C̄r´1s Ñ k,
+                          1                                      2                               (3.7b)
+                       A
+                      m0 prA “ ´wξ1f̌1 prA :                                 k Ñ Ā,             (3.7c)
+                        mA0 v “ ´wξ0 ´ wξ1 f̌1 v :                           k Ñ k,              (3.7d)
+
+
+     δ1C ǧ1 ` δ2C pg0 b 1 ´ 1 b g0 qǧ1 “ ǧ1 bA        C              A
+                                                1 prA `δ̄2 pǧ1 b ǧ1 qb2 prA : C̄ Ñ Ār1s,      (3.8a)
+           δ0C ´ δ1C g0 ´ δ̄2C pg0 b g0 q “ ´ǧ1 bA       C              A
+                                                  1 v ´ δ̄2 pǧ1 b ǧ1 qb2 v :   C̄ Ñ k,         (3.8b)
+                                 wδ1C ǧ1 “ bA
+                                             0 prA :                             k Ñ Ār1s,      (3.8c)
+                        wδ0C ´ wδ1C g0 “ ´bA
+                                           0v :                                  k Ñ k.          (3.8d)
+
+
+    We claim that equations (3.7x) and (3.8x) are equivalent for x P ta,b,c,du. In fact,
+let us rewrite the equations once again in the same order replacing m and δ with their
+definitions and composing with σ ´1 wherever appropriate:
+      σ ´1 f̌1 σbA
+                 1σ
+                    ´1
+                       prA `σ ´1 ξ1 f̌1 prA `σ ´1 ξ¯2 pf̌1 σ b f̌1 σqbA
+                                                                      2σ
+                                                                         ´1
+                                                                            prA “ 0 : C̄ Ñ Ā,   (3.9a)
+      ´1        A ´1       ´1         ´1           ´1 ¯                  A ´1
+     σ f̌1 σb σ v ` σ ξ0 ` σ ξ1 f̌1 v ` σ ξ2 pf̌1 σ b f̌1 σqb σ v “ 0 : C̄ Ñ k,
+              1                                                 2                                (3.9b)
+                                                    A ´1
+                                                   b0 σ prA `wξ1f̌1 prA “ 0 : k Ñ Ā,            (3.9c)
+                                                     ´1
+                                                 bA
+                                                  0 σ v ` wξ0 ` wξ1 f̌1 v “ 0 : k Ñ k.           (3.9d)
+
+                                                    16
+In transforming (3.8a) use that
+
+                δ2C pg0 b 1 ´ 1 b g0 q “ δ2C pprC b prC qpg0 b 1 ´ 1 b g0 q : C̄ Ñ C
+
+actually takes values in C̄, see (1.7). The second system is
+
+     σ ´1 ξ1C σǧ1 σ ´1 ` σ ´1 ξ¯2C pσg0 b σ ` σ b σg0 qǧ1 σ ´1
+                        `ǧ1 bA
+                              1 prA σ
+                                        ´1
+                                           ` σ ´1 ξ¯2C pσǧ1 b σǧ1 qbA
+                                                                      2 prA σ
+                                                                              ´1
+                                                                                 “ 0 : C̄ Ñ Ā,     (3.10a)
+     σ ´1 ξ C ` σ ´1 ξ C σg0 ` σ ´1 ξ¯C pσg0 b σg0 q ` ǧ1 bA v
+          0          1                  2                      1
+                                                        ´1 ¯C
+                                                   `σ ξ2 pσǧ1 b σǧ1 qbA  2 v “ 0 : C̄ Ñ k,        (3.10b)
+                                                 ´1 C         ´1
+                                              wσ ξ1 σǧ1 σ ` b0 prA σ ´1 “ 0 : k Ñ Ā,
+                                                                     A
+                                                                                                    (3.10c)
+                                              wσ ´1 ξ0C ` wσ ´1 ξ1C σg0 ` bA
+                                                                           0 v “ 0 : k Ñ k.         (3.10d)
+
+ Accordingly to our system of notation σ pr “ pr σ. We shall use that f̌1 “ f̌1 prA `f̌1 vη.
+Substituting relations (3.1a) and (3.1b) into the above equations we find that the latter
+are pairwise equivalent.
+    In fact, (3.9c) is equivalent to (3.10c) and (3.9d) is equivalent to (3.10d). Equivalence
+of (3.9a) and (3.10a) follows from the identity
+
+     σ ´1 ξ¯2 pf̌1 vη b f̌1 prA `f̌1 prA bf̌1 vηqmA        ´1 ¯                                 ´1
+                                                  2 prA “ σ ξ2 pσg0 |C̄ b σ ` σ b σg0 |C̄ qǧ1 σ .
+
+Equivalence of (3.9b) and (3.10b) follows from the identity
+
+  σ ´1 ξ¯2C rpf̌1 prA `f̌1 vηq b pf̌1 prA `f̌1 vηqsmA
+                                                    2v
+                                            ´1 ¯C
+                                        “ σ ξ pσg0 b σg0 q ` σ ´1 ξ¯C pσǧ1 b σǧ1 qbA σ ´1 v : C̄ Ñ k,
+                                                 2                          2                   2
+
+which can be expanded to
+
+ σ ´1 ξ¯2C pf̌1 prA bf̌1 vη ` f̌1 vη b f̌1 prA `f̌1 vη b f̌1 vηqsmA      ´1 ¯C
+                                                                  2 v “ σ ξ2 pσg0 |C̄ b σg0 |C̄ q : C̄ Ñ k.
+
+The latter equation follows from the obvious one
+
+                         σ ´1 ξ¯2C pf̌1 v b f̌1 vq “ σ ´1 ξ¯2C pσg0 |C̄ b σg0 |C̄ q : C̄ Ñ k.
+
+Hence, the bijection
+                                                           „
+                                                 Ñ CACoalgpC, Ār1sT ě q
+                           UCCAlgpC̄r´1sT ě , Aq Ý                                                   (3.11)
+
+is constructed.
+3.1 Theorem. The functors
+
+                                   Cobar : CACoalg ⇆ UCCAlg : Bar
+
+are adjoint to each other.
+
+                                                         17
+Proof. We have to prove naturality of bijection (3.11) with respect to A and C. The
+bijection takes
+                                        r1s
+pf1 , f q ÞÑ pf̌1 prA , f̌1 vA , σf q    Ñ pσ ´1 f̌1 prA σ, σ ´1 f̌1 vA σ, f σq “ pǧ1 , g0 |C̄ σ, wg0 σq ÞÑ pg1 , g0 σq,
+                                                                                                               (3.12)
+where
+
+                         g0 “ pg0 |C̄ , wg0 q “ pσ ´1 f̌1 vA , f q : C “ C̄ ‘ k Ñ k,
+                      ¯ pkq ¨ ǧbk “ ∆
+                 g1 “ ∆               ¯ pkq ¨ pσ ´1 f̌1 prA σqbk : C̄ Ñ Ār1sbk ,    k ą 0.
+                            C       1         C
+
+    Naturality of (3.11) with respect to A means that for each h : A Ñ B P UCCAlg
+                                                              „
+                            UCCAlgpC̄r´1sT ě , Aq Ñ CACoalgpC, Ār1sT ě q
+                                UCCAlgp1,hq       “           CACoalgpC,Bar hq                                  (3.13)
+                                    Ó                       Ó
+                                                  „
+                            UCCAlgpC̄r´1sT ě , Bq Ñ CACoalgpC, B̄r1sT ě q
+The left-bottom path takes pf1 , f q to
+
+  pf1 h1 , f ` hq ÞÑ pf̌1 h1 prB , f̌1 h1 vB , σpf ` hqq
+                                                  r1s
+                                                   Ñ pσ ´1 f̌1 h1 prB σ, σ ´1 f̌1 h1 vB σ, pf ` hqσq ÞÑ pq1 , q0 σq,
+
+where
+      ¯ pkq ¨ pσ ´1 f̌1 h1 prB σqbk : C̄ Ñ B̄r1sbk ,
+ q1 “ ∆                                             q0 “ pσ ´1 f̌1 h1 vB , f ` hq : C “ C̄ ‘ k Ñ k.
+        C
+                                                                                     `
+The top bijection takes pf1 , f q to (3.12) and the right morphism takes it to g1 ¨Bar1 h, pg0 `
+                   ˘
+pεC ‘ g1 q Bar0 hqσ . We have
+
+                 ¯ pkq ¨ ǧbk ¨ h̄bk “ ∆
+   g1 ¨ Bar1 h “ ∆                     ¯ pkq pσ ´1 f̌1 prA σ h̄1 qbk “ ∆
+                                                                       ¯ pkq pσ ´1 f̌1 p1 ´ vηqh1 σ prB qbk
+                   C       1      1      C                               C
+                                       ¯ pkq    ´1                bk
+                                     “ ∆ pσ f̌1 h1 prB σq “ q1 : C̄ Ñ Br1sbk ,
+                                                   C
+                       g0 ` g1 Bar0 h “ σ f̌1 vA ` σ ´1 f̌1 prA σh1 vB “ σ ´1 f̌1 h1 vB “ q0 : C̄ Ñ k
+                                                   ´1
+
+
+due to obvious identity
+                                          vA ` prA h1 vB “ h1 vB : A Ñ k.
+Furthermore,
+
+                  wg0 ` pw, 0qpεC ‘ g1 q Bar0 h “ f ` h0 vB “ f ` h “ wq0 : k Ñ k
+
+due to computation
+                                              h0 vB “ h0 vB “ hηB vB “ h.
+Therefore, equation (3.13) is proven.
+
+                                                             18
+   Naturality of (3.11) with respect to C means that for each j : C Ñ D P CACoalg
+                                                      „
+                       UCCAlgpD̄r´1sT ě, Aq Ñ CACoalgpD, Ār1sT ěq
+                   UCCAlgpCobar j,Aq         “           CACoalgpj,1q                                 (3.14)
+                               Ó                       Ó
+                                             „
+                       UCCAlgpC̄r´1sT ě , Aq Ñ CACoalgpC, Ār1sT ěq
+The left-bottom path takes pf1 , f q to
+
+  ppCobar1 jq ¨ f1 , Cobar j ` f q ÞÑ pj1 f̌1 prA , j0 ` j1 f̌1 vA , σpCobar j ` f qq
+                          r1s
+                            Ñ pσ ´1 j1 f̌1 prA σ, σ ´1 pj0 ` j1 f̌1 vA qσ, pCobar j ` f qσq ÞÑ pr1 , r0 σq,
+which takes into an account that
+                          ppCobar1 jq ¨ f1 q_ “ j0 ηA ` j1 f̌1 : C̄r´1s Ñ A.
+The top bijection takes pf1 , f q to pg1 , g0 σq from (3.12) and the right morphism takes it to
+pj1 g1 , pj0 ` j1 g0 qσq. This coincides with pr1 , r0 σq. In fact,
+                       ¯ pkq pσ ´1 f̌1 prA σqbk “ ∆
+          j 1 g1 “ j 1 ∆                          ¯ pkq pσ ´1 j1 f̌1 prA σqbk “ r1 : C̄ Ñ Ār1sbk ,
+                         D                          C
+               j0 ` j1 g0 “ σ ´1 j0 ` j1 σ ´1 f̌1 vA “ σ ´1 pj0 ` j1 f̌1 vA q “ r0 : C̄ Ñ k,
+                  wC j0 ` wC j1 g0 “ wC j0 ` wD g0 “ Cobar j ` f “ wr0 : k Ñ k.
+Therefore equation (3.14) holds and the theorem is proven.
+   Notice that the both sides of (3.1c) do not appear in the equations at all. One may
+assume that the components of morphisms of curved algebras and coalgebras belonging
+to k1 are all 0. Then one gets subcategories uccAlg Ă UCCAlg and caCoalg Ă CACoalg
+with smaller sets of morphisms.
+3.2 Definition. Objects of the category uccAlg are unit-complemented curved algebras
+and morphisms are graded algebra homomorphisms f : A Ñ B such that
+                                    fmB    A
+                                      1 “ m1 f,           mB    A
+                                                           0 “ m0 f.
+
+The composition and the identity morphisms are inherited from gr -alg.
+3.3 Definition. Objects of the category caCoalg are curved augmented coalgebras and
+morphisms g : C Ñ D are pairs pg1 , g01 q consisting of a homomorphism of augmented
+graded coalgebras g1 : C Ñ D and a k-linear map g01 : C̄ Ñ k of degree 1 such that
+                       δ1C g1 ` prC δ̄2C pg01 b g1 ´ g1 b g01 q “ g1 δ1D : C Ñ D̄,
+                            δ0C ´ δ1C g01 ´ prC δ̄2C pg01 b g01 q “ g1 δ0D : C Ñ k.
+The composition h : C Ñ E of morphisms f : C Ñ D and g : D Ñ E is given by h1 “ f1 g1 ,
+h10 “ f01 ` f1 g01 . The unit morphism is pid, 0q.
+
+                                                     19
+   Notice that there is a functor Bar : uccAlg Ñ caCoalg, making the diagram of functors
+                                               Bar
+                                     uccAlg      Ñ caCoalg
+                                           “
+                                      Ó        Ó
+                                           Bar
+                                    UCCAlg Ñ CACoalg
+
+commute on the nose. In view of (2.1) Bar takes a morphism f : A Ñ B P uccAlg to the
+strict coalgebra morphism
+
+                             Bar1 f “ f¯1 T ě : Ār1sT ě Ñ B̄r1sT ě ,
+
+and the degree 1 functional is
+                                     pr1                        f
+               Bar10 f “ Ār1sT ą
+                        `                                                v  ˘
+                                       Ñ Ār1s Ă Ñ Ar1s         Ñ Br1s    Ñk .
+
+The restriction of (2.2) to k vanishes.
+    Also there is a functor Cobar : caCoalg Ñ uccAlg, making commutative the diagram
+of functors
+                                              Cobar
+                                    caCoalg          Ñ uccAlg
+                                            “
+                                     Ó            Ó
+                                           Cobar
+                                   CACoalg    Ñ UCCAlg
+
+It takes a morphism g “ pg1 , g01 q : C Ñ D P caCoalg to the algebra homomorphism
+
+                              Cobar g : C̄r´1sT ě Ñ D̄r´1sT ě,
+
+specified by its components
+
+                     ḡ1 “ g1 | : C̄r´1s Ñ D̄r´1s,        g01 : C̄r´1s Ñ k,
+
+which coincides with (2.6). If g “ 0, then Cobar g given by (2.7) vanishes as well. Since
+equations (3.3), (3.4) distinguishing morphisms in diagram (3.2) do not involve f , g, we
+have
+
+3.4 Corollary (to Theorem 3.1). The functors
+
+                              Cobar : caCoalg ⇆ uccAlg : Bar
+
+are adjoint to each other.
+
+   Now let us describe full subcategories of the above categories.
+
+
+                                               20
+3.5 Definition. A unit-complemented dg-algebra is a unit-complemented curved algebra
+pA, m2 , m1 , 0, η, vq with m0 “ 0. Equivalently, it is a dg-algebra pA, m2 , m1 , ηq with a
+degree 0 map v : A Ñ k (splitting of the unit) such that η ¨ v “ 1k . Morphisms of such
+algebras are morphisms of dg-algebras. Their full subcategory is denoted ucdgAlg Ă
+uccAlg.
+
+3.6 Definition. Augmented curved coalgebras are defined as curved augmented coalgebras
+pC, δ2 , δ1 , δ0 , ε, wq with
+                               wδ1 “ 0,      wδ0 “ 0.                           (3.15)
+The full subcategory of such coalgebras is denoted acCoalg Ă caCoalg.
+
+   Positselski [Pos11] formulates equations (3.15) as pw, 0q : k Ñ C being a morphism in
+caCoalg. Clearly, CobarpOb acCoalgq Ă Ob ucdgAlg.
+
+3.7 Proposition. The functor Bar restricts to a functor Bar : ucdgAlg Ñ acCoalg, which
+has a left adjoint. The adjunction is Cobar : acCoalg ⇆ ucdgAlg : Bar.
+
+Proof. We have to prove that BarpOb ucdgAlgq Ă Ob acCoalg. This follows from two
+remarks. First,
+                                  ` in0           b̄
+                  wBar A δ1Bar A “ k Ă Ñ Ār1sT ě Ñ Ār1sT ě “ 0
+                                                            ˘
+
+since
+                            ką0
+                            ÿ     ` ba
+                                   1 b b̄k b 1bc : Ār1sbn Ñ Ār1sbpa`1`cq .
+                                                                          ˘
+                   b̄ “
+                          a`k`c“n
+
+Second,
+                                    ` in0               b̌         v
+                  wBar A δ0Bar A “ ´ k Ă Ñ Ar1sT ě
+                                                                      ˘
+                                                         Ñ Ar1s     Ñk “0
+since b0 “ 0.
+
+3.8. Twisting cochains. Let us consider a unit-complemented curved algebra A and
+a curved augmented coalgebra C. A morphism f P uccAlgpC̄r´1sT ě , Aq is identified with
+a degree 0 map f̌1 : C̄r´1s Ñ A which satisfies equations (3.5). Equivalently, the degree 1
+map θ : C Ñ A satisfies the equations
+
+                              wθ “ 0 : k Ñ A,                                            (3.16a)
+                    θmA              A   C A              A
+                      1 ` δ1 θ “ δ0 η ` ε m0 ´ δ2 pθ b θqm2 : C Ñ A.                     (3.16b)
+
+In fact, each solution of (3.16a) has the form
+                               @       prC      σ´1          f̌1 D
+                             θ“ C        Ñ C̄    Ñ C̄r´1s      ÑA
+
+for a unique f̌1 . Restricting (3.16b) to C̄ gives the top equation from (3.5), while restricting
+to the image of w : k Ñ C gives the bottom equation from (3.5).
+
+                                                21
+3.9 Definition. The degree 1 map θ : C Ñ A that satisfies (3.16) is called a twisting
+cochain.
+
+   The set TwpC, Aq “ ttwisting cochains θ : C Ñ Au is in bijection with the homomor-
+phism sets
+                                    „                     „
+            uccAlgpC̄r´1sT ě , Aq       Ñ TwpC, Aq     Ñ caCoalgpC, Ār1sT ě q,
+                                    Ñ prC σ ´1 f̌1 “ θ Ñ pθˇC̄ σ, θˇC̄ vq “ pǧ1 , ǧ01 q.
+                                                           ˇ       ˇ
+                     f̌1
+
+   When A is a unit-complemented dg-algebra and C is an augmented curved coalgebra
+the notion of a twisting cochain simplifies to a degree 1 map θ : C̄ Ñ A which satisfies
+the equation
+                 θmA                A                         A
+                     1 ` δ1 θ “ δ0 η ´ δ2 pprC b prC qpθ b θqm2 : C̄ Ñ A.
+
+
+3.10. Conclusion. The results of the article indicate that a dual notion to differential
+graded algebra is the augmented curved coalgebra, and not a differential graded coalgebra
+as one might think a priori.
+
+
+References
+[BLM08]    Yuri Bespalov, V. V. Lyubashenko, and Oleksandr Manzyuk, Pretriangulated
+           A8 -categories, Proc. Inst. Math. NASU. Mathematics and its Applications,
+           vol. 76, Institute of Mathematics of NAS of Ukraine, Kyiv, 2008, http://
+           www.math.ksu.edu/~ lub/papers.html.
+
+[FOOO09] Kenji Fukaya, Yong-Geun Oh, Hiroshi Ohta, and Kaoru Ono, Lagrangian
+         intersection Floer theory: Anomaly and obstruction, - AMS/IP Studies in
+         Advanced Mathematics Series, vol. 46, American Mathematical Society, 2009.
+
+[Lyu12]    V. V. Lyubashenko, A8 -morphisms with several entries, arXiv:1205.6072,
+           may 2012.
+
+[Pol]      Alexander Polishchuk, Introduction to curved dg-algebras, http://www.math.
+           polytechnique.fr/SEDIGA/documents/polishchuk_ens100324.pdf.
+
+[Pos11]    Leonid Positselski, Two kinds of derived categories, Koszul duality, and
+           comodule-contramodule correspondence, Memoirs Amer. Math. Soc. 212
+           (2011), no. 996, vi+133, arXiv:0905.2621.
+
+[Pos12]    Leonid Positselski, Weakly curved A8 -algebras over a topological local ring,
+           2012, arXiv:1202.2697.
+
+
+
+
+                                               22
+Contents
+1 Curved (co)algebras                                                                    2
+  1.1 Curved algebras. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   2
+  1.8 Curved coalgebras. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   5
+
+2 Bar and cobar constructions                                                            7
+  2.1 Bar-construction. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+  2.2 Cobar-construction. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+
+3 Adjunction                                                                             14
+  3.8 Twisting cochains. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
+  3.10 Conclusion. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22
+
+
+
+
+                                            23
+

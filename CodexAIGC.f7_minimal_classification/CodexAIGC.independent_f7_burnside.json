@@ -1,0 +1,1438 @@
+{
+  "algebras": [
+    {
+      "Aut_B_matrix_sha256": "c32faefcc6ae31d1106019e7aa3844bddffc542925a76e1127dff7bfd8e20d9c",
+      "Aut_B_order": 2016,
+      "algebra_id": "B00",
+      "based_q_orbit_sha256": "c3620843c37901c2926c0a21db34aaa3a2cbba6a8bc083b7c8aa4ea41d2a4a44",
+      "based_q_orbit_size": 1,
+      "characters": [
+        {
+          "code": 0,
+          "values_on_e_f": [
+            0,
+            0
+          ]
+        }
+      ],
+      "minimal_DG_orbit_contribution": 2975,
+      "multiplication_table_values_on_e_f": {
+        "ee": [
+          0,
+          0
+        ],
+        "ef": [
+          0,
+          0
+        ],
+        "fe": [
+          0,
+          0
+        ],
+        "ff": [
+          0,
+          0
+        ]
+      },
+      "normal_form_description": "zero product",
+      "ordered_character_pair_count": 1,
+      "ordered_character_pair_orbit_count": 1,
+      "ordered_character_pair_orbits": [
+        {
+          "HH3_class_count": 5764801,
+          "cocycle_count": 5764801,
+          "dim_B3": 0,
+          "dim_HH3": 8,
+          "dim_Z3": 8,
+          "pair_orbit_size": 1,
+          "pair_stabilizer_order": 2016,
+          "quotient_burnside": {
+            "acting_group_order": 12096,
+            "fixed_dimension_histogram": {
+              "0": 9114,
+              "1": 672,
+              "2": 336,
+              "3": 1632,
+              "4": 336,
+              "8": 6
+            },
+            "fixed_point_sum": 35985600,
+            "fixed_space_size_histogram": {
+              "1": 9114,
+              "2401": 336,
+              "343": 1632,
+              "49": 336,
+              "5764801": 6,
+              "7": 672
+            },
+            "orbit_count": 2975
+          },
+          "representative_codes": [
+            0,
+            0
+          ],
+          "representative_values": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "q": {
+        "q(x)_xx_xy_yx_yy": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "q(y)_xx_xy_yx_yy": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "q_code_base7": 0,
+      "raw_minimal_differentials_in_q_orbit": 5764801,
+      "raw_minimal_differentials_per_based_q": 5764801,
+      "translation_quotient_points_in_q_orbit": 5764801,
+      "translation_quotient_points_per_based_q": 5764801
+    },
+    {
+      "Aut_B_matrix_sha256": "19f593ebf2aea53499624063d3e4eebe3961d8a30555fa61eef3fc3fa379379a",
+      "Aut_B_order": 6,
+      "algebra_id": "B01",
+      "based_q_orbit_sha256": "041995797f5cca9db54df63d39ea251e9b1c0aa48b6b75ce325f3819c49e8374",
+      "based_q_orbit_size": 336,
+      "characters": [
+        {
+          "code": 0,
+          "values_on_e_f": [
+            0,
+            0
+          ]
+        },
+        {
+          "code": 1,
+          "values_on_e_f": [
+            1,
+            0
+          ]
+        }
+      ],
+      "minimal_DG_orbit_contribution": 5,
+      "multiplication_table_values_on_e_f": {
+        "ee": [
+          1,
+          0
+        ],
+        "ef": [
+          0,
+          0
+        ],
+        "fe": [
+          0,
+          0
+        ],
+        "ff": [
+          0,
+          0
+        ]
+      },
+      "normal_form_description": "e^2=e; other products zero",
+      "ordered_character_pair_count": 4,
+      "ordered_character_pair_orbit_count": 4,
+      "ordered_character_pair_orbits": [
+        {
+          "HH3_class_count": 7,
+          "cocycle_count": 343,
+          "dim_B3": 2,
+          "dim_HH3": 1,
+          "dim_Z3": 3,
+          "pair_orbit_size": 1,
+          "pair_stabilizer_order": 6,
+          "quotient_burnside": {
+            "acting_group_order": 36,
+            "fixed_dimension_histogram": {
+              "0": 30,
+              "1": 6
+            },
+            "fixed_point_sum": 72,
+            "fixed_space_size_histogram": {
+              "1": 30,
+              "7": 6
+            },
+            "orbit_count": 2
+          },
+          "representative_codes": [
+            0,
+            0
+          ],
+          "representative_values": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "HH3_class_count": 1,
+          "cocycle_count": 343,
+          "dim_B3": 3,
+          "dim_HH3": 0,
+          "dim_Z3": 3,
+          "pair_orbit_size": 1,
+          "pair_stabilizer_order": 6,
+          "quotient_burnside": {
+            "acting_group_order": 36,
+            "fixed_dimension_histogram": {
+              "0": 36
+            },
+            "fixed_point_sum": 36,
+            "fixed_space_size_histogram": {
+              "1": 36
+            },
+            "orbit_count": 1
+          },
+          "representative_codes": [
+            0,
+            1
+          ],
+          "representative_values": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "HH3_class_count": 1,
+          "cocycle_count": 343,
+          "dim_B3": 3,
+          "dim_HH3": 0,
+          "dim_Z3": 3,
+          "pair_orbit_size": 1,
+          "pair_stabilizer_order": 6,
+          "quotient_burnside": {
+            "acting_group_order": 36,
+            "fixed_dimension_histogram": {
+              "0": 36
+            },
+            "fixed_point_sum": 36,
+            "fixed_space_size_histogram": {
+              "1": 36
+            },
+            "orbit_count": 1
+          },
+          "representative_codes": [
+            1,
+            0
+          ],
+          "representative_values": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "HH3_class_count": 1,
+          "cocycle_count": 49,
+          "dim_B3": 2,
+          "dim_HH3": 0,
+          "dim_Z3": 2,
+          "pair_orbit_size": 1,
+          "pair_stabilizer_order": 6,
+          "quotient_burnside": {
+            "acting_group_order": 36,
+            "fixed_dimension_histogram": {
+              "0": 36
+            },
+            "fixed_point_sum": 36,
+            "fixed_space_size_histogram": {
+              "1": 36
+            },
+            "orbit_count": 1
+          },
+          "representative_codes": [
+            1,
+            1
+          ],
+          "representative_values": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ],
+      "q": {
+        "q(x)_xx_xy_yx_yy": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "q(y)_xx_xy_yx_yy": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "q_code_base7": 1,
+      "raw_minimal_differentials_in_q_orbit": 362208,
+      "raw_minimal_differentials_per_based_q": 1078,
+      "translation_quotient_points_in_q_orbit": 3360,
+      "translation_quotient_points_per_based_q": 10
+    },
+    {
+      "Aut_B_matrix_sha256": "fc689bebd0e784131610b493d782e670a45686ba19988cc55f2d180f6561de1a",
+      "Aut_B_order": 42,
+      "algebra_id": "B02",
+      "based_q_orbit_sha256": "c88aca5978796bd1c5323d8235c0f6a6238b79eaf68145a4a0363b24b434fb33",
+      "based_q_orbit_size": 48,
+      "characters": [
+        {
+          "code": 0,
+          "values_on_e_f": [
+            0,
+            0
+          ]
+        }
+      ],
+      "minimal_DG_orbit_contribution": 2,
+      "multiplication_table_values_on_e_f": {
+        "ee": [
+          0,
+          0
+        ],
+        "ef": [
+          0,
+          0
+        ],
+        "fe": [
+          0,
+          0
+        ],
+        "ff": [
+          1,
+          0
+        ]
+      },
+      "normal_form_description": "f^2=e; other products zero",
+      "ordered_character_pair_count": 1,
+      "ordered_character_pair_orbit_count": 1,
+      "ordered_character_pair_orbits": [
+        {
+          "HH3_class_count": 7,
+          "cocycle_count": 343,
+          "dim_B3": 2,
+          "dim_HH3": 1,
+          "dim_Z3": 3,
+          "pair_orbit_size": 1,
+          "pair_stabilizer_order": 42,
+          "quotient_burnside": {
+            "acting_group_order": 252,
+            "fixed_dimension_histogram": {
+              "0": 210,
+              "1": 42
+            },
+            "fixed_point_sum": 504,
+            "fixed_space_size_histogram": {
+              "1": 210,
+              "7": 42
+            },
+            "orbit_count": 2
+          },
+          "representative_codes": [
+            0,
+            0
+          ],
+          "representative_values": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "q": {
+        "q(x)_xx_xy_yx_yy": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "q(y)_xx_xy_yx_yy": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "q_code_base7": 343,
+      "raw_minimal_differentials_in_q_orbit": 16464,
+      "raw_minimal_differentials_per_based_q": 343,
+      "translation_quotient_points_in_q_orbit": 336,
+      "translation_quotient_points_per_based_q": 7
+    },
+    {
+      "Aut_B_matrix_sha256": "3f044db36868b8f5a42f8f5483d287b1208ad4ab7deff1a91ff5a58f9b33ff7a",
+      "Aut_B_order": 42,
+      "algebra_id": "B03",
+      "based_q_orbit_sha256": "79224a378484d6eee6f63c32b479df1e51ab235253de41a6874f8a4700bc5fa7",
+      "based_q_orbit_size": 48,
+      "characters": [
+        {
+          "code": 0,
+          "values_on_e_f": [
+            0,
+            0
+          ]
+        },
+        {
+          "code": 1,
+          "values_on_e_f": [
+            1,
+            0
+          ]
+        }
+      ],
+      "minimal_DG_orbit_contribution": 4,
+      "multiplication_table_values_on_e_f": {
+        "ee": [
+          1,
+          0
+        ],
+        "ef": [
+          0,
+          1
+        ],
+        "fe": [
+          0,
+          0
+        ],
+        "ff": [
+          0,
+          0
+        ]
+      },
+      "normal_form_description": "e^2=e, ef=f; other products zero",
+      "ordered_character_pair_count": 4,
+      "ordered_character_pair_orbit_count": 4,
+      "ordered_character_pair_orbits": [
+        {
+          "HH3_class_count": 1,
+          "cocycle_count": 49,
+          "dim_B3": 2,
+          "dim_HH3": 0,
+          "dim_Z3": 2,
+          "pair_orbit_size": 1,
+          "pair_stabilizer_order": 42,
+          "quotient_burnside": {
+            "acting_group_order": 252,
+            "fixed_dimension_histogram": {
+              "0": 252
+            },
+            "fixed_point_sum": 252,
+            "fixed_space_size_histogram": {
+              "1": 252
+            },
+            "orbit_count": 1
+          },
+          "representative_codes": [
+            0,
+            0
+          ],
+          "representative_values": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "HH3_class_count": 1,
+          "cocycle_count": 343,
+          "dim_B3": 3,
+          "dim_HH3": 0,
+          "dim_Z3": 3,
+          "pair_orbit_size": 1,
+          "pair_stabilizer_order": 42,
+          "quotient_burnside": {
+            "acting_group_order": 252,
+            "fixed_dimension_histogram": {
+              "0": 252
+            },
+            "fixed_point_sum": 252,
+            "fixed_space_size_histogram": {
+              "1": 252
+            },
+            "orbit_count": 1
+          },
+          "representative_codes": [
+            0,
+            1
+          ],
+          "representative_values": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "HH3_class_count": 1,
+          "cocycle_count": 2401,
+          "dim_B3": 4,
+          "dim_HH3": 0,
+          "dim_Z3": 4,
+          "pair_orbit_size": 1,
+          "pair_stabilizer_order": 42,
+          "quotient_burnside": {
+            "acting_group_order": 252,
+            "fixed_dimension_histogram": {
+              "0": 252
+            },
+            "fixed_point_sum": 252,
+            "fixed_space_size_histogram": {
+              "1": 252
+            },
+            "orbit_count": 1
+          },
+          "representative_codes": [
+            1,
+            0
+          ],
+          "representative_values": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "HH3_class_count": 1,
+          "cocycle_count": 49,
+          "dim_B3": 2,
+          "dim_HH3": 0,
+          "dim_Z3": 2,
+          "pair_orbit_size": 1,
+          "pair_stabilizer_order": 42,
+          "quotient_burnside": {
+            "acting_group_order": 252,
+            "fixed_dimension_histogram": {
+              "0": 252
+            },
+            "fixed_point_sum": 252,
+            "fixed_space_size_histogram": {
+              "1": 252
+            },
+            "orbit_count": 1
+          },
+          "representative_codes": [
+            1,
+            1
+          ],
+          "representative_values": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ],
+      "q": {
+        "q(x)_xx_xy_yx_yy": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "q(y)_xx_xy_yx_yy": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "q_code_base7": 16808,
+      "raw_minimal_differentials_in_q_orbit": 136416,
+      "raw_minimal_differentials_per_based_q": 2842,
+      "translation_quotient_points_in_q_orbit": 192,
+      "translation_quotient_points_per_based_q": 4
+    },
+    {
+      "Aut_B_matrix_sha256": "3f044db36868b8f5a42f8f5483d287b1208ad4ab7deff1a91ff5a58f9b33ff7a",
+      "Aut_B_order": 42,
+      "algebra_id": "B04",
+      "based_q_orbit_sha256": "073067d78af8e1341d7a6fc5d45a5bd9e3363c29758aa129ffa79d6d66955e8a",
+      "based_q_orbit_size": 48,
+      "characters": [
+        {
+          "code": 0,
+          "values_on_e_f": [
+            0,
+            0
+          ]
+        },
+        {
+          "code": 1,
+          "values_on_e_f": [
+            1,
+            0
+          ]
+        }
+      ],
+      "minimal_DG_orbit_contribution": 4,
+      "multiplication_table_values_on_e_f": {
+        "ee": [
+          1,
+          0
+        ],
+        "ef": [
+          0,
+          0
+        ],
+        "fe": [
+          0,
+          1
+        ],
+        "ff": [
+          0,
+          0
+        ]
+      },
+      "normal_form_description": "e^2=e, fe=f; other products zero",
+      "ordered_character_pair_count": 4,
+      "ordered_character_pair_orbit_count": 4,
+      "ordered_character_pair_orbits": [
+        {
+          "HH3_class_count": 1,
+          "cocycle_count": 49,
+          "dim_B3": 2,
+          "dim_HH3": 0,
+          "dim_Z3": 2,
+          "pair_orbit_size": 1,
+          "pair_stabilizer_order": 42,
+          "quotient_burnside": {
+            "acting_group_order": 252,
+            "fixed_dimension_histogram": {
+              "0": 252
+            },
+            "fixed_point_sum": 252,
+            "fixed_space_size_histogram": {
+              "1": 252
+            },
+            "orbit_count": 1
+          },
+          "representative_codes": [
+            0,
+            0
+          ],
+          "representative_values": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "HH3_class_count": 1,
+          "cocycle_count": 2401,
+          "dim_B3": 4,
+          "dim_HH3": 0,
+          "dim_Z3": 4,
+          "pair_orbit_size": 1,
+          "pair_stabilizer_order": 42,
+          "quotient_burnside": {
+            "acting_group_order": 252,
+            "fixed_dimension_histogram": {
+              "0": 252
+            },
+            "fixed_point_sum": 252,
+            "fixed_space_size_histogram": {
+              "1": 252
+            },
+            "orbit_count": 1
+          },
+          "representative_codes": [
+            0,
+            1
+          ],
+          "representative_values": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "HH3_class_count": 1,
+          "cocycle_count": 343,
+          "dim_B3": 3,
+          "dim_HH3": 0,
+          "dim_Z3": 3,
+          "pair_orbit_size": 1,
+          "pair_stabilizer_order": 42,
+          "quotient_burnside": {
+            "acting_group_order": 252,
+            "fixed_dimension_histogram": {
+              "0": 252
+            },
+            "fixed_point_sum": 252,
+            "fixed_space_size_histogram": {
+              "1": 252
+            },
+            "orbit_count": 1
+          },
+          "representative_codes": [
+            1,
+            0
+          ],
+          "representative_values": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "HH3_class_count": 1,
+          "cocycle_count": 49,
+          "dim_B3": 2,
+          "dim_HH3": 0,
+          "dim_Z3": 2,
+          "pair_orbit_size": 1,
+          "pair_stabilizer_order": 42,
+          "quotient_burnside": {
+            "acting_group_order": 252,
+            "fixed_dimension_histogram": {
+              "0": 252
+            },
+            "fixed_point_sum": 252,
+            "fixed_space_size_histogram": {
+              "1": 252
+            },
+            "orbit_count": 1
+          },
+          "representative_codes": [
+            1,
+            1
+          ],
+          "representative_values": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ],
+      "q": {
+        "q(x)_xx_xy_yx_yy": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "q(y)_xx_xy_yx_yy": [
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      "q_code_base7": 117650,
+      "raw_minimal_differentials_in_q_orbit": 136416,
+      "raw_minimal_differentials_per_based_q": 2842,
+      "translation_quotient_points_in_q_orbit": 192,
+      "translation_quotient_points_per_based_q": 4
+    },
+    {
+      "Aut_B_matrix_sha256": "19f593ebf2aea53499624063d3e4eebe3961d8a30555fa61eef3fc3fa379379a",
+      "Aut_B_order": 6,
+      "algebra_id": "B05",
+      "based_q_orbit_sha256": "828f50b785bfa1369294af7965f9a1d13251436ce890ff898dfd6ba681815790",
+      "based_q_orbit_size": 336,
+      "characters": [
+        {
+          "code": 0,
+          "values_on_e_f": [
+            0,
+            0
+          ]
+        },
+        {
+          "code": 1,
+          "values_on_e_f": [
+            1,
+            0
+          ]
+        }
+      ],
+      "minimal_DG_orbit_contribution": 5,
+      "multiplication_table_values_on_e_f": {
+        "ee": [
+          1,
+          0
+        ],
+        "ef": [
+          0,
+          1
+        ],
+        "fe": [
+          0,
+          1
+        ],
+        "ff": [
+          0,
+          0
+        ]
+      },
+      "normal_form_description": "e is a unit and f^2=0",
+      "ordered_character_pair_count": 4,
+      "ordered_character_pair_orbit_count": 4,
+      "ordered_character_pair_orbits": [
+        {
+          "HH3_class_count": 1,
+          "cocycle_count": 49,
+          "dim_B3": 2,
+          "dim_HH3": 0,
+          "dim_Z3": 2,
+          "pair_orbit_size": 1,
+          "pair_stabilizer_order": 6,
+          "quotient_burnside": {
+            "acting_group_order": 36,
+            "fixed_dimension_histogram": {
+              "0": 36
+            },
+            "fixed_point_sum": 36,
+            "fixed_space_size_histogram": {
+              "1": 36
+            },
+            "orbit_count": 1
+          },
+          "representative_codes": [
+            0,
+            0
+          ],
+          "representative_values": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "HH3_class_count": 1,
+          "cocycle_count": 343,
+          "dim_B3": 3,
+          "dim_HH3": 0,
+          "dim_Z3": 3,
+          "pair_orbit_size": 1,
+          "pair_stabilizer_order": 6,
+          "quotient_burnside": {
+            "acting_group_order": 36,
+            "fixed_dimension_histogram": {
+              "0": 36
+            },
+            "fixed_point_sum": 36,
+            "fixed_space_size_histogram": {
+              "1": 36
+            },
+            "orbit_count": 1
+          },
+          "representative_codes": [
+            0,
+            1
+          ],
+          "representative_values": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "HH3_class_count": 1,
+          "cocycle_count": 343,
+          "dim_B3": 3,
+          "dim_HH3": 0,
+          "dim_Z3": 3,
+          "pair_orbit_size": 1,
+          "pair_stabilizer_order": 6,
+          "quotient_burnside": {
+            "acting_group_order": 36,
+            "fixed_dimension_histogram": {
+              "0": 36
+            },
+            "fixed_point_sum": 36,
+            "fixed_space_size_histogram": {
+              "1": 36
+            },
+            "orbit_count": 1
+          },
+          "representative_codes": [
+            1,
+            0
+          ],
+          "representative_values": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "HH3_class_count": 7,
+          "cocycle_count": 343,
+          "dim_B3": 2,
+          "dim_HH3": 1,
+          "dim_Z3": 3,
+          "pair_orbit_size": 1,
+          "pair_stabilizer_order": 6,
+          "quotient_burnside": {
+            "acting_group_order": 36,
+            "fixed_dimension_histogram": {
+              "0": 30,
+              "1": 6
+            },
+            "fixed_point_sum": 72,
+            "fixed_space_size_histogram": {
+              "1": 30,
+              "7": 6
+            },
+            "orbit_count": 2
+          },
+          "representative_codes": [
+            1,
+            1
+          ],
+          "representative_values": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ],
+      "q": {
+        "q(x)_xx_xy_yx_yy": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "q(y)_xx_xy_yx_yy": [
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      "q_code_base7": 134457,
+      "raw_minimal_differentials_in_q_orbit": 362208,
+      "raw_minimal_differentials_per_based_q": 1078,
+      "translation_quotient_points_in_q_orbit": 3360,
+      "translation_quotient_points_per_based_q": 10
+    },
+    {
+      "Aut_B_matrix_sha256": "ed1c05a514a6c8faf649d5affcdaeb7a05628babea0f3008b8d192fd4239868a",
+      "Aut_B_order": 2,
+      "algebra_id": "B06",
+      "based_q_orbit_sha256": "2491c8c5e77a9cc4424032155e4423df34850d974fd2a1f6f0219f611ecbfe1c",
+      "based_q_orbit_size": 1008,
+      "characters": [
+        {
+          "code": 0,
+          "values_on_e_f": [
+            0,
+            0
+          ]
+        },
+        {
+          "code": 8,
+          "values_on_e_f": [
+            1,
+            1
+          ]
+        },
+        {
+          "code": 43,
+          "values_on_e_f": [
+            1,
+            6
+          ]
+        }
+      ],
+      "minimal_DG_orbit_contribution": 5,
+      "multiplication_table_values_on_e_f": {
+        "ee": [
+          1,
+          0
+        ],
+        "ef": [
+          0,
+          1
+        ],
+        "fe": [
+          0,
+          1
+        ],
+        "ff": [
+          1,
+          0
+        ]
+      },
+      "normal_form_description": "e is a unit and f^2=e (split semisimple)",
+      "ordered_character_pair_count": 9,
+      "ordered_character_pair_orbit_count": 5,
+      "ordered_character_pair_orbits": [
+        {
+          "HH3_class_count": 1,
+          "cocycle_count": 49,
+          "dim_B3": 2,
+          "dim_HH3": 0,
+          "dim_Z3": 2,
+          "pair_orbit_size": 1,
+          "pair_stabilizer_order": 2,
+          "quotient_burnside": {
+            "acting_group_order": 12,
+            "fixed_dimension_histogram": {
+              "0": 12
+            },
+            "fixed_point_sum": 12,
+            "fixed_space_size_histogram": {
+              "1": 12
+            },
+            "orbit_count": 1
+          },
+          "representative_codes": [
+            0,
+            0
+          ],
+          "representative_values": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "HH3_class_count": 1,
+          "cocycle_count": 343,
+          "dim_B3": 3,
+          "dim_HH3": 0,
+          "dim_Z3": 3,
+          "pair_orbit_size": 2,
+          "pair_stabilizer_order": 1,
+          "quotient_burnside": {
+            "acting_group_order": 6,
+            "fixed_dimension_histogram": {
+              "0": 6
+            },
+            "fixed_point_sum": 6,
+            "fixed_space_size_histogram": {
+              "1": 6
+            },
+            "orbit_count": 1
+          },
+          "representative_codes": [
+            0,
+            8
+          ],
+          "representative_values": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "HH3_class_count": 1,
+          "cocycle_count": 343,
+          "dim_B3": 3,
+          "dim_HH3": 0,
+          "dim_Z3": 3,
+          "pair_orbit_size": 2,
+          "pair_stabilizer_order": 1,
+          "quotient_burnside": {
+            "acting_group_order": 6,
+            "fixed_dimension_histogram": {
+              "0": 6
+            },
+            "fixed_point_sum": 6,
+            "fixed_space_size_histogram": {
+              "1": 6
+            },
+            "orbit_count": 1
+          },
+          "representative_codes": [
+            8,
+            0
+          ],
+          "representative_values": [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "HH3_class_count": 1,
+          "cocycle_count": 49,
+          "dim_B3": 2,
+          "dim_HH3": 0,
+          "dim_Z3": 2,
+          "pair_orbit_size": 2,
+          "pair_stabilizer_order": 1,
+          "quotient_burnside": {
+            "acting_group_order": 6,
+            "fixed_dimension_histogram": {
+              "0": 6
+            },
+            "fixed_point_sum": 6,
+            "fixed_space_size_histogram": {
+              "1": 6
+            },
+            "orbit_count": 1
+          },
+          "representative_codes": [
+            8,
+            8
+          ],
+          "representative_values": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "HH3_class_count": 1,
+          "cocycle_count": 343,
+          "dim_B3": 3,
+          "dim_HH3": 0,
+          "dim_Z3": 3,
+          "pair_orbit_size": 2,
+          "pair_stabilizer_order": 1,
+          "quotient_burnside": {
+            "acting_group_order": 6,
+            "fixed_dimension_histogram": {
+              "0": 6
+            },
+            "fixed_point_sum": 6,
+            "fixed_space_size_histogram": {
+              "1": 6
+            },
+            "orbit_count": 1
+          },
+          "representative_codes": [
+            8,
+            43
+          ],
+          "representative_values": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              6
+            ]
+          ]
+        }
+      ],
+      "q": {
+        "q(x)_xx_xy_yx_yy": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "q(y)_xx_xy_yx_yy": [
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      "q_code_base7": 134800,
+      "raw_minimal_differentials_in_q_orbit": 2222640,
+      "raw_minimal_differentials_per_based_q": 2205,
+      "translation_quotient_points_in_q_orbit": 9072,
+      "translation_quotient_points_per_based_q": 9
+    },
+    {
+      "Aut_B_matrix_sha256": "ed1c05a514a6c8faf649d5affcdaeb7a05628babea0f3008b8d192fd4239868a",
+      "Aut_B_order": 2,
+      "algebra_id": "B07",
+      "based_q_orbit_sha256": "dd2feb3b0c15f549ee3cf000808033dae4cabc60d172347aa5298f63d95733eb",
+      "based_q_orbit_size": 1008,
+      "characters": [
+        {
+          "code": 0,
+          "values_on_e_f": [
+            0,
+            0
+          ]
+        }
+      ],
+      "minimal_DG_orbit_contribution": 1,
+      "multiplication_table_values_on_e_f": {
+        "ee": [
+          1,
+          0
+        ],
+        "ef": [
+          0,
+          1
+        ],
+        "fe": [
+          0,
+          1
+        ],
+        "ff": [
+          3,
+          0
+        ]
+      },
+      "normal_form_description": "e is a unit and f^2=3e (the nonsplit quadratic field algebra)",
+      "ordered_character_pair_count": 1,
+      "ordered_character_pair_orbit_count": 1,
+      "ordered_character_pair_orbits": [
+        {
+          "HH3_class_count": 1,
+          "cocycle_count": 49,
+          "dim_B3": 2,
+          "dim_HH3": 0,
+          "dim_Z3": 2,
+          "pair_orbit_size": 1,
+          "pair_stabilizer_order": 2,
+          "quotient_burnside": {
+            "acting_group_order": 12,
+            "fixed_dimension_histogram": {
+              "0": 12
+            },
+            "fixed_point_sum": 12,
+            "fixed_space_size_histogram": {
+              "1": 12
+            },
+            "orbit_count": 1
+          },
+          "representative_codes": [
+            0,
+            0
+          ],
+          "representative_values": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "q": {
+        "q(x)_xx_xy_yx_yy": [
+          1,
+          0,
+          0,
+          3
+        ],
+        "q(y)_xx_xy_yx_yy": [
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      "q_code_base7": 135486,
+      "raw_minimal_differentials_in_q_orbit": 49392,
+      "raw_minimal_differentials_per_based_q": 49,
+      "translation_quotient_points_in_q_orbit": 1008,
+      "translation_quotient_points_per_based_q": 1
+    }
+  ],
+  "audit_kind": "independent structural/Burnside audit",
+  "certificate_boundary": {
+    "all_7_power_8_based_products_scanned": false,
+    "all_DG_count_below_uses_the_external_general_field_input_of_exactly_two_nonminimal_classes": true,
+    "counts_of_based_products_raw_points_and_DG_classes_are_conditional_only_on_the_eight-form_input": true,
+    "nonminimal_rank_one_stratum_recomputed": false,
+    "normal_form_completeness_reproved_here": false,
+    "normal_form_input": "the standard eight GL(2)-orbits of two-dimensional associative nonunital algebras over an odd finite field",
+    "primary_F7_classifier_imported_or_read": false
+  },
+  "contribution_by_algebra": {
+    "B00": 2975,
+    "B01": 5,
+    "B02": 2,
+    "B03": 4,
+    "B04": 4,
+    "B05": 5,
+    "B06": 5,
+    "B07": 1
+  },
+  "conventions": {
+    "dual_algebra": "B=U^* is associative and nonunital; commutativity is not assumed",
+    "final_quotient": "(B,chi_L,chi_R,[tau])/(Aut(B) x F7^times)",
+    "minimal_form": "d(u)=q(u), d(z)=tau+chi_L z-z chi_R",
+    "tensor_basis_order": [
+      "xxx",
+      "xxy",
+      "xyx",
+      "xyy",
+      "yxx",
+      "yxy",
+      "yyx",
+      "yyy"
+    ],
+    "translation_quotient": "z -> z+h identifies tau modulo nonunital bar B^3"
+  },
+  "field": "F7",
+  "generator_weights": [
+    1,
+    1,
+    2
+  ],
+  "reproducibility": {
+    "arithmetic": "exact integer arithmetic modulo 7; no randomness and no floating point",
+    "check_command": "python .\\CodexAIGC.independent_f7_burnside.py --check",
+    "script": "CodexAIGC.independent_f7_burnside.py",
+    "script_sha256": "24aaa8b9b047f99b84b50142189b412cb551f028fd83dcf93674fae76b70922b",
+    "write_command": "python .\\CodexAIGC.independent_f7_burnside.py --write"
+  },
+  "schema_version": "1.0.0",
+  "verification": {
+    "F7_units_order": 6,
+    "GL2_order": 2016,
+    "bar_delta3_after_delta2_zero_on_all_blocks_and_character_pairs": true,
+    "based_associative_products_from_eight_orbits": 2833,
+    "character_tensor_equation_equals_direct_multiplicativity_on_all_listed_characters": true,
+    "conditional_all_DG_isomorphism_classes": 3003,
+    "conditional_nonminimal_DG_isomorphism_classes": 2,
+    "eight_normal_form_GL2_orbits_pairwise_disjoint": true,
+    "eight_normal_forms_associative_and_coassociative": true,
+    "minimal_DG_isomorphism_classes": 3001,
+    "parameter_points_after_translation_only": 5782321,
+    "raw_minimal_square_zero_parameter_points": 9050545,
+    "zero_block_tensor_cube_Burnside_matches_bar_quotient_Burnside": true
+  },
+  "zero_product_block_tensor_cube_burnside": {
+    "acting_group_order": 12096,
+    "fixed_point_sum": 35985600,
+    "fixed_space_size_histogram": {
+      "1": 9114,
+      "2401": 336,
+      "343": 1632,
+      "49": 336,
+      "5764801": 6,
+      "7": 672
+    },
+    "group_elements_exhaustively_ranked": 12096,
+    "kernel_nullity_histogram": {
+      "0": 9114,
+      "1": 672,
+      "2": 336,
+      "3": 1632,
+      "4": 336,
+      "8": 6
+    },
+    "orbit_count": 2975,
+    "representation": "scalar times g^tensor3 on the 8-dimensional tensor cube"
+  }
+}

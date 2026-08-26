@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "strict k-rational orbit sets and k-rational stabilizer groups for every nonzero two-dimensional algebra block in minimal (1,1,2), including the quadratic-extension family and a proved coproduct count",
+  "replay_command": "python CodexAIGC.verify_infinite_nonzero_blocks.py",
+  "check_command": "python CodexAIGC.verify_infinite_nonzero_blocks.py --check",
+  "files": {
+    "CodexAIGC.verify_infinite_nonzero_blocks.py": {
+      "bytes": 26754,
+      "sha256": "70e595e0f863a009569c319be05ca773078bc33505f1e605737bb657e6eaef5b"
+    },
+    "CodexAIGC.infinite_nonzero_blocks_theorem.zh-CN.md": {
+      "bytes": 19259,
+      "sha256": "1ff9858c5cd541b41e1b696a0eef538a82adcbc41bf28cdc9d55aab5d1b82a9b"
+    },
+    "CodexAIGC.infinite_nonzero_blocks_certificate.json": {
+      "bytes": 67933,
+      "sha256": "3b6eaa65615c252c3c9de87adc7acc497c354e03e16f90ebc0a947cb5b8cb620"
+    }
+  },
+  "theorem": {
+    "B1_to_B6_strict_orbits": 25,
+    "all_nonzero_strict_orbits": "25 + cardinality(QExt_2(k))",
+    "finite_field_specialization": 26,
+    "decomposable_nonzero_orbits": "13 + cardinality(QExt_2(k))",
+    "indecomposable_nonzero_orbits": 12
+  },
+  "proved_boundary": [
+    "B1--B5 integral Smith rank stability in every characteristic",
+    "exact k-point Aut pullback weights on the three one-dimensional HH3 fibers",
+    "B6 and every quadratic field block B7(L), including purely inseparable characteristic-two extensions",
+    "stabilizer subgroups inside Aut(B)(k) x k^times for all strict k-rational orbit representatives",
+    "direct finite-prime audits for p=2,3,5,7",
+    "generic purely inseparable audit over GF(2)(a)",
+    "coproduct count from baseline, B1 splitting, and B6 support analysis"
+  ],
+  "recorded_scheme_warnings": [
+    "in characteristic 2 the B5 Aut scheme contains alpha_2 semidirect Gm",
+    "for purely inseparable B7, Aut R-points satisfy t -> r+u*t with r^2+a(u^2-1)=0",
+    "Char(L) is Spec(k) disjoint union Spec(L), although only the zero component has a k-point"
+  ],
+  "not_claimed": [
+    "classification of full Aut or character schemes in the characteristic-two B5 and purely inseparable B7 boundaries",
+    "classification of quotient stacks, scheme-theoretic stabilizers, nonreduced moduli, or derived enhancements",
+    "identification of strict orbit sets with affine GIT quotients"
+  ]
+}

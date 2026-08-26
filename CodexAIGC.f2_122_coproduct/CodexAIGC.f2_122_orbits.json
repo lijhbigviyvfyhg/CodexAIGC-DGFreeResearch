@@ -1,0 +1,1165 @@
+{
+  "conventions": {
+    "field": "F2",
+    "generator_degrees": [
+      1,
+      2,
+      2
+    ],
+    "differential_degree": 1,
+    "connected": true,
+    "unital": true,
+    "isomorphism": "degree-preserving unital DG-algebra isomorphism",
+    "group_action": "d maps to phi d phi^{-1}",
+    "coproduct": "free product over F2 with block differential"
+  },
+  "word_bases": {
+    "0": [
+      "1"
+    ],
+    "1": [
+      "x"
+    ],
+    "2": [
+      "xx",
+      "y",
+      "z"
+    ],
+    "3": [
+      "xxx",
+      "xy",
+      "xz",
+      "yx",
+      "zx"
+    ],
+    "4": [
+      "xxxx",
+      "xxy",
+      "xxz",
+      "xyx",
+      "xzx",
+      "yxx",
+      "yy",
+      "yz",
+      "zxx",
+      "zy",
+      "zz"
+    ]
+  },
+  "parameterization": {
+    "dx_basis": [
+      "xx",
+      "y",
+      "z"
+    ],
+    "dy_basis": [
+      "xxx",
+      "xy",
+      "xz",
+      "yx",
+      "zx"
+    ],
+    "dz_basis": [
+      "xxx",
+      "xy",
+      "xz",
+      "yx",
+      "zx"
+    ],
+    "parameter_bits": 13,
+    "raw_candidates": 8192
+  },
+  "equation_summary": {
+    "coefficient_slots": 27,
+    "nonzero_coefficient_equations": 27,
+    "distinct_nonzero_equations": 27,
+    "verified_against_all_candidates": true
+  },
+  "automorphism_group": {
+    "description": "GL2(F2) semidirect Hom(F2^2,F2*x^2)",
+    "order": 24,
+    "elements": [
+      {
+        "y_image_mask": 2,
+        "z_image_mask": 4,
+        "y_image": "y",
+        "z_image": "z"
+      },
+      {
+        "y_image_mask": 2,
+        "z_image_mask": 5,
+        "y_image": "y",
+        "z_image": "xx + z"
+      },
+      {
+        "y_image_mask": 3,
+        "z_image_mask": 4,
+        "y_image": "xx + y",
+        "z_image": "z"
+      },
+      {
+        "y_image_mask": 3,
+        "z_image_mask": 5,
+        "y_image": "xx + y",
+        "z_image": "xx + z"
+      },
+      {
+        "y_image_mask": 2,
+        "z_image_mask": 6,
+        "y_image": "y",
+        "z_image": "y + z"
+      },
+      {
+        "y_image_mask": 2,
+        "z_image_mask": 7,
+        "y_image": "y",
+        "z_image": "xx + y + z"
+      },
+      {
+        "y_image_mask": 3,
+        "z_image_mask": 6,
+        "y_image": "xx + y",
+        "z_image": "y + z"
+      },
+      {
+        "y_image_mask": 3,
+        "z_image_mask": 7,
+        "y_image": "xx + y",
+        "z_image": "xx + y + z"
+      },
+      {
+        "y_image_mask": 4,
+        "z_image_mask": 2,
+        "y_image": "z",
+        "z_image": "y"
+      },
+      {
+        "y_image_mask": 4,
+        "z_image_mask": 3,
+        "y_image": "z",
+        "z_image": "xx + y"
+      },
+      {
+        "y_image_mask": 5,
+        "z_image_mask": 2,
+        "y_image": "xx + z",
+        "z_image": "y"
+      },
+      {
+        "y_image_mask": 5,
+        "z_image_mask": 3,
+        "y_image": "xx + z",
+        "z_image": "xx + y"
+      },
+      {
+        "y_image_mask": 4,
+        "z_image_mask": 6,
+        "y_image": "z",
+        "z_image": "y + z"
+      },
+      {
+        "y_image_mask": 4,
+        "z_image_mask": 7,
+        "y_image": "z",
+        "z_image": "xx + y + z"
+      },
+      {
+        "y_image_mask": 5,
+        "z_image_mask": 6,
+        "y_image": "xx + z",
+        "z_image": "y + z"
+      },
+      {
+        "y_image_mask": 5,
+        "z_image_mask": 7,
+        "y_image": "xx + z",
+        "z_image": "xx + y + z"
+      },
+      {
+        "y_image_mask": 6,
+        "z_image_mask": 2,
+        "y_image": "y + z",
+        "z_image": "y"
+      },
+      {
+        "y_image_mask": 6,
+        "z_image_mask": 3,
+        "y_image": "y + z",
+        "z_image": "xx + y"
+      },
+      {
+        "y_image_mask": 7,
+        "z_image_mask": 2,
+        "y_image": "xx + y + z",
+        "z_image": "y"
+      },
+      {
+        "y_image_mask": 7,
+        "z_image_mask": 3,
+        "y_image": "xx + y + z",
+        "z_image": "xx + y"
+      },
+      {
+        "y_image_mask": 6,
+        "z_image_mask": 4,
+        "y_image": "y + z",
+        "z_image": "z"
+      },
+      {
+        "y_image_mask": 6,
+        "z_image_mask": 5,
+        "y_image": "y + z",
+        "z_image": "xx + z"
+      },
+      {
+        "y_image_mask": 7,
+        "z_image_mask": 4,
+        "y_image": "xx + y + z",
+        "z_image": "z"
+      },
+      {
+        "y_image_mask": 7,
+        "z_image_mask": 5,
+        "y_image": "xx + y + z",
+        "z_image": "xx + z"
+      }
+    ]
+  },
+  "counts": {
+    "raw_candidates": 8192,
+    "square_zero_derivations": 128,
+    "dg_isomorphism_classes": 18
+  },
+  "raw_square_zero_by_rank_dQ": {
+    "0": 116,
+    "1": 12
+  },
+  "orbits_by_rank_dQ": {
+    "0": 17,
+    "1": 1
+  },
+  "orbits_by_orbit_size": {
+    "1": 3,
+    "3": 3,
+    "4": 2,
+    "6": 4,
+    "12": 5,
+    "24": 1
+  },
+  "burnside": {
+    "fixed_sum": 432,
+    "group_order_times_orbits": 432,
+    "elements": [
+      {
+        "y_image_mask": 2,
+        "z_image_mask": 4,
+        "y_image": "y",
+        "z_image": "z",
+        "fixed_square_zero": 128
+      },
+      {
+        "y_image_mask": 2,
+        "z_image_mask": 5,
+        "y_image": "y",
+        "z_image": "xx + z",
+        "fixed_square_zero": 44
+      },
+      {
+        "y_image_mask": 3,
+        "z_image_mask": 4,
+        "y_image": "xx + y",
+        "z_image": "z",
+        "fixed_square_zero": 44
+      },
+      {
+        "y_image_mask": 3,
+        "z_image_mask": 5,
+        "y_image": "xx + y",
+        "z_image": "xx + z",
+        "fixed_square_zero": 44
+      },
+      {
+        "y_image_mask": 2,
+        "z_image_mask": 6,
+        "y_image": "y",
+        "z_image": "y + z",
+        "fixed_square_zero": 16
+      },
+      {
+        "y_image_mask": 2,
+        "z_image_mask": 7,
+        "y_image": "y",
+        "z_image": "xx + y + z",
+        "fixed_square_zero": 16
+      },
+      {
+        "y_image_mask": 3,
+        "z_image_mask": 6,
+        "y_image": "xx + y",
+        "z_image": "y + z",
+        "fixed_square_zero": 6
+      },
+      {
+        "y_image_mask": 3,
+        "z_image_mask": 7,
+        "y_image": "xx + y",
+        "z_image": "xx + y + z",
+        "fixed_square_zero": 6
+      },
+      {
+        "y_image_mask": 4,
+        "z_image_mask": 2,
+        "y_image": "z",
+        "z_image": "y",
+        "fixed_square_zero": 16
+      },
+      {
+        "y_image_mask": 4,
+        "z_image_mask": 3,
+        "y_image": "z",
+        "z_image": "xx + y",
+        "fixed_square_zero": 6
+      },
+      {
+        "y_image_mask": 5,
+        "z_image_mask": 2,
+        "y_image": "xx + z",
+        "z_image": "y",
+        "fixed_square_zero": 6
+      },
+      {
+        "y_image_mask": 5,
+        "z_image_mask": 3,
+        "y_image": "xx + z",
+        "z_image": "xx + y",
+        "fixed_square_zero": 16
+      },
+      {
+        "y_image_mask": 4,
+        "z_image_mask": 6,
+        "y_image": "z",
+        "z_image": "y + z",
+        "fixed_square_zero": 5
+      },
+      {
+        "y_image_mask": 4,
+        "z_image_mask": 7,
+        "y_image": "z",
+        "z_image": "xx + y + z",
+        "fixed_square_zero": 5
+      },
+      {
+        "y_image_mask": 5,
+        "z_image_mask": 6,
+        "y_image": "xx + z",
+        "z_image": "y + z",
+        "fixed_square_zero": 5
+      },
+      {
+        "y_image_mask": 5,
+        "z_image_mask": 7,
+        "y_image": "xx + z",
+        "z_image": "xx + y + z",
+        "fixed_square_zero": 5
+      },
+      {
+        "y_image_mask": 6,
+        "z_image_mask": 2,
+        "y_image": "y + z",
+        "z_image": "y",
+        "fixed_square_zero": 5
+      },
+      {
+        "y_image_mask": 6,
+        "z_image_mask": 3,
+        "y_image": "y + z",
+        "z_image": "xx + y",
+        "fixed_square_zero": 5
+      },
+      {
+        "y_image_mask": 7,
+        "z_image_mask": 2,
+        "y_image": "xx + y + z",
+        "z_image": "y",
+        "fixed_square_zero": 5
+      },
+      {
+        "y_image_mask": 7,
+        "z_image_mask": 3,
+        "y_image": "xx + y + z",
+        "z_image": "xx + y",
+        "fixed_square_zero": 5
+      },
+      {
+        "y_image_mask": 6,
+        "z_image_mask": 4,
+        "y_image": "y + z",
+        "z_image": "z",
+        "fixed_square_zero": 16
+      },
+      {
+        "y_image_mask": 6,
+        "z_image_mask": 5,
+        "y_image": "y + z",
+        "z_image": "xx + z",
+        "fixed_square_zero": 6
+      },
+      {
+        "y_image_mask": 7,
+        "z_image_mask": 4,
+        "y_image": "xx + y + z",
+        "z_image": "z",
+        "fixed_square_zero": 16
+      },
+      {
+        "y_image_mask": 7,
+        "z_image_mask": 5,
+        "y_image": "xx + y + z",
+        "z_image": "xx + z",
+        "fixed_square_zero": 6
+      }
+    ]
+  },
+  "coproduct_audit": {
+    "proper_profiles": {
+      "(1)": {
+        "raw_square_zero": 2,
+        "orbits": 2
+      },
+      "(2)": {
+        "raw_square_zero": 1,
+        "orbits": 1
+      },
+      "(2,2)": {
+        "raw_square_zero": 1,
+        "orbits": 1,
+        "decomposable_orbits": 1
+      },
+      "(1,2)": {
+        "raw_square_zero": 10,
+        "orbits": 7,
+        "decomposable_orbits": 2
+      }
+    },
+    "factor12_representatives": [
+      {
+        "all_unordered_nontrivial_profile_splits": [
+          "(1)+(2,2)",
+          "(1,2)+(2)"
+        ],
+        "state": 0,
+        "dx_mask": 0,
+        "dy_mask": 0,
+        "dz_mask": 0,
+        "dx": "0",
+        "dy": "0",
+        "dz": "0",
+        "rank_dQ": 0,
+        "atomic_signatures": [
+          [
+            "P1[dx=0]",
+            "P2[d=0]"
+          ]
+        ],
+        "stabilized_target_representative": 0
+      },
+      {
+        "all_unordered_nontrivial_profile_splits": [
+          "(1)+(2,2)",
+          "(1,2)+(2)"
+        ],
+        "state": 1,
+        "dx_mask": 1,
+        "dy_mask": 0,
+        "dz_mask": 0,
+        "dx": "xx",
+        "dy": "0",
+        "dz": "0",
+        "rank_dQ": 0,
+        "atomic_signatures": [
+          [
+            "P1[dx=x^2]",
+            "P2[d=0]"
+          ]
+        ],
+        "stabilized_target_representative": 1
+      },
+      {
+        "all_unordered_nontrivial_profile_splits": [
+          "(1)+(2,2)",
+          "(1,2)+(2)"
+        ],
+        "state": 2,
+        "dx_mask": 2,
+        "dy_mask": 0,
+        "dz_mask": 0,
+        "dx": "y",
+        "dy": "0",
+        "dz": "0",
+        "rank_dQ": 1,
+        "atomic_signatures": [
+          [
+            "P12-atom[2]"
+          ]
+        ],
+        "stabilized_target_representative": 2
+      },
+      {
+        "all_unordered_nontrivial_profile_splits": [
+          "(1)+(2,2)",
+          "(1,2)+(2)"
+        ],
+        "state": 8,
+        "dx_mask": 0,
+        "dy_mask": 1,
+        "dz_mask": 0,
+        "dx": "0",
+        "dy": "xxx",
+        "dz": "0",
+        "rank_dQ": 0,
+        "atomic_signatures": [
+          [
+            "P12-atom[3]"
+          ]
+        ],
+        "stabilized_target_representative": 8
+      },
+      {
+        "all_unordered_nontrivial_profile_splits": [
+          "(1)+(2,2)",
+          "(1,2)+(2)"
+        ],
+        "state": 17,
+        "dx_mask": 1,
+        "dy_mask": 2,
+        "dz_mask": 0,
+        "dx": "xx",
+        "dy": "xy",
+        "dz": "0",
+        "rank_dQ": 0,
+        "atomic_signatures": [
+          [
+            "P12-atom[4]"
+          ]
+        ],
+        "stabilized_target_representative": 17
+      },
+      {
+        "all_unordered_nontrivial_profile_splits": [
+          "(1)+(2,2)",
+          "(1,2)+(2)"
+        ],
+        "state": 65,
+        "dx_mask": 1,
+        "dy_mask": 8,
+        "dz_mask": 0,
+        "dx": "xx",
+        "dy": "yx",
+        "dz": "0",
+        "rank_dQ": 0,
+        "atomic_signatures": [
+          [
+            "P12-atom[5]"
+          ]
+        ],
+        "stabilized_target_representative": 65
+      },
+      {
+        "all_unordered_nontrivial_profile_splits": [
+          "(1)+(2,2)",
+          "(1,2)+(2)"
+        ],
+        "state": 81,
+        "dx_mask": 1,
+        "dy_mask": 10,
+        "dz_mask": 0,
+        "dx": "xx",
+        "dy": "xy + yx",
+        "dz": "0",
+        "rank_dQ": 0,
+        "atomic_signatures": [
+          [
+            "P12-atom[6]"
+          ]
+        ],
+        "stabilized_target_representative": 81
+      }
+    ],
+    "stable_maps": {
+      "P1_plus_P22": {
+        "0": 0,
+        "1": 1
+      },
+      "P12_plus_P2": {
+        "0": 0,
+        "1": 1,
+        "2": 2,
+        "8": 8,
+        "17": 17,
+        "65": 65,
+        "81": 81
+      }
+    },
+    "decomposable_target_orbits": [
+      {
+        "target_representative": 0,
+        "target_differential": {
+          "all_unordered_nontrivial_profile_splits": [
+            "(1)+(2,2)",
+            "(1,2)+(2)"
+          ],
+          "state": 0,
+          "dx_mask": 0,
+          "dy_mask": 0,
+          "dz_mask": 0,
+          "dx": "0",
+          "dy": "0",
+          "dz": "0",
+          "rank_dQ": 0
+        },
+        "atomic_signatures": [
+          [
+            "P1[dx=0]",
+            "P2[d=0]",
+            "P2[d=0]"
+          ]
+        ],
+        "witnesses": [
+          {
+            "split": "(1)+(2,2)",
+            "p1_type": 0,
+            "block_state": 0,
+            "atomic_signature": [
+              "P1[dx=0]",
+              "P2[d=0]",
+              "P2[d=0]"
+            ]
+          },
+          {
+            "split": "(1,2)+(2)",
+            "factor12_state": 0,
+            "block_state": 0,
+            "atomic_signature": [
+              "P1[dx=0]",
+              "P2[d=0]",
+              "P2[d=0]"
+            ]
+          }
+        ]
+      },
+      {
+        "target_representative": 1,
+        "target_differential": {
+          "all_unordered_nontrivial_profile_splits": [
+            "(1)+(2,2)",
+            "(1,2)+(2)"
+          ],
+          "state": 1,
+          "dx_mask": 1,
+          "dy_mask": 0,
+          "dz_mask": 0,
+          "dx": "xx",
+          "dy": "0",
+          "dz": "0",
+          "rank_dQ": 0
+        },
+        "atomic_signatures": [
+          [
+            "P1[dx=x^2]",
+            "P2[d=0]",
+            "P2[d=0]"
+          ]
+        ],
+        "witnesses": [
+          {
+            "split": "(1)+(2,2)",
+            "p1_type": 1,
+            "block_state": 1,
+            "atomic_signature": [
+              "P1[dx=x^2]",
+              "P2[d=0]",
+              "P2[d=0]"
+            ]
+          },
+          {
+            "split": "(1,2)+(2)",
+            "factor12_state": 1,
+            "block_state": 1,
+            "atomic_signature": [
+              "P1[dx=x^2]",
+              "P2[d=0]",
+              "P2[d=0]"
+            ]
+          }
+        ]
+      },
+      {
+        "target_representative": 2,
+        "target_differential": {
+          "all_unordered_nontrivial_profile_splits": [
+            "(1)+(2,2)",
+            "(1,2)+(2)"
+          ],
+          "state": 2,
+          "dx_mask": 2,
+          "dy_mask": 0,
+          "dz_mask": 0,
+          "dx": "y",
+          "dy": "0",
+          "dz": "0",
+          "rank_dQ": 1
+        },
+        "atomic_signatures": [
+          [
+            "P12-atom[2]",
+            "P2[d=0]"
+          ]
+        ],
+        "witnesses": [
+          {
+            "split": "(1,2)+(2)",
+            "factor12_state": 2,
+            "block_state": 2,
+            "atomic_signature": [
+              "P12-atom[2]",
+              "P2[d=0]"
+            ]
+          }
+        ]
+      },
+      {
+        "target_representative": 8,
+        "target_differential": {
+          "all_unordered_nontrivial_profile_splits": [
+            "(1)+(2,2)",
+            "(1,2)+(2)"
+          ],
+          "state": 8,
+          "dx_mask": 0,
+          "dy_mask": 1,
+          "dz_mask": 0,
+          "dx": "0",
+          "dy": "xxx",
+          "dz": "0",
+          "rank_dQ": 0
+        },
+        "atomic_signatures": [
+          [
+            "P12-atom[3]",
+            "P2[d=0]"
+          ]
+        ],
+        "witnesses": [
+          {
+            "split": "(1,2)+(2)",
+            "factor12_state": 8,
+            "block_state": 8,
+            "atomic_signature": [
+              "P12-atom[3]",
+              "P2[d=0]"
+            ]
+          }
+        ]
+      },
+      {
+        "target_representative": 17,
+        "target_differential": {
+          "all_unordered_nontrivial_profile_splits": [
+            "(1)+(2,2)",
+            "(1,2)+(2)"
+          ],
+          "state": 17,
+          "dx_mask": 1,
+          "dy_mask": 2,
+          "dz_mask": 0,
+          "dx": "xx",
+          "dy": "xy",
+          "dz": "0",
+          "rank_dQ": 0
+        },
+        "atomic_signatures": [
+          [
+            "P12-atom[4]",
+            "P2[d=0]"
+          ]
+        ],
+        "witnesses": [
+          {
+            "split": "(1,2)+(2)",
+            "factor12_state": 17,
+            "block_state": 17,
+            "atomic_signature": [
+              "P12-atom[4]",
+              "P2[d=0]"
+            ]
+          }
+        ]
+      },
+      {
+        "target_representative": 65,
+        "target_differential": {
+          "all_unordered_nontrivial_profile_splits": [
+            "(1)+(2,2)",
+            "(1,2)+(2)"
+          ],
+          "state": 65,
+          "dx_mask": 1,
+          "dy_mask": 8,
+          "dz_mask": 0,
+          "dx": "xx",
+          "dy": "yx",
+          "dz": "0",
+          "rank_dQ": 0
+        },
+        "atomic_signatures": [
+          [
+            "P12-atom[5]",
+            "P2[d=0]"
+          ]
+        ],
+        "witnesses": [
+          {
+            "split": "(1,2)+(2)",
+            "factor12_state": 65,
+            "block_state": 65,
+            "atomic_signature": [
+              "P12-atom[5]",
+              "P2[d=0]"
+            ]
+          }
+        ]
+      },
+      {
+        "target_representative": 81,
+        "target_differential": {
+          "all_unordered_nontrivial_profile_splits": [
+            "(1)+(2,2)",
+            "(1,2)+(2)"
+          ],
+          "state": 81,
+          "dx_mask": 1,
+          "dy_mask": 10,
+          "dz_mask": 0,
+          "dx": "xx",
+          "dy": "xy + yx",
+          "dz": "0",
+          "rank_dQ": 0
+        },
+        "atomic_signatures": [
+          [
+            "P12-atom[6]",
+            "P2[d=0]"
+          ]
+        ],
+        "witnesses": [
+          {
+            "split": "(1,2)+(2)",
+            "factor12_state": 81,
+            "block_state": 81,
+            "atomic_signature": [
+              "P12-atom[6]",
+              "P2[d=0]"
+            ]
+          }
+        ]
+      }
+    ],
+    "decomposable_target_count": 7,
+    "ambiguous_atomic_factorization_count": 0,
+    "ambiguous_atomic_factorizations": {},
+    "cancellation_counterexample_count": 0,
+    "cancellation_counterexamples": [],
+    "cancellation_search_scope": "all A*C and B*C whose total generator profile is (1,2,2), with C nonempty; profiles with only one possible A-class are vacuous, and the two potentially noninjective stabilization maps are recorded above",
+    "block_witness_count": 9
+  },
+  "orbits": [
+    {
+      "all_unordered_nontrivial_profile_splits": [
+        "(1)+(2,2)",
+        "(1,2)+(2)"
+      ],
+      "state": 0,
+      "dx_mask": 0,
+      "dy_mask": 0,
+      "dz_mask": 0,
+      "dx": "0",
+      "dy": "0",
+      "dz": "0",
+      "rank_dQ": 0,
+      "orbit_size": 1,
+      "stabilizer_size": 24
+    },
+    {
+      "all_unordered_nontrivial_profile_splits": [
+        "(1)+(2,2)",
+        "(1,2)+(2)"
+      ],
+      "state": 1,
+      "dx_mask": 1,
+      "dy_mask": 0,
+      "dz_mask": 0,
+      "dx": "xx",
+      "dy": "0",
+      "dz": "0",
+      "rank_dQ": 0,
+      "orbit_size": 1,
+      "stabilizer_size": 24
+    },
+    {
+      "all_unordered_nontrivial_profile_splits": [
+        "(1)+(2,2)",
+        "(1,2)+(2)"
+      ],
+      "state": 2,
+      "dx_mask": 2,
+      "dy_mask": 0,
+      "dz_mask": 0,
+      "dx": "y",
+      "dy": "0",
+      "dz": "0",
+      "rank_dQ": 1,
+      "orbit_size": 12,
+      "stabilizer_size": 2
+    },
+    {
+      "all_unordered_nontrivial_profile_splits": [
+        "(1)+(2,2)",
+        "(1,2)+(2)"
+      ],
+      "state": 8,
+      "dx_mask": 0,
+      "dy_mask": 1,
+      "dz_mask": 0,
+      "dx": "0",
+      "dy": "xxx",
+      "dz": "0",
+      "rank_dQ": 0,
+      "orbit_size": 3,
+      "stabilizer_size": 8
+    },
+    {
+      "all_unordered_nontrivial_profile_splits": [
+        "(1)+(2,2)",
+        "(1,2)+(2)"
+      ],
+      "state": 17,
+      "dx_mask": 1,
+      "dy_mask": 2,
+      "dz_mask": 0,
+      "dx": "xx",
+      "dy": "xy",
+      "dz": "0",
+      "rank_dQ": 0,
+      "orbit_size": 12,
+      "stabilizer_size": 2
+    },
+    {
+      "all_unordered_nontrivial_profile_splits": [
+        "(1)+(2,2)",
+        "(1,2)+(2)"
+      ],
+      "state": 32,
+      "dx_mask": 0,
+      "dy_mask": 4,
+      "dz_mask": 0,
+      "dx": "0",
+      "dy": "xz",
+      "dz": "0",
+      "rank_dQ": 0,
+      "orbit_size": 6,
+      "stabilizer_size": 4
+    },
+    {
+      "all_unordered_nontrivial_profile_splits": [
+        "(1)+(2,2)",
+        "(1,2)+(2)"
+      ],
+      "state": 65,
+      "dx_mask": 1,
+      "dy_mask": 8,
+      "dz_mask": 0,
+      "dx": "xx",
+      "dy": "yx",
+      "dz": "0",
+      "rank_dQ": 0,
+      "orbit_size": 12,
+      "stabilizer_size": 2
+    },
+    {
+      "all_unordered_nontrivial_profile_splits": [
+        "(1)+(2,2)",
+        "(1,2)+(2)"
+      ],
+      "state": 81,
+      "dx_mask": 1,
+      "dy_mask": 10,
+      "dz_mask": 0,
+      "dx": "xx",
+      "dy": "xy + yx",
+      "dz": "0",
+      "rank_dQ": 0,
+      "orbit_size": 6,
+      "stabilizer_size": 4
+    },
+    {
+      "all_unordered_nontrivial_profile_splits": [
+        "(1)+(2,2)",
+        "(1,2)+(2)"
+      ],
+      "state": 128,
+      "dx_mask": 0,
+      "dy_mask": 16,
+      "dz_mask": 0,
+      "dx": "0",
+      "dy": "zx",
+      "dz": "0",
+      "rank_dQ": 0,
+      "orbit_size": 6,
+      "stabilizer_size": 4
+    },
+    {
+      "all_unordered_nontrivial_profile_splits": [
+        "(1)+(2,2)",
+        "(1,2)+(2)"
+      ],
+      "state": 160,
+      "dx_mask": 0,
+      "dy_mask": 20,
+      "dz_mask": 0,
+      "dx": "0",
+      "dy": "xz + zx",
+      "dz": "0",
+      "rank_dQ": 0,
+      "orbit_size": 3,
+      "stabilizer_size": 8
+    },
+    {
+      "all_unordered_nontrivial_profile_splits": [
+        "(1)+(2,2)",
+        "(1,2)+(2)"
+      ],
+      "state": 168,
+      "dx_mask": 0,
+      "dy_mask": 21,
+      "dz_mask": 0,
+      "dx": "0",
+      "dy": "xxx + xz + zx",
+      "dz": "0",
+      "rank_dQ": 0,
+      "orbit_size": 3,
+      "stabilizer_size": 8
+    },
+    {
+      "all_unordered_nontrivial_profile_splits": [
+        "(1)+(2,2)",
+        "(1,2)+(2)"
+      ],
+      "state": 416,
+      "dx_mask": 0,
+      "dy_mask": 20,
+      "dz_mask": 1,
+      "dx": "0",
+      "dy": "xz + zx",
+      "dz": "xxx",
+      "rank_dQ": 0,
+      "orbit_size": 6,
+      "stabilizer_size": 4
+    },
+    {
+      "all_unordered_nontrivial_profile_splits": [
+        "(1)+(2,2)",
+        "(1,2)+(2)"
+      ],
+      "state": 1041,
+      "dx_mask": 1,
+      "dy_mask": 2,
+      "dz_mask": 4,
+      "dx": "xx",
+      "dy": "xy",
+      "dz": "xz",
+      "rank_dQ": 0,
+      "orbit_size": 4,
+      "stabilizer_size": 6
+    },
+    {
+      "all_unordered_nontrivial_profile_splits": [
+        "(1)+(2,2)",
+        "(1,2)+(2)"
+      ],
+      "state": 1089,
+      "dx_mask": 1,
+      "dy_mask": 8,
+      "dz_mask": 4,
+      "dx": "xx",
+      "dy": "yx",
+      "dz": "xz",
+      "rank_dQ": 0,
+      "orbit_size": 24,
+      "stabilizer_size": 1
+    },
+    {
+      "all_unordered_nontrivial_profile_splits": [
+        "(1)+(2,2)",
+        "(1,2)+(2)"
+      ],
+      "state": 1105,
+      "dx_mask": 1,
+      "dy_mask": 10,
+      "dz_mask": 4,
+      "dx": "xx",
+      "dy": "xy + yx",
+      "dz": "xz",
+      "rank_dQ": 0,
+      "orbit_size": 12,
+      "stabilizer_size": 2
+    },
+    {
+      "all_unordered_nontrivial_profile_splits": [
+        "(1)+(2,2)",
+        "(1,2)+(2)"
+      ],
+      "state": 4161,
+      "dx_mask": 1,
+      "dy_mask": 8,
+      "dz_mask": 16,
+      "dx": "xx",
+      "dy": "yx",
+      "dz": "zx",
+      "rank_dQ": 0,
+      "orbit_size": 4,
+      "stabilizer_size": 6
+    },
+    {
+      "all_unordered_nontrivial_profile_splits": [
+        "(1)+(2,2)",
+        "(1,2)+(2)"
+      ],
+      "state": 4177,
+      "dx_mask": 1,
+      "dy_mask": 10,
+      "dz_mask": 16,
+      "dx": "xx",
+      "dy": "xy + yx",
+      "dz": "zx",
+      "rank_dQ": 0,
+      "orbit_size": 12,
+      "stabilizer_size": 2
+    },
+    {
+      "all_unordered_nontrivial_profile_splits": [
+        "(1)+(2,2)",
+        "(1,2)+(2)"
+      ],
+      "state": 5201,
+      "dx_mask": 1,
+      "dy_mask": 10,
+      "dz_mask": 20,
+      "dx": "xx",
+      "dy": "xy + yx",
+      "dz": "xz + zx",
+      "rank_dQ": 0,
+      "orbit_size": 1,
+      "stabilizer_size": 24
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "based_coassociative_q": 28,
+  "algebra_isomorphism_classes": 8,
+  "raw_minimal_differentials": 1000,
+  "minimal_DG_isomorphism_classes": 78,
+  "contribution_by_algebra": {
+    "B0": 52,
+    "B1": 5,
+    "B2": 2,
+    "B3": 4,
+    "B4": 4,
+    "B5": 5,
+    "B6": 1,
+    "B7": 5
+  },
+  "all_78_frozen_representatives_matched": true
+}

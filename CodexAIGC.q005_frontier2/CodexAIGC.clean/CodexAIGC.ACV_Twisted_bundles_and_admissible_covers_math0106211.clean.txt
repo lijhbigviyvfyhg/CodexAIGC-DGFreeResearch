@@ -1,0 +1,1933 @@
+                                                             TWISTED BUNDLES AND ADMISSIBLE COVERS
+
+                                                               DAN ABRAMOVICH, ALESSIO CORTI, AND ANGELO VISTOLI
+arXiv:math/0106211v1 [math.AG] 25 Jun 2001
+
+
+
+
+                                                                                          Contents
+                                               1. Introduction                                                                                     1
+                                               2. Terminology                                                                                      6
+                                               3. Deformation theory of twisted covers                                                             9
+                                               4. Twisted covers and admissible covers                                                            11
+                                               5. Rigidification and Teichmüller structures                                                      14
+                                               6. Abelian twisted level structures                                                                19
+                                               7. Automorphisms of twisted G-covers                                                               22
+                                               Appendix A. Some remarks on étale cohomology of Deligne–Mumford stacks                            33
+                                               References                                                                                         35
+
+
+
+                                                                                      1. Introduction
+                                                The purpose of this paper is twofold. First, we discuss and prove results on twisted covers
+                                             announced without proofs in [ℵ-V1], section 3 (with slightly modified notation). Second, we
+                                             continue with some new results about nonabelian level structures. Some results related to ideas
+                                             in this paper were also discovered independently by F. Wewers [W].
+                                                For the sake of motivation, we start with the problem of smooth moduli spaces of stable
+                                             curves with level structures.
+
+                                             1.1. Moduli of curves - course and fine. The moduli space of smooth curves Mg and its
+                                             natural compactificaion by the moduli space of stable curves Mg , are among the most illustrious
+                                             successes of twentieth century mathematics. Yet they have a somewhat unpleasant feature -
+                                             they are in general singular, where they really shouldn’t be - the deformation spaces of stable
+                                             curves are all smooth, yet automorphisms prevent the space from being a fine moduli space,
+                                             and often force the coarse moduli spaces to be singular. Nowadays one knows that this is in
+                                             some sense an “optical illusion” - one should really work with the corresponding moduli stack,
+                                             which is always nonsingular. Yet it is a bit dissatisfying to require the use of a specialized
+                                             tool-kit such as algebraic stacks to see the smoothness in a moduli problem which should have
+                                             been visibly smooth for the bare eyes.
+                                               A satisfactory solution for the “open” moduli space was proposed by Mumford - the space
+                                                                                  (m)
+                                             Mg admist a finite Galois cover Mg , the moduli space of curves with level-m structure, and
+                                             as soon as m ≥ 3 this is a smooth, fine moduli space.
+                                               Date: November 26, 2024.
+                                               D.A. Partially supported by NSF grant DMS-9700520 and by an Alfred P. Sloan research fellowship.
+                                               A.V. partially supported by the University of Bologna, funds for selected research topics.
+                                                                                                1
+2                          D. ABRAMOVICH, A. CORTI, AND A. VISTOLI
+
+
+ The search for a similar solution for Mg has taken several turns through the years. In [Mu]
+                                    (m)           (m)
+Mumford used the normalization Mg of Mg in Mg :
+
+
+
+
+                                          (m)         (m)
+                                        Mg      ⊂ Mg
+                                         ↓         ↓
+                                        Mg      ⊂ Mg
+
+
+
+
+as a finite covering of Mg which carries a “tautological family” of stable curves. This covering
+is in general singular, it is not a fine moduli space of a natural moduli problem, yet the fact
+that its singularities are Cohen-Macaulay was useful for intersection theory.
+   Looijenga [Lo], and soon after Pikaart and De Jong [P-J] (see also [B-P]), used instead
+the normalizations G Mg of Mg in the moduli spaces of smooth curves with Teichmüller level
+structures G Mg . They showed that, with careful appropriate choices of finite groups G, these
+spaces are smooth Galois covers of Mg . Yet they did not write down a simple description of
+these spaces as fine moduli spaces of appropriate moduli problems.
+   It seems that the main reason a fine–moduli–space interpretation of G Mg was not given in
+[Lo], [P-J] is that this would require working with certain objects up to outer automorphisms.
+We describe this situation in this paper in terms of a process of rigidification of a stack. It
+follows that the spaces studied by Looijenga and Pikaart–De Jong are indeed fine moduli spaces
+of certain Teichmüller structures obtained by rigidification. This solves the problem, but one
+would prefer a solution which avoids the process of rigidification altogether.
+   In Section 7.5 we introduce a moduli space which entirely circumvents the need for rigidifica-
+tion. For any g ≥ 2 we give a finite group G such that the moduli space of connected admissible
+G covers of genus g is a smooth, fine moduli space, which is a Galois cover of Mg . The proofs
+rely on methods introduced in [Lo] and [P-J], and on our theory of twisted G-covers, developed
+in the first few sections of the paper and summarized in 1.3 below.
+
+
+
+
+1.2. Algebra-to-analysis translation table.
+  In this paper we systematically use the language of stacks. However, the results in this paper
+may be of interest for people studying moduli spaces from the point of view of differential
+geometry and analysis, some of whom may prefer the language of differential orbifolds. These
+people should be able to get by using the following rough translation table.
+                                      TWISTED BUNDLES                                             3
+
+
+   Schemes over a base scheme S                 Analytic spaces (over Spec C)
+   Smooth algebraic curve C → S                 Family of Riemnann surfaces C → S
+   Stable algebraic curve C → S                 Family of stable Riemnann surfaces C → S
+                                                   1. a point of X (if Ω = C)
+   Geometric point s : Spec Ω → X                  2. a general point of an irreducible closed
+                                                      subset (general case)
+   An étale neighborhood of a point            A neighborhood in the Euclidean topology
+   The strict henselization X sh at a geometric A small, contractible neighborhood of a point
+   point                                        of X – or – the germ of X at a point
+                                                A reasonably good moduli problem of families
+   A category which is an algebraic stack X
+                                                of geometric objects
+                                                An “orbifold” with finite stabilizers, possibly
+   A (tame) Deligne–Mumford stack X
+                                                with the local groups action not effective
+   The stack theoretic quotient X = [U/G]       The space U/G along with its orbifold structure
+                                                A moduli orbifold representing the moduli
+   A moduli Deligne–Mumford stack X
+                                                problem X .
+   An object in X (S)                           A family Y → S of object in the moduli prob-
+                                                lem
+                                                A “good map” of orbifolds in the sense of
+   A 1-morphism of Deligne–Mumford stacks       Chen-Ruan, without the assumption of injec-
+                                                tivity of stabilizers
+   A representable 1-morphism                   A “good map” of orbifolds in the sense of
+                                                Chen-Ruan
+   The coarse moduli space X of X               The analytic space X underlying an orbifold X
+  It is time to introduce the main concepts studied in this paper.
+
+1.3. Summary of the paper. We fix a noetherian base scheme S. The analytically-inclined
+reader may very well assume that S = Spec C and work complex-analytically, perhaps using
+the translation table provided in section 1.2 above.
+
+1.3.1. Twisted stable maps. Kontsevich’s stack Mg,n (X, β) of n-pointed stable maps of genus
+g into a projective scheme X with homology class β (see [Ko]) have served as an extremely
+useful tool in enumerative geometry (see e.g. [F-P]) and as a construction technique (see e.g.,
+[ℵ-O2]). For similar reasons it is of interest to replace X by a Deligne–Mumford stack. In the
+paper [ℵ-V2], a proper stack Kg,n (M, d) of twisted stable maps was constructed for each tame
+Deligne-Mumford stack M admitting a projective coarse moduli scheme M. As it turns out,
+the stack of “usual” stable maps into a stack M may fail to be proper - an example relevant
+to this paper is given in [ℵ-V2], section 1.3. The main point of the paper [ℵ-V2] was, that in
+order to have a proper stack of maps into the stack M, it is natural to allow the curves at the
+source of the map to acquire orbispace structure at the nodes (and to have a complete picture,
+also along the markings). A particularly important open-and-closed substack of Kg,n (M, d) is
+             bal
+the stack Kg,n   (M, d) of balanced twisted stable maps, where the underlying twisted curves are
+smoothable.
+   Here we study the constructions of [ℵ-V2] in the case where M is the classifying stack BG
+of a finite group (or, more generally, a finite étale group scheme) G. (The assumption that BG
+be tame translates to the requirement that for each field k and point p in S(k), the degree of
+Gp is invertible in k.)
+
+1.3.2. Twisted stable maps to BG via G-covers. There are several reasons why we find it in-
+teresting to pursue this special case. On the one hand, restricting to this special case allows
+us to give fairly explicit descriptions of the stacks of twisted stable maps, notably in terms
+of certain ramified Galois G-covers of “classical” stable pointed curves, with no reference to
+  4                                  D. ABRAMOVICH, A. CORTI, AND A. VISTOLI
+
+
+  orbifold curves of any kind. Constructing the stack of these G-covers directly is a standard
+  procedure in moduli theory, and thus one can completely circumvent the delicate steps that
+                                                                     1
+1 were used in [ℵ-V2] to construct the stack of twisted stable maps.
+
+    One hopes that one might be able to use ideas of this paper to significantly simplify the
+  constructions of [ℵ-V2] in general. There is also some hope that further study of this case
+  may shed light on possible constructions for a non-tame target stack M, see [ℵ-O2], [B-W].
+  Discussion of twisted stable maps in this special case of BG also serves as an opportunity to
+  study some properties of twisted curves and twisted stable maps which were not addressed in
+  [ℵ-V2].
+
+  1.3.3. Hurwitz stacks via twisted stable maps. On the other hand, having the tool-kit of twisted
+  stable maps available allows us to shed new light on a time-honored topic in algebraic geometry:
+  the stacks of balanced twisted G-covers are easily interpreted as a certain compactification of a
+  Hurwitz-type stack of Galois covers of curves.
+     First, it is an easy exercise in deformation theory to show that this stack of balanced twisted
+  covers is always nonsingular and of dimension 3g − 3 + n, giving a “finite” (though in general
+  not representable) flat cover of Mg,n .
+     Restricting to the case where G is the symmetric group, and using the usual correspondence
+  between étale covers of degree n and Sn -covers, we get a compactification of a “usual” Hurwitz-
+  type stack (without group actions). We show that this is no other than the normalization of the
+  Harris–Mumford stack of admissible covers (with arbitrary ramification type). Giving a moduli
+  interpretation to this normalization has been a desirable goal since the appearance of [H-M],
+  since the singularities of the stack of admissible covers are not natural for most applications.
+
+  1.3.4. Rigidification and Teichmüller structures. We proceed to consider the open-and-closed
+                  bal
+  substack of Bg,n    (G) consisting of connected balanced twisted G-covers of unpointed stable curves
+  of genus g. A connected G-bundle over a smooth curve corresponds to a Teichmüller level struc-
+  ture in the sense of [D-M], Section 5, however the center Z(G) of G acts on the G-bundle fixing
+  the level structure. We describe a fairly general procedure of removing an étale group action
+  from the center of stabilizers in a stack, which we call rigidification. Thus the rigidification
+        bal
+  of Bg,n   (G) obtained by removing the center Z(G) is a smooth, proper Deligne–Mumford stack
+    tei
+  Bg (G), which serves as a natural compactification of the stack G Mg of Teichmüller level struc-
+  tures on smooth curves. We call this stack the stack of twisted Teichmüller structures. This
+  stack deserves the notation G Mg , but unfortunately this notation has been wrongfully used for
+  another stack by other authors (Deligne, Mumford, Pikaart, De Jong . . . ).
+
+                                                  (m)
+  1.3.5. A good compactification of Mg . We find that two special situations are of particular
+  interest. First, if G = (Z/mZ)2g , then a Teichmüller G-structure on a smooth curve corresponds
+  to a level-m structure in the usual sense, and Bgtei (G) is a natural compactification of Mumford’s
+  space of curves with level-m structure. We give a detailed description of the type of objects
+  that appear in the boundary: the precise “twisting” of the underlying twisted curves, and an
+  interpretation of the twisted level-m structure in terms of a trivialization of the étale cohomology
+  with values in Z/mZ of the twisted curve. If the structure sheaf of the base scheme contains
+  the m-th roots of 1, then one can also define a symplectic structure on the étale cohomology
+         2
+2 group.
+
+      1
+          In the final version an appendix on such construction will be added
+      2
+          In the final version, a discussion of symplectic structure wil be added
+                                        TWISTED BUNDLES                                            5
+
+
+                                                                                 (m)
+   Mumford considered a different compactification - the normalization Mg of Mg in the
+                            (m)
+fuction field of the space Mg of smooth curves with level structures. Unlike Bgtei (G), this space
+is singular, a fact which here we see resulting from the fact that a twisted level-m structure on
+                                                       (m)
+a singular curve may have automorphisms. Indeed Mg is the coarse moduli space of Bgtei (G).
+Our setup allows us to show, as a fairly easy consequence of Serre’s lemma, the well known
+fact that Mumford’s compactification does carry a “tautological family” of stable curves (albeit
+                                                (m)
+without a level structure), i.e. a morphism Mg → Mg .
+
+1.3.6. A projective fine moduli space of curves with level structure. The second special situation
+we consider is that of “rigid” nonabelian level structures, in particular those discussed in the
+papers [Lo] of E. Looijenga and [P-J] ofM. Pikaart and A.J. de Jong. In [Lo] the group in
+question is the structure group of a 2m    2
+                                              -Prym level structure. In [P-J] the group G is the
+maximal nilpotent quotient of exponent n and nilpotence order k of the fundamental group of
+a Riamann surface of genus g. Consider the normalization G Mg of Mg in the space of smooth
+curves with Teichmüller level-G structure G Mg . Looijenga and Pikaart and De Jong show in
+their respective cases that, for suitable values of the parameters m, respectively (n, k), the
+space G Mg is a nonsingular finite cover of Mg . In this case we are able to show that this space
+coincides with our stack Bgtei (G); thus its non-singularity can be interpreted in terms of the fact
+that the automorphism group of a twisted Teichmüller G-structure is always trivial.
+   We improve on these results by introducing, for each genus g, a group G, such that more-
+over the automorphism group of every connected admissible G-cover is trivial (in particular
+G has trivial center). The group G can be quickly described
+                                                                  as follows: if p1 and p2 are two
+                                                       p1
+                           the structure group of a p2 -Prym level structure, and let G2 be the
+distinct primes, let G1 be
+                       p2
+structure group of a p1 -Prym level structure. These groups admit natural homomorphisms to
+(Z/p1 p2 Z)2g , and G is the fibered product.
+   With this G, our stack Bgtei (G) is then a fine moduli space of connected, admissible G covers,
+and the rigidification process is avoided.
+
+1.4. Summary of notation.
+   • S — the base scheme.
+   • C — a twisted curve.
+   • π : C → C — the morphism to the coarse moduli scheme.
+   • Cgen — the generic logus of C (or C).
+   • ΣCi , ΣC                                                                 C
+            i — the i-th marking of C and C, the union of which is denoted Σ , respectively,
+      C
+     Σ .
+   • G — a finite group.
+   • BG — the classifying stack of G.
+   • Bg,n (G) — the stack of twisted G-covers of n-pointed curves of genus g.
+   • Bg (G) — the stack of twisted G-covers of (unpointed) curves of genus g.
+      bal
+   • Bg,n  (G) — the stack of balanced twisted G-covers.
+      tei
+   • Bg (G) — the stack of twisted Teichmüller G-structures (of unpointed curves) .
+   • Admg,n,d — the stack of generalized Harris–Mumford admissible covers of degree d over
+     n-pointed curves of genus g.
+   • Admg,n (G) — the stack of admissible G-covers.
+
+1.5. What we mean by “the local picture”. We often need to “identify” a scheme, or a
+diagram connecting several schemes, locally in terms of explicit equations. To avoid repeated
+6                            D. ABRAMOVICH, A. CORTI, AND A. VISTOLI
+
+
+mention of étale localizations or strict henselizations, we make the following agreement: we say
+that “the local picture of X at a geometric point p is the same as U (at point q)” if the germ
+of X at p is isomorphic to the germ of U at q, in other words:
+    1. in the algebraic situation: there is an isomorphism between the strict henselization X sh of
+       X at p and the strict henselization U sh of U at q. Often, however, it is enough to assume
+       that there is an étale neighborhood X ′ of p and an isomorphism X ′ →U  ˜ ′ with an étale
+       neighborhood U ′ of q.
+    2. In the analytic situation: there is a small contractible neighborhood X ′ of p and an
+       isomorphism X ′ →U˜ ′ with a neighborhood U ′ of q.
+
+1.6. Acknowledgements. We thank Johan de Jong for extremely helpful ideas regarding
+non-abelian level structures.
+
+
+                                          2. Terminology
+  In this section we recall basic facts about twisted stable maps, and introduce the notion of
+twisted G-covers.
+
+2.1. Twisted curves and twisted stable maps. We follow the setup in [ℵ-V2] for defining
+twisted stable maps. The basic object underlying a twisted stable map is a twisted curve, i.e.,
+a pointed nodal curve C along with a Deligne–Mumford stack structure C at its nodes and
+markings.
+   The local picture of a twisted curve at a geometric point p can be explicitly described as
+follows:
+
+2.1.1. At a marking. The local picture of C → S is the same as [U/µr ] → T , where
+    1. T = Spec A,
+    2. U = Spec A[z], and
+    3. the action of µr is given by z 7→ ζr · z.
+
+2.1.2. At a node. If p lies over a node, the local picture of C → S is the same as [U/µr ] → T ,
+where
+    1. T = Spec A,
+    2. U = Spec A[z, w]/(zw − t) for some t ∈ A, and
+    3. the action of µr is given by (z, w) 7→ (ζr z, ζra w), for some a ∈ (Z/rZ)× .
+This description is implicit in [ℵ-V2], Proposition 3.2.3.
+
+2.1.3. Balanced actions, balanced curves. Note that, unless a ≡ −1 mod r in 2.1.2(3) above,
+the element t must vanish, and the node cannot be smoothly deformed; therefore the “locally
+smoothable” case a ≡ −1 mod r deserves special attention. An action with a ≡ −1 mod r is
+called balanced, a node presented via a balanced action is called balanced, and a twisted curve
+is said to be balanced when all its nodes are balanced.
+   Here is a formal definition of twisted curves:
+                                        TWISTED BUNDLES                                            7
+
+
+Definition 2.1.4. A twisted nodal n-pointed curve over a scheme S is a diagram
+                                            ΣC   ⊂ C
+                                                 ց ↓
+                                                   C
+                                                   ↓
+                                                   S
+where
+  1. C is a tame Deligne-Mumford stack, proper over S, which étale locally is a nodal curve
+     over S;
+  2. ΣC = ∪ni=1 ΣCi , where ΣCi ⊂ C are disjoint closed substacks in the smooth locus of C → S;
+  3. ΣCi → S are étale gerbes;
+  4. the morphism C → C exhibit C as the coarse moduli scheme of C; and
+  5. C → C is an isomorphism over Cgen .
+
+   The notation Cgen in the definition above stands for the generic locus, namely the complement
+of the nodes and markings on C. We denote the image marking of ΣCi in C by ΣC    i . The stabilizer
+of a geometric point p over a node or marking will be denoted Γp .
+
+2.1.5. Twisted stable maps. Fix a proper deligne-Mumford stack M over S, admitting a pro-
+jective coarse moduli scheme M, on which we fix a very ample invertible sheaf. For arithmetic
+situations we need a bit more: as in [ℵ-V2], we assume that M is tame, namely the order of
+the automorphism group of a geometric object of M is prime to the residue characteristic of
+the field over which the object is defined.
+   We can now recall the definition of a twisted stable map:
+Definition 2.1.6. A twisted stable n-pointed map of genus g and degree d over S
+                                  (C → S, ΣC ⊂ C, f : C → M)
+consists of a commutative diagram
+                                            C → M
+                                            ↓   ↓
+                                            C → M
+                                            ↓
+                                            S
+along with a closed substack ΣC ⊂ C, satisfying:
+  1. C → C → S along with ΣC is a twisted nodal n-pointed curve over S;
+  2. (C → S, ΣC , f : C → M) is a stable n-pointed map of degree d; and
+  3. the morphism C → M is representable.
+
+   While the first two conditions are “classical”, the third is truly stack-theoretic: it means that
+the stabilizer of a geometric point in C injects into the stabilizer of the image point in M. It
+can be viewed as a stability condition - it is there to guarantee that the moduli problem be
+separated. In effect, we allow C to be just twisted enough to afford a morphism to M.
+   Twisted curves (and thus twisted stable maps) naturally form a 2-category, where the 1-
+morphisms are given by fiber diagrams. In [ℵ-V2] it was shown that the automorphism group
+of every 1-morphism is trivial, therefore this 2-category is equivalent to the associated category,
+obtained by replacing 1-morphisms by their 2-isomorphism classes. The category of twisted
+stable maps thus obtained is denoted Kg,n (M, d). The main theorem of [ℵ-V2] is:
+8                          D. ABRAMOVICH, A. CORTI, AND A. VISTOLI
+
+
+Theorem 2.1.7. 1. The category Kg,n (M, d) is a proper algebraic stack with finite diagonal.
+ 2. The coarse moduli space Kg,n (M, d) of Kg,n (M, d) is projective.
+ 3. There is a commutative diagram
+                                  Kg,n (M, d) → Kg,n (M, d)
+                                        ↓             ↓
+                                  Kg,n (M, d) → Kg,n (M, d)
+     where the top arrow is proper, quasifinite, relatively of Deligne–Mumford type and tame,
+     and the bottom arrow is finite. In particular, if Kg,n (M, d) is a Deligne–Mumford stack,
+     then so is Kg,n (M, d).
+
+2.1.8. Twisted objects. In the paper [ℵ-V2], a considerable effort was made to give an explicit
+realization of Kg,n (M, d) as a category of twisted objects over “usual” curves, given using local
+charts.
+   Briefly, a twisted stable map gives rise to an object ξ of M(Cgen ). Also, étale locally we can
+present C around a marking or a node by [U/Γ], where U is a (non-proper) marked curve and
+Γ is a finite group whose action on U is free on Ugen . Over U we have a Γ-equivariant object
+η ∈ M(U). The data (U, η, Γ) is called a chart.
+   It was shown that the collection of such data (U, η, Γ) are compatible charts in an atlas for
+a twisted M-valued object over C. Further a moduli category of twisted M-valued objects was
+defined. It was also shown that there is a base-preserving equivalence of categories between
+Kg,n (M, d) and the stack of twisted objects. The category of twisted objects is closely related
+to the moduli problem described by Chen and Ruan in [C-R].
+   A slightly different, and somewhat simpler, realization is given below in this paper in the
+case where M = BG.
+
+2.2. Twisted G-covers. We now introduce twisted G-covers, the main objects of our paper,
+in terms of twisted stable maps. The reader who finds this difficult to picture is encouraged to
+read Section 4.3, where a concrete realization is given.
+   Let G be a finite group, or, more generally, a finite étale group scheme of constant degree.
+We assume that the degree is prime to all residue characteristics in the base scheme S.
+   Consider the classifying stack BG of G. We recall that BG is a category whose objects over
+a scheme T are principal GT bundles P → T , and morphisms are G-equivariant fiber diagrams
+of such principal bundles:
+                                          P1 → P2
+                                           ↓         ↓
+                                          T1 → T2 .
+  We stick with the tradition that G acts on a principal bundle P → S on the right. On the
+other hand, we write G-automorphisms of P → S on the left: if S is connected this allows us
+to identify these G-automorphisms as elements of G rather than Gopp .
+  We have a presentation BG = [S/G], with G acting trivially on S. Also useful is the fact
+that the coarse moduli space of BG is simply S.
+  Define a twisted G-cover of an n-pointed curve of genus g to be an object of the stack of
+twisted stable maps Kg,n (BG, 0). According to Theorem 2.1.7 quoted above, this stack is a
+proper stack whose moduli space is projective over S. Also, since the coarse moduli scheme of
+M = BG is the base scheme M = S, the stack Kg,n (M, d) = Mg,n is a Deligne–Mumford stack,
+and therefore Kg,n (BG, 0) is also a Deligne Mumford stack. From now on we will denote it by
+                                             TWISTED BUNDLES                                           9
+
+
+                                   bal                                    bal
+Bg,n (G). We will also denote by Bg,n  (G) the open and closed substack Kg,n  (BG, 0) consisting
+of balanced stable maps.
+   In accordance to the name “twisted G-cover”, an object of Bg,n (G) over a scheme S will be
+represented by the associated principal bundle P → C, where C → S is the underlying twisted
+curve. To avoid confusion, we will refer to the morphism C → BG as the twisted stable map
+associated to the twisted G-cover P → C.
+   We discuss the structure of P → C in some detail later in this paper. One useful fact we cite
+right away is the following:
+Lemma 2.2.1. P → S is a projective nodal curve.
+
+Proof. Note that BG = [S/G]. The morphism S → BG, the universal principal G bundle, is
+clearly étale and finite. It is also representable since S is. Also the morphism C → BG is
+representable being a twisted stable map. Therefore P = C ×BG S is representable. For the
+same reason P → C is finite. Since C → C is quasi-finite and proper, so is the composition
+P → C. Since C → S is projective, it follows that P → S is projective. Finally P → S is a
+nodal curve since it is étale over the nodal twisted curve C.                           ♣
+
+                           3. Deformation theory of twisted covers
+   We show that the stack of twisted G covers is unobstructed, therefore smooth, and we
+calculate its diemsnsion. We note that, at least in the balanced case, this can be shown on the
+level of Galois admissible covers, see [W]. A somewhat less detailed version of this argument
+can be found in [ℵ-J].
+Theorem 3.0.2. The stack Bg,n (G) is smooth. Its dimension at a given twisted G-cover is
+3g + n − 3 − u, where u is the number of nodal points at which the bundle in not balanced.
+
+   Proof. The cotangent complex LBG/S of BG is trivial, therefore deformations and obstruc-
+tions of a twisted stable map C → BG are identical to those of the underlying pointed twisted
+curves.
+   This can be seen a bit more explicitly, as follows. Let P → C be the twisted G-cover
+associated to C → BG. As was seen in Lemma 2.2.1, the curve P is projective, and deforming
+C → BG is equivalent to deforming P as a G space. Moreover, since P → C is étale, this is
+equivalent to deforming C [G-SGA1]3 .                                                         3
+
+
+3.0.3. Obstructions: As in [ℵ-V2], Lemma 5.3.3, obstructions of a pointed twisted curve
+(C → S, ΣCi ) are the same as obstructions of the underlying C → S, given by Ext2 (Ω1C , OC ). To
+show that this group vanishes, we follow [D-M] closely.
+  The local-to-global spectral sequence for Ext∗ (Ω1C , OC ) involves, in degree 2, the three terms
+              H 2 (C, Hom(Ω1C , OC )),   H 1 (C, Ext1 (Ω1C , OC )),   and H 0 (C, Ext2 (Ω1C , OC )).
+We treat each term separately.
+  1. By [ℵ-V2], Lemma 2.3.4, we have
+                           H 2 (C, Hom(Ω1C , OC )) = H 2 (C, π∗Hom(Ω1C , OC )) = 0,
+     where π : C → C is the canonical morphism to the moduli space.
+  2. Similarly, Ext1 (Ω1C , OC ) is supported in dimension 0, hence the second term vanishes.
+  3
+      Precise citation needed
+10                            D. ABRAMOVICH, A. CORTI, AND A. VISTOLI
+
+
+     3. We claim that the sheaf Ext2 (Ω1C , OC )) vanishes. This follows since locally in C, the sheaf
+        Ω1C has a 2-term locally free resolution. For instance, at a node where the local picture for
+        C is [U/µr ] with U = Spec k[z, w]/(zw), we have an µr -equivariant exact sequence on U:
+                                         (z,w)           (dw,dz)
+                                0 → OU −→ OU ⊕ OU −→ Ω1U → 0,
+       with appropriate µr -weights, giving a locally free resolution of Ω1C .
+Thus twisted curves are unobstructed.
+
+3.0.4. Deformations: To calculate the dimension of Bg,n (G) we evaluate the dimension of its
+tangent space.
+  We denote by NΣCi the normal bundle of the i-th marking ΣCi ⊂ C. As in [ℵ-V2], Lemma
+5.3.2, we have an exact sequence
+(1)              A → Hom(Ω1C , OC ) → H 0 (C, ⊕NΣCi ) → Def → Ext1 (Ω1C , OC ) → 0,
+where Def is the tangent space of the stack.
+   Infinitesimal automorphisms: the space A on the left is the space of infinitesimal automor-
+phisms of (C, ΣCi ), or, equivalently, of the twisted cover. We claim that this space vanishes.
+This follows directly from the fact that Bg,n (G) is a Deligne-Mumford stack, since the Isom
+schemes are unramified.
+   We remark that this can also be computed on the level of twisted marked curves: the sheaf
+of infinitesimal automorphisms is the subsheaf A of Hom(Ω1C , OC ) of homomorphisms vanishing
+along Σi . Considering its direct image in C, a local calculation (similar to the one given below
+for the other terms) reveals that it is the same as the sheaf of infinitesimal automorphisms of
+C fixing the markings ΣC  i , whose group of global sections vanishes by the stability assumption.
+   The normal sheaf to a marking: at points where ΣCi is untwisted we have that H 0(C, NΣCi )
+has dimension 1. At twisted markings the normal space NΣCi has no nontrivial sections: the
+local picture of C is [U/µr ], where U = Spec k[z] with the standard action of µr , therefore µr
+acts on a generator ∂/∂z of NΣCi via the nontrivial character ζr 7→ ζr−1, and therefore the space
+of invariants is trivial.
+   The extension groups: the group Exti (Ω1C , OC ) is dual to H 1−i (C, Ω1C ⊗ωC ). By [ℵ-V2], Lemma
+2.3.4 this is the same as H 1−i(C, π∗ (Ω1C ⊗ ωC )) where π : C → C is the natural map. Let us
+compare π∗ (Ω1C ⊗ ωC ) with Ω1C ⊗ ωC . These are clearly isomorphic away from the twisted
+markings and the twisted nodes.
+   First consider a twisted marking ΣCi where the local picture of C is the same as [U/µr ] with U
+as above. The action of µr on dz is via the standard character, therefore the invariant quadratic
+differentials are generated by z r (dz/z)2 = r −2 x(dx/x)2 = r −2 (dx)2 /x, where x is a parameter
+on C. That is, locally near such a marking we have π∗ (Ω1C ⊗ ωC ) = Ω1C ⊗ ωC (ΣC      i ).
+   Now consider a node on C. The local picture of C is the same as [U/µr ] with U =
+Spec k[z, w]/(zw), and the action can be described via (z, w) 7→ (ζr z, ζra w) for some a ∈ (Z/lZ)× .
+The sheaf ωC has an invariant generator ν∗ (dz/z − dw/w), where ν is the normalization. The
+sheaf Ω1C has sections f (z)dz + g(w)dw + αzdw. Invariant elements in f (z)dz + g(w)dw are
+exactly Ω1C / torsion, whereas zdw is invariant if and only if a = −1, i.e. the node is balanced.
+                                                        P                               P C
+   All in all we have χ(π∗ (Ω1C ⊗ ωC )) = χ(Ω1C ⊗ ωC ( ΣC    j )/T ), where the sum        Σj is taken
+over the twisted markings, and the sheaf T is the torsion subsheaf supported at unbalanced
+nodes. It follows that
+                dim Def = χ(π∗ (Ω1C ⊗ ωC )) + H 0 (C, NΣCi ) = H 0 (C, Ω1C ⊗ ωC ) + n − u.
+                                       TWISTED BUNDLES                                           11
+
+
+The Proposition follows.                                                                         ♣
+  The case u = 0 corresponds to balanced twisted covers. We have:
+                               bal
+Corollary 3.0.5. The morphism Bg,n (G) → Mg,n is flat, proper and quasi-finite.
+
+Proof. The morphism is proper and quasi-finite by Theorem 2.1.7, since M = S, and therefore
+Kg,n (M, d) = Mg,n . To check that it is flat it suffices to look at the map of deformation spaces.
+But since the deformation spaces of source and target are of the same dimension, and the map
+is quasifinite, it is equidimensional. Since both are smooth, it follows from the local criterion
+for flatness that the map is flat.                                                               ♣
+
+
+                       4. Twisted covers and admissible covers
+  In this section we compare our notion of twisted G-covers with the notion of admissible
+covers.
+
+4.1. Admissible covers. We recall the definition of an admissible cover of nodal marked
+curves. Let (C → S, Σi ) be an n-pointed nodal curve of genus g, and let d be a positive integer
+smaller than all the residue characteristics of S.
+Definition 4.1.1. An admissible cover p : D → C of degree d is a finite morphism satisfying
+the following assumptions:
+  1. D → S is a nodal curve.
+  2. Every node of D maps to a node of C.
+  3. The restriction of p : D → C to Cgen is étale of constant degree d.
+  4. The local picture of D → C → S at a point of D over a node of C is the same as that of
+     D ′ → C ′ → S ′ , with
+
+                                 D ′ = Spec A[ξ, η]/(ξη − a)
+                                 ↓
+                                 C ′ = Spec A[x, y]/(xy − ae )
+                                 ↓
+                                 S ′ = Spec A
+     for some integer e ≥ 0, where p∗ x = ξ e and p∗ y = η e .
+  5. For a geometric point over a marking of C, there is an integer e ≥ 0 and an analogous
+     local picture
+                                       D ′ = Spec A[ξ]
+                                        ↓
+                                       C ′ = Spec A[x]
+                                        ↓
+                                       S ′ = Spec A
+     where p∗ x = ξ e , and x is a local parameter for the marking.
+
+  We note that this generalizes the original definition of Harris and Mumford in three ways:
+   • the genus of C is arbitrary,
+   • the ramifications over Σi are not assumed to be simple, and
+   • the curve D is not required to have connected fibers.
+  12                                 D. ABRAMOVICH, A. CORTI, AND A. VISTOLI
+
+
+    Moduli of admissible covers in various degrees of generality were discussed previously by
+  Mochizuki [Mo], Wewers [W], and [ℵ-O2]. See also Bernstein [Ber], Bouw–Wewers [B-W].
+    For the rest of the section we fix S = Spec Z[1/d!]. Admissible covers of degree d of stable
+  n-pointed curves of genus g form a proper Deligne–Mumford stack Admg,n,d → Spec Z[1/d!]
+  admitting a projective coarse moduli space, see [Mo]. See also [ℵ-O2].
+  4.2. Twisted covers and the normalization of the Harris–Mumford stack. Since the
+  appearance of [H-M], there has been some dissatisfaction with the stack of admissible covers,
+  for two reasons. First, the original definition involves a description of families of admissible
+  covers, as the moduli problem was not determined by the geometric objects it parametrized -
+  a resolution of this issue using logarithmic structures is given in Mochizuki’s work [Mo]; our
+  approach below uses twisted curves instead. Second, it follows from the description of the
+                                                    4
+4 deformation spaces of admissible covers in [H-M] that Admg,n,d is in general not normal, but
+  its normalization is always smooth. Below we exhibit this normalization as a stack of twisted
+  covers.
+     We build on the usual equivalence of categories
+          n                                        o     n                               o
+            finite étale covers D → S of degree d ↔ principal Sd -bundles P → S ,
+  where Sd is the symmetric group on d letters. We briefly recall that to a principal Sd -bundle
+  P → S one associates the finite étale cover D → S where D = P/Sd−1 ; and given a finite étale
+  cover D → S of degree d, we consider the complement P of all the diagonals in the d-th fibered
+  power DSd , which is easily seen to be a principal Sd -bundle.
+    Consider a balanced twisted Sd cover P → C. The schematic quotient D = P/Sd−1 is not
+  necessarily étale over C. Instead we have the following:
+  Lemma 4.2.1. The morphism D → C is an admissible cover of degree d.
+  Proof. Indeed D = P/Sd−1 is a nodal curve, being the quotient of a nodal curve by a group
+  acting along the fibers. Since every node of D is the image of a node on P , we have that
+  its image in C is again a node. Since Pgen → Cgen is a principal Sd -bundle, its quotient Dgen
+  by Sd−1 is finite and étale of degree d. Finally, given a geometric point of D over a node of
+  C, we can choose a point z ′ in the preimage in P , which is nodal. The local picture is the
+  same as Spec A[u, v]/(uv − b)). The stabilizer in Sd of p is a cyclic group Cr which acts via
+                                                                                                      ′
+  (u, v) 7→ (ζr u, ζr−1v), in such a way that x = ur and y = v r . If Cr′ = Cr ∩ Sd−1 , write ξ = ur
+               ′                                         ′
+  and η = v r , and the local picture of D is ξη = br . Setting e = r/r ′, it follows that x = ξ e and
+  y = η e , as required. A similar (and simpler) argument gives the structure along a marking. ♣
+     The functor, which associates to a twisted Sn -cover P → C the admissible cover P/Sn−1 → C,
+                                   bal
+  is a morphism of stacks φ : Bg,n     (Sd ) → Admg,n,d.
+                                              bal
+  Proposition 4.2.2. The morphism φ exhibits Bg,n (Sd ) as the normalization of Admg,n,d.
+  Proof. It suffices to show that φ is finite and surjective, and there is an open dense substack
+                                                bal
+  Adm0g,n,d, whose inverse image is dense in Bg,n   (Sd ), over which φ is an isomorphism.
+    The morphism φ is finite since
+       1. φ is representable: for this it suffices to show (see, e.g., [ℵ-V2], Lemma 4.4.3) that any
+          automorphism of a twisted Sd -bundle P → C which acts trivially on the associated ad-
+          missible cover D → C is the identity. Indeed, such an isomorphism acts trivially on
+          Dgen → Cgen , and by the equivalence of categories cited above it acts trivially on Pgen as
+       4
+           Precise citation needed
+                                       TWISTED BUNDLES                                           13
+
+
+     well. By [ℵ-V2], Theorem 4.4.1 (and also Remark 4.4.4) an automorphism of a twisted
+     stale map C → M is determined by its action on the generic object Cgen → M, and the
+     claim follows.
+                           bal
+  2. φ is proper, since Bg,n   (Sd ) is proper.
+                                                           bal
+  3. φ is quasifinite, since, by Theorem 2.1.7, the stack Bg,n (Sd ) is quasifinite over Mg,n .
+  Consider the dense open substack Adm0g,n,d of admissible covers of smooth curves C. Its
+                    bal
+inverse image in Bg,n   (Sd ) is the dense open substack of balanced twisted covers over smooth
+twisted curves. We claim that over Adm0g,n,d the morphism φ is an isomorphism. It is easy
+to see that Adm0g,n,d is smooth, therefore we need only construct an inverse functor of φ for
+admissible covers over reduced base schemes. Consider an admissible cover D → C with C → S
+smooth and S reduced. Then D is a smooth curve branched only over the marked sections of
+C. The restriction Dgen → Cgen is a finite étale cover corresponding to a principal Sd -bundle
+Pgen → Cgen . The tameness assumption and Abhyankar’s lemma (see [G-SGA1], exp. XIII
+section 5) imply that the normalization P of C in the structure sheaf of Pgen is again a smooth
+curve, the quotient C = [P/Sd ] is a smooth twisted pointed curve over S, and P → C is a
+twisted Sd -bundle. This provides an inverse of φ restricted over Adm0g,n,d.
+  Next we show that φ is surjective. We give two arguments for this fact, since we feel they
+are instructive in different ways.
+
+4.2.3. Surjectivity I. For the first argument, consider an admissible cover D0 → C0 over an
+algebraically closed field. In [H-M] it is shown that its deformation space is reduced, and the
+locus of smooth admissible covers in it is nonempty. Thus Adm0g,n,d is everywhere dense, and by
+properness φ surjects on a dense closed substack. But since Admg,n,d is reduced, φ is surjective.
+
+4.2.4. Surjectivity II. The second argument is longer, but more elementary, as it does not use
+deformation theory. Let D → C be an admissible cover defined over an algebraically closed
+field; we will produce a twisted cover of C according to the following procedure. We think of
+BSd as the stack of étale covers of degree d; the restriction of D to Cgen gives a generic object
+Cgen → BSd . Let us produce charts for this object in the sense of [ℵ-V2], Section 3.2.
+   Let p ∈ C be a marked point, and let m be the least common multiple of all the ramification
+indices of points of D over C. Let U → C be a morphism from a smooth, but not necessarily
+complete, curve U such that
+  1. the image of U does not contain any special point of C except p,
+  2. there is precisely one point q ∈ U over p, and
+  3. there is an action of a cyclic group Γ of order m on U, having q as a fixed point and
+     leaving the morphism U → C invariant, which is free outside of q and such that the
+     induced morphism U/G → C is étale.
+  The normalization D  e of the pullback of D to U is étale over U, and the action of G on U lifts
+to an action on D;e this gives a chart around the point p. It is easily checked that the quotient
+e
+D/Γ   is the pullback of D to U/Γ.
+  If p ∈ C is a node, the procedure is similar. Let m be the least common multiple of all the
+ramification indices of points of D over C. Let U → C a morphism from a nodal, but not
+necessarily complete, curve U such that
+  1. the image of U does not contain any special point of C except p,
+  2. there is precisely one point q ∈ U over p,
+  3. U has two irreducible components U1 and U2 , which are smooth and intersect only at q,
+    14                                   D. ABRAMOVICH, A. CORTI, AND A. VISTOLI
+
+
+         4. there is a balanced action of a cyclic group Γ of order m on U, having q as a fixed point
+            and leaving the morphism U → C invariant, which is free outside of q and such that the
+            induced morphism U/G → C is ètale.
+     Recall that the action of Γ on U is balanced when the two characters of Γ describing the
+  action of Γ on the tangent spaces to U1 and U2 are opposite.
+     Let D        e 2 be the normalizations of the pullbacks of D to U1 and U2 respectively; then
+          e 1 and D
+  e i is smooth over Ui . The action of Γ on Ui lifts to an action on D
+  D                                                                      e i . To obtain a chart, we
+                                             e
+  choose a way of identifying the fiber of D1 over q with the fiber of D      e 2 over q; this gives a
+                             e → U, and the quotient D/Γ
+  Γ-equivariant ètale cover D                          e   is precisely the pullback of D to U/Γ.
+5 This gives the desired chart.                                                                    ♣5
+    4.3. Admissible G-covers and twisted covers.
+    Definition 4.3.1. Let C be a nodal curve over a scheme S. An admissible G-cover φ : P → C
+    is an admissible cover, with an action of GS on P leaving φ invariant, satisfying the following
+    two conditions.
+         1. The restriction Pgen → Cgen is a principal GS -bundle.
+               Let p be a geometric point of P . Notice that this first condition insures that the stabilizer
+            Gp of p is a cyclic group. Then we also assume
+         2. for each geometric nodal point p of P , with image point s of the base S, the action of the
+            stabilizer Gp of p on the fiber Ps over s of P → S is balanced.
+         Admissible G-covers form a category Admg,n (G) with arrows given by fiber diagrams.
+         In contrast with the case of plain admissible cover, we have the following result.
+                                                                                 bal
+    Theorem 4.3.2. There is a base-preserving equivalence of categories between Bg,n (G) and
+    Admg,n (G).
+                                                                             bal
+6     So in particular Admg,n (G) is a Deligne–Mumford stack, isomorphic to Bg,n (G). 6 See also
+    [W], [B-W].
+    Proof. Let C be a twisted curve over a scheme S, with moduli space C. If P → C is a balanced
+    twisted G-cover, we have seen in 2.2 that P is an algebraic space. We claim that the composition
+    of P → C → C, with C → C the morphism to the moduli space, is an admissible G-cover. The
+    fact that Pgen → Cgen is a principal bundle follows from the definition, since Cgen = Cgen and
+    P → C is a principal bundle. The fact that P → C is an admissible cover, as well as condition
+    (2) above, are identical to the argument of Lemma 4.2.1.
+       Conversely, given an admissible G-cover P → C over a scheme S, consider the stack quotient
+    C = [P/GS ]. Now P → C is a principal G-bundle, the morphism C → BG is representable since
+    P is, C is nodal being the quotient of a nodal curve, C is the moduli space of C, and the action
+    of G on P is balanced, showing that C is balanced.
+       It is easy to see that these correspondences are functorial, and that they are inverse to each
+    other in the usual sense.                                                                      ♣
+
+                                 5. Rigidification and Teichmüller structures
+      In this section we define the notion of rigidification of a stack, and use it to define twisted
+    Teichmüller G-strauctures.
+         5                                                                                     bal
+             In the final version there should be a subsection about the singularities of φ : Bg,n (Sd ) → Admg,n,d .*
+         6
+             In final version this should be proven directly in appendix.
+                                       TWISTED BUNDLES                                           15
+
+
+5.1. Rigidification.
+
+5.1.1. The example of line bundles. The classic instance of rigidification of a stack occurs when
+constructing the Picard scheme of an irreducible projective variety.
+  Consider the stack BGm , the classifying stack of the multiplicative group. As it stands, its
+objects are Gm -bundles, but it is well known to be equivalent to the stack of line bundles:
+objects over a scheme X are line bundles over X, and a morphisms between L1 → X1 and
+L2 → X2 are fiber squares
+                                         L1 → L2
+                                         ↓  ↓
+                                         X1 → X2 .
+   Of course every line bundle over X has the group of invertible functions OX (X)× in its auto-
+morphism group, and in particular, if X is a projective variety over a field k, the automorphism
+group contains k × . For such X we can define the “Picard stack”, whose objects over a k-scheme
+T are line bundles on T × X. Clearly this stack is not representable, since every geometric ob-
+ject has automorphisms. How do we obtain the Picard scheme of, say, an irreducible projective
+variety X out of BGm ?
+   The point is, that one can take the category of line bundles over X and rigidify it by removing
+the multiplicative group from the automorphisms of any object. The traditional procedure (see
+[G-FGA]) is to take, as a first approximation, the category whose objects are line bundles over
+T × X and whose arrows are “isomorphisms up to twisting” L1 → L2 ⊗ M, where M is a
+line bundle coming from T . This works étale-locally, and one needs to sheafify the resulting
+category in the étale topology. The result is precisely the Picard scheme. In effect, this
+procedure produces a stack whose geometric objects are still line bundles over X, but where
+the automorphisms given by the multiplicative group are “removed from the picture”.
+
+5.1.2. Level structures and rigidified covers. Suppose one is interested in studying full level-m
+structures on smooth curves of genus g > 1. A structure of full level-m on a smooth curve C of
+genus g over an algebraically closed field is a basis for
+                                                         the Z/mZ-module H1 (X, Z/mZ). This
+basis corresponds to an element of H 1 X, (Z/mZ)2g , with the property that the associated
+(Z/mZ)2g -principal bundle E → C is connected. One would be temped to identify this level
+structure with the principal bundle E → C, thought of as an element of Bg,0 ((Z/mZ)2g ), but
+this would be an error, because the group (Z/mZ)2g acts on the bundle E → C, while a level
+structure should have no nontrivial automorphisms fixing C.
+   Considering twisted G-covers in general, the center Z(G) ⊂ G always acts on any twisted
+G-cover; we wish to rigidify the twisted covers by making this action trivial. We now describe
+a procedure for this in some generality.
+
+5.1.3. Rigidification in terms of a presentation. The idea of rigidification can be seen explicitly
+with a presentation.
+  Let H be a flat finitely presented separated group scheme over a base scheme S, and X an
+algebraic stack over S. Take a smooth map of finite presentation U → X , and set R = U ×X U,
+so that R −→
+           −→ U is a smooth presentation for X .
+  Assume that there is an action of HU ×S U on R, leaving the two projections R → U invariant.
+Then there exists a quotient smooth groupoid R/H −→     −→ U; this is a smooth presentation of a
+stack X H , which is the rigidification of X , removing H from the stabilizers.
+  We now describe a natural situation where such a picture occurs.
+16                            D. ABRAMOVICH, A. CORTI, AND A. VISTOLI
+
+
+5.1.4. The rigidification setup. Again, let H be a flat finitely presented separated group scheme
+over a base scheme S, X an algebraic stack over S. Assume that for each object ξ ∈ X (S) there
+is an embedding
+                                     ιξ : H(S) ֒→ AutS (ξ),
+which is compatible with pullback, in the following sense: given two objects ξ ∈ X (S) and
+η ∈ X (T ), and an arrow φ : ξ → η in X over a morphism of schemes f : S → T , the natural
+pullback homomorphisms
+                                    φ∗ : AutT (η) → AutS (ξ)
+and
+                                       f ∗ : H(T ) → H(S)
+commute with the embeddings, that is, ιξ f ∗ = φ∗ ιη .
+   This condition can also be expressed as follows. Let φ : ξ → η be an arrow in X over a
+morphism of schemes f : S → T , and g ∈ H(T ). Then the diagram
+                                                    φ
+                                              ξ −→
+                                                        η
+                                                         
+                                              yf ∗ g     yg
+                                                     φ
+                                              ξ −→       η
+commutes. In particular, by taking ξ = η and φ to be in AutS (ξ), we see that H(S) must be
+in the center of AutS (ξ). In particular, H must be commutative. (One might consider a more
+general situation, where the element g on the right differs from the element appearing on the
+left, but this is not crucial for our purposes.)
+Theorem 5.1.5. Let X → S be an algebraic stack, H → S a flat finitely presented group
+scheme over S, and assume that for every object ξ ∈ X (T ) there is an embedding HT ⊂ AutT (ξ)
+compatible with pullbacks. Then there is a smooth surjective finitely presented morphism of
+algebraic stacks X → X H satisfying the following properties:
+     1. For any object ξ ∈ X (T ) with image η ∈ X H (T ), we have that H(T ) lies in the kernel of
+        AutT (ξ) → AutT (η).
+     2. The morphism X → X H is universal for morphisms of stacks X → Y satisfying (1) above.
+     3. If T is the spectrum of an algebraically closed field, then in (1) above, AutT (η) = AutT (ξ)/H(T ).
+     4. A moduli space for X is also a moduli space for X H .
+  Furthermore, if X is a Deligne–Mumford stack, then X H is also a Deligne–Mumford stack
+and the morphism X → X H is étale.
+
+  People familiar with the theory of n-stacks might recognize this rigidification as the stack
+associated to the quotient [X /BH] of X by the action of the group-stack BH. Out proof below
+takes a slightly more concrete view.
+
+5.1.6. The action on Hom-sheaves. Given an object ξ of X over a scheme S, the embeddings
+ιξ define a categorically injective morphism of S-group schemes of the pullback HS of H to S
+to the group scheme AutS (ξ) of automorphisms of ξ.
+   With these hypotheses, if ξ and η are objects of X over two schemes S and T respectively,
+and f : S → T is a morphism of schemes, there is an action of H(T ) on the set Homf (ξ, η) of
+arrows in X lying over f , defined by setting g · φ = g ◦ φ = φf ∗ g for each g ∈ H and each
+φ ∈ HomX (ξ, η). If f : S → T and f ′ : T → U are morphisms of schemes, and ξ, η and ζ are
+object of X over S, T and U respectively, there is a composition map
+                             Homf (ξ, η) × Homf ′ (η, ζ) −→ Homf ′ f (ξ, ζ);
+                                         TWISTED BUNDLES                                             17
+
+
+it is easy to see that map passes to the quotient, yielding a map
+                Homf (ξ, η)/H(T ) × Homf ′ (η, ζ)/H(U) −→ Homf ′ f (ξ, ζ)/H(U).
+   This action of H(T ) on Homf (ξ, η) induces a right action of the group scheme HT on the
+sheaf Homf (ξ, η), which sends each scheme T ′ over T to the set of arrows in X from the pullback
+of ξ to S ×T T to the pullback of η to T ′ lying over the projection S ×T T ′ → T ′ .
+
+5.1.7. Rigidification in categorical terms. Consider the quotient sheaf
+                       HomH
+                          f (ξ, η) = Homf (ξ, η)/HT : (Sch/T )
+                                                               opp
+                                                                   → (Sets),
+that is, the quotient sheaf associated to the presheaf which sends each T ′ → T to the set
+Homf (ξ, η)(T ′)/H(T ′). We define HomHf (ξ, η) = Homf (ξ, η)(T ) to be the set of global sections
+of this sheaf. The composition map above induces a morphism of sheaves of sets on U
+                          f∗′ HomH             H
+                                 f (ξ, η) × Homf ′ (η, ζ) −→ Homf ′ f (ξ, ζ)
+
+and hence a map
+                           HomH             H                H
+                              f (ξ, η) × Homf ′ (η, ζ) −→ Homf ′ f (ξ, ζ).
+                                H
+   We define a category Xpre       , in which the objects are objects of X , and an arrow from ξ to
+η consist of an element of HomH         f (ξ, η) for some f : S → T , where S and T are the schemes
+                                                                                                   H
+underlying ξ and η respectively, and the composition is defined by the map above. This Xpre           is
+                                                                                                   H
+a prestack([L-MB], Définition 3.1), but not a stack, in general; we define the category X to
+                                   H
+be the stack associated to Xpre       , as in [L-MB], Lemme 3.2. We note that the process of taking
+the stack associated to a prestack has the property that X H (T ) = Xpre      H
+                                                                                (T ) whenever T is the
+spectrum of an algebraically closed field.
+   There are obvious functors from X to X H and from X H to the category of schemes over S.
+It follows from the construction that if T is the spectrum of an algebraically closed field, and ξ
+and η are objects of X , then the set of isomorphisms of ξ and η in X H is the set of isomorphisms
+of ξ and η in X (T ) divided by the natural action of H(T ).
+   It is easily checked that X H is a stack fibered in groupoids over S, and that it has proper-
+ties (1), (2) and (3) of the theorem. Property (4) follows immediately from property (3).
+   We claim that X H is in fact an algebraic stack. First of all let us show that the diagonal
+of X H is representable, finitely presented and separated. Let X and Y be schemes, X → X H
+and Y → X H two morphisms corresponding to objects ξ ∈ X H (X) and η ∈ X H (Y ). We need
+to show that the fiber product X ×X H Y is representable, separated and of finite presentation
+over X ×S Y . This is a local question in the flat topology over X and Y , so we may suppose
+that ξ and η are objects of X (X) and X (Y ) respectively. Then X ×X H Y corresponds to the
+               XH
+functor IsomX×    SY
+                     (pr∗X ξ, pr∗Y η), which is by definition equal to the quotient of the algebraic
+space X ×X Y = IsomX                 ∗       ∗
+                          X×S Y (prX ξ, prY η) by the action of HU . It is easy to see that this action
+is free, in the sense that the morphism
+      IsomX        ∗      ∗                 X        ∗      ∗           X        ∗      ∗
+          X×S Y (prX ξ, prY η) ×T HT −→ IsomX×S Y (prX ξ, prY η) ×T IsomX×S Y (prX ξ, prY η)
+
+which is the action on one component and the projection on the other is categorically injective.
+By a result of M. Artin ([L-MB], Corollarie 10.4.1), the quotient X ×X H Y is an algebraic space
+over X ×S Y . It is easily checked that it is separated and of finite presentation.
+   Next we’ll prove that the morphism X → X H is smooth, surjective and of finite presentation.
+If X → X is a smooth surjective map locally of finite presentation from a scheme X, we claim
+that the composition X → X → X H is smooth, surjective and locally of finite presentation,
+which implies that X H is algebraic.
+18                         D. ABRAMOVICH, A. CORTI, AND A. VISTOLI
+
+
+   To check this, it is enough to show that given a morphism T → X , where T is a scheme,
+the fiber product X ×X H T smooth. surjective and of finite presentation on T . By passing to
+a flat cover of X, we may assume that this morphism T → X H factors through X ; in other
+words, it is enough to show that the projection X ×X H X → X is smooth, surjective and of
+finite presentation. An object of X ×X H X is given by a scheme T over S, two objects ξ and
+η of X over T , and an isomorphism α of ξ with η in X H (T ). Consider the principal H-bundle
+                      XH                                                            XH
+IsomX T (ξ, η) → IsomT (ξ, η); by pulling it back to T via the morphism T → IsomT (ξ, η) given
+by α we get a principal H-bundle P → T . There is an obvious functor X ×X H X → X ×S BS H
+sending the object (ξ, η, α) to to (ξ, P ). I claim that this is an isomorphism. Let us define the
+inverse functor X ×S BS H → X ×X H X → X . Take an object (ξ, P ) of X ×S BS H over a scheme
+T , and consider the pullback ξP of ξ to P ; the embedding HP ֒→ AutP (ξ) defines an action of
+HT on ξP , giving descent data to descend ξP to another object η of X over T . By definition,
+this η comes equipped with a canonical isomorphism α : ξ ≃ η in X H (T ). We define the image
+of the object (ξ, P ) to be the object (ξ, η, α) of X ×X H X . We leave it to the reader to define
+the action of this fuctor on arrows, and to check that it gives an inverse to the functor above.
+   So the projection X ×S X → X is isomorphic to the projection X ×S BS H → X . Obviously
+BS H is surjective and of finite presentation ovewr S; we only need to check that it is smooth.
+This is obvious when H is smooth over S; in general the morphism S → BS H given by the trivial
+torsor is flat and surjective, but not smooth. The result follows from the following lemma.
+Lemma 5.1.8. Let X be an algebraic stack flat of finite presentation over a scheme S, and
+assume that there exists a flat surjective morphism U → X , where U is smooth over S. Then
+X is smooth over S.
+
+Proof. The statement is local in the smooth topology on X , so we may assume that X is a
+scheme; in this case the result is standard.                                          ♣
+
+  To conclude the proof of the theorem, we assume that X is Deligne–Mumford, and show that
+the morphism X → X H is étale. As we saw above, it is enough to check that the projection
+X ×X H X → X is étale. Take a morphism T → X , where T is a scheme; we have seen that
+the fiber product X ×X H T is isomorphic to T ×S BS H = BT HT , so we only need to prove that
+BT HT is étale over T , or, equivalently, that HT is étale over T . But this is clear, because if
+ξ ∈ X (T ) is the object corresponding to the given morphism T → X , then there is an embedding
+HT ֒→ HomT (ξ), and HomT (ξ) is unramified over T , because X is Deligne–Mumford.
+  Furthermore, since any morphism from X to an algebraic space factors uniquely though X H ,
+we see that X and X H share the same moduli space.                                              ♣
+Definition 5.1.9. Let X and H be as in the theorem. Then we call X → X H the rigidification
+of X along H. Objects of X H are called H-rigidified objects of X .
+
+5.2. Teichmüller structures. In this section we assume n = 0
+Definition 5.2.1. Denote Bgrig (G) = (Bg (G))Z(G) , the stack of Z(G)-rigidified twisted G-
+covers. Let Bgtei (G) ⊂ Bgrig (G) be the open-and-closed substack whose geometric objects cor-
+respond to connected, balanced, rigidified twisted G-covers. We call this the stack of twisted
+                                                   0
+Teichmüller G-structures. We denote by Bgtei (G) the open substack of smooth Teichmüller
+G-structures, namely twisted Teichmüller structures over smooth curves.
+
+                                         0
+Lemma 5.2.2. The morphism Bgtei (G) → Mg is finite and étale.
+                                               TWISTED BUNDLES                                    19
+
+
+Proof. This morphism is étale since the deformation space of a smooth Teichmüller structure
+coincides with that of the underlying curve. We need to show that this morphism is repre-
+sentable, which, by a well known result (see [ℵ-V2], Lemma 4.4.3) means that the induced
+maps of automorphism groups of geometric objects is injective. But the automorphism group
+AutC P of a connected principal bundle P → C over an algebraically closed field fixing C is
+the center of the structure group, therefore, when we rigidify the automorphism group becomes
+trivial.                                                                                      ♣
+   In [P-J], a stack of “Techmüller G-level structures over smooth curves” G Mg is defined for
+any finite group G. This generalizes the treatment of Deligne and Mumford in [D-M], Section
+5. For the benefit of the reader familiar with their construction, we compare it with our stack.
+We note that this result is not necessary for understanding the rest of this paper.
+                                                                                 0
+Proposition 5.2.3. Assume G is a constant finite group. The stack Bgtei (G) is isomorphic to
+the stack G Mg of Teichmüller level structures.
+                                           0
+Proof. Given an object of Bgtei (G) (S), then étale locally on the base S we have a principal
+G-bundle P → C as well as a section s : S → C. By definition this yields a surjective
+homomorphism π1 (C/S, s) → G. It is straightforward to verify that this only depends on the
+original object and yields a global section of the sheaf Homext (π1 (C/S), S), namely an object
+of G Mg (S). It is also easy to check that this is functorial.
+                           0
+   Both stacks Bgtei (G) and G Mg are finite and étale over Mg . In order to check that this functor
+gives an isomorphism it suffices to check that it is bijective on geometric points. Now, if C is
+a curve over an algebraically closed field, then there is a one-to-one correspondence between
+isomorphism classes of connected G-covers and surjective homomorphisms π1 (C, s) → G up to
+conjugacy.                                                                                         ♣
+   Pikaart and De Jong (again generalizing Deligne and Mumford) proceed to define a proper
+stack G Mg by normalizing Mg in G Mg . There is still a functor Bgtei (G) → G Mg , which is
+in general not an isomorphism: for instance, G Mg is in general singular, and the morphism
+                                                        tei
+G Mg → Mg is always representable. In contrast, Bg (G) is always nonsingular, and in general
+Bgtei (G) → Mg is not representable7 .                                                                7
+
+
+                                6. Abelian twisted level structures
+   Convention. Fix a positive integer m, and set S = Spec Z[1/m]. Throughout this section
+G = (Z/mZ)2g .
+   In this section we study in detail the case G = (Z/mZ)2g . By elementary covering theory,
+a smooth Teichmüller G-structure on a curve C consists of a basis for H 1 (C, Z/mZ), which
+is what often one calls a level-m curve. Below we extend this description to stable curves: a
+twisted Teichmüller G-structure over a base S is equivalent to a twisted level-m curve 6.2.4,
+which is a pre-level-m twisted curve h : C → S along with a basis of R1 h∗ Z/mZ which is a
+local system.
+
+6.1. Pre-level-m curves.
+Definition 6.1.1. A balanced twisted nodal curve C whose moduli space C is stable is said
+to be a pre-level-m curve if for each geometric fiber, the stabilizer at each separating node is
+trivial and the stabilizer at a non-separating node is cyclic of order m.
+
+  7
+      In the final version some examples of these singularities are due
+20                         D. ABRAMOVICH, A. CORTI, AND A. VISTOLI
+
+
+Proposition 6.1.2. The underlying twisted curve of an object of Bgtei ((Z/mZ)2g ) is a pre-level-
+m curve.
+Proof. By definition, it is enough to consider a geometric object, and such an object is the
+rigidification of a connected twisted G-cover P → C. The claim is obvious for a smooth
+curve, therefore we may assume C is nodal. The stack of unpointed balanced twisted G-covers
+is quasifinite over Mg and of pure dimension 3g − 3, therefore we can smooth the nodes
+independently, in particular, for each node z of C the twisted G-cover P → C deforms to a
+curve Pη → Cη with exactly one node zη having z in its closure. Since the index of a twisted
+curve at a node is invariant under specialization, it is enough to consider the case where C has
+exactly one node.
+   Case 1: a separating node. Write C = C1 ∪C2 , where Ci are the irreducible components,
+and let pi ∈ Ci be the points over the node. Consider the restriction of P → C to the general
+locus Cgen . Since every tame abelian étale cover of Ci − pi extends to an étale cover of Ci , we
+have that P → C is unramified, therefore C = C.
+   Case 2: a nonseparating node. This case is especially simple in case m is prime: we
+have H 1 (C, Z/mZ) = (Z/mZ)2g−1 , thus C admits no connected G-cover. Since C does have a
+connected G-cover, it is not isomorphic to C, and therefore the node must be twisted. Since
+the order of the stabilizer at the node divides the exponent m of G, the assumption that m is
+prime implies that this order is precisely m.
+   In general, consider the Leray spectral sequence of étale cohomology groups for π : C → C:
+
+                            H i (C, Rj π∗ (Z/mZ)) =⇒ H i+j (C, Z/mZ)
+     Note that π∗ (Z/mZ) = Z/mZ, therefore we have an exact sequence
+
+                0 −→ H 1 (C, Z/mZ) −→ H 1 (C, Z/mZ) −→ H 0 (C, R1π∗ (Z/mZ))
+   The existence of the twisted G-cover P → C shows that G = (Z/mZ)2g ⊂ H 1(C, Z/mZ),
+therefore the order of H 1 (C, Z/mZ) is at least m2g .
+   We have H 1 (C, Z/mZ) = (Z/mZ)2g−1 . By Proposition A.0.7 in the appendix, R1 π∗ (Z/mZ)
+is a sheaf concentrated at the node, whose stalk is H 1 (Γ, Z/mZ), where Γ is the stabilizer of
+a geometric point of C over the node. Note that Γ is a cyclic group of order m′ dividing the
+exponent of G, namely m. So the order of H 1 (Γ, Z/mZ) is precisely m′ . The exact sequence
+above becomes
+                       0 −→ (Z/mZ)2g−1 −→ H 1 (C, Z/mZ) −→ Z/m′ Z,
+therefore the order of H 1 (C, Z/mZ) is at most m2g−1 m′ . Combining the two inequalities, we
+have that the order m′ of Γ is precisely m.                                                  ♣
+
+6.2. The local system.
+Proposition 6.2.1. Given a pre-level-m curve h : C → S, the sheaf R1 h∗ Z/mZ is a local
+system.
+
+Lemma 6.2.2. A pre-level-m curve over a strictly henselian ring has a twisted Teichmüller
+(Z/mZ)2g -structure.
+Proof. Let C → S be a pre-level-m curve over the spectrum of a strictly henselian ring, with
+closed fiber C0 . By the Proper-Base-Change Theorem for tame stacks (A.0.8 in the appendix)
+we have H 1 (C, G) = H 1 (C0 , G), implying that any twisted G-cover on C0 extends to a twisted
+                                                TWISTED BUNDLES                                       21
+
+
+G-cover, inducing a twisted Teichmüller structure on C. Therefore we may assume that S is
+the spectrum of an algebraically closed field.
+   We note that a pre-level-m curve C over an algebraically closed field k is determined up
+to isomorphisms by the underlying curve. This follows since given a chart (U, Γ) for C at a
+nonseparating node, the strict henselization of U is the strict henselization of Spec k[ξ, η]/(ξη)
+                                                                     −1
+and the action of some generator of Γ is given by (ξ, η) 7→ (ζm ξ, ζm   η).
+   Given a pre-level-m curve C0 over an algebraically closed field, let R be a discrete valuation
+ring with residue field k and fraction field K, and Let C → Spec R be a twisted curve deform-
+ing C0 , whose general fiber is smooth. The geometric general fiber Cη̄ admits a Teichmüller
+structure, therefore replacing R by a finite extension we may assume Cη admits a Teichmüller
+structure. Since Bgtei (G) is proper, replacing R by a finite extension we may assume Cη has an
+extension C ′ → Spec R with a Teichmüller structure. Since the moduli spaces C ′ and C of C ′
+and C are both stable and have the same generic fiber, we have that C ′ and C are isomorphic.
+This implies that the closed fiber of C ′ is isomorphic to C0 by the argument above. This proves
+the Lemma.                                                                                      ♣
+  8
+                                                                                                           8
+
+Lemma 6.2.3. Let h : C → S be a pre-level-m curve with a twisted Teichmüller (Z/mZ)2g -
+structure. The induced sheaf homomorphism (Z/mZ)2g     1
+                                                S → R h∗ (Z/mZ) is an isomorphism.
+
+Proof. It is sufficient to check that this homomorphism induces isomorphisms on stalks. By
+proper base change (Theorem A.0.8) it is enough to check this when S is the spectrum of an
+algebraically closed field.
+   Let C0 be such a pre-level-m curve. Fix a twisted Teichmüller structure on C0 . It induces an
+injection (Z/mZ)2g ֒→ H 1 (C0 , Z/mZ).
+   Let C ′ → Spec R be a deformation of C0 with smooth generic fiber, where R a strictly
+henselian discrete valuation ring. Let K be the fraction field and K ∗ be its separable closure.
+We denote by i0 : C0 → C ′ the natural inclusion. We have a cartesian diagram
+                                    C∗    −→  Cη′  −→   C′
+                                     ↓        ↓         ↓
+                                        ∗
+                                  Spec K −→ Spec K −→ Spec R
+Denote the composite morphism ρ : C ∗ → C ′ . We have i∗0 (ρ∗ Z/mZ) = Z/mZC0 (see [G-SGA7],
+Proposition I.4.10). By proper base change (Theorem A.0.8) we have
+                                    H 1 (C0 , Z/mZ) = H 1 (C ′ , ρ∗ Z/mZ),
+and this injects in the group H 1 (C ∗ , Z/mZ), which is isomorphic to (Z/mZ)2g . This proves the
+Lemma.                                                                                         ♣
+                                                                                     1
+   Proof of Proposition 6.2.1. Let C → S be a pre-level-m curve. To show that R h∗ Z/mZ is
+a local system we may assume that S is the spectrum of a strictly henselian ring. In this case
+the statement follows immediately from Lemmas 6.2.2 and 6.2.3.                                 ♣
+                                                              (m)
+   The Proposition allows us to define a category Mg of twisted curves with level m struc-
+ture whose objects are pre-level-m curves h : C → S along with isomorphisms (Z/mZ)2g S →
+  1
+R h∗ Z/mZ, and morphisms given by fibered squares as usual.
+                                          (m)
+Theorem 6.2.4. The category Mg                  of twisted curves with level m structure is an algebraic
+stack isomorphic to Bgtei ((Z/mZ)2g ).
+  8
+      Little explanation on the morphism below is needed.
+     22                                 D. ABRAMOVICH, A. CORTI, AND A. VISTOLI
+
+
+  Proof. Given an object of Bgtei (G)(S) over C → S, we have by Proposition 6.1.2 that C → S is a
+  pre-level-m curve. By Lemma 6.2.3 we have an isomorphism (Z/mZ)2g             1
+                                                                        S → R h∗ Z/mZ, giving
+                  (m)
+  an object of Mg (S).
+    In the other direction, let C → S be a pre-level-m curve, along with an isomorphism
+  (Z/mZ)2g         1                                              ′
+          S → R h∗ Z/mZ. There is an étale surjective map S → S such that this isomor-
+  phism comes from a group homomorphism (Z/mZ)2g → H 1 (C ′ , Z/mZ), where C ′ = C ×S S ′ .
+  This corresponds to a principal G-bundle P → C ′ . Denote S ′′ = S ′ ×S S ′ and C ′′ → S ′′ the
+  pullback. The two pullbacks Pi → C ′′ of P become isomorphic on some étale cover T ′′ → S ′′ .
+  An isomorphism over T ′′ descends to an isomorphism of P1 with P2 in the catergory of twisted
+                           tei                                  ′                 tei      9
+9 Teichmüller structures Bg (G), giving descent data for P → C to an object of Bg (G)(S).     ♣
+
+                                     7. Automorphisms of twisted G-covers
+       We start this section with a concrete description of the group of automorphisms of a twisted
+     curve C acting trivially on the coarse curve C. We then turn to automorphisms of G-covers,
+     and show that, in case G surjects to (Z/mZ)2g , m ≥ 3, every G-automorphism of a G-cover
+     acts trivially on the coarse curve C. We give some structure results on this automorphism
+     group in case G is a characteristic quotient, and construct some fine moduli spaces of twisted
+     Teichmüller G-structure and of twisted G-covers.
+
+     7.1. Automorphisms of twisted curves. Let C be a twisted curve over an algebraically
+     closed field, and let C be its moduli space. For each node x ∈ Csing denote by Γx the stabilizer
+     of a geometric point of C over x, which is a cyclic group.
+     Proposition 7.1.1. Denote by AutC (C) the automorphism group of C over C in the category
+     of twisted curves. There is an isomorphism
+                                                    Y
+                                         AutC (C) ≃    Γx .
+                                                            x∈Csing
+
+      In other words, every node contributes exactly Γx to this automorphism group (and the
+     markings do not).
+      We use the following lemma, whose statement and proof are identical to the classical case:
+     Lemma 7.1.2. Let P → C be a connected étale G-cover of a twisted curve. Then AutC P = G
+     and AutG
+            C P = Z(G).
+
+10     Proof of the Lemma.10 Clearly AutC P ⊃ G. An automorphism φ ∈ AutC P (which we write
+     acting on the right) pulls back to an automorphism of the trivial cover P ×C P → P commuting
+     with the Galois group of the base change P → C, which contains G (which, to keep things
+     compatible, acts on the left). Restricting to a geometric point and identifying the fiber with
+     G, we get an element of the permutation group of the set G commuting with the action of G
+     on the left, which therefore is an element of G acting on the right, giving the first claim.
+       If, moreover, φ commutes with the action of G on the right, then it is an element of the
+     center Z(G), giving the second claim.                                                        ♣
+       Proof of the Proposition. We can view AutC C as the group of global sections of the étale
+     sheaf of relative automorphisms - see Lemma 7.1.3 below. Over Cgen the map C → C is
+     an isomorphism, and the sheaf is trivial. Therefore the automorphism group is a product of
+          9
+              Need to do arrows.
+          10
+               Need to clarify G vs. Gopp
+                                       TWISTED BUNDLES                                         23
+
+
+contributions form small étale neighborhoods of twisted nodes and markings. Focusing on
+one of these twisted points x, we may replace C by an affine twisted curve having the same
+local picture at a twisted geometric point, that is, C = [U/Γx ] where U is either Spec k[z] or
+Spec k[z, w]/(zw), with Γx = µr acting as described in 2.1.1 or 2.1.2, respectively.
+  Consider the exact sequence
+(2)                  1 −→ Aut[U/Γx ] U −→ AutC (U → [U/Γx ]) −→ AutC C.
+Claim. We have Aut[U/Γx ] U = Γx .
+
+  Proof of claim. This follows from Lemma 7.1.2, since U is a connected étale Γx -cover of
+[U/Γx ].                                                                                 ♣
+Claim. The canonical inclusion AutC (U → [U/Γx ]) ⊂ AutC U is an isomorphism.
+
+   Proof of claim. In case U = Spec k[z], we have AutC (U → [U/Γx ]) ⊂ AutC U = Γx . The
+exaxt sequence (2) implies that equality holds.
+   In case U = Spec k[z, w]/(zw), we have AutC (U → [U/Γx ]) ⊂ AutC U = µ2r , where the action
+of (ζ1 , ζ2) ∈ µ2r is via
+                                  (z, w) 7→ ( ζ1 z , ζ2 w ).
+This action clearly commutes with the action of Γx , which means that (ζ1 , ζ2) acts on U →
+[U/Γx ].                                                                                  ♣
+Claim. The morphism on the right in the sequence (2) is surjective.
+
+  Proof of Proposition assuming the claim.
+   • In case U = Spec k[z], AutC C = Γx /Γx is trivial.
+   • In case U = Spec k[z, w]/(zw), we have AutC C = µ2r /Γx ≃ Γx , as required.               ♣
+  Proof of the claim. Let φ ∈ AutC [U/Γx ]. This comes from a functor [U/Γx ] → [U/Γx ]
+preserving U/Γx .
+  The canonical morphism U → [U/Γx ] corresponds to the diagram
+                                       U × Γx −→ U
+                                         ↓
+                                         U
+where the vertical map is the projection on the first factor and the horizontal map is the action
+of Γx on U. The automorphism φU gives another principal Γx bundle
+                                          P −→ U
+                                          ↓
+                                          U
+   Since U has trivial tame fundamental group, we may choose a section U → P , and composing
+with the horizontal map P → U we obtain an automorphism of U over U/Γx . This gives a
+lifting of φ to AutC U, which by the previous claim is the same as AutC (U → C).          ♣
+   In the proof we used the following lemma:
+Lemma 7.1.3. Let X be a separated Deligne–Mumford stack over a scheme S. Suppose that
+there is an open and scheme-theoretically dense substack of X which is an algebraic space. Then
+the functor that sends each étale morphism of finite type U → S to the group of automorphisms
+AutU (XU ) is a sheaf on the small étale site of S.
+24                           D. ABRAMOVICH, A. CORTI, AND A. VISTOLI
+
+
+   The group AutU (XU ) is the group of base-preserving equivalences of categories of XU with
+itself, modulo isomorphism. Recall that the groupoid of base-preserving equivalences of cate-
+gories of XU with itself is in fact equivalent to a group ([ℵ-V2], Lemma 4.2.3). In other words,
+no such equivalence has nontrivial automorphisms.
+
+Proof. First of all, let us check that if {Ui → U} is an étale cover, F, G : XU → XU are base-
+preserving equivalences, such that their pullbacks FUi , GUi : XUi → XUi are all isomorphic, then
+F and G are isomorphic.
+   This follows immediately from the fact that the isomorphisms of pullbacks of F and G to
+étale morphisms into U form a sheaf in the small étale topology of U. In concrete terms, given
+isomorphisms φi : FUi ≃ GUi , the pullbacks of φi and φj to FUij ≃ GUij must coincide, because
+of the unicity of isomorphisms, therefore {φi} satisfies the cocycle condition, and, by the stack
+axioms, the φi descend to an isomorphism of F with G.
+   Now assume that you are given a collection Fi : XUi → XUi of base preserving equivalences,
+such that (Fi )Uij and (Gi )Uij are isomorphic. Let φij : (Fj )Uij ≃ (Fi )Uij be an isomorphism; the
+unicity of isomorphisms insures that the cocycle condition
+                                   φij φjk = φik : (Fi )Uij ≃ (Fi )Uij
+is satisfied.
+   Let T → U be a morphism, and set Ti = T ×U Ui and Tij = T ×U Uij . Suppose that ξ is
+an object of X (T ). Since we have Fi (ξTi )Tij = Fi (ξTij ), the isomorphism φij (ξTij ) : Fj (ξTij ) ≃
+Fi (ξTij ) yield isomorphisms ψij : Fj (ξTj )Tij ≃ Fi (ξi )Tij . The cocycle condition on the φij says
+that these isomorphisms ψij give descent data; therefore we obtain an object F (ξ) of X (T ),
+together with isomorphisms F (ξ)Ui ≃ Fi (ξUi ).
+   It is a simple matter to check that if f : ξ → η is an arrow in X (U), then the restrictions
+fi : Fi (ξUi ) → Fi (ηUi ) glue together to yield an arrow F (f ) : F (ξ) → F (η); therefore we obtaine
+a functor F : XU → XU , which lifts to the Fi , as desired.                                            ♣
+
+7.1.4. Automorphisms and deformations. In case C is balanced and unmarked, one can read
+off the automorphism group from the deformation space. Again, the problem is local, so we
+may focus on the case where C has a unique twisted node. We note that the deformation
+space Def C of C surjects to the deformation space Def C of C. Also, since there is a unique
+isomorphism class of twisted curves with given twisting having coarse moduli space C, we have
+that Def C = Def C /AutC C. Moreover, since the generic curve is smooth and since there are no
+markings, it is untwisted. This means that the action of AutC C on Def C is effective.
+   From the analysis of the sequence (1) in section 3 we see that we only need compare the
+deformation spaces of the nodes on C and C. Clearly the map from the deformation space
+Spec k[[t]] of U = {zw = 0} (having versal family zw = t) to the deformation space Spec k[[s]]
+of U/µr = {xy = 0} (having versal family xy = s) is given by s = tr , and its Galois group is
+µr = Γx .
+
+7.2. Serre’s lemma and existence of tautological families. In the rest of this section
+we assume n = 0, that is, the curves have no markings. We fix G, a finite group, and write
+S = Spec Z[1/#G].
+  The following is an interpretation of a well known lemma of Serre:
+Lemma 7.2.1. Assume G admits a surjection onto (Z/mZ)2g , for some m ≥ 3. Then every
+G-automorphism of a balanced, connected twisted G-cover P → C acts trivially on the coarse
+                                       TWISTED BUNDLES                                          25
+
+
+curve C. In other words,
+                                AutG (P → C) = AutG
+                                                  C (P → C).
+
+
+Proof. Let Q → C ′ be the twisted (Z/mZ)2g -cover associated to P → C obtained using the
+functoriality result [ℵ-V2], Corollary 9.1.2, applied with M = BG and M′ = B(Z/mZ)2g .
+An automorphism of the twisted G-cover P → C gives an automorphism of Q → C ′ over an
+automorphism φ : C ′ → C ′ . Recall that Q → C ′ gives a basis for H 1 (C ′ , Z/mZ) (see Lemma
+6.2.3). Since φ∗ Q ≃ Q, we have that φ∗ : H 1 (C ′ , Z/mZ) → H 1 (C ′ , Z/mZ) is the identity. But
+H 1 (C, Z/mZ) ⊂ H 1 (C ′ , Z/mZ), therefore φ induces the identity on H 1 (C, Z/mZ). By Serre’s
+Lemma for stable curves (see, e.g., [ℵ-O1], Lemma 3.5.) it follows that φ induces the identity
+on C.                                                                                           ♣
+  We deduce the following well known corollary:
+Corollary 7.2.2. Assume G admits a surjection onto (Z/mZ)2g , for some m ≥ 3. Then the
+morphism of coarse moduli spaces Btei                              tei
+                                      g (G) → Mg admits a lifting Bg (G) → Mg . In other
+words, Btei
+        g (G) carries a tautological family of stable curves.
+
+
+Proof. Let C0 be a twisted curve over an algebraically closed field admitting a twisted Te-
+ichmüller G-structure corresponding to a connected balanced G-cover P → C0 . Denote AG =
+AutG (P → C0 ). The local picture of Bgtei (G) at the point corresponding to P → C0 is
+[Def P →C0 /AG ], and the local picture of the universal curve is [C/AG ], where C → Def P →C0
+is the twisted curve underlying the universal deformation. Consequently, on the level of coarse
+moduli spaces, we have that the local picture of Btei
+                                                    g (G) at the point corresponding to P → C is
+the scheme Def P →C /AG , and the local picture of the coarse moduli space of the universal curve
+is C/AG , where C is the coarse curve underlying the universal deformation. Since the action of
+AG on C0 is trivial, we have that C/AG → Def P →C /AG is a stable curve, as required.          ♣
+
+7.3. Structure of automorphisms of connected twisted G covers. Let P → C be a
+connected twisted G cover over an algebraically closed field. Given a node x of C, we denote
+by rx the index of C at x.
+   We wish to have some understanding the G-automorphism group AutG      C (P → C) of the twisted
+                                                   G                 G
+G-cover P → C fixing C. It is easy to see that AutC (P → C) = AutC P , since C can be recovered
+as [P/G]. One may try to study it via its natural embedding as the centralizer of G in the
+group AutC P , but the latter group is in general too big - the action of an element of AutC P is
+in general not compatible with local charts for the twisted cover P → C.
+   We denote A = AutC (P → C), the automorphism group of the morphism P → C, fixing C
+(but not necessarily commuting with G). This is precisely the group of automorphisms of P over
+C preserving the charts of P → C as a twisted cover. Then the G-equivariant automorphisms
+are AG . These in turn can be thought of as the G-automorphisms of P over C.
+          def
+              Y
+   Set M =         Γx .
+            x∈Csing
+
+Lemma 7.3.1. We have an exact sequence
+                                     1 −→ G −→ A −→ M
+which, when taking G-invariants, gives an exact sequence
+                                  1 −→ Z(G) −→ AG −→ M
+26                          D. ABRAMOVICH, A. CORTI, AND A. VISTOLI
+
+
+Proof. Consider the natural sequence
+
+                          1 −→ AutC P −→ AutC (P → C) −→ AutC C.
+
+                                               Q P is connected and P → C is a principal
+The group AutC P is naturally isomorphic to G since
+bundle (Lemma 7.1.2). The term on the right is x∈Csing Γx by Proposition 7.1.1.       ♣
+
+  Recall that the stack of balanced twisted G-covers is nonsingular and flat over Mg . This
+implies that any object P → C can be deformed to a smooth object in characteristic 0. It also
+implies that P → C can be deformed to an object in characteristic 0 preserving the topological
+type of C.
+
+Definition 7.3.2. We say that a connected balanced twisted G-cover P → C is characteristic if
+for some deformation to a smooth G cover P ′ → C ′ in characteristic 0, and some choice of base
+point s in C ′ , the kernel of the corresponding epimorphism π1geom (C ′ , s) → G is a characteristic
+subgroup of π1geom (C ′ , s).
+
+  Since the stack Bgbal (G) is smooth over S, and since the property of π1geom (C ′ , s) → G being
+characteristic is Galois invariant, this property is independent of the choice of deformation, and
+thus it is an invariant of the connected component of the stack.
+
+Lemma 7.3.3. Assume that P → C is characteristic. Then the homomorphism A −→ M is
+surjective, giving an exact sequence
+
+                                  1 −→ G −→ A −→ M −→ 1.
+
+Furtheremore, when the base field is C, then for any deformation C∆ → ∆ of C with smooth
+generic fiber, and each node x ∈ C, there is a generator σx ∈ Γx ⊂ M with a lifting δx ∈
+A, whose action on G via conjugation is obtained by the action of a Dehn twist Dx along
+the vanishing cycle of the node, on the fundamental group of a nearby smooth curve in the
+deformation C∆ → ∆.
+
+  We remark that this exact sequence can be shown to split. Our proof relies on topological
+considerations over C.
+
+
+7.3.4. Reduction to C. We claim that it suffices to show the Lemma when k = C. First consider
+the case of characteristic 0. Note that A, being the group of points of a finite group scheme,
+is invariant under extensions of algebraically closed field. It follows that if the statement holds
+in over C then it holds in characteristic 0.
+   If P0 → C0 is in positive characteristic, we choose a deformation with constant topological
+type P → C on a discrete valuation ring R of mixed characteristic, with fraction field K. We
+may assume R contains all the roots of unity of order dividing the order of G. The sequence
+above comes from aQsequence of group schemes 1 −→ G̃ −→ Ã −→ M̃ , Here G̃ is assumed
+constant, and M̃ = µrx is constant since the deformation has constant topological type and
+R contains the roots of unity of order rx . An element m ∈ M is therefore also an element of
+M̃(K). This element lifts to an element of Ã(K̄), since K has characteristic 0, which is the
+case we settled above. This implies that after replacing R by a finite extension, the element m
+lifts to Ã(K). Since Ã is a finite group scheme, the element in Ã(K) specializes to an element
+a of A.
+                                           TWISTED BUNDLES                                              27
+
+
+7.3.5. Topologically trivial parametrization. Now consider the case k = C. Let P∆ → C∆ → ∆
+be a small analytic deformation of P → C with smooth generic fiber, where ∆ is the disc around
+the origin in C. We assume that the only singular fiber lies over the origin in ∆. Let C1 be the
+fiber over a general point t1 ∈ ∆∗ . Consider the parametrized line segment β : [0, 1] → ∆ given
+by β(t) = tt1 , connecting 0 with t1 .
+Claim. There is a family of continuous maps ψt : C1 → Cβ(t) , such that ψ1 is the identity, ψt is
+a homeomorphism whenever t 6= 0, and π ◦ ψ0 : C1 → C0 = C is the contraction of the vanishing
+cycles.
+
+  Proof of claim. First recall a typical construction of a S   continuous map φt : C1 → Cβ(t) to the
+                                                            ′
+coarse curve, using polar coordinates. Write C∆ = C ∪ Vi , where C ′ is an open set which is
+topologically trivial over ∆, and Vi are small neighborhoods of the nodes of C0 . We may assume
+that we have an analytic isomorphism Vi ≃ {(xi , yi, u) : |xi |, |yi| ≤ 1, u ∈ ∆, xi yi = hi (u)}, for
+some analytic function hi on ∆. We note that the existence of C∆ implies that hi = giri .
+  We focus on one of the open sets Vi and drop the subscripts i for simplicity of notation.
+  For t ∈ (0, 1] write h(β(t)) = τ (t)e2πiα(t) , where τ (t) ∈ R≥0 and α(t) ∈ R/Z. Since β is linear,
+this extends continuously to t = 0 as well.
+  We use coordinates (ξ, η, θ) on R2≥0 × R/Z. Consider Ṽ ⊂ R2≥0 × R/Z, the inverse image of
+V by the polar coordinates map
+                                         x = ξ e 2πi θ
+                                         y = η e 2πi (α(t) − θ) .
+The inverse image of the point x = y = 0 is a circle representing the vanishing cycle.
+  The fibration Ṽ → [0, 1] is topologically trivial: all the fibers are homeomorphic to a cylinder.
+  Gluing each Ṽi into β ∗ (C∆ ) instead of Vi , we get a topologically trivial fibration C polar → [0, 1],
+and choosing a trivialization we have a continuous map C1 × [0, 1] → C∆ .
+  We now lift this map to the stack C∆ . Locally near a node, C∆ is given by U : {zw = g(t)},
+where x = z r , y = w r and h(t) = g(t)r . Over Ṽ we have a corresponding étale covering given
+by (ζ, ω, γ), where
+                                               ξ = ζr
+                                               η = ωr
+                                               θ = r·γ
+which maps down to U via
+                                       z = ζ e 2πi γ
+                                       w = ω e 2πi (α(t)/r − γ) .
+and this map is clearly µr -equivariant. This gives the desired lifting ψt : C1 → C∆ .       ♣
+   It should be remarked that, using polar coordinates on both ∆ and C∆ , one can define
+                                           polar
+a topologically locally trivial fibration C∆     → ∆polar . This is a morphism of real-analytic
+manifolds with corners, which is an instance of the logarithmic space associated to the natural
+logarithmically smooth structure on C∆ → ∆, see [K-N]11 .                                       11
+
+   We continue the proof of the lemma. The pullback by ψt of Pt → Ct gives a topological
+principal bundle over C1 × [0, 1], which therefore must be constant. This means that ψ0∗ P0 is
+isomorphic as a topological G-bundle to P1 , and therefore is characteristic.
+  11
+       Precise citation needed
+28                           D. ABRAMOVICH, A. CORTI, AND A. VISTOLI
+
+
+7.3.6. Making space around the vanishing cycle. Since Dehn twists are not analytic in nature,
+and since we want to keep some analytic properties, we make some space around every vanishing
+cycle in C1 by inserting a cylinder, inside which all the non-analytic activities will occur.
+  Fix a node x ∈ Csing . A small neighborhood Wx of the vanishing cycle (π ◦ ψ0 )−1 x is
+homeomorphic to an open cylinder S 1 × (−ǫ, ǫ). We replace this by
+                                                            
+                 Wxcyl = S 1 × (−ǫ, 0] ∪ [0, 1] ∪ [1, 1 + ǫ) = S 1 × (−ǫ, 1 + ǫ).
+Doing this at each node, we obtain a topological surface C cyl with a continuous map η : C cyl →
+C1 shrinking each S 1 × [0, 1] to the cycle S 1 × {0}. Denote ψ0 ◦ η = ψ cyl : C cyl → C0 and let
+P cyl = (ψ cyl )∗ P0 . This is a characteristic topological cover, in the sense that the corresponding
+subgroup π1 (P cyl ) ⊂ π1 (C cyl ) is characteristic.
+
+7.3.7. The Dehn twist. Fix one node x ∈ C. Define the following homeomorphism Dx : C cyl →
+C cyl . On the complement of S 1 × [0, 1] ⊂ Wxcyl it is defined to be the identity. On S 1 × [0, 1] it
+is defined by Dx (z, t) = (e 2πi t z, t). The induced action of Dx on π1 (C cyl ) ≃ π1 (C1 ) is precisely
+the Dehn twist associated to the vanishing cycle over x.
+   Consider the pullback Dx∗ P cyl . Since P cyl is a characteristic topological cover, this pullback
+is isomorphic to P cyl as a topological cover, so Dx lifts to a homeomorphism δxcyl : P cyl → P cyl .
+
+7.3.8. The action on C. We claim that δxcyl descends to an automorphism δx : P → P whose
+image in M is a generator of Γx .
+  First we claim that there is a commutative diagram of topological stacks
+                                                   ψcyl
+                                           C cyl −→ C
+                                           Dx ↓     ↓ σx
+                                                   ψcyl
+                                           C cyl   −→ C
+for a suitable automorphism σx corresponding to a generator of Γx ⊂ AutC C. To see this,
+consider a chart (U, Γx ) for C at x with a lifting Wxcyl → [U/Γ] of ψ cyl : C cyl → C, and let
+                                         ]
+                                         W cyl
+                                               −→   U
+                                          x
+                                          ↓         ↓
+                                         Wxcyl −→ [U/Γx ]
+
+be the cartesian diagram. Then Dx lifts to an automorphism of the cylinder W              ] cyl
+                                                                                                which is
+                                                                                            x
+             1                      1                         2πi t/rx                     1
+trivial on S × (−ǫ, 0], acts on S × [0, 1] by (w, t) 7→ (e             w, t), and rotates S × [1, 1 + ǫ]
+by e2πi/rx where rx is the order of Γx .
+   It follows that ψ cyl ◦ Dx = σx ◦ ψ cyl , where σx ∈ AutC C acts as the identity on the branch of
+U under S 1 × (−ǫ, 0] and as e2πi/rx on the branch of U under S 1 × [1, 1 + ǫ).
+
+7.3.9. The action on P . Now it is clear that δxcyl descends to a homeomorphism δx : P →
+P . This homeomorphism is analytic outside of the nodes, and by continuity it is analytic
+everywhere. Now we have a commutative diagram
+                                                  xδ
+                                              P −→  P
+                                              ↓     ↓
+                                                 σx
+                                              C −→ C
+which is what was required.                                                                           ♣
+                                       TWISTED BUNDLES                                         29
+
+
+7.3.10. An algebraic proof. Here is a sketch of an algebraic proof proposed by Johan de Jong. It
+is presented geometrically, but one can easily make it algebraic, for instance using the methods
+of [P-J].
+   Let P0 → C0 be a connected balanced stable twisted G-cover over C, and let C0 be the coarse
+stable curve. Let C → ∆ be the universal deformation of C0 , and let P → C → ∆ be the
+universal deformation of P0 → C0 . We denote by C the coarse moduli space of C.
+   The deformation C → ∆ of C0 induces a morphism ∆ → ∆. By 7.1.4 we have that ∆ → ∆
+is Galois with Galois group M = AutC0 C0 , where M acts on C → ∆ by the universal property
+of the deformation.
+   Since C = C ×∆ ∆, the action of M on ∆ lifts as a product action to C. This is nothing but
+the action induced by the action of M on C.
+   Fix σ ∈ M and let t be a geometric point of ∆ in the smooth locus of C → ∆. The
+smooth curve Ct carries two covers Pt → Ct and Pσ(t) = (σ ∗ P )t → Ct . Since the kernel of
+π1 (Pt ) → π1 (Ct ) (with appropriate base points) is a characteristic subgroup, these two covers
+are isomorphic, so there exists an isomorphism
+                                         δt : Pt → Pσ(t)
+lying over
+                                          σ : Ct → Cσ(t) ,
+and, moreover, δt sends an element of G (acting on Pt ) to an element of G (acting on Pσ(t) ).
+   Since the stack of stable curves of genus g(P ) is separated, this reduces to an automorphism
+δ : P0 → P0 (lying over σ : C0 → C0 , which is the identity). Moreover δ acts on G ⊂ AutC0 P0 ,
+giving an automorphism of [P0 /G] = C which clearly coincides with σ. Therefore the diagram
+                                                δ
+                                          P0 −→ P0
+                                          ↓     ↓
+                                              σ
+                                          C0 −→ C0
+is commutative, giving the surjectivity of A → M.
+                   ∗
+   Denote by ∆∗ , ∆ the loci where the curves are smooth, and by P ∗ → C ∗ → ∆, respectively
+  ∗
+C → ∆ the curve fibrations. On the level of fundamental groups, consider the diagram with
+exact rows and injective columns
+                         1 → π1 (Pt ) → π1 (P ∗ ) → π1 (∆∗ ) → 1
+                                ↓           ↓           ↓
+                                              ∗           ∗
+                         1 → π1 (Ct ) → π1 (C ) → π1 (∆ ) → 1.
+                     ∗                                                                 ∗
+We have M = π1 (∆ ) / π1 (∆∗ ), so an element of M lifts to an element D ∈ π1 (C ), whose
+action on π1 (Ct ) is the Dehn twist (corresponding on the level of outer automorphisms to its
+                                        ∗
+image in the monodromy group π1 (∆ )). Since π1 (Pt ) ⊂ π1 (Ct ) is characteristic, we have
+                ∗
+π1 (Pt ) ⊂ π1 (C ) normal, so D acts on the quotient G = π1 (Ct ) / π1 (Pt ) as a Dehn twist.
+                                                     ∗
+  Incidentally, it can be shown that π1 (P ∗ ) ⊂ π1 (C ) is normal with quotient group A.
+                                                                                       ♣
+  Lemma 7.3.3 implies that if P → C is characteristic, there is a canonical induced homo-
+morphism of groups from M to the group Out(G) of outer automorphism of G. We can now
+summarize our results as follows:
+Proposition 7.3.11. Assume P → C is a characteristic G-cover over an algebraically closed
+field. Then
+30                          D. ABRAMOVICH, A. CORTI, AND A. VISTOLI
+
+
+     1. if the homomorphism M → Out(G) is injective, then the subgroup of the group of auto-
+        morphisms of P → C as a twisted Teichmüller structure, consisting of elements acting
+        trivially on C, is trivial.
+     2. If, moreover, G admits a surjection to (Z/mZ)2g for some m ≥ 3, then the whole group
+        of automorphisms of P → C as a twisted Teichmüller structure is trivial.
+     3. If in addition the center Z(G) is trivial then the group of G-automorphisms AutG (P → C)
+        is trivial.
+Proof. The first statement follows from the exact sequence in Lemma 7.3.3 since the assumption
+implies that AG = Z(G). The second statement follows from Serre’s Lemma. The last statement
+follows from the same exact sequence since then AG is trivial.
+7.4. The groups of Looijenga and Pikaart–De Jong. We now describe two cases where
+the first two statements of the proposition above hold. We note that condition (1) can be
+verified by checking it for twisted covers over C. We denote by Πg be the fundamental group
+of a Riemann surface of genus g.
+7.4.1. Looijenga’s groups. Fix an integer m ≥ 3. Choose a Riemann surface C of genus g, and
+let Let C2 → C be the maximal abelian étale cover of exponent 2. The Galois group G2 of
+C2 over C is H1 (C, Z/2Z), which is isomorphic to (Z/2Z)2g . Let C2m  → C2 be the maximal
+                                                                      2
+abelian étale cover of exponent 2m. The curve C2m  is a Galois cover of C. Denote its Galois
+                                                         2
+group by G2m  . This is clearly a characteristic quotient of Πg .
+               2
+
+  Let C0 be a nodal curve and let P0 → C0 be a connected admissible G2m  -cover. We denote
+                                                                       2
+by P0 → C0 the corresponding twisted G2m  -cover.
+                                             2
+
+Lemma 7.4.2. 1. If x is a separating node of C0 then Γx ≃ µ2m .
+  2. If x is a non-separating node of C0 then Γx ≃ µ4m .
+Proof. There is an intermediate curve D0 which is a connected admissible (Z/2Z)2g cover of
+C0 . According to [Lo], Proposition 2, every node of D0 is a non-separating node. If x is a
+separating node of C0 , then it follows from Proposition 6.1.2 that D0 → C0 is unramified at
+x, P0 → D0 has ramification index 2m, and therefore P0 → C0 has ramification index 2m. If
+x is non-separating, then it follows from the same proposition that D0 → C0 has ramification
+index 2 at x, and P0 → D0 has again index 2m, therefore P0 → C0 has index 4m. The lemma
+follows.                                                                                   ♣
+   Following Looijenga, let E0 beQthe set of separating nodes of C0 and E1 the set of nonsep-
+arating nodes. Denote by T = x∈Csing Z the group of Dehn twists. According to Looijenga
+[Lo], Proposition 3, the kernel of the natural homomorphism T → Out(G2m  ) is precisely the
+                                                                                 2
+subgroup                                  Y                  Y
+                                   T0 =          2mZ ×           4mZ.
+                                          x∈E1           x∈E2
+                                                                            Q
+It follows from Lemma 7.3.3 that we have an isomorphism T /T0 ≃             x∈Csing Γx .   This implies
+that M → Out(G2m  ) is injective.
+                     2
+
+     As an immediate outcome we have
+Theorem 7.4.3. Suppose m ≥ 3. Then the moduli stack Bgtei (G2m  ) is a smooth projective
+                                                                        2
+
+scheme over Z[1/2m] admitting a finite flat morphism to Mg .
+                                                     TWISTED BUNDLES                                      31
+
+
+                                                                                        (1)
+7.4.4. The groups of Pikaart-De Jong. Following [P-J] we inductively define Πg = Πg and
+  (k+1)        (k)                                                               (k),n      (k)
+Πg       = [Πg , Πg ], the group of k-th order commutators. We denote by Πg            = Πg · Πng ,
+                                                             (k),n        (k),n
+where Πng is the subgroup generated by n-th powers, and Gg         = Πg /Πg . Since the exponent
+     (k),n                                                                              (k),n
+of Gg      divides n, we have that for every node x of a curve C underlying a twisted Gg -cover,
+the order of Γx divides n.
+   The following is a restatement of a result of Pikaart and De Jong ([P-J], Theorem 3.1.3 part
+(4)).
+                                        (k),n
+Proposition 7.4.5. Let G = Gg                   with k ≥ 4 and gcd(n, 6) = 1. Then the group homomor-
+phism M → Out(G) is injective.
+  As an immediate outcome we have
+                                                                                              (k),n
+Theorem 7.4.6. Suppose k ≥ 4 and gcd(n, 6) = 1. Then the moduli stack Bgtei (Gg                       ) is a
+smooth projective scheme over Z[1/n] admitting a flat finite morphism to Mg .
+                                                                      (k),n
+  We remark that, in this case, the space Bgtei (Gg ) coincides with the space G Mg (and the
+stack G Mg ) of Pikaart and De Jong ([P-J], Section 2.3.5).
+7.5. A fine moduli space of G covers. We are now ready to describe a particular type
+of finite group G for which the stack of connected admissible G-covers is representable; in
+particular the center of G is trivial. The construction is closely related to that of Looijenga
+[Lo], and we rely on some of his arguments in our proofs.
+   We start with some auxiliary constructions.
+   Let p1 , p2 be two distinct primes. Fix a smooth complex curve C of genus g > 1. Let Cp1 → C
+be the maximal finite abelian étale cover of exponent p1 . The Galois group Gp1 of Cp1 over C
+is H1 (C, Z/p1 Z), which is isomorphic to (Z/p1 Z)2g . The genus gp1 of Cp1 is p2g
+                                                                                1 (g − 1) + 1. Let
+C p2 → Cp1 be the maximal finite abelian étale cover of exponent p2 . The Galois group Hp2 
+     
+   p1                                                                                          p1
+
+of Cp  → Cp is H1 (Cp , Z/p2 Z), which is isomorphic to (Z/p2 Z)2gp1 . The Galois group Gp 
+         2     1              1                                                                           2
+        p1                                                                                               p1
+
+of the characteristic cover Cp  → C sits in an exact sequence:
+                                   2
+                                  p1
+
+                                       1 → Hp2  → Gp2  → Gp1 → 1.
+                                                     p1           p1
+
+Since p1 6= p2 , this is in fact a semidirect product. Moreover, there is a canonical Gp1 -equivariant
+direct sum decomposition
+                                         Hp2  = Hi p2  ⊕ Hnp2  ,
+                                                     p1          p1           p1
+
+where the first factor consists of the Gp1 -invariants, and the second of non-invariants.
+                                                                          P                Explicitly,
+for h ∈ Hp2  , we have the decomposition h = hi + hn where hi = p12g g∈Gp hg . The subgroup
+           p1                                                           1         1
+
+H i 
+                                       
+       clearly lies in the center of G p . Denote the quotient by G     
+                                                                        n   , and the corresponding
+   p2                                            2                                 p2
+   p1                                           p1                                 p1
+covering
+                                                          Cnp2  → C.
+                                                            p1
+
+
+Lemma 7.5.1.      1. The action of Gp1 on Hp2  is effective.
+                                               p1
+
+  2. The center of Gp  is Hi  , and the center of Gn  is trivial.
+                          2            p2                                     p2
+                         p1            p1                                     p1
+
+  3. The group H p2  is canonically isomorphic to Gp2 .
+                   i
+                    p1
+  32                                   D. ABRAMOVICH, A. CORTI, AND A. VISTOLI
+
+
+       4. We have a diagram with cartesian squares:
+                                  Cp  → Cp × Cp2            1             2   → Cp 2
+                                                p1                C
+                                               ↓               ↓                    ↓
+                                             Cnp2  →        Cp 1              →   C
+                                                p1
+
+
+  Proof. Clearly Hnp2  ⊂ Gp2  is a normal subgroup, and the quotient is abelian with exponent
+                            p1         p1
+
+  p1 p2 . Thus its p2 -Sylow subgroup Hi p2  has order ≤ p2g                     n 
+                                                            2 . This implies that H p2 is nontrivial.
+                                          p1                                         p1
+
+  In particular this means that some element of Gp acts nontrivially on Hp  .
+                                                                      1                            2
+                                                                                                  p1
+
+    Since the covering is characteristic, the automorphisms group of the fundamental group of C
+  acts on Gp2  → Gp1 . This automorphism group contains the Teichmüller group, and it is well
+                   p1
+        12
+12 known   that the image of this group in AutGp1  is the symplectic group, which is transitive
+  on nonzero elements. It follows that every nonzero element of Gp1 acts nontrivially on Hp2  ,
+                                                                                                             p1
+
+  giving (1). It also follows that an element of the center maps to 0 ∈ Gp1 , therefore it is in
+  Hp2  , and since it commutes with Gp1 it is in Hi p2  , giving (2).
+       p1                                                              p1
+
+       The curve Cp1 ×C Cp2 is an abelian connected Gp2 -covering of Cp1 , which means that Hi p2 
+                                                                                                             p1
+
+  has order ≥ p2g
+               2 . Combined with the previous inequality we get equality, giving (3) and (4).                     ♣
+       By switching the roles of p1 and p2 we can extend the fiber diagram as follows:
+                                   C{p1 ,p2 } →  Cp1     → Cnp                       1
+                                                                  p2                    p2
+
+                                              ↓             ↓                        ↓
+                                            Cp2    → Cp 1 × Cp 2 →                Cp 2
+                                              p1                  C
+                                              ↓                ↓                    ↓
+                                             n 
+                                             
+                                            C p      →        Cp 1              →   C
+                                               2
+                                              p1
+
+
+  The resulting curve C{p1 ,p2 } is connected since the degrees in the top left square are relatively
+  prime. We denote the Galois group of the covering C{p1 ,p2} → C by G{p1 ,p2} . It is clearly a
+  characteristic quotient of the fundamental group, isomorphic to Gnp2  × Gnp1  . Its exponent is
+                                                                                             p1    p2
+  p1 p2 .
+     We use the following Proposition:
+  Proposition 7.5.2. Let C be a stable curve of genus g > 1 and let Cp1 → C be a connected
+  admissible Gp1 -cover. Then no two nodes of Cp1 separate the curve.
+
+  Proof. The argument of Looijenga in [Lo], Proposition 2, works word for word.                                   ♣
+  Lemma 7.5.3. Let C be a stable curve of genus g > 1 and let C{p1 ,p2 } → C be a connected
+  admissible G{p1 ,p2 } -cover. Then at every node of C, the covering has index p1 p2 .
+
+  Proof. The Proposition shows in particular that every node of Cp1 is nonseparating. Our
+  Proposition 6.1.2 implies that the cover Cp2  → Cp1 has index p2 . Similarly Cp1  → Cp2 has
+                                                         p1                                             p2
+
+  index p1 . This implies that p1 p2 divides the index of C{p1 ,p2} → C. On the other hand the
+  index divides the exponent p1 p2 of G{p1 ,p2} , giving equality.                          ♣
+       12
+            Precise citation needed!
+                                          TWISTED BUNDLES                                             33
+
+
+Lemma 7.5.4. Let C be a stable curve of genus g > 1 and letQ C{p1 ,p2 } → C be a connected
+admissible G{p1 ,p2 } -cover. Consider the homomorphism ∂ : e∈Csing Z → Out(G{p1 ,p2 } ) via
+                                               Q
+Dehn twists. If the image of an element u ∈ e∈Csing Z in Out(G{p1 ,p2} ) is trivial, then u ∈
+     Q
+p1 p2 e∈Csing Z.
+
+Proof. Denote by E0 the set of separating nodes of C and by E1 the nonseparating nodes. We
+now follow the notation of [Lo]: we write e ∈ Csing for a node of C (instead of x used earlier);
+for such a node we denote the corresponding component of u by ue ; a node of Cp1 is denoted
+ẽ, and we indicate the condition that it lie over e by ẽ/e. We denote by [ẽ] the class of the
+corresponding vanishing cycle in H1 (Cp∗1 , Z) (with some choice of orientation), where Cp∗1 is a
+nearby smooth fiber in a deformation of Cp1 .
+    According to Looijenga’s discussion in [Lo], p. 287-288 the action of the element p1 u on
+v ∈ H1 (Cp∗1 , Z) is
+                              X          X                  X X
+                     v 7→ v +     p1 u e    (v, [ẽ])[ẽ] +  ue  (v, [ẽ])[ẽ].
+                                 e∈E0      ẽ/e             e∈E1       ẽ/e
+
+If ∂u is trivial, then u acts on H1 (Cp∗1 , Z/p2 Z) as an element of Gp1 , therefore p1 u acts trivially
+on H1 (Cp∗1 , Z/p2 Z). Proposition 7.5.2 says that Baclawski’s Lemma ([Lo], p. 286) applies,
+           2 |p1 ue for e ∈ E0 and p2 |ue for e ∈ E1 . Since p2 6= p1 it follows that p2 |ue for all e,
+therefore pQ
+i.e. u ∈ p2 e∈Csing Z. Reversing the roles of p1 and p2 we get the Lemma.                            ♣
+Theorem 7.5.5. The automorphism group of any connected admisible G{p1 ,p2} -cover is trivial.
+                                              Q
+Proof. By Lemma 7.3.3 we have a surjection δ : e∈Csing Z → M compatible with the action
+                                                             Q
+by outer automorphisms, in other words, the homomorphism ∂ : e∈Csing Z → Out(G{p1 ,p2 } )
+factors through δ. Thus
+                                    Ker δ ⊂ Ker ∂.
+By Lemma 7.5.3 we have
+                                               Y
+                                 Ker δ = p1 p2       Z.
+                                                        e∈Csing
+
+By lemma 7.5.4 we have that                              Y
+                                        Ker ∂ ⊂ p1 p2             Z.
+                                                        e∈Csing
+
+Combining the statements we get equality. Thus the automorphism group of the cover is the
+center of the group, which by Lemma 7.5.1 is trivial.                                  ♣
+Remark 7.5.6. We note that similar results can be obtained for covers of pointed curves, for
+instance using the reduction methods of [B-P].
+  13
+                                                                                                            13
+
+
+Appendix A. Some remarks on étale cohomology of Deligne–Mumford stacks
+  When we refer to a sheaf on a stack or algebraic space M, we will always mean a sheaf in the
+small étale site of M, whose objects are étale morphism locally of finite type U → M, where
+U is a scheme.
+   In final version we should add the example of a connected G-cover with Z(G) trivial and AG nontrivial.
+  13
+
+Maybe also discuss infinitely twisted curves.
+34                         D. ABRAMOVICH, A. CORTI, AND A. VISTOLI
+
+
+Proposition A.0.7. Let M be a separated tame finitely presented Deligne–Mumford stack over
+a scheme, with moduli space π : M → M. Let p : Spec Ω → M be a geometric point of M,
+Γ its stabilizer, q = π ◦ p : Spec Ω → M its image in M. Let F be a sheaf on M; then there
+is a canonical isomorphism of groups between the stalk (Ri π∗ F )q of the ith higher direct image
+sheaf of F at p with the ith cohomology group H i(Γ, Fp ).
+
+Proof. This statement is local in the étale topology on M, so we can make an étale base change
+and assume that M is a quotient [U/Γ], where U is a connected scheme and p is a geometric
+point which is fixed by Γ; then the sheaf F is a Γ-equivariant sheaf on U, and M = U/Γ. Let
+Spec Ω → V → U/Γ be an étale neighborhood of q in U/Γ; then [V ×U/Γ U/Γ] = V ×U/Γ [U/Γ].
+There is a spectral sequence
+                                                   
+                   E2ij = H i Γ, H j (V ×U/Γ U, F ) =⇒ H i+j (V ×U/Γ [U/Γ], F )
+which is the Čech-to-global cohomology spectral sequence for the covering U → [U/Γ], as in [Mi],
+Proposition 2.7, with the same proof. Now let us go to the limit over all étale neighborhoods
+Spec Ω → V → U/Γ; since Γ is a finite group, its cohomology groups commute with direct
+limits, so we have
+                         i      j
+                                                      i            j
+                                                                                     
+                 lim
+                 −→  V H   Γ, H   (V ×U/Γ U, F )   = H   Γ, lim
+                                                            −→  V H   (V ×U/Γ U, F )  .
+              j
+       −→ V H (V ×U/Γ U, F ) is 0 for j > 0 and is Fp for j = 0, while the limit of the abutment
+   But lim
+of the spectral sequence is precisely (Ri π∗ F )q .                                           ♣
+   Now we prove the proper base change theorem for tame Deligne–Mumford stacks.
+   A sheaf F on a stack M is torsion if for any étale morphism U → M from a quasicompact
+scheme U the group F (U) is torsion.
+Theorem A.0.8. Let f : M → S be a proper morphism from a tame Deligne–Mumford stacks
+to a scheme, and let
+                                                     ψ
+                                            M′ −→ M
+                                            ↓ f′  ↓f
+                                                     φ
+                                             S′    −→      S
+be a cartesian diagram. Let F be a torsion sheaf on M. Then the natural base change homor-
+phism of sheaves φ∗ Ri f∗ F → Ri f∗′ ψ ∗ F is an isomorphism.
+
+Proof. When M is a scheme, this is the usual proper base change theorem for étale cohomology,
+as in [Mi], Corollary 2.3. This also holds when M is an algebraic space, with the same proof.
+We will reduce the general case to the case of algebraic spaces.
+  First of all, if S is the moduli space of M, the statement follows easily from A.0.7. In general,
+factoring through the moduli spaces we get a cartesian diagram
+                                                     ψ
+                                            M′ −→ M
+                                            ↓ π′   ↓π
+                                               ′ ρ
+                                            M −→ M
+                                            ↓ g′   ↓g
+                                                     φ
+                                             S′    −→      S
+such that g ◦ π = f and g ′ ◦ π ′ = f ′ . The base change formula holds for pi and g, so we have
+                        φ∗ Ri g∗ Rj π∗ F = Ri g∗′ ρ∗ Rj π∗′ F = Rig∗′ Rj π∗′ ψ ∗ F.
+                                            TWISTED BUNDLES                                                 35
+
+
+  We also have a morphism of E2 spectral sequences
+                                    φ∗ Ri g∗ Rj π∗ F =⇒ φ∗ Ri+j f∗ F
+                                           ↓                 ↓
+                                      i ′   j ′ ∗         i+j ′ ∗
+                                    R g∗ R π∗ φ F =⇒ R f∗ ψ F
+where the columns are base change maps. Since the left hand column is an isomorphism, so is
+the right hand column.                                                                   ♣
+
+                                               References
+[ℵ-J]    D. Abramovich and T. Jarvis, Moduli of twisted spin curves, preprint.
+[ℵ-O1]   D. Abramovich and F. Oort, Alterations and resolution of singularities, In: Resolution of Singulari-
+         ties. A research textbook in tribute to Oscar Zariski. Eds. H. Hauser, J. Lipman, F. Oort, A. Quirós.
+         Progress in Math. vol 181, Birkhäuser 2000.
+[ℵ-O2]   D. Abramovich and F. Oort, Stable maps and Hurwitz schemes in mixed characteristic, preprint,
+         math.AG/9808074
+[ℵ-V1]   D. Abramovich and A. Vistoli, Complete moduli for families over semistable curves, preprint,
+         math.AG/9811059.
+[ℵ-V2]   D. Abramovich and A. Vistoli, Compactifying the space of stable maps, preprint, math.AG/9908167.
+[Ar]     M. Artin, Algebraization of formal moduli I in Global Analysis (Papers in Honor of K. Kodaira),
+         21–71, Univ. Tokyo Press, Tokyo, 1969.
+[Ber]    M. Bernstein, Moduli of curves with level structure, Harvard University Ph.D. Thesis, 1999.
+[B-P]    M. Boggi and M. Pikaart, Galois covers of moduli of curves. Compositio Math. 120 (2000), no. 2,
+         171–191.
+[B-W]    I. I. Bouw and S. Wewers, Reduction of covers and Hurwitz spaces, preprint math.AG/0005120.
+[C-R]    W. Chen and Y. Ruan, Orbifold Gromov-Witten theory, preprint math.AG/0103156.
+[D-M]    P. Deligne and D. Mumford, The irreducibility of the space of curves of given genus, Inst. Hautes
+         Études Sci. Publ. Math. No. 36 (1969), 75–109.
+[F-P]    William Fulton and Rahul Pandharipande, Notes on stable maps and quantum cohomology, in Al-
+         gebraic geometry—Santa Cruz 1995, 45–96, Proc. Sympos. Pure Math., Part 2, Amer. Math. Soc.,
+         Providence, RI, 1997.
+[G-FGA] A. Grothendieck, Fondements de la géométrie algébrique. Extraits du Sém. Bourbaki, 1957 - 1962.
+         Secrétariat Math., Paris, 1962.
+[G-SGA1] A. Grothendieck, Revêtements étales et groupe fondamental, Seminaire de Geometrie Algebrique du
+         Bois Marie 1960–1961 (SGA 1). Dirige par Alexandre Grothendieck. Augmente de deux exposes de
+         M. Raynaud. Lecture Notes in Mathematics, Vol. 224, Springer, Berlin, 1971.
+[G-SGA7] Groupes de monodromie en gómt́rie algb́rique. I. Lecture Notes in Math., 288, Springer, Berlin, 1972.
+[H-M]    J. Harris and D. Mumford, On the Kodaira dimension of the moduli space of curves, Invent. Math.
+         67 (1982), no. 1, 23–88.
+[Il]     L. Illusie, Complexe cotangent et déformations. I, II, Lecture Notes in Mathematics, Vol. 239,
+         Springer, Berlin, 1971 & Lecture Notes in Mathematics, Vol. 283, Springer, Berlin, 1972.
+[K-N]    K. Kato and C. Nakayama, Log Betti cohomology, log étale cohomology, and log de Rham cohomology
+         of log schemes over C. Kodai Math. J. 22 (1999), no. 2, 161–186.
+[Ko]     Maxim Kontsevich, Enumeration of rational curves via torus actions, in The moduli space of curves
+         (Texel Island, 1994), 335–368, Progr. Math., 129, Birkhäuser, Boston, Boston, MA, 1995.
+[L-MB]   G. Laumon and L. Moret-Bailly, Champs Algébriques. Ergebnisse der Mathematik und ihrer Gren-
+         zgebiete 39, Springer-Verlag, 2000.
+[Lo]     E. Looijenga, Smooth Deligne-Mumford compactifications by means of Prym level structures, J. Al-
+         gebraic Geom. 3 (1994), no. 2, 283–293.
+[Mi]     J. S. Milne, Étale cohomology, Princeton Univ. Press, Princeton, N.J., 1980.
+[Mo]     S. Mochizuki, The geometry of the compactification of the Hurwitz scheme, Publ. Res. Inst. Math.
+         Sci. 31 (1995), no. 3, 355–441.
+[Mu]     D. Mumford, Towards an enumerative geometry of the moduli space of curves, in Arithmetic and
+         geometry, Vol. II, 271–328, Progr. Math., 36, Birkhäuser, Boston, Boston, Mass., 1983;
+[P-J]    M. Pikaart and A. J. de Jong, Moduli of curves with non-abelian level structure, in The moduli space
+         of curves (Texel Island, 1994), 483–509, Progr. Math., 129, Birkhäuser, Boston, Boston, MA, 1995
+36                            D. ABRAMOVICH, A. CORTI, AND A. VISTOLI
+
+
+[W]        S. Wewers, Construction of Hurwitz spaces, Institut für Experimentelle Mathematik preprint No. 21
+           (1998).
+
+  Department of Mathematics, Boston University, 111 Cummington Street, Boston, MA 02215,
+USA
+  E-mail address: abrmovic@math.bu.edu
+
+     DPMMS, CMS, University of Cambridge, Wilberforce Road, Cambridge CB3 0WB, U.K.
+     E-mail address: a.corti@dpmms.cam.ac.uk
+
+  Dipartimento di Matematica, Università di Bologna, Piazza di Porta San Donato 5, 40127
+Bologna, Italy
+  E-mail address: vistoli@dm.unibo.it

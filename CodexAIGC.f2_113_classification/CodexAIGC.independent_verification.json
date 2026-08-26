@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "implementation": "literal-word frozenset d^2 and literal substitution; imports no primary code",
+  "primary_sha256": "2ebe479b6b0b2f8bfc90118499d6825b3d04204f472d39e2c841572531bfad97",
+  "equations_sha256": "460ed1e19482c4e1bfd01e2c88fab87539da3f886d25b6c95948c5b1aea24072",
+  "coassociative_q": 28,
+  "ordered_character_blocks": 106,
+  "raw_square_zero_checked_literally": 70432,
+  "ANF_equation_evaluations_on_valid_states": 4366784,
+  "translation_quotient_objects": 65656,
+  "orbits_cross_checked": 11098,
+  "burnside_group_elements_cross_checked": 1536,
+  "full_group_law_ordered_pairs_checked": 2359296,
+  "coproduct": {
+    "decomposable": 16,
+    "indecomposable": 11082,
+    "ambiguous": 0
+  },
+  "cancellation": {
+    "stabilization_maps": 17,
+    "counterexamples": 0,
+    "finite_window_only": true
+  },
+  "certificate_sha256": "29620ab2f94843c476e9bfb6de8f52777496e2e4d44f8576a4a6c3182a0608a6"
+}

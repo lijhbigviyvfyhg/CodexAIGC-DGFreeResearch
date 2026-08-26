@@ -1,0 +1,872 @@
+                                                THE MODULI SPACE OF COMMUTATIVE ALGEBRAS OF FINITE
+                                                                      RANK
+arXiv:math/0608491v2 [math.AG] 21 Mar 2007
+
+
+
+
+                                                                                        BJORN POONEN
+
+                                                    Abstract. The moduli space of rank-n commutative algebras equipped with an ordered
+                                                    basis is an affine scheme Bn of finite type over Z, with geometrically connected fibers. It
+                                                    is smooth if and only if n ≤ 3. It is reducible if n ≥ 8 (and the converse holds, at least if
+                                                                                                                            2 3
+                                                    we remove the fibers above 2 and 3). The relative dimension of Bn is 27   n + O(n8/3 ). The
+                                                    subscheme parameterizing étale algebras is isomorphic to GLn /Sn , which is of dimension
+                                                    only n2 . For n ≥ 8, there exist algebras are not limits of étale algebras. The dimension
+                                                    calculations lead also to new asymptotic formulas for the number of commutative rings of
+                                                    order pn and the dimension of the Hilbert scheme of n points in d-space for d ≥ n/2.
+
+
+
+
+                                                                      1. The moduli space of based algebras
+                                                All rings and algebras are assumed to be commutative, associative, and with 1, unless
+                                             otherwise specified.
+                                                Let n ∈ Z≥0 . For every ring k, we would like to parameterize the k-algebras that are
+                                             locally free of rank n as a k-module. But for n ≥ 2 this moduli problem turns out to be
+                                             not representable by a scheme; the difficulty is related to presence of automorphisms. To
+                                             rigidify, we equip k-algebras with extra structure. One option would be to consider k-algebras
+                                             equipped with a ordered set of d generators as a k-algebra: these are parameterized by the
+                                             Hilbert scheme Hilbn (Ad ) of n points in Ad . Another option, the one explored in this paper,
+                                             is to consider k-algebras equipped with an ordered basis.
+                                                Define a functor Bn : Schemesop → Sets as follows:
+                                                 (1) If S is a scheme, an element of Bn (S) is a pair (A, φ) (strictly speaking, an isomor-
+                                                      phism class of pairs) where A is an OS -algebra and φ : A → OS⊕n is an OS -module
+                                                      isomorphism. Two pairs (A, φ) and (A′ , φ′ ) are considered the same if there is an
+                                                      isomorphism A → A′ that with φ and φ′ makes a commuting triangle.
+                                                 (2) If f : T → S is a morphism of schemes, then Bn (f ) : Bn (S) → Bn (T ) maps (A, φ)
+                                                      to (f ∗ A, f ∗φ).
+                                             Proposition 1.1. The functor Bn is representable by an affine scheme of finite type over Z.
+                                             Proof. Let e1 , . . . , en be the standard OS -basis of OS⊕n . Given (A, φ) ∈ Bn (S), we may use φ
+                                             to transport the multiplication on A to a multiplication       on OS⊕n , which is described by P
+                                                                                                                                            giving
+                                                   3                  ℓ      0
+                                                                                                         P  n   ℓ
+                                             the n constants cij ∈ H (S, OS ) such that ei ej = ℓ=1 cij eℓ ; we also get φ(1) =                di ei
+                                             for some di ∈ H 0 (S, OS ). Conversely, given elements cℓij , di ∈ H 0 (S, OS ) satisfying the
+                                             polynomial conditions that say that the resulting multiplication law is commutative and
+                                               Date: March 8, 2007.
+                                               2000 Mathematics Subject Classification. Primary 14D20; Secondary 13E10, 13M99, 14C05.
+                                                                                                 1
+                    P
+associative and has   di ei as a multiplicative identity, we can recover the algebra uniquely.
+                                                             3
+Thus Bn is representable by the closed subscheme of AZn +n cut out by these polynomial
+conditions on indeterminates cℓij and di .                                                  
+  From now on, Bn denotes the representing scheme. Call Bn the moduli space of based
+rank-n algebras.
+Remark 1.2. Various analogues of Bn have been studied in the literature before, at least
+over a base field. The paper [Fla68] defines the moduli space for based associative (but
+not necessarily commutative or unital) algebras, defines a GLn -action as we do below, and
+studies GLn -orbits in its irreducible components. The moduli space of based associative
+algebras with 1, along with the GLn -action, is studied in [Gab74, Maz79, Maz82, LBR99]. In
+particular, [Maz79] contains a detailed study of its number of irreducible components and
+computes the number explicitly for n = 5 (it is 10). The paper [Maz80] studies the moduli
+space of based nilpotent commutative associative rank-n algebras over an algebraically closed
+field of characteristic not 2 or 3, especially for n ≤ 6; it follows from this work that Bn has
+geometrically irreducible fibers, at least over Z[1/6], for all n ≤ 7. Asymptotic formulas
+for the dimension of Bn and of the moduli space of based associative algebras with 1 are
+mentioned in [Ner87], whose primary goal was an asymptotic formula for the dimension of
+the moduli space of n-dimensional Lie algebras. Finally, the moduli space Bn is implicit
+in some of the work of Bhargava [Bha04, Bha04b, Bha04c, Bha05] on parameterizing and
+enumerating algebras of rank ≤ 5, especially over Z.
+Definition 1.3. Given S, define two points of B(S) as follows:
+   (1) Ãsplit is Asplit := OS × · · · × OS equipped with the obvious basis.
+                           1 ,...,xn−1 ]
+   (2) • is A• := O(xS1[x,...,x  n−1 )
+                                      2 equipped with the basis 1, x1 , . . . , xn−1 .
+
+
+  For some calculations it will be simpler to work with based algebras where the first basis
+vector equals the multiplicative identity:
+Definition 1.4. For n ≥ 1, let B1n be the scheme parameterizing based algebras such that
+the first basis vector equals 1. It is the closed subscheme of Bn cut out by the equations
+d1 = 1 and di = 0 for i ≥ 2. For n = 0, we use the convention B10 := B0 .
+
+                         2. Action of the general linear group
+  Let GLn be the general linear group scheme over Z. Each M ∈ GLn (S) = AutOS (OS⊕n )
+acts on Bn (S) by sending (A, φ) to (A, M ◦ φ). This defines a left action of GLn on Bn .
+  Given two elements (A, φ) and (A′ , φ′) of Bn (S), the set Isom(A, A′) of OS -algebra iso-
+morphisms α : A → A′ is in bijection with the set of M ∈ GLn (S) mapping (A, φ) to (A′ , φ′ ).
+Namely, α corresponds to the M ∈ GLn (S) making
+                                                     φ
+                                              A           / O ⊕n
+                                                             S
+
+                                             α                   M
+                                                            
+                                                     φ′
+                                              A′          / O ⊕n
+                                                             S
+
+commute.
+                                                     2
+  It follows that the set of isomorphism classes of free rank-n OS -algebras is in bijection
+with the quotient set GLn (S)\Bn (S). Also, given (A, φ) ∈ Bn (S), the group of OS -algebra
+automorphisms Aut(A) is identified with the stabilizer in GLn (S) of (A, φ) ∈ Bn (S).
+
+                               3. Comparison of Bn and B1n
+  For n ≥ 1, let H be the subgroup scheme of GLn stabilizing (1, 0, . . . , 0). It consists of
+invertible matrices whose first column equals (1, 0, . . . , 0). If n = 0, we use the convention
+that H, like GLn , is the trivial group scheme. In any case, the relative dimension of H is
+n2 − n.
+  The left action of GLn on Bn restricts to a left action of H on B1n . Also, there is a right
+action of H on GLn given by multiplication on the right. Combining these gives a left H-
+action on GLn ×B1n in which N ∈ H(S) maps (M, Ã) ∈ (GLn ×B1n )(S) to (MN −1 , N · Ã).
+                              H
+The contracted product GLn ∧B1n is the quotient of GLn ×B1n by this (free) H-action.
+                                                               H
+Proposition 3.1. The scheme Bn is isomorphic to GLn ∧B1n .
+Proof. Restricting the action GLn ×Bn → Bn yields a map
+                                        GLn ×B1n → Bn .
+which is invariant for the H-action on GLn ×B1n . The fiber above Ã ∈ Bn (S) in GLn ×B1n
+is a Zariski locally trivial torsor under H, trivialized by any open covering of S that splits
+the OS -module injection OS → A given by the algebra structure.                             
+Definition 3.2. Define the moduli stack of locally free rank-n algebras as the Artin stack
+                                  An := [GLn \Bn ] ≃ [H\B1n ].
+(Here \ denotes “stack quotient by the group acting on the left”, not set difference!)
+
+                          4. Comparison with Hilbert schemes
+   For any n, d ∈ Z≥0 , let Hilbn (Ad ) be the Hilbert scheme of n points in Ad : it is the Z-scheme
+whose S-points correspond (functorially in S) to closed subschemes T of AdS that are flat
+over S and whose geometric fibers have Hilbert polynomial equal to the constant polynomial
+n. Let Hn (Ad ) be the Z-scheme that parameterizes closed subschemes T as above equipped
+with an ordered OS -basis for OT . Then Hn (Ad ) is a torsor under GLn over Hilbn (Ad ). There
+is a morphism Hn (Ad ) → Bn that maps T ⊆ Ad with an OS -basis to OT with the OS -
+basis (forgetting the embedding into Ad ). This is GLn -equivariant, so we obtain a cartesian
+diagram
+                                          Hn (Ad )       / Bn
+
+
+                                                         
+                                       Hilbn (Ad )      /A .
+                                                          n
+
+  We may view Hn (Ad ) as the moduli space parameterizing rank-n OS -algebras OT equipped
+with both a basis and a sequence (x1 , . . . , xd ) of global sections that generate OT as an OS -
+algebra (to give these global sections is to give a closed immersion T ֒→ AdS ). On the other
+hand, Bn × And is the moduli space parameterizing rank-n OS -algebras OT equipped with
+                                                 3
+both a basis and an arbitrary sequence (x1 , . . . , xd ) of global sections. (The nd coordinates
+on And specify the coordinates of the xi with respect to the basis.)
+Proposition 4.1. The morphism Hn (Ad ) → Bn × And is an open immersion.
+Proof. Over a field k, the vector space spanned by the monomials of total degree ≤ e in
+x1 , . . . , xd increases strictly in dimension with e until it stabilizes, so it must stabilize at
+or before e = n − 1. Thus x1 , . . . , xd generate the rank-n k-algebra A if and only if the
+monomials of total degree < n span A. This is a condition on the rank of a matrix whose
+entries are polynomials in the coordinates of the xi with respect to a fixed basis of A; the
+condition is expressible as the nonvanishing of certain minors. Those minors, viewed as
+functions on Bn × And , cut out the complement of Hn (Ad ) in Bn × And .                         
+Corollary 4.2. The image of Hn (Ad ) → Bn is open in Bn .
+Proposition 4.3. If d ≥ n, then Hn (Ad ) → Bn admits a section. The map Hn (Ad ) → Bn
+is surjective if and only if d ≥ n − 1.
+Proof. If d ≥ n, define Bn → Hn (Ad ) by mapping an OS -algebra A with basis e1 , . . . , en ,
+to the same OS -algebra with the same basis and with algebra generators (x1 , . . . , xd ) :=
+(e1 , . . . , en , 0, 0, . . . , 0); this is a section.
+  Given a based OS -algebra, Zariski locally on S we may replace one of the basis elements
+with 1 and still have a basis, and then the other basis elements are algebra generators. This
+proves surjectivity for d ≥ n − 1.
+  We will not have surjectivity for d < n − 1, since A• cannot be generated as an algebra
+by fewer than n − 1 elements.                                                               
+  Let k be a field. For any Z-scheme V , let Vk = V      × Spec k. For instance, Bn,k denotes
+                                                        Spec Z
+the k-variety (not necessarily irreducible) obtained from Bn .
+Corollary 4.4. We have
+                            dim Hilbn (Ad )k ≤ dim Bn,k − n2 + nd.
+If d ≥ n − 1, then equality holds.
+Proof. By Propositions 4.1,
+      dim Hilbn (Ad )k = dim Hn (Ad )k − dim GLn,k ≤ dim Bn,k + dim And
+                                                                     k − dim GLn,k .
+
+By 4.3, equality holds if d ≥ n − 1.                                                             
+Remark 4.5. If we are interested in only the case n = d, then the connection between Hilbert
+schemes and Bn is even more direct. There is an open subscheme Hn of Hilbn (An ) consisting
+of the points for which the corresponding quotient of the polynomial algebra is spanned as
+a vector space by the coordinate functions on An . Also, for any rank-n algebra with a fixed
+basis, the locus of bases is contained in the locus of n-tuples of algebra generators, which is
+contained in the affine space of all n-tuples of elements, and the first is dense in the third,
+so the first is dense in the second, which implies that the open subscheme Hn of Hilbn (An )
+is Zariski dense. Now we have an isomorphism Bn ≃ Hn taking a based algebra to the same
+algebra equipped with the n algebra generators given by the basis. This isomorphism may
+also be viewed as the composition of the section Bn → Hn (An ) of Proposition 4.3 with the
+                                                 4
+morphism Hn (An ) → Hilbn (An ). The fact that Bn is isomorphic to a dense open subscheme
+of Hilbn (An ) explains why many of the properties of Bn we prove in later sections reflect
+the corresponding properties of Hilbert schemes.
+Remark 4.6. By [Fog68] (see especially Corollary 2.10 and the proof of Theorem 2.4 there),
+Hilbn (A2 ) is smooth over Z with geometrically irreducible fibers. It follows that the same is
+true of Hn (A2 ), and (by Proposition 4.1) of the image of Hn (A2 ) → Bn viewed as an open
+subscheme of Bn (the locus parameterizing based algebras that can be locally generated as
+an algebra by ≤ 2 elements). If n ≤ 3, Proposition 4.3 implies that this locus is the whole
+scheme Bn , which is then smooth over Z with geometrically irreducible fibers.
+Remark 4.7. Fix a characteristic p ≥ 0 and a nonnegative integer d. The value of dim Hilbn (X)
+is the same for every nonempty smooth variety X of dimension d over a field of characteris-
+tic p.
+
+                               5. The moduli spaces for n ≤ 3
+Proposition 5.1. For n ≤ 3, the isomorphism type of the Z-scheme B1n is given by the
+following table:
+                                n   0 1 2 3
+                               B1n A0 A0 A2 A6
+                           3
+Proof. On B1n ⊆ Bn ⊆ An +n the values of the coordinates di are specified, and the values
+of cℓij when i or j is 1 are forced by the defining polynomials. Thus we may view B1n as a
+                                              2
+closed subscheme in the affine space A(n−1) n whose coordinates are the indeterminates cℓij
+for 2 ≤ i, j ≤ n and 1 ≤ ℓ ≤ n.
+   When n ≤ 2, the commutativity and associativity conditions on these cℓij are vacuous, so
+              2
+B1n ≃ A(n−1) n .
+   Finally, suppose n = 3. Call a basis for a rank-3 algebra good if it has the form 1, α, β
+with αβ ∈ OS · 1. We paraphrase [DF40, §15] (see also [GGS02, §4]), where it was shown
+that rank-3 algebras (over Z) equipped with a good basis are in bijection with binary cubic
+forms. Let B1,good
+                n    be the closed subscheme of B1n parameterizing rank-3 algebras equipped
+with a good basis. There is a left action of G2a on B1n in which (a, b) ∈ G2a (S) maps an
+algebra A equipped with basis 1, α, β to A equipped with basis 1, α + a, β + b. This action
+restricts to an isomorphism
+                                      G2a × B1,good
+                                             n      → B1n .
+Using the conditions coming from commutativity and associativity, one finds that the mul-
+tiplication in any based algebra in B1,good
+                                       n     with basis 1, α, β has the form
+                                     α2 = −ac + bα − aβ
+                                     β 2 = −bd + dα − cβ
+                                     αβ = −ad
+for some a, b, c, d, and that conversely any a, b, c, d yield a based algebra in B1,good
+                                                                                  n      . Thus
+B1,good
+  n     ≃ A 4
+              , and  B 1
+                       n ≃ A 2
+                               × A 4
+                                     ≃ A 6
+                                           .                                                 
+Remark 5.2. In Section 8 we will find that for n ≥ 4, the scheme B1n is not smooth over
+Spec Z, so in particular it is not isomorphic to affine space.
+                                               5
+                                   6. The étale locus
+  Given Ã := (A, φ) ∈ Bn (S), we may define an OS -linear trace map Tr : A → OS in the
+usual way. Let bi = φ−1 (ei ) ∈ H 0 (S, A); these form an OS -basis of A. Define a regular
+function ∆ : Bn → A1 by setting
+                            ∆(Ã) := det (Tr(bi bj )) ∈ H 0 (S, OS ).
+Acting on Ã by M ∈ GLn (S) multiplies the matrix in the definition of ∆(Ã) by (M −1 )t on
+the left and M −1 on the right, so
+                                ∆(M · Ã) = (det M)−2 ∆(Ã).
+In particular, the zero locus {∆ = 0} and its complement Bet
+                                                           n in Bn are GLn -invariant. Call
+                               et
+the open affine subscheme Bn of Bn the étale locus. The following is standard:
+Proposition 6.1. The following are equivalent for Ã := (A, φ) ∈ Bn (S):
+    (i) Ã ∈ Bet n (S).
+   (ii) ∆(Ã) ∈ H 0 (S, OS× ).
+  (iii) The morphism Spec A → S is étale.
+  (iv) There exists a surjective étale base extension f : T → S and an isomorphism f ∗ A ≃
+        f ∗ Asplit.
+Examples 6.2.
+  (1) We have ∆(Ãsplit ) = 1, so Ãsplit ∈ Bet
+                                             n (S).
+                                     et
+  (2) If n ≥ 2, ∆(•) = 0, so • ∈/ Bn (S).
+  Let Sn denote the constant group scheme over Z corresponding to the symmetric group
+on n letters. Embed Sn in GLn as the subgroup of permutation matrices.
+Theorem 6.3. There is a GLn -equivariant isomorphism from the homogeneous space GLn /Sn
+to Bet
+    n.
+
+Proof. We have a morphism GLn → Bet    n sending M to M · Ãsplit . The equivalence of (i) and
+(iv) in Proposition 6.1 implies that GLn → Betn is surjective.
+   It remains to show that the subgroup scheme of GLn stabilizing Ãsplit equals Sn . Equiv-
+            Q show that for any connected scheme S, the automorphism group of the
+alently, we must
+OS -algebra ni=1 OS equals Sn (acting `n by permuting coordinates). This holds, since ev-
+ery automorphism of the S-scheme i=1 S induces a permutation of the connected com-
+ponents, and each map between components is the identity S → S by virtue of being an
+S-morphism.                                                                                  
+Corollary 6.4. The scheme Bet
+                           n is irreducible.
+                                          et
+Corollary 6.5. The Zariski closure Bet
+                                    n of Bn in Bn is an irreducible component of Bn .
+
+Corollary 6.6. The affine variety Bet                                   2
+                                   n,k is irreducible and of dimension n .
+                                             et
+Corollary 6.7. The Zariski closure Bet
+                                     n,k of Bn,k in Bn,k is an irreducible component of
+Bn,k of dimension n2 .
+                                                   
+Warning 6.8. Conceivably, the base extension Bet n   k
+                                                       could be strictly larger than Bet
+                                                                                      n,k .
+                                   
+                                et
+Hence we cannot conclude that Bn k is irreducible.
+                                               6
+Remark 6.9. We could similarly define B1,et
+                                       n    and prove that Bn1,et ≃ H/Sn−1 , where Sn−1 :=
+Sn ∩ H ⊆ GLn . The analogues of Corollaries 6.4 to 6.7 for Bn1,et follow. In particular,
+dim B1,et   2
+     n,k = n − n.
+
+Remark 6.10. The number of isomorphism types of rank-n algebras over an algebraically
+closed field k is finite if and only if n ≤ 6 [Poo07]. It follows that dim Bn,k = n2 and
+dim Bn,k = n(n−1) for n ≤ 6, even if k is not algebraically closed. Actually, these dimension
+formulas hold also for n = 7, at least if k is of characteristic not 2 or 3, because Bn,k is
+irreducible by [Maz80, Corollary 4], and hence equals Betn.
+
+Remark 6.11. One might expect at first that all k-algebras are degenerations of étale algebras;
+i.e., that Bet
+            n,k is Zariski dense in Bn,k . In Section 9 we will disprove this for large n by proving
+                    2 3
+that dim Bn,k ≥ 27   n . In fact, for every n ≥ 8, the variety Bn,k has irreducible components
+               et
+other than Bn : see Proposition 9.6.
+                                      7. Connectedness
+Proposition 7.1. Suppose n ≥ 1. Then B1n is the affine cone over a closed subscheme in a
+weighted projective space. The vertex of the cone is •.
+                                                                                            2
+Proof. As in the proof of Proposition 5.1, view B1n as a closed subscheme of the A(n−1) n with
+coordinates cℓij with 2 ≤ i, j ≤ n and 1 ≤ ℓ ≤ n. Let the weight of cℓij be 2 if ℓ = 1, and 1
+otherwise. Then the equations expressing commutativity and associativity are homogeneous.
+                     2
+The origin in A(n−1) n corresponds to the multiplication table for •.                       
+Corollary 7.2. The point • ∈ B1n (k) belongs to every irreducible component of B1n,k .
+Remark 7.3. The observation that every algebra in B1n,k can be connected to • is due to
+Manjul Bhargava.
+Corollary 7.4. The point • belongs to every irreducible component of Bn,k .
+Proof. The inclusion B1n → Bn factors as
+(7.5)                              B1n −→ GLn ×B1n −→ Bn
+in which the first map sends Ã to (1n , Ã), and the second map is a torsor under H, by
+Proposition 3.1. Since GLn and H are irreducible, the base extension of (7.5) to k induces
+bijections on irreducible components.                                                   
+  As a corollary, we obtain
+Theorem 7.6. The varieties B1n,k and Bn,k are connected.
+                                        8. Smoothness
+Proposition 8.1. For n 6= 2, the tangent space T• (B1n,k ) has dimension n(n − 1)2 /2.
+Proof. By Proposition 5.1, we may assume n ≥ 3. A deformation of • to a based algebra
+in B1n,k (k[ǫ]/(ǫ2 )) is given in terms of a basis e1 , . . . , en (with e1 = 1) by the n(n−1)
+                                                                                            2
+                                                                                               ·n
+                              ℓ                                                     ℓ     ℓ
+multiplication constants cij for 2 ≤ i ≤ j ≤ n and 1 ≤ ℓ ≤ n, in which cij = γij ǫ with
+γijℓ ∈ k. In assuming i ≤ j, we have already imposed commutativity, so it remains to
+examine the restrictions on the γijℓ imposed by associativity.
+                                                 7
+                                                  1           1
+  The condition (e2 e2 )e3 = e2 (e2 e3 ) implies γ22 = 0 and γ23 = 0. Similarly γij1 = 0 for all i, j.
+No other conditions are imposed, so the dimension equals the number of (i, j, ℓ) satisfying
+2 ≤ i ≤ j ≤ n and 2 ≤ ℓ ≤ n. This is n(n−1)  2
+                                                 · (n − 1).                                         
+Corollary 8.2. For n 6= 2, the tangent space T• (Bn,k ) has dimension n(n − 1)2 /2 + n.
+Proof. Using (7.5), we find dim T• (Bn,k ) = dim T• (B1n,k ) + dim GLn − dim H.                    
+Corollary 8.3. For n ≥ 4, the point • is singular on both B1n,k and Bn,k .
+
+Proof. The irreducible component B1,et          1
+                                        n,k of Bn,k contains • and its dimension n(n − 1) is less
+than dim T• (B1n,k ) = n(n − 1)2 /2 if n ≥ 4.                                                  
+Proposition 8.4. For n ∈ Z≥0 , the following are equivalent:
+  (1) n ≤ 3.
+  (2) B1n,k is smooth.
+  (3) Bn,k is smooth.
+Proof. By Proposition 3.1, B1n,k is smooth if and only if Bn,k is. For n ≤ 3 use Proposition 5.1
+or Remark 4.6. For n ≥ 4 use Corollary 8.3.                                                   
+Example 8.5. Let R be a discrete valuation ring with uniformizer π. Let A be the based
+R/π 2 R-algebra with basis 1, x, y, z satisfying x2 = πx, y 2 = πy, z 2 = πz, xy = πz, yz = πx,
+zx = πy. Then A does not lift to a free R/π 3 R-algebra of rank 4, let alone a free R-algebra
+of rank 4: the associative relation x2 y = x(xy) fails for any lift to R/π 3 R. This violation of
+the infinitesimal lifting criterion for smoothness shows again that B4 is not smooth.
+                                 9. Dimension: lower bound
+Lemma 9.1. Suppose n, d, r ∈ Z≥0 satisfy r ≤ d(d + 1)/2 and n = 1 + d + r. Then
+                                              
+                                  d(d + 1)
+                  dim Bn,k ≥ r              − r + n2 − (d2 + dr).
+                                      2
+Proof. Let m = (x1 , . . . , xd ) ⊆ k[x1 , . . . , xd ]. Then dim m2 /m3 = d(d + 1)/2. Let Zd,r be
+the variety parameterizing (V, φ) where V is a codimension-r subspace of m2 /m3 , and φ is
+a k-linear isomorphism k[x1m,...,x 3
+                                     d]
+                                        /V → k n . The forgetful map (V, φ) 7→ V exhibits Zd,r as a
+GLn -torsor over the Grassmannian Gr(r, d(d + 1)/2), so
+                                                                                     
+                                                                        d(d + 1)
+            dim Zd,r = dim Gr(r, d(d + 1)/2) + dim GLn = r                        − r + n2 .
+                                                                            2
+  We next compute the dimension of the fibers of the morphism π : Zd,r → Bn,k defined by
+(V, φ) 7→ (AV , φ) where AV := k[x1m,...,x3
+                                            d]
+                                               /V . For fixed V , to give a k-algebra isomorphism from
+AV to some AV ′ is to give (ℓ, η1 , . . . , ηd ) where ℓ is a k-linear isomorphism m/m2 → m/m2
+                                                                              m2
+such that Sym2 ℓ : m2 /m3 → m2 /m3 maps V to V ′ and η1 , . . . , ηd ∈ m           ′
+                                                                               3 /V . (The isomorphism
+
+AV → AV ′ attached to such data is given by xi 7→ ℓ(xi ) + ηi .) It follows that given (V, φ), the
+dimension of the fiber of Zd,r → Bn,k containing it equals the number of parameters needed
+to specify ℓ and η1 , . . . , ηd . Thus the fibers have dimension d2 + dr.
+  Hence                                                            
+                                                        d(d + 1)
+                 dim Bn,k ≥ dim π(Zd,r ) = r                     − r + n2 − (d2 + dr).
+                                                           2
+                                                  8
+                                                                                                  
+Theorem 9.2. For n ≥ 1,
+                            
+                               2 3   1 2     5
+                             27 n + 9 n + 3 n − 1,
+                                                            if n ≡ 0 (mod 3)
+                               2 3
+                  dim Bn,k ≥ 27  n + 19 n2 + 14
+                                              9
+                                                    20
+                                                n − 27 ,     if n ≡ 1 (mod 3)
+                             2 n3 + 1 n2 + 5 n − 37 ,
+                            
+                                                             if n ≡ 2 (mod 3).
+                              27      9      3     27
+
+Proof. Calculus shows that for fixed n ≥ 1, the bound in Lemma 9.1 (with r = n − 1 − d)
+as a function of d increases up to a point around 2n/3 − 7/6 + o(1) and decreases there-
+after. Evaluating the bound on the two integers on each side shows that the maximum at
+nonnegative integers occurs at d = ⌊ 2n−2
+                                       3
+                                          ⌋, and the maximum value is as shown.       
+Remark 9.3. The idea to use local algebras with m3 = 0 to obtain a lower bound of the form
+   2
+( 27 + o(1))n3 is old, but Theorem 9.2 seems to be more precise than other results of its type.
+Corollary 9.4. If n ≥ 11, then dim Bn,k > n2 .
+Remark 9.5. It is natural to guess that the true dimension of Bn,k equals n2 for n ≤ 10, and
+equals the lower bound of Theorem 9.2 for n ≥ 11.
+Proposition 9.6. If n ≥ 8, then Bn,k is reducible.
+Proof. It suffices to give a rank-8 algebra that cannot be deformed to an étale algebra, since
+then rank-n algebras with the same property can be obtained by taking a product with an
+étale algebra of rank n − 8. An explicit rank-8 algebra with this property was first given in
+[IE78]. An example somewhat simpler than the one given there is
+                                             k[a, b, c, d]
+                                                                      ,
+                                    2       2
+                                  (a , ab, b , c2 , cd, d2 , ad − bc)
+whose construction grew out of discussions of a working group at Berkeley (Jonah Blasiak,
+Dustin Cartwright, David Eisenbud, Daniel Erman, Mark Haiman, the present author, Bernd
+Sturmfels, Mauricio Velasco, and Bianca Viray).                                              
+Proposition 9.7. For each n ≥ 8, there exists a prime p and an Fp -algebra that is not
+isomorphic to A/pA for any order A in an étale Q-algebra.
+Proof. We will show that any algebra coming from a point of Bn (Fp ) − Bet            n (Fp ) has the
+property; the algebra
+                                       Fp [a, b, c, d]
+                      A0 := 2                                    × Fp × · · · × Fp
+                                       2
+                             (a , ab, b , c2 , cd, d2, ad − bc)
+from the proof of Proposition 9.6, with n − 8 factors of Fp , is an example.
+   If A is an order in an étale Q-algebra, and we choose a Z-basis, then the corresponding
+section s : Spec Z → Bn is such that s(Spec Q) ∈ Bet                               et
+                                                            n , so s(Spec Z) ⊆ Bn , and s(Spec Fp ) ∈
+Bet
+  n (Fp ). In other words, the point of Bn (Fp ) corresponding to A/pA with its basis is in
+Bet
+  n (Fp ), so A/pA 6≃ A0 .                                                                          
+Question 9.8. Can one characterize the k-algebras that correspond to points of Bet
+                                                                                n,k ?
+
+  Closely related is the following:
+Question 9.9. What functor does the Z-scheme Bet
+                                              n represent?
+                                                  9
+                                10. Dimension: upper bound
+   We now work toward an asymptotically matching upper bound on dim Bn,k , namely
+               2 3
+dim Bn,k ≤ 27    n + O(n8/3 ). Such a result is announced in [Ner87], who writes that the
+proof is nearly identical to the proof he gives for the moduli space of n-dimensional Lie
+algebras. We will give details of a proof for Bn,k .
+   The approach towards both those results is to adapt the proof (begun in [Hig60] and
+                                                                    2 3     8/3
+completed in [Sim65]) that the number of p-groups of order pn is p 27 n +O(n ) . As suggested
+to us by Hendrik Lenstra, there is an analogy between the powers of the maximal ideal
+of a local finite-rank k-algebra and the descending p-central series of a p-group. Although
+there seems to be no direct connection between finite-rank k-algebras and finite p-groups,
+the combinatorial structure in the two enumeration proofs are nearly identical.
+
+10.1. Symmetric bilinear maps. This subsection is inspired by [Sim65, §2], which studied
+alternating bilinear maps.
+   Throughout this subsection, we fix the following notation. Let V and W be vector spaces
+over a field k. Let m = dim V and n = dim W .
+Proposition 10.1. Let ( , ) : V ×V → W be a symmetric bilinear map. Suppose (V, V ) = W
+but for no proper subspace U ≤ V is (U, U) = W . Then there exists a basis x1 , . . . , xm of V
+                                                                                    / (Vi , Vi ).
+such that for 1 ≤ i ≤ m − 1, if Vi is the span hx1 , . . . , xi i then (xi , xi+1 ) ∈
+Proof. We show by induction that for r = 0, 1, . . . , m that there exist x1 , . . . , xr such that
+             / (Vi , Vi) for 1 ≤ i ≤ r − 1. If r ≤ 1, this is trivial. The proof of the inductive step
+(xi , xi+1 ) ∈
+is as in the proof of [Sim65, Proposition 2.1].                                                     
+Corollary 10.2. Under the hypothesis of Proposition 10.1, m ≤ n + 1.
+Corollary 10.3. For any ( , ), there exists a subspace U ≤ V of dimension ≤ n + 1 with
+(U, U) = (V, V ).
+Proof. Apply Corollary 10.2 to the minimal subspace U satisfying (U, U) = (V, V ).                 
+Proposition 10.4. Suppose that k is a finite field Fq of order q. Let V, W, m, n be as before,
+and let s ∈ Z>0 . The number of symmetric bilinear maps ( , ) : V × V → W such that for
+some s-dimensional subspace U ≤ V we have (U, U) = W , but for no (s − 1)-dimensional
+subspace U ′ ≤ V is (U ′ , U ′ ) = W is less than or equal to
+                                         m2               8/3 )
+                                       q 2 (n−s)+O((m+n)          .
+Proof. See the proof of [Sim65, 2.4–2.6]. The only differences are
+   (1) We have q instead of a prime p; this is of no consequence.
+   (2) Since we deal with symmetric forms in place of his alternating forms, the m2 that
+                                                                                    
+
+       appears in the proof of Sims’ Proposition 2.6 should be replaced by m+1  2
+                                                                                   . Both
+       of these are close enough to m2 /2 that the difference in the resulting exponent is
+       dominated by the O((m + n)8/3 ) term.
+                                                                                                   
+                                                 10
+10.2. Finite local Fq -algebras. Our next step is to count rank-n local Fq -algebras A with
+residue field Fq . Given such an A, we will define a collection of data, and then prove that
+the data uniquely determine A up to isomorphism.
+   Let m be the maximal ideal of A. For i ≥ 0, let mi = dimFq mi /mi+1 . Let g01 = 1.
+Let V := m/m2 and W := m2 /m3 . The multiplication in A induces a symmetric bilinear
+map ( , ) : V × V → W such that (V, V ) = W . Let V̄ ≤ V be a subspace of minimum
+dimension such that (V̄ , V̄ ) = W . Let s := dim V̄ . By Corollary 10.3, s ≤ m2 + 1. By
+Proposition 10.1, we may choose a basis x1 , . . . , xs of V̄ such that for i ∈ [1, s − 1] we
+                  / (Vi , Vi ), where Vi := hx1 , . . . , xi i. For i ∈ [0, s], let Wi = (Vi , Vi ) and
+have (xi , xi+1 ) ∈
+di = dim Wi . So 0 = d0 ≤ d1 < d2 < · · · < ds = m2 . Choose a basis y1 , . . . , ym2 of W
+such that Wi = hy1, . . . , ydi i. Given i and j ∈ (di−1 , di ] we may assume yj = (xb , xi ) for
+some b ∈ [1, i] depending on j. Extend x1 , . . . , xs to a basis x1 , . . . , xm1 of V . Choose a
+representative g1i ∈ A of each xi . For each i and each j ∈ (di−1 , di], take g2j = g1b g1i as the
+representative of yj for the same b as above. By induction on i, the map
+                                         mi−1               mi
+                                                ⊗  V̄  →
+                                           mi             mi+1
+induced by multiplication in A is surjective for each i ≥ 2. Thus in particular, by induction
+on i, for i ≥ 3, we can choose gi1 , . . . , gi,mi ∈ A representing a basis of mi /mi+1 such that
+each gij equals gi−1,r g1ℓ for some r ∈ [1, mi−1 ] and ℓ ∈ [1, s]. For i = 3, if Xh denotes the
+image of
+                                            m2             m3
+                                                ⊗  V h →
+                                            m3             m4
+we may assume moreover that the g3j = g2r g1ℓ are chosen so that the first few have ℓ = 1
+and span X1 , and the next few have ℓ = 2 and with the previous ones span X2 , and so on up
+to ℓ = s. Then in each product g2r g1ℓ arising at the ℓth stage (i.e., mapping to Xℓ − Xℓ−1 ),
+we have r > dℓ−1 , since otherwise g2r = g1b g1c for some b ≤ c ≤ ℓ − 1 and the class of
+g2r g1ℓ = g1b g1ℓ g1c in m3 /m4 lies in Xℓ−1 , and hence is not a new basis element of the ℓth
+stage.
+   The gij for i ≥ 0 and j ∈ [1, mi ] form a basis for A. Define cijℓuv ∈ {0, 1, . . . , p − 1} by
+                                                  X
+                                        gij g1ℓ =      cijℓuv guv .
+Proposition 10.5. The isomorphism type of a local Fq -algebra A with residue field Fq is
+determined by the sequence (mi )i≥0 and the cijℓuv for (i, j, ℓ, u, v) satisfying the following
+conditions:
+                 i = 1, 1 ≤ j ≤ ℓ ≤ m1 , u ≥ 2, 1 ≤ v ≤ mu ; or
+                 i = 2, 1 ≤ ℓ ≤ s, dℓ−1 < j ≤ m2 , u ≥ 3, 1 ≤ v ≤ mu ; or
+                 i ≥ 3, 1 ≤ j ≤ mi , 1 ≤ ℓ ≤ s, u > i, 1 ≤ v ≤ mu ;
+where s and the di are determined by the c1jℓuv .
+Proof. Given the data above, we construct the vector space underlying A by taking the Fq -
+vector space with basis gij . Since A is generated as a Fq -algebra by the g1ℓ for 1 ≤ ℓ ≤ m1 ,
+it suffices to show that the given data determine gij g1ℓ for i ≥ 1 as a linear combination of
+the guv .
+   If i = 1, then by commutativity we may assume j ≤ ℓ, in which case the value of g1j g1ℓ is
+already given by the c1jℓuv .
+                                                  11
+   We next prove by strong induction on ℓ that g2j g1ℓ is determined for all j and all ℓ ≤ s.
+Suppose the values g2j g1ℓ′ have been determined for all j whenever ℓ′ < ℓ, and we want
+to determine g2j g1ℓ . If j > dℓ−1, the relevant c2jℓuv have already been given. So assume
+j ≤ dℓ−1 . Then g2j = g1b g1c for some b ≤ c ≤ ℓ − 1, so g2j g1ℓ = (g1b g1ℓ )g1c . Here g1b g1ℓ is a
+known combination of the guv for u ≥ 2 and all v. But g2v g1c has been determined already
+by the inductive hypothesis, and guv g1c for u ≥ 3 is already given (since c ≤ ℓ − 1 ≤ s), so
+the product g2j g1ℓ = (g1b g1ℓ )g1c is determined.
+   We now know that multiplication by g1ℓ on all the gij with i ≥ 1 is determined provided
+that ℓ ≤ s. To extend this to all ℓ ≤ m1 , we use induction on i. The case i = 1 is already
+given by the known c1jℓuv . So assume i ≥ 2. Then gij = gi−1,r g1b for some r, b with b ≤ s, so
+gij g1ℓ = (gi−1,r g1ℓ )g1b . By the inductive hypothesis, gi−1,r g1ℓ is a known combination of guv
+with u ≥ 2, so its product with g1b is determined (since b ≤ s).                                  
+                                                                                         2   3    8/3 )
+Proposition 10.6. The number of rank-n local Fq -algebras with residue field Fq is q 27 n +O(n
+as n → ∞. The implied constant can be chosen independent of q.
+Proof. The lower bound comes from Lemma 9.1 and Theorem 9.2: using standard formulas
+for # Gr(r, d(d + 1)/2)(Fq ) and # GLn (Fq ), one obtains a lower bound that is at least a
+constant times q raised to the right hand side in Theorem 9.2.
+   Now for the upper bound. To each local Fq -algebra A with residue field Fq we associate
+the finite list of positive integers m0 , m1 , . . . , mt summing to n, and the cijℓuv ∈ Fq as in
+Proposition 10.5. The number of possibilities for m0 , m1 , . . . , mt , including the choice of t,
+is at most 2n−1 (given n stars, place or do not place a bar between each consecutive pair of
+                     8/3
+stars); this is O(q n ), and hence may be ignored.
+   Below, “log” means logarithm to the base q. The number of possibilities for s is at most
+n + 1, so we may assume s is fixed. For each s, Proposition 10.4 shows that the log of the
+number of possibilities for the c1jℓ2v giving that value of s is
+                  m21                               m2
+                      (m2 − s) + O((m1 + m2 )8/3 ) = 1 (m2 − s) + O(n8/3 ).
+                  2                                  2
+The log of the number of possibilities for the c1jℓuv with u ≥ 3 is m1 (m21 +1) (n − 1 − m1 − m2 ).
+Thus the log of the number of possibilities for all the c1jℓuv is
+                             m21
+                                 (n − 1 − m1 − s) + O(n8/3 ).
+                              2
+  The log of the number of possibilities for the c2jℓuv is
+                            s
+                                            !
+                           X
+                              (m2 − dℓ−1) (n − 1 − m1 − m2 ).
+                               ℓ=1
+
+Since 0 ≤ d0 ≤ d1 < d2 < . . . < ds , we have dℓ−1 ≥ ℓ − 2, so the value above is
+                                      s2
+                                        
+                       ≤ m2 s −            (n − 1 − m1 − m2 ) + O(n2 ).
+                                      2
+  The log of the number of possibilities for the cijℓuv for a fixed i ≥ 3 is
+                                     mi s(n − 1 − m1 − · · · − mi ).
+                                                   12
+  Thus the log of the number of possibilities for all the cijℓuv is
+  m21                        s2
+                                                     X
+≤     (n−1−m1 −s)+ m2 s −         (n−1−m1 −m2 )+           mi s(n−1−m1 −· · ·−mi )+O(n8/3 ),
+   2                          2                        i≥3
+
+which up to O(n2 ) is the same as the expression M in [Sim65, p. 165]. Thus by the analysis
+                     2 3
+there it is at most 27 n + O(n8/3 ).                                                     
+                                                                                   2   3      8/3 )
+Proposition 10.7. The number of rank-n local Fq -algebras is q 27 n +O(n                              as n → ∞. The
+implied constant can be chosen independent of q.
+Proof. The lower bound follows from Proposition 10.6. Each local Fq -algebra has residue
+field Fqd for some d | n, so by Proposition 10.6 their total number is
+                                             2
+                                   X                 3        8/3
+                                      (q d ) 27 (n/d) +O((n/d) ) .
+                                   d|n
+
+                                                               2   3       8/3 )
+This sum has at most n terms, and each is at most q 27 n +O(n                      , so the result follows.      
+
+10.3. Algebras of finite rank.
+Lemma 10.8. Suppose f : R≥0 → R is convex and f (0) = 0. Then f (x1 + · · · + xn ) ≥
+f (x1 ) + · · · + f (xn ) for any x1 , . . . , xn ∈ R≥0 .
+Proof. This is a special case of the Hardy-Littlewood-Pólya majorization inequality [HLP88,
+Theorem 108], for instance.                                                               
+                                                                   2   3       8/3 )
+Theorem 10.9. The number of rank-n Fq -algebras is q 27 n +O(n                             as n → ∞. The implied
+constant can be chosen independent of q.
+Proof. The lower bound follows from Proposition 10.7. A general Fq -algebra is a product
+of local ones. Thus we may specify a rank-n Fq -algebra ring by giving a partition n =
+λ1 + · · · + λm and a local Fq -algebra Ai of rank λi for each i.
+   The number of partitions (even if we did not impose an ordering on the λi ) is ≤ 2n−1 <
+     8/3
+q O(n ) , so it will suffice to bound the number of algebras for a fixed partition. By Proposi-
+tion 10.7, this number is
+                                         ≤ q f (λ1 )+···+f (λm )
+                2 3
+where f (x) := 27 x + cx8/3 for some universal constant c > 0. Lemma 10.8 gives the desired
+upper bound.                                                                              
+                                  2 3
+Theorem 10.10. We have dim Bn,k = 27 n + O(n8/3 ) uniformly in k.
+Proof. We may replace k by its minimal subfield. For fixed n, dim Bn,Q = dim Bn,Fp for all
+but finitely many primes p, so it suffices to obtain a bound for dim Bn,Fp that is uniform in
+p. Theorem 10.9 estimates #Bn,Fp (Fpe ) for every e (the latter count includes the choice of a
+                                               2
+basis, but the number of choices is only O(pn )). Taking e → ∞ and applying the Lang-Weil
+bounds [LW54], we obtain the desired result.                                                
+                                                   13
+                          11. Commutative rings of finite order
+   As a bonus, Theorem 10.9 leads to an asymptotic formula for the number of (commutative)
+                              2 3     8/3
+rings of order pn , namely p 27 n +O(n ) . To prove this, we follow [KP70], which proved
+                         4 3      8/3
+the analogous formula p 27 n +O(n ) for the number of associative rings of order pn that
+are not necessarily commutative or unital. We begin with the commutative analogue of
+[KP70, Theorem 3.1].
+
+Lemma 11.1. The number of (commutative) rings of order pn up to isomorphism is at most
+  2
+pn +n times the number of rank-n Fp -algebras up to isomorphism.
+
+Proof. ([KP70]) For each ring R of order pn , choose generators x1 , . . . , xm of the additive
+group of R such that their orders pa1 , . . . , pam multiply to pn . For i ≤ m and P        0 ≤ j < ai ,
+let yij = pj xi . Rename all the yij in any order as z1 , . . . , zn . Then zi zj =            cijk zk for
+some cijk ∈ {0, 1, . . . , p − 1}. Construct the rank-n Fp -algebra A having the same structure
+constants cijk considered in Fp . Associativity, commutativity, and existence of 1 for R imply
+the corresponding properties for A.
+    The construction above defines a map from the set of isomorphism classes of rings of order
+  n
+p to the set of pairs (~a, A) where ~a = (a1 , . . . , am ) is a sequence of positive integers summing
+to n, and A is a based rank-n Fp -algebra. Reversing the construction shows that this map
+is injective.
+    The number of sequences ~a is 2n−1 ≤ pn , and the number of choices of basis for a rank-n
+                                   2
+Fp -algebra is # GLn (Fp ) ≤ pn .                                                                       
+                                                                                                  2   3       8/3 )
+Theorem 11.2. The number of commutative rings of order pn up to isomorphism is p 27 n +O(n
+as n → ∞. The implied constant can be chosen independent of p.
+
+Proof. Combine Theorem 10.9 and Lemma 11.1.                                                               
+
+Theorem 11.3. The number of commutative rings of order ≤ N up to isomorphism is
+      2
+exp( 27 (log N)3 /(log 2)2 + O((log N)8/3 )) as N → ∞.
+
+Proof. It suffices to prove the same bound for the number rN of rings of exact order N, since
+r0 + · · · + rN ≤ (N + 1) maxi∈[0,N ] ri , and N + 1 < exp((log N)8/3 ) for large N.
+   By Theorem 11.2, there exists c ≥ 0 such that the number of rings of order pn is ≤
+         3   8/3
+p(2/27)n +cn . Write N = p Np , where Np is a power of the prime p. Then
+                            Q
+
+                                                         3                    8/3 !
+                                  X      2       log Np                 log Np
+                      log rN ≤                                 +c                         log p
+                                        27        log p                  log p
+                                  p|N
+                                  X  2 (log Np )3            (log Np )8/3
+                                                                                 
+                              ≤                            +c
+                                        27 (log 2)2            (log 2)5/3
+                                  p|N
+
+                                  2 (log N)3      (log N)8/3
+                              ≤               + c             ,
+                                  27 (log 2)2      (log 2)5/3
+
+by Lemma 10.8.                                                                                            
+                                                      14
+  The main contribution to the number of finite rings may come from those of the form
+        1 ,...,xd ]]
+( Z2 [[xm  3                                                                      is an F2 -
+                     )/V where Z2 is the ring of 2-adic integers, m = (2, x1 , . . . , xd ), and V
+                        2  3
+subspace of m /m . If this is so, then we would obtain the following information about the
+“typical” finite ring:
+Conjecture 11.4. As N → ∞, the fraction of (isomorphism classes of) commutative rings
+A of order ≤ N satisfying the following conditions tends to 1:
+   (1) The size of A is 2n , where 2n is the largest power of 2 less than or equal to N.
+   (2) The ring A is local.
+   (3) The residue field of A is F2 .
+   (4) If m is the maximal ideal of A, then m3 = 0 but m2 6= 0.
+   (5) The F2 -dimension of m/m2 is 2n/3 + O(1).
+   (6) The characteristic of A is 8 (i.e., we have 8 = 0 but 4 6= 0 in A).
+  Similar questions have been raised for groups: see [Man99], for instance.
+                                 12. Hilbert schemes revisited
+   Finally, we use the results and techniques in Sections 9 and 10 to estimate the dimension
+of Hilbn (Ad ) when d is at least about as large as n.
+Corollary 12.1. If d ≥ n − 1,
+                                            2 3
+                               dim Hilbn (Ad )k =
+                                              n + nd + O(n8/3 ).
+                                           27
+Proof. Substitute Theorem 10.10 in Corollary 4.4.                                                    
+  We may generalize Corollary 12.1 to cover a larger range of d.
+Theorem 12.2. Suppose d = αn for some α ∈ Q. Set
+                             (
+                               2/27,      if α ≥ 2/3
+                        cα := α2
+                                2
+                                  (1 − α) if 0 ≤ α ≤ 2/3.
+Then for α ≥ 1/2,
+                         dim Hilbn (Ad )k = cα n3 + nd + O(n8/3 ).
+For α < 1/2, we have only the inequality
+                                   dim Hilbn (Ad )k ≥ cα n3 + O(n2 ).
+Proof. Let Bn,k,d be the image of Hn (Ad ) → Bn , so Bn,k,d parameterizes rank-n algebras
+that can be generated by d elements. By Corollary 4.2, Bn,k,d is open in Bn,k . The proof of
+Corollary 4.4 generalizes to show that
+                               dim Hilbn (Ad )k = dim Bn,k,d − n2 + nd,
+so it suffices to estimate dim Bn,k,d.
+  For d ≥ 2n/3, we still have
+                                             2 3
+                                               n + O(n8/3 ),
+                                     dim Bn,k,d =
+                                            27
+since the algebras constructed in Lemma 9.1 for the lower bound on dim Bn,k in Theorem 9.2
+could be generated by about 2n/3 elements.
+                                                     15
+  For d = αn with α < 2/3, we can use Lemma 9.1 to obtain
+                                      dim Bn,k,d ≥ cα n3 − O(n2 ).
+If 1/2 ≤ α ≤ 2/3, we obtain a matching upper bound (but with error term O(n8/3 )) by gen-
+eralizing the proof of Theorem 10.10 as follows. Proceed as in the proof of Proposition 10.6,
+but at the end impose the additional condition that m1 ≤ αn. This translates, in the nota-
+tion of [Sim65, p. 165], into the constraint x ≤ α in addition to the constraints x + y ≤ 1,
+0 ≤ y ≤ x. The constant in front of the n3 in the lower bound obtained is the maximum
+value of
+               B(x, y) := x2 (1 − x − y)/2 + y 2(1 − x − y)/2 + y(1 − x − y)2 /2
+subject to these constraints. For fixed x ≥ 1/2, calculus shows that the maximum value of
+                                                                     2
+B(x, y) for y ∈ [0, 1 − x] occurs at y = 0, and the value there is x2 (1 − x) = cx . Calculus
+shows also that the maximum value of B(x, y) on the triangle with vertices (0, 0), (1/2, 0),
+(1/2, 1/2) is attained at (1/2, 0). By the previous two sentences, for 1/2 ≤ α ≤ 2/3, the
+maximum value of B(x, y) on the region defined by x ≤ α in addition to the constraints
+                           2
+x + y ≤ 1, 0 ≤ y ≤ x is α2 (1 − α), attained at (α, 0).                                    
+Remark 12.3. Before the present work, it seems that asymptotic bounds for dim Hilbn (Ad )k
+were known only as n → ∞ for fixed d: it is shown in [BI78] that this dimension is bounded
+above and below by universal positive constants times n2−2/d .
+
+                                        Acknowledgements
+   I thank Hendrik Lenstra for the insight that enumeration of finite-rank algebras might be
+related to enumeration of p-groups. I thank also Manjul Bhargava, Bas Edixhoven, Mark
+Haiman, and David Helm for discussions. This work was begun at the trimester on “Explicit
+methods in number theory” at the Institut Henri Poincaré in 2004, and continued at the
+workshop on “Rings of low rank” at the Lorentz Center in 2006, in addition to U. C. Berkeley,
+supported partially by NSF grant DMS-0301280.
+
+                                              References
+[Bha04a] Manjul Bhargava, Higher composition laws. I. A new view on Gauss composition, and quadratic
+         generalizations, Ann. of Math. (2) 159 (2004), no. 1, 217–250. MR 2051392 (2005f:11062a) ↑1.2
+[Bha04b]         , Higher composition laws. II. On cubic analogues of Gauss composition, Ann. of Math. (2)
+         159 (2004), no. 2, 865–886. MR 2081442 (2005f:11062b) ↑1.2
+[Bha04c]         , Higher composition laws. III. The parametrization of quartic rings, Ann. of Math. (2) 159
+         (2004), no. 3, 1329–1360. MR 2113024 (2005k:11214) ↑1.2
+[Bha05]          , The density of discriminants of quartic rings and fields, Ann. of Math. (2) 162 (2005),
+         no. 2, 1031–1063. MR 2183288 ↑1.2
+[BI78]   J. Briançon and A. Iarrobino, Dimension of the punctual Hilbert scheme, J. Algebra 55 (1978),
+         no. 2, 536–544. MR 523473 (80g:14013) ↑12.3
+[DF40] B. N. Delone and D. K. Faddeev, Theory of Irrationalities of Third Degree, Acad. Sci. URSS. Trav.
+         Inst. Math. Stekloff, vol. 11, 1940 (Russian); English transl., The theory of irrationalities of the
+         third degree, Translations of Mathematical Monographs, Vol. 10, American Mathematical Society,
+         Providence, R.I., 1964. MR 0004269 (2,349d) ↑5
+[Fla68] F. J. Flanigan, Algebraic geography: Varieties of structure constants, Pacific J. Math. 27 (1968),
+         71–79. MR 0237573 (38 #5854) ↑1.2
+[Fog68] John Fogarty, Algebraic families on an algebraic surface, Amer. J. Math 90 (1968), 511–521. MR
+         0237496 (38 #5778) ↑4.6
+                                                     16
+[Gab74] Peter Gabriel, Finite representation type is open, Algebras (Carleton Univ., Ottawa, Ont., 1974),
+        Carleton Univ., Ottawa, Ont., 1974, pp. 23 pp. Carleton Math. Lecture Notes, No. 9. MR 0376769
+        (51 #12944) ↑1.2
+[GGS02] Wee Teck Gan, Benedict Gross, and Gordan Savin, Fourier coefficients of modular forms on G2 ,
+        Duke Math. J. 115 (2002), no. 1, 105–169. MR 1932327 (2004a:11036) ↑5
+[HLP88] G. H. Hardy, J. E. Littlewood, and G. Pólya, Inequalities, Cambridge Mathematical Library, Cam-
+        bridge University Press, Cambridge, 1988. Reprint of the 1952 edition. MR 944909 (89d:26016)
+        ↑10.3
+[Hig60] Graham Higman, Enumerating p-groups. I. Inequalities, Proc. London Math. Soc. (3) 10 (1960),
+        24–30. MR 0113948 (22 #4779) ↑10
+[IE78]  A. Iarrobino and J. Emsalem, Some zero-dimensional generic singularities; finite algebras having
+        small tangent space, Compositio Math. 36 (1978), no. 2, 145–188. MR 515043 (81c:14004) ↑9
+[KP70] Robert L. Kruse and David T. Price, Enumerating finite rings, J. London Math. Soc. (2) 2 (1970),
+        149–159. MR 0251079 (40 #4310) ↑11, 11
+[LW54] Serge Lang and André Weil, Number of points of varieties in finite fields, Amer. J. Math. 76
+        (1954), 819–827. MR 0065218 (16,398d) ↑10.3
+[LBR99] Lieven Le Bruyn and Zinovy Reichstein, Smoothness in algebraic geography, Proc. London Math.
+        Soc. (3) 79 (1999), no. 1, 158–190. MR 1687535 (2000d:16018) ↑1.2
+[Man99] Avinoam Mann, Some questions about p-groups, J. Austral. Math. Soc. Ser. A 67 (1999), no. 3,
+        356–379. MR 1716701 (2000k:20051) ↑11
+[Maz79] Guerino Mazzola, The algebraic and geometric classification of associative algebras of dimension
+        five, Manuscripta Math. 27 (1979), no. 1, 81–101. MR 524979 (81g:16039) ↑1.2
+[Maz80]         , Generic finite schemes and Hochschild cocycles, Comment. Math. Helv. 55 (1980), no. 2,
+        267–293. MR 576606 (82k:14010) ↑1.2, 6.10
+[Maz82]         , How to count the number of irreducible components of the schemes of finite-dimensional
+        algebra structures, J. Algebra 78 (1982), no. 2, 292–302. MR 680361 (84d:16039) ↑1.2
+[Ner87] Yu. A. Neretin, An estimate for the number of parameters defining an n-dimensional algebra, Izv.
+        Akad. Nauk SSSR Ser. Mat. 51 (1987), no. 2, 306–318, 447 (Russian); English transl., Math.
+        USSR-Izv. 30 (1988), no. 2, 283–294. MR 896999 (88i:17001) ↑1.2, 10
+[Poo07] Bjorn Poonen, Isomorphism types of commutative algebras of finite rank over an algebraically closed
+        field, March 8, 2007. Preprint. ↑6.10
+[Sim65] Charles C. Sims, Enumerating p-groups, Proc. London Math. Soc. (3) 15 (1965), 151–166. MR
+        0169921 (30 #164) ↑10, 10.1, 10.1, 10.1, 10.2, 12
+
+  Department of Mathematics, University of California, Berkeley, CA 94720-3840, USA
+  E-mail address: poonen@math.berkeley.edu
+  URL: http://math.berkeley.edu/~poonen/
+
+
+
+
+                                                    17
+

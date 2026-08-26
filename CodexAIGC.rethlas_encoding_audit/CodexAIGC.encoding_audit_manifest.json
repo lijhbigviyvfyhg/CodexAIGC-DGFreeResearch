@@ -1,0 +1,67 @@
+{
+  "schema": "CodexAIGC.rethlas-encoding-audit-manifest-v1",
+  "generated_at": "2026-08-26T00:39:00+08:00",
+  "problem_id": "CodexAIGC.dg_free_112_minimal_hochschild",
+  "incident": {
+    "source_rollout": "C:/Users/Administrator/.codex/sessions/2026/08/25/rollout-2026-08-25T23-41-24-01a03995-5c34-7601-9d96-108359e64c1b.jsonl",
+    "source_ordinal": 265,
+    "root_cause": "LaTeX backslashes were placed in an ordinary JavaScript string literal before apply_patch evaluation.",
+    "corrupt_verifier_run_id": "20260825T160318Z_903cce37a123",
+    "corrupt_verification_json_sha256": "3C2C1CA30737CAE0DE97ED317DC22B908E4BD443062F6BCB41BEABD402F940C3",
+    "corrupt_archive": {
+      "path": "D:/CS rival/CodexAIGC.RethlasDGFreeClassification/agents/generation/results/CodexAIGC.dg_free_112_minimal_hochschild/CodexAIGC.blueprint_verified.encoding-corrupt.20260825T162538Z.md",
+      "sha256": "858ECD953FA0F11AE75C330D9F7EEADBBAB5D2F9752C82B33028C2E0D870A524",
+      "utf8_bytes": 24134,
+      "forbidden_control_characters": {
+        "U+000B": 12,
+        "U+0008": 2,
+        "U+0009": 3,
+        "total": 17
+      },
+      "inline_math_pairs": 3,
+      "display_math_pairs": 40,
+      "backslashes": 546
+    }
+  },
+  "clean_recovery": {
+    "sha256": "D4A485BB25400A719962C5E5B6D46C05FB5AD019D93C9FFD35696D628DB59504",
+    "utf8_bytes": 24710,
+    "characters": 24698,
+    "forbidden_control_characters": 0,
+    "inline_math_pairs": 256,
+    "display_math_pairs": 40,
+    "backslashes": 1122,
+    "published_standard_path": "D:/CS rival/CodexAIGC.RethlasDGFreeClassification/agents/generation/results/CodexAIGC.dg_free_112_minimal_hochschild/blueprint_verified.md",
+    "published_prefixed_copy_path": "D:/CS rival/CodexAIGC.RethlasDGFreeClassification/agents/generation/results/CodexAIGC.dg_free_112_minimal_hochschild/CodexAIGC.blueprint_verified.clean.md"
+  },
+  "clean_verification": {
+    "run_id": "20260825T162539Z_903cce37a123",
+    "entrypoint": "POST http://127.0.0.1:28091/verify",
+    "generation_agent_resumed": false,
+    "verification_json": "D:/CS rival/CodexAIGC.RethlasDGFreeClassification/agents/verification/results/20260825T162539Z_903cce37a123/verification.json",
+    "verification_json_sha256": "9799EFD5065850DD253AF99187B7B9428B9A1AB8BB793808DAAA93874DE9709A",
+    "verdict": "correct",
+    "critical_errors": 0,
+    "gaps": 0
+  },
+  "receipt": {
+    "path": "D:/CS rival/CodexAIGC.RethlasDGFreeClassification/agents/generation/results/CodexAIGC.dg_free_112_minimal_hochschild/CodexAIGC.clean_reverification_receipt.20260825T162538Z.json",
+    "sha256": "359D49502F93E50EED847B52BB98069082CEC0C904AD1EAFD9D35DBAED36D03C"
+  },
+  "scripts": [
+    {
+      "path": "D:/CS rival/CodexAIGC.DGFreeResearch/CodexAIGC.rethlas_encoding_audit/CodexAIGC.recover_blueprint_from_rollout.ps1",
+      "sha256": "192C7DA25F0DF2B969D150703E8AB0AEE6FDCB55BF3DC92BC2D06D42703A4EEE"
+    },
+    {
+      "path": "D:/CS rival/CodexAIGC.DGFreeResearch/CodexAIGC.rethlas_encoding_audit/CodexAIGC.audit_rethlas_markdown.ps1",
+      "sha256": "186EBFD36CDA0BD5B82D17C1E231C9003B7769A43FB87489D654582C68FE00B0"
+    },
+    {
+      "path": "D:/CS rival/CodexAIGC.DGFreeResearch/CodexAIGC.rethlas_encoding_audit/CodexAIGC.clean_reverify_workflow.ps1",
+      "sha256": "4581C176D04601AECF26E1F7D64C839463DC18C31B6AB7AB60280D98CFF095D2"
+    }
+  ],
+  "audit_report": "D:/CS rival/CodexAIGC.DGFreeResearch/CodexAIGC.rethlas_encoding_audit/CodexAIGC.encoding_audit.zh-CN.md"
+}
+

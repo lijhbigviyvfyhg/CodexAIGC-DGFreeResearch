@@ -1,0 +1,18 @@
+{
+  "verification_report": {
+    "summary": "The contraction argument, arbitrary-algebraic-space categorical universality, nonexistence of coarse moduli spaces, fppf-gerbe Hom descent, and the H1/H2 distinctions are logically sound. The cited Alper, AOV, AHLH, ACV, and Stacks Project results were found and their hypotheses match the uses made here. The good/adequate-moduli conclusions are also sound conditional on the representation-specific orbit and stabilizer data. The submitted proof nevertheless leaves two indispensable computations as unsupported 'frozen' inputs: the semistable homogeneous-space/stabilizer calculation and the characteristic-three transporter/stabilizer-standardization calculation. Because either gap prevents the full package from being proved, the strict verdict is wrong.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Theorem B3, opening homogeneous-space assertion",
+        "issue": "The essential equivalences [X^ss/H] ~= [P(X)^ss/PGL2] ~= B S and the characteristic-dependent rank-six stabilizer table are merely declared to be a frozen Q005 computation. No proof of fppf orbit transitivity or scheme-theoretic stabilizer calculation is supplied, and no corresponding local extract is available. AOV Theorem 2.19 verifies linear reductivity only after the group scheme has been identified; it cannot establish that the asserted group scheme is the actual stabilizer."
+      },
+      {
+        "location": "Section 5, claims Stab_H(T)_(k') ~= S_kappa and square-root standardization",
+        "issue": "The transporter calculation after k'=k(tau), the identification of the stabilizer with S_kappa, and the claim that standardization to S_1 may require adjoining sqrt(kappa) are only labeled frozen and are neither derived nor supported by a checked source. These facts are required to conclude that S_T is the asserted fppf form and to apply the subsequent descent framework to the displayed rational tensor."
+      }
+    ]
+  },
+  "verdict": "wrong",
+  "repair_hints": "Supply two bounded computations. First, compute the PGL2 action on the semistable projective locus scheme-theoretically: prove fppf transitivity and calculate the stabilizer Hopf ideal/rank in each characteristic, obtaining constant S3 in characteristic 0 or p>3, constant S3 in characteristic 2, and mu3 semidirect mu2 in characteristic 3. Second, give explicit change-of-basis matrices over k'=k(tau) taking T to the chosen kappa-normal form, compute its stabilizer equations, and exhibit the conjugation to S_1 after the optional quadratic extension adjoining sqrt(kappa). It is enough to prove or cite these inputs; the explicitly open Hopf algebra of Aut(S_1), all cocycles, all nonrational strata, and coproduct functoriality should remain open."
+}

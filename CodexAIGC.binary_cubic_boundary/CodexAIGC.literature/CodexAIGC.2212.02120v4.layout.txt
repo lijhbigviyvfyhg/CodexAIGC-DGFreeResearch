@@ -1,0 +1,823 @@
+                                                 ON THE EQUIVALENCE OF BINARY CUBIC FORMS
+
+
+                                                                                   J. E. CREMONA
+
+
+                                                  Abstract. We consider the question of determining whether two binary cubic
+                                                  forms over an arbitrary field K whose characteristic is not 2 or 3 are equivalent
+                                                  under the actions of either GL(2, K) or SL(2, K), deriving two necessary and
+                                                  sufficient criteria for such equivalence in each case. One of these involves an
+                                                  algebraic invariant of binary cubic forms, which we call the Cardano invariant,
+                                                  as it is closely connected to classical formulas; it also appears in the work of
+                                                  Bhargava et al.. The second criterion is in terms of the base field itself, and also
+                                                  gives explicit matrices in SL(2, K) or GL(2, K) transforming one cubic into the
+                                                  other, if any exist, in terms of the coefficients of bilinear factors of a bicovariant
+                                                  of the two cubics. We also consider automorphisms of a single binary cubic
+                                                  form, show how to use our results to test equivalence of binary cubic forms
+arXiv:2212.02120v4 [math.NT] 7 Jul 2026
+
+
+
+
+                                                  over an integral domain such as Z, and briefly recall some connections between
+                                                  binary cubic forms and the arithmetic of elliptic curves.
+                                                      The methods used are elementary, and similar to those used in our work
+                                                  with Fisher concerning equivalences between binary quartic forms.
+
+
+
+
+                                                                                1. Introduction
+                                             We consider binary cubic forms over an arbitrary field K whose characteristic is
+                                          not 2 or 3, and establish two necessary and sufficient conditions under which two
+                                          cubics are equivalent under the actions of GL(2, K) or SL(2, K), which yield tests
+                                          which are simple to apply. One of these conditions involves an algebraic invariant of
+                                          binary cubic forms, which we call the Cardano invariant, as it is closely connected to
+                                          classical formulas. A more general version of this invariant, involving ideal classes
+                                          in quadratic rings, appears in the work of Bhargava, Elkies and Shnidman [2], in the
+                                          classification of SL(2, D)-orbits of binary cubic forms over a Dedekind domain D:
+                                          see Theorem 18 and Corollary 20 of [2]. The invariant was first introduced by
+                                          Bhargava, in the case where the base ring is Z, in [1]; it is defined as an element
+                                          of the quadratic resolvent algebra associated to the cubic form. Our second result
+                                          gives a test for equivalence in terms of the base field itself, which also gives explicit
+                                          matrices transforming one cubic into a second when they are equivalent.
+                                             We also consider automorphisms of a single binary cubic form, recovering a
+                                          result of Xiao in [8], which also follows (for K = Q) from the Delone-Faddeev
+                                          parametrization, and we show how to use our results to test equivalence of binary
+                                          cubic forms over an integral domain such as Z. Finally, we make some remarks on
+                                          how such results relate to the arithmetic of elliptic curves, as in [2].
+                                             The methods used here, which are all elementary, are similar to those used in
+                                          our work [4] with Fisher, concerning equivalences between binary quartic forms.
+                                          While our first criterion for SL(2, K)-equivalence may be found in the literature,
+                                          our account is self-contained and more elementary, compares SL(2, K)-equivalence
+                                          with GL(2, K)-equivalence, and our second criterion has the merit of being purely
+                                          algebraic, without a need to extend the base field, together with the benefit of
+                                          giving explicit transformation matrices.
+
+
+                                            Date: July 8, 2026.
+                                                                                            1
+
+
+===== PDF PAGE BREAK =====
+
+2                                   J. E. CREMONA
+
+
+    Over an algebraically closed field K, all binary cubic forms with nonzero discrim-
+inant are GL(2, K)-equivalent (to XY (X + Y ), for example); the issue we address
+is whether equivalences exist which are defined over the ground field K itself, and
+if so, to find them explicitly using only arithmetic in K, without having to extend
+to the splitting field. We also consider the question of SL(2, K)-equivalence.
+    In order to state our results, we make some definitions. Let BC(K) denote the
+set of all binary cubic forms in K[X, Y ] with non-zero discriminant, and BC(K; ∆)
+to be the subset with discriminant ∆, for each ∆ ∈ K ∗ . We define the resolvent
+algebra L associated to ∆ ∈ K ∗ to be the quadratic étale algebra
+                           L = K[δ] = K[X]/(X 2 + 3∆).
+We define
+     the   twisted action of GL(2, K) on BC(K) as follows: for g ∈ BC(K) and
+       r s
+M=           ∈ GL(2, K), set
+       t u
+
+        g M (X, Y ) = det(M )−1 g(rX + tY, sX + uY ) = det(M )−1 g(X ′ , Y ′ ),
+where (X ′ Y ′ ) = (X Y )M . Both the untwisted action (without the determinant
+factor) and this action appear in the literature: for example, the untwisted action
+is used in [2] and is also the subject of [6], while the twisted action is used in [3].
+Clearly they are the same for M ∈ SL(2, K), and the difference is only minor for
+our purposes.
+   In Section 3 we define the Cardano invariant z(g) for g ∈ BC(K; ∆) to be an
+element of L∗ /L∗3 , and show that it has the following properties, where, as in [2],
+we denote the kernel of the induced norm map NL/K : L∗ /L∗3 → K ∗ /K ∗3 by
+(L∗ /L∗3 )N =1 . We name this group the Cardano group for ∆.
+Theorem 1. Let K be any field with char(K) ̸= 2, 3. Let ∆ ∈ K ∗ , let L be the
+resolvent algebra K[X]/(X 2 + 3∆), and let z : BC(K; ∆) → L∗ /L∗3 be the Cardano
+invariant map.
+    (1) z(g) ∈ (L∗ /L∗3 )N =1 for all g ∈ BC(K; ∆);
+    (2) z(g) = 1 if and only if g is reducible over K;
+    (3) g1 , g2 ∈ BC(K; ∆) are SL(2, K)-equivalent if and only if z(g1 ) = z(g2 );
+    (4) g1 , g2 ∈ BC(K; ∆) are GL(2, K)-equivalent if and only if z(g1 ) = z(g2 )±1
+        (equivalently, if and only if z(g1 ) and z(g2 ) generate the same subgroup of
+        the Cardano group (L∗ /L∗3 )N =1 );
+    (5) z induces bijections between the SL(2, K)-orbits on BC(K; ∆) and the Car-
+        dano group, and between the GL(2, K)-orbits on BC(K; ∆) and its cyclic
+        subgroups.
+   In fact, discriminant-preserving transformations all have determinant ±1 (see
+Proposition 7 below); the Cardano invariant is preserved by those with determi-
+nant +1, and inverted by those of determinant −1.
+   The analogue of part (3) of this theorem for binary cubic forms over Z follows
+from Theorem 13 of [1], and the proof there carries over without significant change:
+our Cardano invariant is denoted δ in [1]; a quadratic ring S (over Z) is fixed
+whereas we fix the discriminant ∆ ∈ K ∗ , and the ideal I of [1] is irrelevant, as our
+base ring is a field. This assumption enables us to give a simpler proof than in [1].
+   The last part of the Theorem, for the case of SL(2, K)-orbits, is the same as
+Corollary 20 of [2].
+   This theorem implies that the SL(2, K)-orbits on BC(K; ∆) carry a group struc-
+ture, in which the identity is the class of reducible cubics. Testing whether z(g1 ) =
+z(g2 ) amounts to testing whether a certain monic cubic over K, constructed from g1
+and g2 , has a root in K. In terms of the group structure, we are testing that
+
+
+===== PDF PAGE BREAK =====
+
+                    ON THE EQUIVALENCE OF BINARY CUBIC FORMS                                    3
+
+
+the SL(2, K)-orbits of [g1 ] and [g2 ] are equal by testing whether [g1 ][g2 ]−1 is trivial.
+For an interpretation of this group in terms of Galois cohomology, see Section 7.
+   The reason we call z(g) the Cardano invariant is that the classical formula of
+Cardano
+   √       for solving cubic equations involves the cube root of an expression in
+K( −3∆), and for monic cubics this expression is precisely z(g). See Remark 3
+below for a precise statement.
+   Our second result gives conditions for two cubics with the same discriminant to
+be SL(2, K)- or GL(2, K)-equivalent, which only involve factorization of multivari-
+ate polynomials over K, and which also provide explicit matrices M ∈ GL(2, K)
+such that g1M = g2 , when such matrices exist. For brevity, we only state here the
+result for SL(2, K); see Proposition 14 and Theorem 15 for the general case.
+   For two cubic forms g1 , g2 over K, with cubic covariants G1 , G2 respectively
+(whose definition we recall in Section 2), we define the bicubic bicovariant Bg1 ,g2 ∈
+K[X1 , Y1 , X2 , Y2 ] to be
+      Bg1 ,g2 (X1 , Y1 , X2 , Y2 ) = g2 (X2 , Y2 )G1 (X1 , Y1 ) − G2 (X2 , Y2 )g1 (X1 , Y1 );
+this is a bihomogeneous form of degree 3 in each pair of variables X1 , Y1 and X2 , Y2 .
+Theorem 2. Let g1 , g2 be binary cubic forms over K with disc(g1 ) = disc(g2 ) ̸= 0
+and with bicovariant Bg1 ,g2 . Then the following are equivalent:
+    (1) Bg1 ,g2 has a bilinear factor in K[X1 , Y1 , X2 , Y2 ];
+    (2) g1 and g2 are SL(2, K)-equivalent.
+More precisely, Bg1 ,g2 has the factor −sX1      1 Y2 − uY1 X2 + tY1 Y2 (up to
+                                            X2 + rX
+                              M              r s
+scaling) if and only if g1 = g2 , where M =        ∈ SL(2, K).
+                                             t u
+
+Remark 1. Over the algebraic closure K, the bicovariant Bg1 ,g2 factors as a prod-
+uct of three bilinear factors (that is, bihomogeneous factors linear in each pair of
+variables), and there are precisely three matrices M ∈ SL(2, K) with g1 = g2M .
+If M is one of these, then the other two are M T , M T 2 where T ∈ SL(2, K) satisfies
+T 3 = I and g1T = g1 . Over K itself, there can be at most one M ∈ SL(2, K)
+satisfying g1M = g2 , unless ∆ is a square in K, when there are three such (if any),
+related as above.
+Remark 2. We show in Section 4 below (see Proposition 7) that g1 , g2 ∈ BC(K; ∆)
+are GL(2, K)-equivalent if and only if g1 (X, Y ) is SL(2, K)-equivalent to g2 (X, Y )
+or to g2 (X, −Y ), the matrix transforming g1 into g2 having determinant +1 or −1
+respectively. Transformations with determinant −1 are associated to bilinear fac-
+tors of a twisted form of Bg1 ,g2 ; see see Proposition 14.
+   In the following section we recall the definitions of the invariants, seminvariants
+and covariants associated to a binary cubic form. In Section 3 we define the Cardano
+covariant and Cardano invariant and establish their basic properties. In Section 4
+we prove both of our main results. In the last three sections, we discuss automor-
+phisms of binary cubic forms, how to extend our results to integral forms, and the
+connections between binary cubic forms and the arithmetic of elliptic curves.
+
+Acknowledgements. We thank Tom Fisher and a referee for helpful comments and
+some additional references.
+
+             2. Binary cubics, their invariants and covariants
+   Let BC(K) denote the space of binary cubic forms in K[X, Y ] with nonzero
+discriminant, and for each ∆ ∈ K ∗ , let BC(K; ∆) be the subset of those forms with
+
+
+===== PDF PAGE BREAK =====
+
+4                                        J. E. CREMONA
+
+
+discriminant ∆. Recall that for g(X, Y ) = aX 3 + bX 2 Y + cXY 2 + dY 3 ∈ BC(K),
+the discriminant disc(g) of g is given by
+
+                        ∆ = b2 c2 − 4ac3 − 4b3 d − 27a2 d2 + 18abcd;
+
+we also define the seminvariants1
+
+                   P = b2 − 3ac,         and        U = 2b3 + 27a2 d − 9abc,
+
+which satisfy the syzygy
+                                      4P 3 = U 2 + 27∆a2 .
+These are the leading coefficients of two covariant binary forms, the quadratic
+Hessian
+
+               H(X, Y ) = (b2 − 3ac)X 2 + (bc − 9ad)XY + (c2 − 3bd)Y 2 ,
+
+which has discriminant −3∆, and the cubic
+
+    G(X, Y ) = (2b3 + 27a2 d − 9abc)X 3 + 3(b2 c + 9abd − 6ac2 )X 2 Y
+                               − 3(bc2 + 9acd − 6b2 d)XY 2 − (2c3 + 27ad2 − 9bcd)Y 3 ,
+
+which has discriminant 729∆3 ; these satisfy the syzygy
+
+(1)                       4H(X, Y )3 = G(X, Y )2 + 27∆g(X, Y )2 ,
+
+extending the seminvariant syzygy which is recovered on setting (X, Y ) = (1, 0).
+          thetwisted action of GL(2, K) on BC(K) as follows: for g ∈ BC(K)
+   We define
+           r s
+and M =           ∈ GL(2, K), set
+           t u
+
+         g M (X, Y ) = det(M )−1 g(rX + tY, sX + uY ) = det(M )−1 g(X ′ , Y ′ ),
+
+where (X ′ Y ′ ) = (X Y )M . Both the untwisted action (without the determinant
+factor) and this action appear in the literature: for example, the untwisted action
+is used in [2] and is also the subject of [6], while the twisted action is used in [3].
+Clearly they are the same for M ∈ SL(2, K), and the difference is only minor for
+our purposes since we will mostly be concerned with matrices with determinant ±1,
+and −g = g M with M = −I.
+   The discriminant and other covariants of g and g M are related by2
+
+                                   ∆(g M ) = det(M )2 ∆(g);
+                                   H(g M ) = H(g)M ;
+                                   G(g M ) = det(M )G(g)M ;
+
+indeed, the definition of covariants is precisely that such identities hold; the invari-
+ant ∆ is just a covariant of degree 0.
+   Below we will also need that g ∈ BC(K) is coprime to its covariant G, their
+resultant being 8∆3 .
+
+
+   1Seminvariants are the leading coefficients of covariants; they are invariant under upper trian-
+gular transformations, and include invariants as a special case.
+   2The action on the binary quadratic form H(g) is untwisted: H(g)M (X, Y ) = H(g)(X ′ , Y ′ ).
+The untwisted action on cubics gives a factor of det(M )k on the right with k = 6, 2, 3 respectively.
+
+
+===== PDF PAGE BREAK =====
+
+                   ON THE EQUIVALENCE OF BINARY CUBIC FORMS                             5
+
+
+          3. The resolvent algebra and the Cardano invariant
+  To each ∆ ∈ K ∗ , we associate the resolvent algebra
+                            L = K[δ] = K[T ]/(T 2 + 3∆),
+a quadratic étale algebra over K, with a fixed generator δ (the image of T in the
+quotient) such that δ 2 = −3∆; it is a field unless −3∆ is a square in K. We denote
+by a bar the nontrivial K-automorphism of L, mapping u + vδ 7→ u − vδ. Let L∗
+denote the unit group of L, which consists of the elements with nonzero norm; the
+norm map NL/K : L → K maps z = u + vδ 7→ zz = u2 + 3∆v 2 . We extend these to
+maps L[X, Y ] → L[X, Y ] and L[X, Y ] → K[X, Y ], and also use the same notation
+for the induced group homomorphisms L∗ /L∗3 → L∗ /L∗3 and L∗ /L∗3 → K ∗ /K ∗3 .
+   For M ∈ GL(2, K) and g ∈ BC(K), since ∆(g M ) = det(M )2 ∆(g), the resolvent
+algebras of g and g M are isomorphic via δ 7→ det(M )δ. Transforms which preserve
+the discriminant therefore have determinant ±1; however, we regard δ as a fixed
+generator of L, associated to ∆, which is the same for all cubics in BC(K; ∆).
+Definition 1. The Cardano covariant C(X, Y ) of g ∈ BC(K; ∆) is
+                                 1
+                   C(X, Y ) =      (G(X, Y ) + 3δg(X, Y )) ∈ L[X, Y ].
+                                 2
+   Classically, this is called an “irrational” or algebraic covariant because its coeffi-
+cients lie in the extension L rather than in K itself. It is a covariant for the action
+of SL(2, K); in general, we have
+                                      1
+(2)                        C(g M ) =    (det(M )G + 3δg)M ;
+                                      2
+this would be equal to det(M )C(g)M if the value of δ for discriminant det(M )2 ∆
+were fixed to be det(M )δ, but it is not possible to do this consistently for transfor-
+mations with both determinants ± det(M ).
+   At first, we will restrict our attention to the action of SL(2, K).
+   In terms of C, the covariant syzygy may be simply written
+                                NL/K (C) = CC = H 3 .
+Hence, for all x, y ∈ K, not both 0, except for those satisfying H(x, y) = 0 (which
+only exist when −3∆ is a square in K), the value C(x, y) lies in L∗ and satisfies
+NL/K (C(x, y)) = H(x, y)3 with H(x, y) ∈ K ∗ .
+    We will define the Cardano invariant in terms of values of the Cardano covariant.
+Before we give the general definition, first consider cubics with P = H(1, 0) ̸= 0.
+Set z = C(1, 0) = 12 (U + 3aδ); then NL/K (z) = P 3 ∈ K ∗3 , so z ∈ L∗ , and
+a provisional definition of the Cardano invariant of g with P ̸= 0 is simply this
+quantity z. One can show (see Proposition 5 below) that z ∈ L∗3 if and only
+if g has a linear factor in K[X, Y ], and that for two cubics g1 , g2 with the same
+discriminant ∆, and hence the same resolvent algebra, they are SL(2, K)-equivalent
+if and only if their z-invariants are equal modulo L∗3 . Instead, however, we proceed
+as follows, leading to a general definition of the Cardano invariant z(g) as a well-
+defined element of L∗ /L∗3 for all g ∈ BC(K; ∆).
+    Observe that C, whose norm H 3 is a cube in K[X, Y ], is itself the cube of a
+linear form in L[X, Y ], up to a constant factor. Explicitly, we have
+                           27c20 C(X, Y ) = (3c0 X + c1 Y )3 ,
+where C(X, Y ) = c0 X 3 + c1 X 2 Y + c2 XY 2 + c3 Y 3 , so c0 = z (as defined above)
+and c1 = 23 (b2 c − 6ac2 + 9abd + bδ). (This algebraic identity may be readily checked
+directly, or derived by writing C as a constant times the cube of a linear form, and
+differentiating twice.) This already shows that if P ̸= 0, so that c0 ∈ L∗ , then
+
+
+===== PDF PAGE BREAK =====
+
+6                                        J. E. CREMONA
+
+
+for every x, y ∈ K such that H(x, y) ̸= 0, we have C(x, y) ∈ L∗ and C(x, y) ≡ c0
+mod L∗3 . For the general case, we use the following identity:
+Proposition 3. The identity
+                        C(X1 , Y1 )2 C(X2 , Y2 ) = F (X1 , Y1 , X2 , Y2 )3
+holds, where F ∈ L[X1 , Y1 , X2 , Y2 ] is given by
+3F (X1 , Y1 , X2 , Y2 ) = (3c0 X12 + 2c1 X1 Y1 + c2 Y12 )X2 + (c1 X12 + 2c2 X1 Y1 + 3c3 Y12 )Y2 .
+Proof. This identity reduces to the previous one on specialising (X1 , Y1 ) = (1, 0),
+and may be checked using computer algebra.                                         □
+
+    Also, NL/K F (X1 , Y1 , X2 , Y2 ) = H(X1 , Y1 )2 H(X2 , Y2 ) and C(X, Y ) = F (X, Y, X, Y ).
+Corollary 4. The value of C(x, y) ∈ L∗ /L∗3 is independent of (x, y) ∈ K × K,
+provided that H(x, y) ̸= 0, so that C(x, y) is a unit.
+Proof. By the proposition, for x1 , y1 , x2 , y2 such that H(x1 , y1 ), H(x2 , y2 ) ̸= 0, we
+have C(x1 , y1 ), C(x2 , y2 ) ∈ L∗ and, modulo L∗3 , we have
+         C(x1 , y1 )−1 C(x2 , y2 ) ≡ C(x1 , y1 )2 C(x2 , y2 ) ≡ F (x1 , y1 , x2 , y2 )3 ≡ 1.
+                                                                                               □
+
+   Hence we may define the Cardano invariant z(g) of g ∈ BC(K; ∆) as an element
+of L∗ /L∗3 , by setting
+                           z(g) = C(x, y) ∈ L∗ /L∗3 ,
+for any choice of x, y ∈ K such that C(x, y) is a unit. This is well-defined by the
+corollary, and if P = H(1, 0) ̸= 0 then we may take z(g) = C(1, 0) = z (modulo
+cubes), as above. In all cases we have, modulo K ∗3 ,
+                      NL/K (z(g)) ≡ NL/K (C(x, y)) ≡ H(x, y)3 ≡ 1,
+so that z(g) ∈ (L∗ /L∗3 )N =1 := ker(NL/K : L∗ /L∗3 → K ∗ /K ∗3 ), the Cardano
+group. This establishes the first part of Theorem 1. The second part is the following:
+Proposition 5. g ∈ BC(K) has a linear factor in K[X, Y ] if and only if z(g) = 1.
+Proof. Writing g = aX 3 + bX 2 Y + cXY 2 + dY 3 , we first observe that when a = 0
+we have P = b2 ̸= 0 (as otherwise ∆ = 0), so z(g) = z = U/2 = b3 ∈ K ∗3 , and g
+has the factor Y .
+   Now assume that a ̸= 0. The equations z = 21 (U + 3aδ) = (x + yδ)3 , together
+with3 NL/K (x + yδ) = P , have a solution x, y ∈ K if and only if
+                               f (x) = 0     and    y = 9a/f ′ (x),
+where f (X) = 8X 3 − 6P X − U = a−1 g(2X + b, −3a). Hence a solution x, y ∈ K
+exists if and only if g has a linear factor (with (2x + b)/(−3a) a root of g(X, 1)),
+noting that x cannot be a double root of f since ∆ ̸= 0, so f ′ (x) ̸= 0.         □
+
+  A special case of Theorem 8 below, combined with Proposition 5, is that all
+cubics with the same discriminant which have linear factors over K are SL(2, K)-
+equivalent; this is also implied by the following.
+Proposition 6. Suppose that g ∈ BC(K; ∆) has a linear factor in K[X, Y ]. Then g
+is SL(2, K)-equivalent to Y (X 2 − 14 ∆Y 2 ).
+   3If K contains cube roots of unity, we may scale x and y by a cube root of unity if necessary,
+so that NL/K (x + yδ) = P exactly.
+
+
+===== PDF PAGE BREAK =====
+
+                     ON THE EQUIVALENCE OF BINARY CUBIC FORMS                                    7
+
+
+Proof. Let the linear factor be rX + sY with           r, s ∈ K, not both zero. Let
+         s −r                                      s    −r
+M =                 if s ̸= 0 and M =                          otherwise; then det(M ) = 1
+         0 s−1                                   r−1 0
+      M                                           M
+and g has the linear factor (rX + sY ) = Y . Transforming g by M gives a
+cubic with coefficients (0, b, c, d) where b    ̸= 0. Transforming
+                                                                       again by diag(b−1 , b)
+                                                     1      0
+gives coefficients (0, 1, c′ , d′ ), and then by                gives coefficients (0, 1, 0, d′′ ).
+                                                   −c′ /2 1
+Comparing discriminants, which do not change under unimodular transformations,
+we see that ∆ = −4d′′ as required.                                                              □
+Remark 3. Cardano’s formula for the roots  √ of the cubic expresses them in terms
+of the cube root of a quantity in L = K( −3∆). From the previous proof we see
+that, when P ̸= 0, the roots of g(X, 1) are given by
+                                        √        √
+                             x = −(b + 3 z + P/ 3 z)/3a,
+                    √                                                        √
+where z = (Up+ 3a −3∆)/2. This is essentially Cardano’s formula. If w = 3 z ∈ L
+with ww = 3 NL/K (z) = P then we have x = −(b + w + w)/(3a) ∈ K. All three
+                        √             √                   √
+roots are in K when −3 ∈     / K but −3 ∈ L, so L = K( −3) and ∆ ∈ (K ∗ )2 , for
+then L contains a primitive roots of unity ζ3 and ζ3 = ζ32 , so that replacing w by
+ζ3 w or ζ32 w in the formula again gives an element of K.
+Remark 4. If −3∆ ∈ (K ∗ )2 , so that L ∼
+                                       = K ⊕ K, the Cardano group (L∗ /L∗3 )N =1
+                  ∗  ∗3
+is isomorphic to K /K .
+Remark 5. The formulas given here may be used to parametrize all cubic extensions
+of K as follows. (This construction may also be obtained from the Delone-Faddeev
+parametrization of cubic orders by binary cubic forms in [5], replacing their base
+ring Z by a field.) Each such extension M = K(α) has a discriminant ∆ ∈ K ∗ ,
+well-defined modulo squares as the discriminant of the irreducible cubic minimal
+polynomial of α in K[X], and ∆ = 1 (modulo squares) if and only if the extension
+M/K is Galois. To each ∆ ∈ K ∗ we form the cubic algebra L = K[T ]/(T 2 + 3∆) as
+above; then the cubics with discriminant ∆ (modulo squares) are parametrized by
+the subgroups of the Cardano group (L∗ /L∗3 )N =1 . Explicitly, for z ∈ (L∗ /L∗3 )N =1
+with NL/K (z) = P 3 and TrL/K (z) = U the associated cubic is fz (X) = X 3 −3P X −
+U . (Note that z has the same trace and norm as z, and hence fz = fz , in accordance
+with the fact that zz = P 3 , so that z generates the same subgroup of the Cardano
+group as z.) The root(s) of fz (X) are α = w + P/w where w3 = z.
+   A refinement of this construction may be used when K is a number field and
+S a finite set of primes of K, to determine all cubic extensions of K which are
+unramified outside S. For simplicity we assume that 6 is an S-unit; otherwise the
+cubic extensions constructed may be ramified at primes dividing 6 which are not
+in S. Recall that for an integer m ≥ 2 the subgroup
+            K(S, m) = {x ∈ K ∗ /(K ∗ )m | ordp (x) ≡ 0           (mod m) ∀p ∈
+                                                                            / S}
+      ∗     ∗ m
+of K /(K ) is finite, and may be computed in terms of the class group √and
+unit group of K. First, we determine the possible quadratic subfields K( ∆)
+                                                                      √ S, by
+of the normal closure of the cubic, which must also be unramified outside
+restricting ∆ to lie in K(S, 2). For each such ∆, we also have that K( −3∆)/K
+is unramified outside S; we then restrict z to the subgroup ker(NL/K : L(S, 3) →
+K(S, 3)) in the construction of the preceding paragraph.
+
+                           4. Equivalence of binary cubics
+  In this section we consider necessary and sufficient conditions for two binary
+cubic forms over K with the same discriminant ∆ to be GL(2, K)-equivalent. We
+
+
+===== PDF PAGE BREAK =====
+
+8                                      J. E. CREMONA
+
+
+first observe that we need only consider transformations with determinant ±1, and
+reduce the problem to testing SL(2, K)-equivalence.
+Proposition 7. Let ∆ ∈ K ∗ and g1 , g2 ∈ BC(K; ∆).
+    (1) If g1 = g2M with M ∈ GL(2, K), then det(M ) = ±1.
+    (2) g2 is GL(2, K)-equivalent to g1 if and only if it is SL(2, K)-equivalent to
+        either g1 (X, Y ) or g1 (X, −Y ).
+Proof. If g1 = g2M with µ = det(M ) ∈ K ∗ , then disc(g1 ) = µ2 disc(g2 ), so µ2 = 1.
+   For the second part, it suffices to see that g1 (X, −Y ) = g1 (X, Y )M where M =
+diag(−1, 1) has determinant −1.                                                     □
+
+   For i = 1, 2, denote the coefficients of gi ∈ BC(K; ∆) by ai , bi , ci , di , their
+seminvariants by Pi , Ui , and their Cardano covariants and invariants by Ci , zi .
+Since disc(g1 ) = disc(g2 ) = ∆, they have the same covariant algebra L = K[δ]
+where δ 2 = −3∆.
+   We will give two criteria for the equivalence of a pair of binary cubic forms with
+the same discriminant: one in terms of their Cardano invariants, and a second
+one in terms of a cubic bicovariant; the latter will also directly give a matrix (or
+matrices) M ∈ SL(2, K) transforming one to the other. Both criteria are similar
+to criteria (established in [4]) for the equivalence of a pair of binary quartic forms
+with the same invariants.
+
+4.1. Cubic equivalence in terms of equality of Cardano invariants. We
+restate parts (3) and (4) of Theorem 1.
+Theorem 8. Let g1 , g2 ∈ BC(K; ∆), with common resolvent algebra L = K[δ].
+Then
+    (1) g2 = g1M with det(M ) = +1 if and only if z(g1 ) = z(g2 ) in L∗ /L∗3 ;
+    (2) g2 = g1M with det(M ) = −1 if and only if z(g1 ) = z(g2 )−1 in L∗ /L∗3 .
+Hence g1 and g2 are GL(2, K)-equivalent if and only if z(g1 ) and z(g2 ) generate the
+same subgroup of L∗ /L∗3 .
+Proof. (1) Suppose that g2 = g1M with M ∈ SL(2, K). Then g2 (X2 , Y2 ) = g1 (X1 , Y1 ),
+where (X1 Y1 ) = (X2 Y2 )M , and by the covariant property of C1 we have that
+                        C2 (X2 , Y2 ) = C1M (X2 , Y2 ) = C1 (X1 , Y1 ).
+It is now clear that the unit values taken by C1 and C2 are the same. Explicitly, we
+similarly have H2 (X2 , Y2 ) = H1M (X2 , Y2 ) = H1 (X1 , Y1 ); let x2 , y2 ∈ K be such that
+H2 (x2 , y2 ) ̸= 0, and set (x1 y1 ) = (x2 y2 )M , so then also H1 (x1 , y1 ) = H2 (x2 , y2 ) ̸=
+0. (This will be true for all choices of (x2 , y2 ) ̸= (0, 0) when −3∆ is not a square,
+and for all but at most two choices, up to scaling, when −3∆ is a square in K.)
+Then C1 (x1 , y1 ) = C2 (x2 , y2 ) ∈ L∗ , and so z(g1 ) = z(g2 ).
+    For the converse, suppose that z(g1 ) = z(g2 ). If z(g1 ) = z(g2 ) = 1, then by
+Proposition 5, both cubics have linear factors, and then Proposition 6 shows that
+both are SL(2, K)-equivalent to Y (X 2 − 14 ∆Y 2 ), and hence to each other.
+    Now we may assume that neither cubic has a linear factor; in particular, a1 , a2 ̸=
+0. Then also U1 , U2 ̸= 0, since otherwise g1 (−b1 , 3a1 ) = a1 U1 = 0 and g1 (X, Y )
+would be divisible by 3a1 X + b1 Y ; similarly for g2 . By taking suitable SL(2, K)-
+transforms of g1 and g2 if necessary, we can assume that P1 , P2 ̸= 0 also. Then
+we may take as representatives of the Cardano covariants the elements zi = (Ui +
+3δai )/2 ∈ L∗ for i = 1, 2, with NL/K (zi ) = Pi3 .
+    Since zi zi = NL/K (zi ) = Pi3 , the condition that z2 /z1 ∈ L∗3 is equivalent
+to z1 z2 ∈ L∗3 . A computation similar to that in the proof of Proposition 5 shows
+
+
+===== PDF PAGE BREAK =====
+
+                  ON THE EQUIVALENCE OF BINARY CUBIC FORMS                            9
+
+
+that z1 z2 = (x + yδ)3 with NL/K (x + yδ) = P1 P2 implies that x is a root of f (X),
+where
+                  f (X) = 16X 3 − 12P1 P2 X − (U1 U2 + 27a1 a2 ∆).
+   We now reduce to the case a2 U1 −a1 U2 = 0. If this does not hold, set B(X, Y ) =
+U1 g2 (X, Y )−a1 G2 (X, Y ) = aX 3 +bX 2 Y +cXY 2 +dY 3 , where a = a2 U1 −a1 U2 ̸= 0.
+One may check that B(4P1 X + b, −3a) = 4aP13 f (X). Hence, since z(g1 ) = z(g2 )
+implies that f (X) has a root in K, it follows that B has a linear factor over K.
+After an SL(2, K)-transformation of g2 we can take this linear factor to Y , so that
+a2 U1 − a1 U2 = 0. This transform does not change P1 , so we still have P1 ̸= 0.
+   Assuming that a2 U1 −a1 U2 = 0, let λ = a2 /a1 = U2 /U1 ∈ K ∗ . The seminvariant
+syzygy then gives P23 = λ2 P13 . Since P1 ̸= 0, then also P2 ̸= 0, and we may set
+µ = λP1 /P2 , so that λ = µ3 and P2 /P1 = µ2 . Let g3 (X, Y ) = g1 (µX, µ−1 Y ),
+the transform of g1 by diag(µ, µ−1 ) ∈ SL(2, K); then the seminvariants a3 , P3 , U3
+                                                                         M
+ g3 are the same as those of g2 , and we may check that g2 = g3 with M =
+of
+        1         0
+                       ∈ SL(2, K). Hence g1 and g2 are SL2 (K)-equivalent.
+  (b2 − b3 )/3a3 1
+   (2) Every M ∈ GL(2, K) with det(M ) = −1 can be written as M = DM1 , where
+M1 ∈ SL(2, K) and D = diag(−1, 1). By part (1), it suffices (for both implications)
+to show that z(g̃) = z(g1 )−1 , where g̃ = g1D . We have g̃(X, Y ) = g1 (X, −Y ), which
+has covariants H̃(X, Y ) = H1 (X, −Y ) and G̃(X, Y ) = −G1 (X, −Y ), so its Cardano
+covariant C̃ satisfies
+                               C̃(X, −Y ) = −C1 (X, Y ),
+from which the syzygy implies
+                       C1 (X, Y )C̃(X, −Y ) = (−H1 (X, Y ))3 .
+Hence z(g̃) = z(g1 )−1 as required.
+  The last part is now clear, using Proposition 7(1).                                □
+
+   One consequence of this result, combined with Proposition 5, is that two irre-
+ducible cubics cannot be equivalent via matrices of both determinants, +1 and −1;
+equivalently, only reducible cubics can have automorphisms with determinant −1.
+We will return to automorphisms in Section 5.
+   From the preceding proof we may extract the following criterion for SL(2, K)-
+equivalence for cubic forms with no linear factor, complementing Proposition 6 in
+the reducible case.
+Corollary 9. Let g1 , g2 ∈ BC(K; ∆) be irreducible. Then g2 = g1M with M ∈
+SL(2, K) if and only if the polynomial f (X) = 16X 3 −12P1 P2 X −(U1 U2 +27a1 a2 ∆)
+has a root in K.
+   To complete the proof of Theorem 1 we only need to show that the Cardano
+invariant map is surjective.
+Proposition 10. Every z ∈ (L∗ /L∗3 )N =1 arises as z(g) for some g ∈ BC(K; ∆).
+Proof. Let z = x + yδ ∈ L∗ be such that NL/K (z) = x2 + 3∆y 2 = P 3 with P ∈ K ∗ .
+Let g ∈ BC(K) have coefficients (2y/3, 0, −P/2y, x/6y 2 ) if y ̸= 0 or (0, x/P, 0, −∆/4x)
+if y = 0. In each case one may check that disc(g) = ∆ and that U (g) = 2x
+and P (g) = P , so that z(g) = z as required.                                         □
+
+4.2. Cubic equivalence in terms of factors of a cubic bicovariant. In the
+proof of Theorem 8, we saw two conditions equivalent to the SL(2, K)-equivalence
+of the cubics g1 and g2 : that a monic cubic (denoted f (X) in the proof) had a root
+in K, or that a third cubic form B(X, Y ) had a linear factor over K. However, we
+
+
+===== PDF PAGE BREAK =====
+
+10                                       J. E. CREMONA
+
+
+only established these conditions under certain extra conditions, such as the irre-
+ducibility of the gi . The cubic form B(X, Y ) used in the proof is the specialisation
+at (X1 , Y1 , X2 , Y2 ) = (1, 0, X, Y ) of g2 (X2 , Y2 )G1 (X1 , Y1 ) − G2 (X2 , Y2 )g1 (X1 , Y1 ).
+We now show how linear factors of this “bicovariant” directly give matrices M ∈
+SL(2, K) such that g1 = g2M (of which there are at most three), in all cases. A twist
+of this bicovariant similarly produces matrices (again, at most three) of determi-
+nant −1 transforming g1 into g2 .
+   We continue to use the earlier notation, where g1 , g2 ∈ BC(K; ∆) have covari-
+ants Hi and Gi . To the pair (g1 , g2 ) we associate a bicovariant in K[X1 , Y1 , X2 , Y2 ]:
+       Bg1 ,g2 (X1 , Y1 , X2 , Y2 ) = g2 (X2 , Y2 )G1 (X1 , Y1 ) − G2 (X2 , Y2 )g1 (X1 , Y1 ).
+This is a bihomogeneous polynomial of bidegree (3, 3); that is, it is homogeneous
+of degree 3 in each pair of variables separately. It is also a bicovariant with respect
+to SL(2, K) × SL(2, K), meaning that, for M1 , M2 ∈ SL(2, K), we have
+               BgM1 ,gM2 (X1 , Y1 , X2 , Y2 ) = Bg1 ,g2 (X1 , Y1 , X2 , Y2 )(M1 ,M2 )
+                  1    2
+
+                                              = Bg1 ,g2 (X1′ , Y1′ , X2′ , Y2′ )
+where (Xi′ Yi′ ) = (Xi Yi )Mi for i = 1, 2.
+Lemma 11. Bg1 ,g2 is divisible by X1 Y2 − X2 Y1 if and only if g2 = ±g1 .
+Proof. Clearly, Bg,g is divisible by X1 Y2 − X2 Y1 , and so is Bg,−g = −Bg,g .
+    Conversely, if Bg1 ,g2 is divisible by X1 Y2 − X2 Y1 then Bg1 ,g2 (X, Y, X, Y ) = 0, so
+g2 (X, Y )G1 (X, Y ) = g1 (X, Y )G2 (X, Y ). By the coprimality of gi and Gi for i = 1, 2
+this implies that g2 = λg1 and G2 = λG1 for some λ ∈ K ∗ ; but the first of these
+equations implies (using covariance of the Gi ) that G2 = λ3 G1 ; so λ2 = 1.             □
+   We now consider bilinear factors of Bg1 ,g2 : factors of degree (1, 1), of the form
+                               
+                         0 1       X2
+     LM = (X1 Y1 )M                    = −sX1 X2 + rX1 Y2 − uY1 X2 + tY1 Y2 ,
+                        −1 0       Y2
+                   
+                r s
+where M =              is a nonzero matrix. The previous lemma concerned the
+                t u
+factor LI associated to the identity matrix I.
+Lemma 12. LM is irreducible if and only if det(M ) ̸= 0.
+                                               
+                                                a        
+Proof. (aX1 + bY1 )(cX2 + dY2 ) = LM with M =        d −c , so M has rank 1 if
+                                                b
+and only if LM is reducible.                                               □
+Lemma 13. If LM divides Bg1 ,g2 for g1 , g2 ∈ BC(K; ∆), then det(M ) ∈ K ∗2
+and g2M = ± det(M )1/2 g1 .
+Proof. Suppose that LM divides Bg1 ,g2 . If det(M ) = 0 then by the previous lemma,
+Bg1 ,g2 is divisible by (aX1 + bY1 ) for some a, b ∈ K not both zero. Then we have
+Bg1 ,g2 (b, −a, X2 , Y2 ) = 0 identically, so g2 (X2 , Y2 )G1 (b, −a) = G2 (X2 , Y2 )g1 (b, −a).
+Since g1 and G1 are coprime, g1 (b, −a) and G1 (b, −a) are not both zero, so this
+equation contradicts the coprimality of g2 and G2 .
+   Let µ = det(M ). Working over K we have M = µ1/2 M1 with M1 ∈ SL(2, K).
+Then LM = µ1/2 LM1 , so Bg1 ,g2 is also divisible (over K) by LM1 . Hence B M1−1 =
+                                                                     g1  ,g2
+ M1−1 ,I               M1−1 ,I                                          M1
+Bg1 ,gis divisible by LM1
+       2                       = LI = X1 Y2 − X2 Y1 (over K), so g1 = ±g2 by
+Lemma 11. Hence g2M = ±µ1/2 g1 , which implies that µ1/2 ∈ K ∗ .             □
+Proposition 14. For g1 , g2 ∈ BC(K; ∆):
+
+
+===== PDF PAGE BREAK =====
+
+                    ON THE EQUIVALENCE OF BINARY CUBIC FORMS                                   11
+
+
+    (1) Every bilinear factor of Bg1 ,g2 (X1 , Y1 , X2 , Y2 ) in K[X1 , Y1 , X2 , Y2 ] is (up to
+        scaling) of the form LM with M ∈ SL(2, K) satisfying g1 = g2M .
+    (2) Every bilinear factor of
+                     g2 (X2 , Y2 )G1 (X1 , Y1 ) + G2 (X2 , Y2 )g1 (X1 , Y1 ).
+        in K[X1 , Y1 , X2 , Y2 ]is (upto scaling) of the form sX1 X2 +rX1 Y2 −uY1 X2 −
+                                  r s
+        tY1 Y2 , where M =                satisfies g1 = g2M and det(M ) = −1.
+                                  t u
+    (3) There are at most six M ∈ GL(2, K) such that g1 = g2M , one for each
+        bilinear factor in K[X1 , Y1 , X2 , Y2 ] of
+                   g2 (X2 , Y2 )2 G1 (X1 , Y1 )2 − G2 (X2 , Y2 )2 g1 (X1 , Y1 )2
+         (which is equal to g2 (X2 , Y2 )2 H1 (X1 , Y1 )3 − H2 (X2 , Y2 )3 g1 (X1 , Y1 )2 ).
+Proof. (1) By the lemma, we may scale each linear factor LM so that det(M ) = 1.
+   (2) Replace g1 (X1 , Y1 ) by g1 (X1 , −Y1 ) and G1 (X1 , Y1 ) by G1 (X1 , −Y1 ), which is
+minus the cubic covariant of g1 (X1 , −Y1 ), and apply (1).
+   (3) Immediate from (1) and (2); for the second expression, apply the covariant
+syzygy.                                                                                   □
+   All that remains to establish Theorem 2 is to check that every transform from g2
+to g1 arises from bilinear factors in this way.
+Theorem 15. Let g1 , g2 ∈ BC(K; ∆). Then g1 and g2 are SL(2, K)-equivalent
+if and only if Bg1 ,g2 has a bilinear factor in K[X1 , Y1 , X2 , Y2 ], and every bilinear
+factor of Bg1 ,g2 has the form LM with M ∈ SL(2, K), where g1 = g2M .
+Proof. If g1 = g2M with M ∈ SL(2, K) then Bg1 ,g2 = BgM,I2 ,g2
+                                                               , which is divisible by
+(X1 Y1 − X2 Y1 )M,I = LM . The converse is Corollary 13.                             □
+Remark 6. It follows from Theorem 15 and Proposition 14 that the number of
+matrices M ∈ GL(2, K) with g1 = g2M is at most six, with at most three with each
+determinant ±1. This number, if nonzero, is also the number of automorphisms
+in GL(2, K) of g1 (or of g2 ); in the next section, we study automorphisms in more
+detail, and will see that the number of automorphisms in SL(2, K) is either 1 or 3,
+the latter occurring if and only if ∆ ∈ K ∗2 ; hence Bg1 ,g2 splits completely into
+bilinear factors if and only if g1 , g2 are SL(2, K)-equivalent and ∆ ∈ K ∗2 .
+
+                         5. Automorphisms of cubic forms
+   For g ∈ BC(K), the automorphism group of g is the subgroup A(g) of matri-
+ces M ∈ GL(2, K) such that g M = g. Since for M = λI we have g M = λg, the
+only4 scalar matrix in A(g) is the identity. By Proposition 7, every M ∈ A(g)
+satisfies det(M ) = ±1.
+   Each M ∈ A(g) acts on the roots of g, viewed as lying in P1 (K), by linear
+fractional transformations. Since PGL(2, K) acts faithfully and transitively on
+ordered triples of distinct points on the projective line, the action on the roots
+induces an injective homomorphism A(g) −→ S3 . Hence A(g) has order at most 6.
+Set A1 (g) = A(g) ∩ SL(2, K). Proposition 16 below implies that the above homo-
+morphism restricts to an injection of A1 (g) into the alternating group A3 , so A1 (g)
+is either trivial or has order 3.
+   Also, since an automorphism M has finite order, it has distinct eigenvalues either
+both in K or in a quadratic extension, so M has exactly two fixed points in P1 (K).
+   4Under the untwisted action of GL(2, K), transforming by ζI where ζ is a cube root of unity
+is also clearly trivial, and the maximum number of possible automorphisms over fields containing
+all cube roots of unity is 18.
+
+
+===== PDF PAGE BREAK =====
+
+12                                 J. E. CREMONA
+
+
+     We now determine when g has automorphisms of order 2 and 3 respectively.
+Proposition 16. g ∈ BC(K) has an automorphism M of order 2 if and only if g
+has a root in P1 (K); then det(M ) = −1 and M fixes the root.
+Proof. If M is an automorphism of g of order 2, then M fixes exactly one root of g.
+Moreover, M 2 = I but M ̸= ±I, so the characteristic polynomial of M is X 2 − 1;
+hence det(M ) = −1, and the two eigenvalues ±1 of M lie in K. This implies that
+the two fixed points of M in P1 (K) are K-rational; the root of g which is fixed
+by M is one of these, so is K-rational.
+   Conversely, if g has a K-rational root, then without loss of generality (by Propo-
+sition 6), g = Y (X 2 − 14 disc(g)Y 2 ), which has the automorphism M = diag(1, −1)
+of order 2.                                                                        □
+Proposition 17. g ∈ BC(K; ∆) has an automorphism M of order 3 if and only if
+∆ ∈ K ∗2 ; then det(M ) = +1 and M acts as a 3-cycle on the roots of g.
+Proof. Let M be an automorphism of g of order 3. Then M acts as a 3-cycle on the
+roots α, β, γ of g in P1 (K), and the characteristic polynomial of M is X 2 + X + 1,
+so det(M ) = +1. Label the roots so that M (α) = β, M (β) = γ, and M (γ) = α.
+Since the entries of M are in K this implies that K(α) = K(β) = K(γ). By the
+Galois theory of cubics it follows that disc(g) ∈ K ∗2 ; the splitting field of g is
+either K itself, or a cyclic extension of K.
+   Conversely, suppose that disc(g) ∈ K ∗2 ; there is a unique element of PGL(2, K)
+which maps α 7→ β 7→ γ 7→ α; by symmetry, since every polynomial expression
+in α, β, γ which is fixed by cyclic permutations lies in K, this element actually lies
+in PGL(2, K). By a similar argument to that used in Lemma 13, any lift to GL(2, K)
+has square determinant, so there is a lift to M ∈ SL(2, K) such that g M = g, and
+M 3 acts trivially on the roots, so M 3 = I.                                        □
+  Putting these parts together, we see that the automorphism group of a binary
+cubic form g depends only on the Galois group of the splitting field of g.
+Theorem 18. Let g be a binary cubic form defined over the field K, with ∆ ∈ K ∗ .
+  (1) The group A1 (g) of SL(2, K)-automorphisms of g is trivial unless ∆ is a
+      square, in which case it is cyclic of order 3.
+  (2) The group A(g) of GL(2, K)-automorphisms of g modulo scalars is isomor-
+      phic to a subgroup of the symmetric group S3 , namely the centraliser in S3
+      of the Galois group of g. Specifically:
+         • A(g) is trivial if and only if if g is irreducible over K and ∆ ∈ / K ∗2 ;
+         • A(g) ∼= C3 if and only if g is irreducible over K and ∆ ∈ K ;   ∗2
+
+         • A(g) ∼= C2 if and only if g is reducible over K and ∆ ∈  / K ∗2 (so that g
+           has exactly one root over K);
+         • A(g) ∼= S3 if and only if g is reducible over K and ∆ ∈ K ∗2 (so that g
+           splits completely over K).
+   Part (2) of this result is the same as Theorem 3.1 in the work [8] of Xiao,
+which gives the result only for K = Q, though the proof Xiao gives is general
+and similar to ours. He also states (in Proposition 2.1 of [8]) that A(g) ∼   = S3
+when K = C. Automorphisms of binary cubic forms over Z are also the subject
+of [7], which also considers the singular case; there, the author’s motivation is to
+find all subgroups of GL(2, Z) whose invariant subring in Z[X, Y ] contains a cubic
+form; they embed A(g) into GL(2, F3 ) by reduction modulo 3, and then consider all
+possible subgroups of that group, eventually reaching the same conclusion as here.
+   Part (2) also follows from the Delone-Faddeev parametrization of cubic orders
+by binary cubic forms from [5], whose proof goes through with their base ring Z
+replaced by any field: see Proposition 12 of [3].
+
+
+===== PDF PAGE BREAK =====
+
+                  ON THE EQUIVALENCE OF BINARY CUBIC FORMS                           13
+
+
+                            6. Integral equivalence
+   Our results so far concern binary cubic forms over a field K (with char(K) ̸= 2, 3)
+and their equivalence under the actions of SL(2, K) and GL(2, K). In applications,
+one may be interested in forms with coefficients in some subring R of K and their
+orbits under SL(2, R) and GL(2, R). One classical example is when R = Z and K =
+Q, or more generally when K is a number field and R its ring of integers.
+   Using Theorem 18 of [2], it would be possible to write down an equivalence test
+in terms of a generalised Cardano invariant, at least when R is a Dedekind domain.
+However it is simpler to use our second criterion. Since GL(2, R)-equivalence im-
+plies GL(2, K)-equivalence, and similarly for SL(2), it is easy to adapt our results
+to give a test for GL(2, R)- or SL(2, R)-equivalence. First, let g1 , g2 be two cubic
+forms with coefficients in R and the same nonzero discriminant ∆. Using Theo-
+rem 15 we can find all M ∈ SL(2, K) such that g1 = g2M , if any. If there are none,
+then certainly the forms are not SL(2, R)-equivalent; if any such M exist, their
+number will be either 1 or 3, the latter if and only if ∆ is a square, and the forms
+are SL(2, R)-equivalent if and only if at least one of the matrices has entries in R.
+For GL(2, R)-equivalence, we repeat using g1 (X, Y ) and g2 (X, −Y ).
+   For example, let g1 (X, Y ) = X 3 − 16Y 3 and g2 (X, Y ) = g1 (2X, Y /2) = 8X 3 −
+2Y 3 . Both have integral coefficients, and they are SL(2, Q)-equivalent via diag(2, 1/2).
+Since the common discriminant is −28 33 which is not a square, this is the unique
+SL(2, Q)-equivalence, so they are not SL(2, Z)-equivalent. Since the cubics are ir-
+reducible, neither has an automorphism of determinant −1, hence there are no
+other GL(2, Q)-equivalences between them and they are therefore not GL(2, Z)-
+equivalent.
+   As a second example, let g(X, Y ) = (X − Y )(X − 2Y )(X − 3Y ). This has cubic
+covariant G(X, Y ) = −2Y (3X − 7Y )(3X − 5Y ). Its self-bicovariant Bg,g has three
+linear factors:
+
+                           Y1 X2 − X1 Y2 ,
+                       −3X1 X2 + 7X1 Y2 + 5Y1 X2 − 13Y1 Y2 ,
+                       −3X1 X2 + 5X1 Y2 + 7Y1 X2 − 13Y1 Y2 .
+
+From the coefficients
+                    of the three factors we find that A1 (g) = {I, M, M 2 }, where
+           −5 −3                       7     3
+M = 12               and M 2 = 12                . This shows that it is possible for
+           13    7                   −13 −5
+two integral forms to be SL(2, Q)-equivalent via a non-integral matrix M , while
+also being SL(2, Z)-equivalent. Hence when testing for SL(2, Z)-equivalence (and
+similarly for GL(2, Z)-equivalence) it is important to consider all possible GL(2, Q)-
+equivalences, to determine whether one is integral.
+
+
+                      7. Applications to elliptic curves
+   Our work [4] with Fisher, on binary quartic forms and their equivalence, was
+motivated by the application to 2-descent on elliptic curves. Specifically, there
+is a bijection between orbits of binary quartic forms with classical invariants I, J
+under a suitably twisted group action, and 2-covers of the elliptic curve Y 2 =
+X 3 − 27IX − 27J, with the 2-covering maps being given by the syzygy between
+covariants of the quartic.
+   There is a similar application for binary cubic forms, this time to 3-isogeny
+descent on elliptic curves with j-invariant 0. This connection is treated in detail
+by Bhargava et al. in [2]. We briefly describe the connection here, summarising
+Section 3 of [2]
+
+
+===== PDF PAGE BREAK =====
+
+14                                      J. E. CREMONA
+
+
+   Let Ek denote the elliptic curve with Weierstrass equation Y 2 = X 3 + k, where
+k ∈ K ∗ . There is a 3-isogeny ϕ : Ek → E−27k with dual ϕ̂. Elements of the Galois
+cohomology group H 1 (GK , E−27k [ϕ̂]), which are locally trivial and so represent ϕ-
+Selmer elements, can be represented by cubic curves Cg : Z 3 = g(X, Y ), where g ∈
+BC(K; −108k); these are ϕ-coverings of Ek . They are trivial (coming from K-
+rational points on Ek ) if and only if C(K) ̸= ∅. The covering map Cg → Ek is given
+by the covariant syzygy (1), which implies that
+                                                           
+                                            H(x, y) G(x, y)
+             (x, y, z) ∈ Cg (K)   =⇒               ,           ∈ Ek (K).
+                                              (3z)2 2(3z)3
+This is stated (with slightly different notation) in Remark 30 in [2], the syzygy
+being equation (16) there. In [2] the GL(2, K)-action is untwisted, but as the
+results there concern orbits under SL(2, K) this is immaterial: for example, [2,
+Theorem 27] states that there is a bijection between H 1 (GK , E−27k [ϕ̂]) and the set
+of SL(2, K)-orbits on BC(K; −108k).
+   The untwisted GL(2)-action is also studied by Kulkarni and Ure in [6], who give
+(under the assumption that K contains the cube roots of unity) a different relation
+between the (untwisted) GL(2, K)-orbits on BC(K) and elliptic curves over K with
+j-invariant 0.
+
+                                         References
+[1] Manjul Bhargava, Higher composition laws I: A new view on Gauss composition, and quadratic
+    generalizations, Annals of Mathematics (2004), 217–250.
+[2] Manjul Bhargava, Noam Elkies, and Ari Shnidman, The average size of the 3-isogeny Selmer
+    groups of elliptic curves y 2 = x3 + k, Journal of the London Mathematical Society 101 (2020),
+    no. 1, 299–327.
+[3] Manjul Bhargava, Arul Shankar, and Jacob Tsimerman, On the Davenport–Heilbronn theo-
+    rems and second order terms, Inventiones mathematicae 193 (2013), no. 2, 439–499.
+[4] J. E. Cremona and T. A. Fisher, On the equivalence of binary quartics, J. Symbolic Comput.
+    44 (2009), no. 6, 673–682. (2010c:11049)
+[5] Boris Nikolaevich Delone and Dmitriı̆ Konstantinovich Faddeev, The theory of irrationalities
+    of the third degree, Trudy Mat. Inst. Steklov 11 (1940).
+[6] Rajesh S Kulkarni and Charlotte Ure, A moduli interpretation of untwisted binary cubic forms,
+    arXiv preprint arXiv:2103.16691 (2021).
+[7] Mara D Neusel, Cubic invariants of GL(2, Z), Communications in Algebra 24 (1996), no. 1,
+    247–257.
+[8] Stanley Yao Xiao, On binary cubic and quartic forms, Journal de Théorie des Nombres de
+    Bordeaux 31 (2019), no. 2, 323–341.
+
+     Mathematics Institute, University of Warwick, Coventry, CV4 7AL, UK.
+     Email address: J.E.Cremona@warwick.ac.uk
+
+
+===== PDF PAGE BREAK =====
+

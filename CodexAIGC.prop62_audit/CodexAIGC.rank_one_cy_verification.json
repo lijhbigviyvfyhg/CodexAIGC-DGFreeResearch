@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "verified_at": "2026-08-26T00:00:00+08:00",
+  "command": "python CodexAIGC.verify_rank_one_cy.py --max-degree 8",
+  "status": "pass",
+  "object": "A=T_k(x), |x|=1, d=0",
+  "conclusion": {
+    "rhom": "RHom_{A^e}(A,A^e) is isomorphic to A as a right A^e-module",
+    "calabi_yau_dimension": 0,
+    "nakayama_twist": "none"
+  },
+  "checked_fields": [
+    {
+      "field": "Q",
+      "characteristic": 0,
+      "degrees": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+      "resolution_ranks": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+      "dual_ranks": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+      "cohomology_dimensions": [1, 1, 1, 1, 1, 1, 1, 1, 1],
+      "wrong_plus_relation_value_on_1": "2x"
+    },
+    {
+      "field": "F_2",
+      "characteristic": 2,
+      "degrees": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+      "resolution_ranks": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+      "dual_ranks": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+      "cohomology_dimensions": [1, 1, 1, 1, 1, 1, 1, 1, 1],
+      "wrong_plus_relation_value_on_1": "0 because +=- in characteristic 2"
+    }
+  ],
+  "assertions": [
+    "The semi-free resolution differential has image equal to the augmentation kernel in every checked degree.",
+    "The Hom-dual differential has cokernel dimension one in every checked degree.",
+    "The comparison theta:E/(L-R)E->A kills the dual image.",
+    "Theta intertwines the canonical right actions of L and R.",
+    "No shift other than N=0 matches cohomological support."
+  ],
+  "note": "Finite matrix checks support an all-degree PBW proof in CodexAIGC.remark63_rank_one_cy.zh-CN.md."
+}

@@ -1,0 +1,1002 @@
+                                              THE MODULI SPACE OF 2-DIMENSIONAL ASSOCIATIVE
+                                                                ALGEBRAS
+arXiv:0903.5004v1 [math.RA] 28 Mar 2009
+
+
+
+
+                                                DEREK BODIN, CHRIS DECLEENE, WILLIAM HAGER, CAROLYN OTTO,
+                                            MICHAEL PENKAVA, MITCH PHILLIPSON, RYAN STEINBACH, AND ERIC WEBER
+
+
+                                                   Abstract. In this paper, we study moduli spaces of 2-dimensional complex
+                                                   associative algebras. We give a complete calculation of the cohomology of every
+                                                   element in the moduli space, as well as compute their versal deformations.
+
+
+
+
+                                                                               1. Introduction
+                                             A constructive approach to the computation of versal deformations of a large
+                                          class of algebraic algebras, including infinity algebras, was developed in [3], and
+                                          a procedure for computing examples was applied in [4] to construct some new
+                                          examples of infinity algebras, as well as to construct their miniversal deformations.
+                                          Even though infinity algebras have recently emerged as an important concept in the
+                                          area of mathematical physics called string theory, few finite dimensional examples
+                                          of such algebras have been studied, and their versal deformations have not been
+                                          constructed. The examples in this paper are the first step in the study of moduli
+                                          spaces of low dimensional A∞ algebras.
+                                             In [6, 17], the moduli space of 3-dimensional Lie algebras was studied, and the
+                                          miniversal deformations of the Lie algebras played an important role in under-
+                                          standing how the moduli space was glued together. In [7], the moduli space of
+                                          4-dimensional Lie algebras was studied in the same manner. The new perspective,
+                                          using miniversal deformations to study the moduli spaces of Lie algebras, led to
+                                          a more complete picture of these moduli spaces. The intention in this paper is to
+                                          undertake a similar study for 2-dimensional associative algebras.
+                                             One method of constructing the moduli space of ordinary associative algebras
+                                          in dimension 2 is to consider extensions of a 1-dimensional associative algebra by a
+                                          1-dimensional associative algebra. This is possible because there are no simple 2-
+                                          dimensional associative algebras, by a theorem of Wedderburn, so all such algebras
+                                          have an ideal, and therefore arise as extensions.
+                                             In this paper, we will give a complete description of the moduli space of 2-
+                                          dimensional complex associative algebras, including a computation of a miniversal
+                                          deformation of each of these algebras. From the miniversal deformations, a de-
+                                          composition of the moduli space into strata is obtained, with the only connections
+                                          between strata given by jump deformations. In the 2-dimensional case, the descrip-
+                                          tion is simple, because each of the strata consists of a single point, so the only
+                                          interesting information is given by the jump deformations.
+
+                                             Date: November 15, 2018.
+                                             Research of these authors was partially supported by grants from the National Science Foun-
+                                          dation and the University of Wisconsin-Eau Claire.
+                                                                                         1
+2 BODIN, DECLEENE, HAGER, OTTO, PENKAVA, PHILLIPSON, STEINBACH, AND WEBER
+
+
+   The versal deformation of an associative algebra depends only on the second
+and third Hochschild cohomology groups. However, we give a complete calculation
+of the cohomology for each of the algebras. What makes the study of associative
+algebras of low dimension much more complicated than the corresponding study of
+low dimensional Lie algebras is that while for a Lie algebra, the n-th cohomology
+group H n vanishes for n larger than the dimension of the vector space, in general,
+for an associative algebra H n does not vanish. Thus we had to develop arguments on
+a case by case basis for each of the six distinct algebras. In particular, one of these
+algebras has an unusual pattern for the cohomology, which made its computation
+rather nontrivial.
+   The main result of this paper is the complete description of the Hochschild coho-
+mology for all 2-dimensional associative algebras. It turns out that the calculation
+of cohomology even for low dimensional associative algebras is a nontrivial problem.
+To construct extensions of associative algebras to A∞ algebras, it is necessary to
+have a complete description of the cohomology in all degrees, not just H 2 and H 3 ,
+which are needed for the deformation theory of these algebras as associative alge-
+bras. What we compute in this paper is the first step in constructing 2-dimensional
+A∞ algebras. These results may be of interest on their own, especially as an
+indication of the difficulty which occurs in computing the deformation theory of
+associative algebras, even in low dimension.
+
+                                 2. Preliminaries
+  Suppose that V is a 2-dimensional vector space, defined over a field K whose
+characteristic is not 2 or 3, equipped with an associative multiplication structure
+m : V ⊗ V → V . The associativity relation can be given in the form
+                             m ◦ (m ⊗ 1) = m ◦ (1 ⊗ m).
+   When the space V is Z2 -graded, there is no difference in the relation of associa-
+tivity, but only even maps m are allowed, so the set of associative algebra structures
+depends on the Z2 -grading in this way.
+   The notion of equivalence of associative algebra structures is given as follows. If
+g is a linear automorphism of V , then define
+                             g ∗ (m) = g −1 ◦ m ◦ (g ⊗ g).
+Two algebra structures m and m′ are equivalent if there is an automorphism g such
+that m′ = g ∗ (m). The set of equivalence classes of algebra structures on V is called
+the moduli space of associative algebras on V .
+   When V is Z2 -graded, we require that g be an even map. Thus the set of
+equivalence classes of Z2 -graded associative algebra structures will be different than
+the set of equivalence classes of associative algebra structures on the same space,
+ignoring the grading. Because the set of equivalences is more restricted in the
+Z2 -graded case, two algebra structures which are equivalent as ungraded algebra
+structures may not be equivalent as Z2 -graded algebra structures. There is a map
+between the moduli space of Z2 -graded algebra structures on V and the space of all
+algebra structures on V . In general, this map will be neither injective nor surjective.
+   Hochschild cohomology was introduced in [15], and used to classify infinitesimal
+deformations of associative algebras. Suppose that
+                                    mt = m + tϕ,
+   THE MODULI SPACE OF COMPLEX TWO DIMENSIONAL ASSOCIATIVE ALGEBRAS                                    3
+
+
+is an infinitesimal deformation of m. By this we mean that the structure mt is
+associative up to first order. From an algebraic point of view, this means that we
+assume that t2 = 0, and then check whether associativity holds. It is not difficult
+to show that is equivalent to the following.
+                       aϕ(b, c) − ϕ(ab, c) + ϕ(a, bc) − ϕ(a, b)c = 0,
+where, for simplicity, we denote m(a, b) = ab. Moreover, if we let
+                                             gt = I + tλ
+be an infinitesimal automorphism of V , where λ ∈ Hom(V, V ), then it is easily
+checked that
+                   gt∗ (m)(a, b) = ab + t(aλ(b) − λ(ab) + λ(a)b).
+This naturally leads to a definition of the Hochschild coboundary operator D on
+Hom(T (V ), V ) by
+      D(ϕ)(a0 , · · · , an ) =a0 ϕ(a1 , · · · , an ) + (−1)n+1 ϕ(a0 , · · · , an−1 )an
+                                  n−1
+                                  X
+                              +         (−1)n+1 ϕ(a0 , · · · , ai−1 , ai ai+1 , ai+2 , · · · , an ).
+                                  i=0
+
+If we set C n (V ) = Hom(V n , V ), then D : C n (V ) → C n+1 (V ). One obtains the
+following classification theorem for infinitesimal deformations.
+Theorem 2.1. The equivalence classes of infinitesimal deformations mt of an as-
+sociative algebra structure m under the action of the group of infinitesimal auto-
+morphisms on the set of infinitesimal deformations are classified by the Hochschild
+cohomology group
+           H 2 (m) = ker(D : C 2 (V ) → C 3 (V ))/ Im(D : C 1 (V ) → C 2 (V )).
+    When V is Z2 -graded, the only modifications that are necessary are that ϕ and
+λ are required to be even maps, so we obtain that the classification is given by
+He2 (V ), the even part of the Hochschild cohomology group.
+    We wish to transform this classical viewpoint into the more modern viewpoint of
+associative algebras as being given by codifferentials on a certain coalgebra. To do
+this, we first introduce the parity reversion ΠV of a Z2 -graded vector space V . If
+V = Ve ⊕ Vo is the decomposition of V into its even and odd parts, then W = ΠV
+is the Z2 -graded vector space given by We = Vo and Wo = Ve . In other words, W
+is just the space V with the parity of elements reversed.
+                                                        L∞
+    Denote the tensor (co)-algebra of W by T (W ) = k=0 W k , where W k is the
+k-th tensor power of W and W 0 = K. For brevity, the element in W k given by the
+tensor product of the elements wi in W will be denoted by w1 · · · wk . The coalgebra
+structure on T (W ) is given by
+                                             n
+                                             X
+                       ∆(w1 · · · wn ) =           w1 · · · wi ⊗ wi+1 · · · wn .
+                                             i=0
+
+Define d : W 2 → W by d = π ◦ m ◦ (π −1 ⊗ π −1 ), where π : V → W is the identity
+map, which is odd, because it reverses the parity of elements. Note that d is an
+odd map. The space C(W ) = Hom(T (W ), W ) is naturally identifiable with the
+4 BODIN, DECLEENE, HAGER, OTTO, PENKAVA, PHILLIPSON, STEINBACH, AND WEBER
+
+
+space of coderivations of T (W ). In fact, if ϕ ∈ C k (W ) = Hom(W k , W ), then ϕ is
+extended to a coderivation of T (W ) by
+                          n−k
+                          X
+      ϕ(w1 · · · wn ) =         (−1)(w1 +···+wi )ϕ w1 · · · wi ϕ(wi+1 · · · wi+k )wi+k+1 · · · wn .
+                          i=0
+
+   The space of coderivations of T (W ) is equipped with a Z2 -graded Lie algebra
+structure given by
+                          [ϕ, ψ] = ϕ ◦ ψ − (−1)ϕψ ψ ◦ ϕ.
+The reason that it is more convenient to work with the structure d on W rather than
+m on V is that the condition of associativity for m translates into the codifferential
+property [d, d] = 0. Moreover, the Hochschild coboundary operation translates into
+the coboundary operator D on C(W ), given by
+                                               D(ϕ) = [d, ϕ].
+This point of view on Hochschild cohomology first appeared in [21]. The fact that
+the space of Hochschild cochains is equipped with a graded Lie algebra structure
+was noticed much earlier [10, 11, 12, 13, 14].
+   For notational purposes, we introduce a basis of C n (W ) as follows. Suppose that
+W = hw1 , · · · , wm i. Then if I = (i1 , · · · , in ) is a multi-index, where 1 ≤ ik ≤ m,
+denote wI = wi1 · · · win . Define ϕIi ∈ C n (W ) by
+                                              ϕIi (wJ ) = δJI wi ,
+where δJI is the Kronecker delta symbol. In order to emphasize the parity of the
+element, we will denote ϕIi by ψiI when it is an odd coderivation.
+   For a multi-index I = (i1 , · · · , ik ), denote its length by ℓ(I) = k. If K and L are
+multi-indices, then denote KL = (k1 , · · · , k|K| , ll , · · · , l|L| ). Then
+                                    X                   J
+          (ϕIi ◦ ϕJj )(wK ) =                 (−1)wK1 ϕj ϕIi (wK1 , ϕJj (wK2 ), wK3 )
+                                      K1 K2 K3 =K
+                                         X                      J
+                                  =                             I
+                                                    (−1)wK1 ϕj δK      δ J wi ,
+                                                                  1 jK3 K2
+                                      K1 K2 K3 =K
+
+from which it follows that
+                                       ℓ(I)
+                                                                     J
+                                                                           (I,J,k)
+                                              (−1)(wi1 +···+wik−1 )ϕj δjk ϕi
+                                       X
+(1)                   ϕIi ◦ ϕJj =                                                    ,
+                                       k=1
+
+where (I, J, k) is given by inserting J into I in place of the k-th element of I; i.e.,
+(I, J, k) = (i1 , · · · , ik−1 , j1 , · · · , j|J| , ik+1 , · · · , iℓ(I) ).
+   Let us recast the notion of an infinitesimal deformation in terms of the language
+of coderivations. We say that
+                                                    dt = d + tψ
+is a deformation of the codifferential d precisely when [dt , dt ] = 0 mod t2 . This
+condition immediately reduces to the cocycle condition D(ψ) = 0. Note that we
+require dt to be odd, so that ψ must be an odd coderivation. One can introduce a
+more general idea of parameters, allowing both even and odd parameters, in which
+case even coderivations play an equal role, but we will not adopt that point of view
+in this paper.
+   THE MODULI SPACE OF COMPLEX TWO DIMENSIONAL ASSOCIATIVE ALGEBRAS                                     5
+
+
+   For associative algebras, we require that d and ψ lie in Hom(W 2 , W ). This
+notion naturally generalizes to considering d simply to be an arbitrary odd codif-
+ferential, in which case we would obtain an A∞ algebra, a natural generalization of
+an associative algebra.
+
+
+       3. Associative algebra structures on an 0|2 vector space
+  Suppose that W = h1, 2i, where both 1, 2 are odd elements. Then C n =
+hϕIi , ℓ(I) = ni has dimension dim C n = 2n+1 .
+                                           For later convenience, we decom-
+          n
+pose C as follows. Let
+
+                                   C1n = hϕI1 , ℓ(I) = ni
+                                  C2n = hϕI2 , ℓ(I) = ni.
+
+Then C n = C1n ⊕ C2n . Moreover dim C1n = dim C2n =      n
+                                                       "2 .                                    #
+                                                        a1,1           a1,2    a1,3     a1,4
+  The matrix of a generic odd coderivation is A =                                                  The
+                                                        a2,1           a2,2    a2,3     a2,4
+codifferential condition [d, d] = 0 gives 8 solutions,
+    (1) a1,2 = a2,3 = a2,1 = a1,4 = a1,1 = a2,2 = 0,         a1,3 = a2,4
+    (2) a1,3 = a2,3 = a2,1 = a1,4 = a1,1 = a2,2 = 0,         a1,2 = a2,4
+    (3) a1,2 = a1,3 = a2,3 = a2,1 = a1,4 = a2,2 = 0,         a1,1 = a2,4
+    (4) a2,3 = a1,4 = a2,2 = 0, a1,3 = a2,4 = a1,2
+    (5) a1,3 = a2,1 = a1,4 = a2,2 = 0, a2,4 = a1,2 ,         a1,1 = a2,3
+    (6) a1,2 = a2,3 = a2,1 = a1,4 = 0, a2,4 = a1,3 ,         a1,1 = a2,2
+                                                                                2
+                                                               a   a      −a
+    (7) a1,2 = a1,3 = a1,4 = 0,     a2,2 = a2,3 ,    a1,1 = − 2,1 2,4
+                                                                  a2,3
+                                                                       2,3
+
+
+                                                 a1,3 a2,3             a1,3 2 −a1,3 a2,4 +a1,4 a2,3
+    (8) a2,2 = a2,3 ,   a1,2 = a1,3 ,   a2,1 =     a1,4 ,    a1,1 =                a1,4             .
+    Each of these solutions corresponds to at least one nonequivalent codifferential
+listed below in the following manner:
+     • Number (1) corresponds to d4 . This correspondence can be seen by setting
+       a2,4 = 1 and applying an automorphism that interchanges w1 with w2 .
+     • Number (2) corresponds to d3 , for reasons identical to those above.
+     • Number (3) corresponds to d1 . This correspondence can be seen by setting
+       a2,4 = 1.
+     • Number (4) corresponds to d1 ,d2 , and d6 . For d2 we set a2,4 = 0. For d6 we
+       set a2,2 = 0 and a2,4 = 1 and then apply an automorphism similar to that
+       mentioned with regards to number (1). Though the arguments are similar
+       for d1 , the automorphisms are slightly more complicated.
+     • Number (5) also corresponds to d3 . This correspondence can be seen by
+       setting a1,1 = 1 and a2,4 = 0.
+     • Number (6) corresponds to d4 . This correspondence is identical to that
+       above.
+     • Number (7) also corresponds to d1 ,d2 , and d6 . For d6 , we set a2,3 = 1 and
+       everything else to 0. The other two correspondences have slightly more
+       complicated automorphisms.
+     • Number (8) has the least restrictions and so corresponds to d1 ,d2 ,d5 , and
+       d6 .
+6 BODIN, DECLEENE, HAGER, OTTO, PENKAVA, PHILLIPSON, STEINBACH, AND WEBER
+
+
+  Nonequivalent Codifferentials:
+                               d1 = ψ222 + ψ111
+                               d2 = ψ222
+                               d3 = ψ222 + ψ112
+                               d4 = ψ222 + ψ121
+                               d5 = ψ222 + ψ112 + ψ121
+                               d6 = ψ122 .
+Note that if we define D(ϕ) = [d∗ , ϕ], where d∗ is one of the above codifferentials,
+then D2 = 0, so the coboundary operator D determines a differential on C(W ).
+Since d∗ ∈ C 2 , D(C k ) ⊆ C k+1 , and we can define the k-th cohomology H k (d∗ ) of
+d∗ by
+                H k (d∗ ) = ker(d∗ : C k → C k+1 )/ Im(d∗ : C k−1 → C k ).
+   The cohomology of these codifferentials is given in Table 3 below.
+
+                 Codifferential              H0    H2   H1       H3     H4
+
+                 d1 = ψ111 + ψ222            2      0      0      0     0
+                 d2 = ψ222                   2      1      1      1     1
+                 d3 = ψ222 + ψ112            0      0      0      0     0
+                 d4 = ψ222 + ψ121            0      0      0      0     0
+                 d5 = ψ222 + ψ112 + ψ121     2      1      1      1     1
+                 d6 = ψ122                   2      2      2      2     2
+
+        Table 1. Cohomology of the six codifferentials on a 0|1-
+        dimensional space
+
+
+
+                      4. Elements of the moduli space
+   In this section we give a complete description of both the cohomology and the
+multiplication structure generated by each codifferential. For a complete proof of
+the cohomological structure see the next section. Let us suppose that V = hx, θi,
+where x, θ are even, and that W = ΠV = h1, 2i, where π(x) = 2 and π(θ) = 1.
+Let m = π ◦ d ◦ (π −1 ⊗ π −1 ). Then m is an associative algebra structure on V ,
+corresponding to the codifferential d. For each of the codifferentials, we give the
+multiplication structure m on V .
+                      d1   x2 = x    xθ = 0       θx = 0       θ2 = θ
+                      d2   x2 = 0    xθ = 0       θx = 0       θ2 = θ
+                      d3   x2 = 0    xθ = x       θx = 0       θ2 = θ
+                      d4   x2 = 0    xθ = 0       θx = x       θ2 = θ
+                      d5   x2 = 0    xθ = x       θx = x       θ2 = θ
+                      d6   x2 = 0    xθ = 0       θx = 0       θ2 = x
+Of these algebras, d1 , d2 , d5 and d6 are commutative; and d1 and d5 are unital,
+with unit θ. In the algebras d1 and d5 , θ generates a nontrivial proper ideal, while
+x generates a nontrivial proper ideal in every algebra. The algebra d1 is the unique
+   THE MODULI SPACE OF COMPLEX TWO DIMENSIONAL ASSOCIATIVE ALGEBRAS                       7
+
+
+semisimple 2-dimensional algebra, which is the direct sum of two copies of the
+1-dimensional simple algebra C.
+   The algebras d2 , d3 , d4 and d5 are all extensions of the simple 1-dimensional
+associative algebra (whose structure is just the associative algebra structure of C).
+In fact, they fit a certain pattern of extensions. The algebras d3 and d4 are opposite
+algebras, and they are rigid in the cohomological sense. These two rigid algebras are
+just the first in a sequence of rigid extensions of the 1-dimensional simple algebra.
+   The algebra d5 is the unique extension of the simple 1-dimensional algebra by the
+trivial 1-dimensional algebra as a unital algebra. The algebra d2 is just the direct
+sum of the trivial 1-dimensional algebra and the simple 1-dimensional algebra.
+   Finally, the algebra d6 is an extension of the trivial 1-dimensional algebra by the
+trivial 1-dimensional algebra, and as a consequence, it is a nilpotent algebra. By
+nilpotent algebra, we mean an algebra such that a power of the algebra vanishes,
+which in the finite dimensional case is equivalent to the fact that every element in
+this algebra is nilpotent.
+   We did not use the method of extensions in calculating the nonequivalent codif-
+ferentials. In this simple case, it is easy to solve the codifferential property [d, d] = 0,
+which gives a system of quadratic coefficients, and study the action of the group of
+linear automorphisms of the underlying vector space, to arrive at the six codifferen-
+tials. However, calculating this space by extensions reveals more of its properties,
+and also gives a natural manner of organizing the codifferentials.
+
+
+                         5. Calculating the cohomology
+   The cohomology of the codifferentials is given in Table 3 above. With the ex-
+ception of d6 , the pattern of cohomology is easily deduced from the information in
+the table.
+   For later use, we define the following operator on C(W ). If I is a multi-index
+with ik ∈ {1, 2}, with ℓ(I) = m, then define λI : C k → C k+m by λI ϕJj = ϕIJ
+                                                                           j . Note
+that the parity of λI is the same as the parity of I. We abbreviate λ{1} = λ1 .
+   We give a computation of the cohomology of the codifferentials on a case by case
+basis.
+
+Theorem 5.1. Suppose that a coboundary operator D : C n → C n+1 decomposes
+as D = D′ + D′′ , given by the following diagram
+
+                            Can
+                                      GGG ′′
+                                D′
+                                          GD
+                                           GG
+                                            #
+                                                 n+1
+                           Can+1 ⊕ Ca+1
+                                      FF ′′           FF ′′
+                                         FFD
+                                    D′     FF D′ FD      FF
+                                              "          "
+                                                 n+2 ⊕        n+2
+                           Can+2 ⊕ ′′Ca+1                  C
+                                      ′
+                                        KKKD
+                                                     ′
+                                                       KKD′′ a+2′CCD′′
+                                    D      KKK D KKK D CC
+                                               K%          K%    C!
+
+for a ≤ k ≤ n where C n = C1n ⊕ · · · ⊕ Can ⊕ · · · ⊕ Cnn , such that D′′ is injective when
+k = a, and H(D′′ ) = 0. Then H(D) = 0 on the subcomplex Ckn for k ≥ a.
+
+   This result is well known. A proof is given in [2].
+8 BODIN, DECLEENE, HAGER, OTTO, PENKAVA, PHILLIPSON, STEINBACH, AND WEBER
+
+
+5.1. d1 = ψ222 + ψ111 . We begin by computing the coboundary operator with repre-
+sentatives from the C2n and C1n spaces,
+                                I+1 1I
+              D(ϕI1 ) =ϕI1
+                        1 + (−1)   ϕ1 + (−1)I ϕI1 ψ222 + (−1)I ϕI1 ψ111
+                                I+1 2I
+              D(ϕI2 ) =ϕI2
+                        2 + (−1)   ϕ2 + (−1)I ϕI2 ψ222 + (−1)I ϕI2 ψ111
+We decompose the C1n and C2n spaces as follows.
+                        k                                                 n
+               n
+              C1,k =hϕ11 2I |ℓ(I) = n − k − 1i                   P1n =hϕ11 i
+                        k                                                 n
+               n
+              C2,k =hϕ22 1I |ℓ(I) = n − k − 1i                   P2n =hϕ22 i
+We also decompose the coboundary operator D as follows.
+                       D = D1′ + D1′′ : C1,k
+                                         n     n+1
+                                             →C1,k    n+1
+                                                   ⊕ C1,k+1
+                       D = D2′ + D2′′ : C2,k
+                                         n     n+1
+                                             →C2,k    n+1
+                                                   ⊕ C2,k+1
+                                      D : Pan →Pan+1 .
+By computation we see,
+                         k+1                                
+             k         ϕ22 1I , k is even;           n              0,  n is even;
+    D2′′ (ϕ22 1I ) =                             D(ϕ22 ) =          n+1
+                           0,    k is odd                        ϕ22 , n is odd
+                         k+1                                
+             k         ϕ11 2I , k is even;            n             0,  n is even;
+    D1′′ (ϕ11 2I ) =                             D(ϕ11 ) =          n+1
+                           0,    k is odd                        ϕ11 , n is odd
+Using Theorem 5.1 and a direct computation of H 0 (d1 ), we obtain that
+                                 
+                         n          hψ2 , ψ1 i, n = 0;
+                       H (d1 ) =
+                                    0,          n ≥ 1.
+
+5.2. d2 = ψ222 . We will begin by computing the coboundary operator with repre-
+sentatives from the C2n and C1n spaces:
+                                       I+1 2I
+                     D(ϕI2 ) =ϕI2
+                               2 + (−1)   ϕ2 + (−1)I ϕI2 ψ222
+                     D(ϕI1 ) =(−1)I ϕI1 ψ222 .
+We decompose our spaces as follows,
+                        k                                                 n
+              n
+             Ca,k =hϕa2 1I | ℓ(I) = n − k − 1i                   Pan =hϕ2a i.
+Using this decomposition we have the following maps,
+                       D = Da′ + Da′′ : Ca,k
+                                         n     n+1
+                                             →Ca,k    n+1
+                                                   ⊕ Ca,k+1
+                                      D : Pan →Pan+1 .
+
+
+By computation we see,
+                         k+1                                
+      ′′   2k 1I       ϕ22 1I , k is even;            n             0,    n is even;
+    D2 (ϕ2 ) =                                   D(ϕ22 ) =          n+1
+                           0,    k is odd                        ϕ22 ,    n is odd
+                                                            
+             k             0,   k is even;           n              0,  n is even;
+    D1′′ (ϕ12 1I ) =      k+1                    D(ϕ21 ) =          n+1
+                       ϕ12 1I , k is odd                         ϕ21 , n is odd
+   THE MODULI SPACE OF COMPLEX TWO DIMENSIONAL ASSOCIATIVE ALGEBRAS                9
+
+                                                                 n
+Thus using Theorem 5.1 we see that H(D) = 0 on the subcomplexes C2,k for k ≥ 0,
+  n                   n                              ′    ′′
+C1,k for k ≥ 1 and Pa for n ≥ 1. If we let D1 = D1 + D1 , then we see that
+λ1 D1 = D1 λ1 which implies the following diagram,
+                                 H n (C1 )          H n (C1,0 )
+
+
+
+                                               λ1
+
+                                        z
+                               H n+1 (C1,0 )
+                                       0
+This is true for n ≥ 0 if we define C1,0 = C10 = P10 = hϕ1 i. Therefore we conclude,
+                                       
+                                         hψ2 , ψ1 i, n = 0;
+                           H n (d2 ) =       n
+                                         hφ11 i,     n ≥ 1.
+
+5.3. d3 = ψ222 + ψ112 . We begin by computing the coboundary operator with repre-
+sentatives from the C2n and C1n spaces,
+                        I+1 2I
+      D(ϕI2 ) =ϕI2
+                2 + (−1)   ϕ2 + (−1)I ϕI2 ψ222 + (−1)I ϕI2 ψ112 + (−1)I+1 ϕ1I
+                                                                           1
+                        I I 22       I I 12
+      D(ϕI1 ) =ϕI2
+                1 + (−1) ϕ1 ψ2 + (−1) ϕ1 ψ1 .
+
+Now we decompose C1n as follows,
+                           k                                           n
+                 n
+                C1,k =hϕ12 1I | ℓ(I) = n − k − 1i,            P1n = hϕ21 i
+
+
+Using this decomposition we have,
+                       D = D2 + D1 : C2n →C2n+1 ⊕ C1,0
+                                                   n+1
+
+
+                      D = D′ + D′′ : C1,k
+                                      n
+                                          →Ckn+1,1 ⊕ C1,k+1
+                                                      n+1
+
+
+                                      D : P1n →P1n+1
+                                    n+1
+                               n
+Furthermore we see that D : C1,0 → C1,0  . Now we check how D′′ acts
+                                  
+                       ′′  2k 1I         0    k is even;
+                     D (ϕ1 ) =          k+1
+                                     ϕ12 1I k is odd
+                                                                           n
+Thus by Theorem 5.1 we see that the cohomology vanishes on the subcomplex C1,k ,
+                             n    n+1
+                               ˜ 1,0 and that
+for k ≥ 1. Notice that D1 : C2 →C
+        DD1 (ϕI2 ) =ϕ1I2
+                     1   + (−1)I+1 ϕ1I 22
+                                    1 ψ2 + (−1)
+                                               I+1 12I
+                                                  ϕ1 + (−1)I λ1 ϕI1 ψ112
+                  =(−1)n+1 D1 D2 (ϕI2 )
+                                n
+Let aϕ ∈ C2n for a ∈ C and ξ ∈ C1,0 be such that aϕ + ξ ∈ ker D, then
+                 D1 (aϕ) + D(ξ) =0                           D2 (aϕ) =0.
+However the second equation follows from the first,
+                                 0 =DD1 (aϕ) + D1 (ξ)
+                                   =(−1)n+1 D1 D2 (aϕ)
+10BODIN, DECLEENE, HAGER, OTTO, PENKAVA, PHILLIPSON, STEINBACH, AND WEBER
+
+
+and since D1 is injective then D2 (aϕ) = 0. Since D1 is an isomorphism then
+ξ = D1 (η) for η ∈ C2n−1 , thus
+                            0 =D1 (aϕ) + D(ξ)
+                              =D1 (aϕ) + DD1 (η)
+                              =D1 (aϕ + (−1)n+1 D2 (η)).
+This implies that aϕ = (−1)n D2 (η). Therefore we have shown (−1)n aϕ + ξ = D(η)
+since a is arbitrary we can absorb the (−1)n , and we have
+                                      aϕ + ξ = D(η)
+  Next we consider is P1n , but
+                                        
+                                  n         0,     n odd
+                            D(ϕ21 ) =         2n+1
+                                            ϕ1 , n even
+  We’ve now shown for all spaces except C20 , but for this we calculate
+                                  D(ϕ2 ) = −ϕ11 6= 0
+So we discover
+                               H n (d3 ) = 0 for all n
+
+5.4. d4 = ψ222 + ψ121 . This is analogous to section 5.3. We define the spaces as
+follows,
+                        k                                             n
+             n
+            C2,k =hϕI12
+                    2   | ℓ(I) = n − k − 1i,                 P2n =hϕ22 i
+                        k                                             n
+             n
+            C1,k =hϕI12
+                    1   | ℓ(I) = n − k − 1i,                 P1n =hϕ21 i
+The cohomology is given by,
+                               H n (d4 ) = 0 for all n
+
+5.5. d5 = ψ222 + ψ121 + ψ112 . We will begin by computing the coboundary operator
+with representatives from the C2n and C1n spaces:
+                            I+1 2I           I+1 1I
+          D(ϕI2 ) =ϕI2
+                    2 + (−1)   ϕ2 + ϕI1
+                                     1 + (−1)   ϕ1 + (−1)I ϕI2 ψ222
+                   + (−1)I ϕI2 ψ121 + (−1)I ϕI2 ψ112
+          D(ϕI1 ) =(−1)I+1 ϕ12I + ϕI2      I I 22       I I 21
+                                   1 + (−1) ϕ1 ψ2 + (−1) ϕ1 ψ1
+
+                   + (−1)I ϕI1 ψ112
+We decompose our spaces in the following manner,
+                        k                                            n
+               n
+              Ca,k =hϕa2 1I | ℓ(I) = n − k − 1i              Pan =hϕ2a i
+                        k                                            n
+             n
+            Ca,0,k =hϕa1 2I | ℓ(I) = n − k − 1i              San =hϕ1a i
+
+
+With these defintions there is ambiguity when n = 0, so we define Ca0 = Sa0 . Note
+                    n
+that we can write Ca,0 as
+                                              n−1
+                                              M
+                                n
+                               Ca,0 = San ⊕          n
+                                                    Ca,0,k
+                                              k=1
+      THE MODULI SPACE OF COMPLEX TWO DIMENSIONAL ASSOCIATIVE ALGEBRAS 11
+
+
+  We now decompose the D operator as follows,
+          D = D2′ + D2′′ + D1k + D10 : C2,k
+                                        n     n+1
+                                            →C2,k    n+1
+                                                  ⊕ C2,k+1    n+1
+                                                           ⊕ C1,k    n+1
+                                                                  ⊕ C1,0
+                        D = D1′ + D1′′ : C1,k
+                                          n     n+1
+                                              →C1,k    n+1
+                                                    ⊕ C1,k+1
+For convenience we denote D1 = D1′ + D1′′ and D2 = D2′ + D2′′ . With this decom-
+position we obtain the following relations,
+          (D2′ )2 =0                    (D1′ )2 =0                      D1 D1k = − D1k D2
+         D2′ D2′′ = − D2′′ D2′          D1′ D1′′ = − D1′′ D1′           D1 D10 = − D10 D2
+         (D2′′ )2 =0                    (D1′′ )2 =0
+  Some sort of transitional sentence that will start the proving process.
+                 
+                    0,           k even
+                                                         
+     ′′  2k 1I                                     2n       0,        n even
+    Da (ϕa ) =           k+1                  D(ϕa ) =          n+1
+                    ±ϕa2 1I , k odd                         ±ϕ2a , n odd
+  Let ϕ ∈ C2n and ξ ∈ C1n satisfy ϕ + ξ ∈ ker D. We can write ϕ and ξ as
+                                  ϕ =ϕ0 + · · · + ϕn−1 + ϕP
+                                   ξ =ξ0 + · · · + ξn−1 + ξP .
+            n
+Where ξk ∈ C1,k and ξP ∈ P1n . Since D(ϕ + ξ) = 0 we see,
+                                                      D2 (ϕ) =0
+(2)                         D1k (ϕ0 ) + D10 (ϕ) + D1 (ξ0 ) =0,        if k = 0
+(3)                     D1k (ϕk ) + D1′ (ξk ) + D1′′ (ξk−1 ) =0,      If k ≥ 1.
+Our goal is to find α ∈ C2n−1 and η ∈ C1n−1 such that D(α + η) = ϕ + ξ. Note that
+we can write α and η as a sum of terms as we did with ϕ and ξ. Using THEOREM
+                              n−1
+on D2 we can find αk≥1 ∈ C2,k≥1    such that D2 (αk≥1 ) = ϕk≥1 . Now we find ηk≥1
+to satisfy (3). For k = n + 1 we have
+                                            D1′′ (ξn ) = 0
+and since H(D1′′ ) = 0 on the subcomplex C1,k≥1
+                                          n
+                                                , we can find an ηn−1 ∈ C1n−1 such
+       ′′
+that D1 (ηn−1 ) = ξn . Assume we have shown for k + 1, or assume we have shown
+                         ξk+1 = D1k (αk+1 ) + D1′ (ηk+1 ) + D1′′ (ηk ).
+Then we have
+                       0 =D1k (ϕk+1 ) + D1′ (ξk+1 ) + D1′′ (ξk )
+                         =D1k D2′ (αk+1 ) + D1k D2′′ (αk ) + D1′ D1k (αk+1 )
+                           + D1′ D1′′ (ηk ) + D1′′ (ξk )
+                         =D1′′ (ξ − D1k (αk ) − D1′ (ηk ))
+                                                                n−1
+Thus ξk = D1k (αk ) + D1′ (ηk ) + D1′′ (ηk−1 ) for some ηk−1 ∈ C1,k−1 . This holds until
+k = 1 in which case we show
+                           0 =D1k (ϕ2 ) + D1′ (ξ2 ) + D1′′ (ξ1 )
+                              =D1k D2′′ (α1 ) + D1′ D1′′ (η1 ) + D1′′ (ξ1 )
+                              =D1′′ (ξ1 − D1k (α1 ) − D1′ (η1 )).
+However, D1′′ is injective when k = 1 so ξ1 = D1k (α1 ) + D1′ (η1 ).
+12BODIN, DECLEENE, HAGER, OTTO, PENKAVA, PHILLIPSON, STEINBACH, AND WEBER
+
+
+  When k = 0 a separate technique is required. We begin by showing that λ1
+commutes with the Da operators.
+             D2 (λ1 ϕI2 ) =ϕ1I2
+                            2   + (−1)I ϕ21I
+                                         2   + (−1)I ϕI2 ψ222 + (−1)I+1 ϕ21I
+                                                                         2
+
+                            + (−1)I λ1 ϕI2 ψ121 + (−1)I+1 ϕ12I
+                                                           2   + (−1)I λ1 ϕI2 ψ112
+                       =λ1 D2 (ϕI2 )
+                                                                            k
+The same proof will hold for D1 λ1 = λ1 D1 . This implies that λ1 commutes with
+Da and notice that
+                                              k
+                                          λ1 : Can →C n
+                                                   ˜ a,0,k
+      Similar to before we can write ϕ0 and ξ0 as,
+                               ϕ0 =ϕ0,2 + · · · + ϕ0,n−1 + ϕ0,S
+                                  ξ0 =ξ0,2 + · · · + ξ0,n−1 + ξ0,S
+                 n−k                      k
+      Let ϕ′k ∈ C2,k be such that λ1 ϕ′k = ϕ0,k . Now we rewrite our condition on ϕ0
+as,
+                                                                     k
+                    D2 (ϕ0 ) = 0 ⇒ 0 = D2 (ϕ0,k ) = max λ1 D2 (ϕ′k ).
+                                                             k
+
+Since we pulled out the maximum number of 1’s, then if ϕ′k 6∈ C20 then ϕ′k has a
+                                        n
+leading 2, and since H(D2 ) = 0 on C2,k≥1 and P2n we can conlclude that ϕ′k =
+                          n−k
+D2 (α′k ) for some α′k ∈ C2,k and thus,
+                                              ϕ0 = D(α0 ).
+This means we are left only with the term ϕ0,S from ϕ.
+                                   n−k             k                              n−1
+   Now consider ξ0 , define ξk′ ∈ C1,k by ξ0,k = λ1 ξk′ . We want to find η0,k ∈ C1,0,k
+such that
+                           ξ0,1 =D10 (α0,k≥1 ) + D1 (η0,1 ) + D1k (α0,1 )
+                       ξ0,k≥2 =D10 (α0,k−1 ) + D1 (η0,k ) + D1k (α0,k )
+However, we’ve already chosen our α’s, so we really want
+                       D1 (η0,1 ) =ξ0,1 − D10 (α0,k≥1 ) − D1k (α0,1 )
+                       D1 (η0,k ) =ξ0,k≥2 − D10 (α0,k−1 ) − D1k (α0,k )
+      For k ≥ 2 we have
+                      0 =D10 (ϕ0,k−1 ) + D1k (ϕ0.k ) + D1 (ξ0,k )
+                          =D10 D2 (α0,k−1 ) + D1k D2 (α0,k ) + D1 (ξ0,k )
+                          =D1 (ξ0,k − D10 (α0,k−1 ) − D1k (α0,k ))
+                                      k
+                          = max λ1 D1 (ξk′ − D10 (α′k−1 ) − D1k (α′k )).
+                              k
+                                                                            n−k
+By an argument similar to the ϕ0 , if ξ0′ 6∈ C10 then we can find an ηk′ ∈ C1,k such
+      ′      0   ′      k   ′            ′
+that ξk = D1 (αk−1 ) + D1 (αk ) + D1 (ηk ), more specifically if k ≥ 2 we can find
+η0,k≥2 such that
+                      ξ0,k≥2 = D10 (α0,k−1 ) + D1k (α0,k ) + D1 (η0,k )
+   THE MODULI SPACE OF COMPLEX TWO DIMENSIONAL ASSOCIATIVE ALGEBRAS 13
+
+
+  If k = 1 then we have
+0 =D1k (ϕ0,1 ) + D10 (ϕk≥2 ) + D1 (ξ0,1 )
+  =D1k D2 (α0,1 ) + D10 D2 (αk≥2 ) + D1 (ξ0,1 )
+  = − D1 D1k (α0,1 ) − D1 D10 (αk≥2 ) + D1 (ξ0,1 ) =       D1 (ξ0,1 − D1k (α0,1 ) − D10 (αk≥2 ))
+Thus we can write
+                       ξ0,1 = D10 (α0,k≥2 ) + D1 (η0,1 ) + D1k (α0,1 )
+                 n−1
+for some η0,1 ∈ C2,0,1 .
+   Finally consider the spaces S2n and S1n . To begin we need to be more specific
+about the action of the coboundary operator on these spaces.
+                                           n+1
+                               n       2ϕ11 , n odd
+                          D(ϕ12 ) =
+                                       0,        n even
+                                  n
+                            D(ϕ11 ) =0
+                       ˜ 1n+1 . Thus we obtain the diagram in Figure 1. The spaces
+When n is odd D : S2n →S
+which are boxed are isolated spaces that go to zero, or contribute cohomology. Thus
+we see the cohomology is given by
+                              
+                               ψ2n, ψ1 , n = 0
+                       Hn =      φ1 ,     n odd
+                               11n
+                                 φ2 ,     n 6= 0 and n even
+
+
+                                       S20          S10
+                                          ??
+                                            ??0
+                                               ?? 0
+                                                 ? 
+                                        2
+                                       S2           S12
+                                          ??
+                                            ??∼
+                                               ?? 0
+                                                 ? 
+                                        1
+                                       S2           S11
+                                          ??
+                                            ??0
+                                               ?? 0
+                                                 ? 
+                                        3
+                                       S2           S23
+                                          >>
+                                            >> ∼
+                                                >>  0
+                                              >>
+                                                   >
+                                                      ..
+                                                       .
+
+                                       Figure 1.
+
+5.6. d6 = ψ122 . For case six, the methods employed in the previous cases completely
+fail, and as a result, a different method is necessary. Once again, we begin by
+computing the bracket of d with a general element in C2n and C1n .
+                                         I+1 2I
+                      D(ϕI2 ) = ϕI2
+                                 1 + (−1)   ϕ1 + (−1)I ϕI2 ϕ22
+                                                            1
+
+                      D(ϕI1 ) = (−1)I ϕI1 ϕ22
+                                           1
+14BODIN, DECLEENE, HAGER, OTTO, PENKAVA, PHILLIPSON, STEINBACH, AND WEBER
+
+
+Therefore, we have decompositions
+                        D = D2 + D1 : C2n → C2n+1 ⊕ C1n+1
+                                        D : C1n → C1n+1
+Note that D1 is injective and that
+                             D22 = 0,       D1 D2 = −DD1 .
+  Thus D2 is a coboundary operator on C2n , giving a cohomology H2n = H n (D2 ).
+We first compute this cohomology, and use it to compute the cohomology in general.
+Define the Decleene map θ = λ21 + λ12 . Then we claim that θ commutes with D2
+on C2n , and with D on C1n . To see this, note that
+        D2 θ(ϕI2 ) = D2 (ϕ21I
+                          2   + ϕ12I
+                                 2 )
+
+               =(−1)I+1 ϕ222I
+                         2    + (−1)I ϕ222I
+                                       2    (−1)I λ21 ϕI2 ψ122 + (−1)I ϕI2 ψ222
+               =θD2 (ϕI2 )
+The proof that the DeCleene map commutes with D on C1n is similar. In fact, note
+that the action of D on C1n is essentially the same as D2 on C2n .
+  Next, note that if ϕ is a D2 -coboundary, then every term in ϕ must have a
+double 2. Therefore, any D2 -cocycle which has a term without a double 2 must
+be nontrivial. In particular, the 0-cocycle ϕ2 and the 2-cocycle ϕ22 are nontrivial
+D2 -cocycles. Define the Decleene cocycle Chn2 and Chn1 by
+                  Ch2n   n
+                    2 = θ ϕ2 ,                       Ch2n+1
+                                                       2    = θn ϕ22 ,
+                  Ch2n   n
+                    1 = θ ϕ1 ,                       Ch2n+1
+                                                       1    = θn ϕ21 .
+Then Chn2 is a nontrivial D2 -cocycle. Also Chn1 is nontrivial if we consider only the
+cohomology of D restricted only to the F space. We shall discuss later when it is
+a nontrivial cocycle on the whole space C n = C1n ⊕ C2n .
+   Let B2n be the space of D2 n-coboundaries, Z2n be the n-cocycles, zn = dim(Z2n ),
+bn = dim(B2n ) and hn = dim H2n . Then hn = zn − bn and zn + bn+1 = 2n . Because
+there is a nontrivial Decleene cocycle in every degree, we know that hn ≥ 1. We
+wish to show that hn = 1.
+   To see this, note that θn : B n → B n+1 is injective, D2 ◦ λ1 : C2n → B n+1 is
+also injective, and the images of these operators are independent subspaces. As a
+consequence, we must have bn+1 ≥ bn + 2n . We will show that bn + bn+1 ≥ 2n − 1
+for n ≥ 0. Since b0 = b1 = 0, and b1 = 1 by direct computation, the formula holds
+for n ≤ 2. Suppose it holds for k < n, and that n ≥ 2. Then
+       bn + bn+1 ≥ bn−2 + 2n−2 + bn−1 + 2n−1 ≥ 2n−2 + 2n−2 + 2n−1 = 2n .
+Thus, by induction, the formula holds for all n. Using this formula, we obtain
+             1 ≤ hn = zn − bn = 2n − bn+1 − bn ≤ 2n − (2n − 1) = 2.
+   First, let us say that Chn2 extends to a D-cocycle if there is some η ∈ C1n such
+that Chn2 +η is a D-cocycle. If Chn2 extends, then let Chn = Chn2 +η be some
+arbitrary extension of Chn2 .
+   Suppose that D(ϕ+ξ) = 0 for some ϕ ∈ C2n and ξ ∈ C1n . Then D1 (ϕ)+D(ξ) = 0
+and D2 (ϕ) = 0. In fact, the second equation follows from the first one. For, suppose
+the first equality holds. Then
+                        D1 D2 (ϕ) = −DD1 (ϕ) = D1 (ξ) = 0.
+   THE MODULI SPACE OF COMPLEX TWO DIMENSIONAL ASSOCIATIVE ALGEBRAS 15
+
+
+Using the fact that D1 is injective, we see that D2 (ϕ) = 0. Now we can write
+ϕ = a Chn2 +D2 (α) for some α ∈ C2n−1 , because we know that hn = 1.
+  Note that if Chn2 does not extend to a D-cocycle, then a = 0. This is because
+                         0 = D1 (ϕ) + D(ξ)
+                          = D1 (a Chn2 ) + D1 D2 (α) + D(ξ)
+                          = D1 (a Chn2 ) − DD1 (α) + D(ξ)
+                          = D1 (a Chn2 ) − D(D1 (α) − ξ)),
+so that if a 6= 0 we have D1 (Chn2 ) = D(η), where η = a1 (D1 (α) − ξ). Next, we claim
+that ϕ + ξ = b Chn1 +D(α + β) for some β ∈ C1n−1 . To see this, first suppose that
+a = 0. Then
+     0 = D(ϕ + ξ) = D1 D2 (α) + D(ξ) = −D(D1 (α) + D(ξ) = D(ξ − D1 (α)).
+Thus ξ − D1 (α) is a D-cocycle lying in C1n , which means it can be written in the
+form ξ − D1 (α) = b Chn1 +D(β) for some β ∈ C1n−1 . But this means ϕ + ξ =
+b Chn1 +D(α + β), as desired.
+   On the other hand, if a 6= 0 then a Chn2 = a Chn +aη, where η ∈ C1n−1 , so
+ϕ = a Chn +aη + D2 (α), and then
+         0 = D(ϕ + ξ) = D(aη) + D1 D2 (α) + D(ξ) = D(ξ + aη − D1 (α)).
+Thus in this case, we can express ξ + aη − D1 (α) = b Chn1 +D(β), so we obtain
+                ϕ + ξ = a Chn +aη + ξ = a Chn +b Chn1 +D(α + β).
+From the equation above, it follows that the dimension of H n is at most 1, de-
+pending on whether Chn2 extends to a D-cocycle and whether Chn1 is a nontrivial
+cocycle.
+  Now we show that the non triviality of Chnf is linked to the whether or not we
+can extend Ch2n−1 .
+  Suppose Chn1 is trivial, ie. Chn1 = D(ϕ + ξ) for some ϕ ∈ C2n−1 , ξ ∈ C1n−1 .
+D2 (ϕ) = 0 so ϕ = a Ch2n−1 +D2 (α) for some α ∈ C2n−1 . If Ch2n−1 extends, so
+Ch2n−1 = Chn−1 +η then
+               Chn1 = D1 (ϕ) + D(ξ) = aD(η) + D1 D2 (α) + D(ξ)
+                    = D(η) − DD1 (α) + D(ξ) = D(ξ + η − D1 (α)).
+But then Chn1 is a coboundary in the C1n space, which is impossible. Thus if Chn1
+is trivial, Ch2n−1 does not extend to a D-cocycle.
+    On the other hand, suppose Ch2n−1 does not extend to a D-cocycle. Then
+D1 (Ch2n−1 ) is a D-cocycle, lying in C1n , which is nontrivial in terms of the D-
+cohomology restricted to C1n , so we must have D1 (Ch2n−1 ) = a Chn1 +D(β) for
+some β ∈ C1n−1 , where a 6= 0. But then Chn1 = D( a1 (Ch2n−1 −β)), and therefore
+Chn1 is trivial.
+   We now show that the Chn1 is non-trivial when n is both even and odd. First
+when n = 2 mod 1 suppose that Chn1 = D(ϕ + ξ), where ϕ ∈ C2n−1 and ξ ∈ C1n−1 .
+Since we also want ϕ to be a D2 cocylce, we conclude that ϕ = a Ch2n−1 +D2 (α)
+                                                                          n−1
+                                                                   (21)    2 2
+for some α ∈ C2n−1 . Since Chn1 contains terms of the form ϕ1          then, by
+assumption, we must have this term appear in D1 (ϕ) = aD1 (Ch2n−1 ) + D1 D2 (α).
+16BODIN, DECLEENE, HAGER, OTTO, PENKAVA, PHILLIPSON, STEINBACH, AND WEBER
+
+
+Clearly this term won’t appear in D1 D2 (α), and D1 (Ch2n−1 ) will produce two terms
+of the proper form but of opposite sign. So Chn1 must be non-trivial.
+   Now assume n = 0 mod 2. Following the same lines as the previous arguement,
+                                                                  n                       n
+                                                         (21) 2                       (12) 2
+we see Chn1 will contain terms of the form ϕ1    and ϕ1   . But Ch2n−1 , will have
+                                                        n
+no terms with a 1 on the edge and no double 2. Thus Ch1 must be non-trivial.
+  We are able to conclude that hn (d) = 2 for all n.
+
+                         6. Infinitesimal Deformations
+   To compute the infinitesimal deformations we only need consider cohomology
+in degree two. That leaves only d2 , d5 and d6 ; each of which will be considered
+separately.
+
+6.1. d2 . The cohomology of d2 is given by ψ111 . We determine that
+                                    dt = ψ222 + tψ111
+is isomorphic to d1 when t 6= 0.
+
+6.2. d5 . The cohomology of d5 is given by ψ211 . We determine that
+                             dt = ψ222 + ψ121 + ψ112 + tψ211
+is isomorphic to d1 when t 6= 0.
+
+6.3. d6 . The cohomology of d6 is given by ψ221 + ψ212 + ψ111 and ψ121 + ψ112 . We
+determine that
+                  dt = ψ122 + t2 (ψ221 + ψ212 + ψ111 ) + t1 (ψ121 + ψ112 )
+                                                                           3t11
+is isomorphic to d2 when t11 = t2 , to d2 when t12 =                        4 , and when t2 and t1 are not
+both zero to d1 .
+
+                             7. Versal Deformations
+   In this case the versal deformations coincide exactly with the infinitesimal de-
+formations. This can be seen be taking the bracket of the infinitesimal deformation
+with itself. If the result is zero then the deformations coincide.
+
+7.1. Diagram of Deformations. For a visual of the deformations we provide
+Figure 2.
+
+
+                                                                  •d6
+                                                        ? ?          _ _
+                                                                                
+                            •d3     •d4     d2
+                                                 •                                  •d5
+                                                          _ _         ? ?
+                                                                   
+                                                                  •d1
+
+
+        Figure 2. Infinitesimal and Versal deformations of an 0|2-
+        dimensional vector space.
+   THE MODULI SPACE OF COMPLEX TWO DIMENSIONAL ASSOCIATIVE ALGEBRAS 17
+
+
+                                        References
+ 1. A. Bodin, D. Fialowski and M. Penkava, Classification and versal deformations of L∞ algebras
+    on a 2|1-dimensional space, Homology, Homotopy and its Applications 7 (2005), no. 2, 55–86,
+    math.QA/0401025.
+ 2. D. Bodin, C. DeCleene, W. Hager, C. Otto, M. Penkava, M. Phillipson, R. Steinbach, and
+    E. Weber, The moduli space of 1|1-dimensional complex associative algebras, preprint, 2008.
+ 3. A. Fialowski and M. Penkava, Deformation theory of infinity algebras, Journal of Algebra
+    255 (2002), no. 1, 59–88, math.RT/0101097.
+ 4.         , Examples of infinity and Lie algebras and their versal deformations, Banach Center
+    Publications 55 (2002), 27–42, math.QA/0102140.
+ 5.         , Strongly homotopy Lie algebras of one even and two odd dimensions, Journal of
+    Algebra 283 (2005), 125–148, math.QA/0308016.
+ 6.         , Versal deformations of three dimensional Lie algebras as L∞ algebras, Communica-
+    tions in Contemporary Mathematics 7 (2005), no. 2, 145–165, math.RT/0303346.
+ 7.         , Deformations of four dimensional Lie algebras, Communication in Contemporary
+    Mathematics 9 (2007), no. 1, 41–79, math.RT/0512354.
+ 8.         , Extensions of L∞ algebras on a 2|1-dimensional space, Forum Mathematicum (2007),
+    math.QA/0403302.
+ 9.         , Examples of miniversal deformations of infinity algebras, Forum Mathematicum (to
+    appear), math.RT/0510325.
+10. M. Gerstenhaber, The cohomology structure of an associative ring, Annals of Mathematics
+    78 (1963), 267–288.
+11.         , On the deformations of ringe and algebras I, Annals of Mathematics 79 (1964),
+    59–103.
+12.         , On the deformations of ringe and algebras II, Annals of Mathematics 84 (1966),
+    1–19.
+13.         , On the deformations of ringe and algebras III, Annals of Mathematics 88 (1968),
+    1–34.
+14.         , On the deformations of ringe and algebras IV, Annals of Mathematics 99 (1974),
+    257–276.
+15. G. Hochschild, On the cohomology groups of an associative algebra, Annals of Mathematics
+    46 (1945), 58–67.
+16. M. Mulase and M. Penkava, Ribbon graphs, quadratic differentials on Riemann surfaces,
+    and algebraic curves defined over Q, Asian Journal of Mathematics 2 (1998), 875–920,
+    math-ph/9811024.
+17. C. Otto and M. Penkava, The moduli space of 3-dimensional Lie algebras, Algebra and its
+    Applications, 2007, math.QA/0510207, pp. 255–269.
+18. M. Penkava and A. Schwarz, On some algebraic structures arising in string theory, Per-
+    spectives in Mathematical Physics (R Penner and S. Yau, eds.), International Press, 1994,
+    pp. 219–227.
+19.         , A∞ algebras and the cohomology of moduli spaces, Dynkin Seminar, vol. 169, Amer-
+    ican Mathematical Society, 1995, pp. 91–107.
+20. M. Penkava and P. Vanhaecke, Deformation quantization of polynomial Poisson algebras,
+    Journal of Algebra (2000), no. 227, 365–393.
+21. J.D. Stasheff, The intrinsic bracket on the deformation complex of an associative algebra,
+    Journal of Pure and Applied Algebra 89 (1993), 231–235.
+18BODIN, DECLEENE, HAGER, OTTO, PENKAVA, PHILLIPSON, STEINBACH, AND WEBER
+
+
+  Derek Bodin, University of Minnesota, Minneapolis, MN 55455
+  E-mail address: bodin@cs.umn.edu
+
+  Chris DeCleene, University of Wisconsin-Eau Claire, Eau Claire, WI 54702-4004
+  E-mail address: cdecleene@gmail.com
+
+  William Hager, University of Wisconsin, Eau Claire, WI 54702-4004
+
+  Carolyn Otto, Rice University, Houston, TX 77005-1827
+  E-mail address: cotto@rice.edu
+
+  Michael Penkava, University of Wisconsin-Eau Claire, Eau Claire, WI 54702-4004
+  E-mail address: penkavmr@uwec.edu
+
+  Mitch Phillipson, University of Wisconsin-Eau Claire, Eau Claire, WI 54702-4004
+  E-mail address: phillima@uwec.edu
+
+  Ryan Steinbach, University of Wisconsin-Madison, Madison, WI 53706-1796
+  E-mail address: rsteinbach@wisc.edu
+
+  Eric Weber, University of Wisconsin-Eau Claire, Eau Claire, WI 54702-4004
+  E-mail address: webered@uwec.edu
+

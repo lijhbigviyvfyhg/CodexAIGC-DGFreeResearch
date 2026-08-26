@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0.0",
+  "command": "python CodexAIGC.classify_minimal_f3_112.py",
+  "check_command": "python CodexAIGC.classify_minimal_f3_112.py --check",
+  "files": {
+    "CodexAIGC.classify_minimal_f3_112.py": {
+      "sha256": "a51f4e4aed66943e64b577d4bac907023c0ac7aee3ef1f0fbd8c32ad207ff8e4",
+      "bytes": 53607
+    },
+    "CodexAIGC.f3_minimal_classification.json": {
+      "sha256": "e3281f01c26990031393e2cafa4d2b90aa1f178c5808f8e2627b3f236e5d2695",
+      "bytes": 334690
+    },
+    "CodexAIGC.f3_minimal_classification.zh-CN.md": {
+      "sha256": "042a1b9763e3a691ea4aec29a65e2188cc6f71f4e8a014f3118e9a397cfcb073",
+      "bytes": 5144
+    },
+    "CodexAIGC.summary.json": {
+      "sha256": "47e5922d7816d1db710d60eb5a24d3ffedfdf312e48f114e6a205109ee623523",
+      "bytes": 2627
+    }
+  }
+}

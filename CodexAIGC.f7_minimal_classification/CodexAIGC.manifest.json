@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "command": "python CodexAIGC.classify_f7_112.py",
+  "check_command": "python CodexAIGC.classify_f7_112.py --check",
+  "files": {
+    "CodexAIGC.classify_f7_112.py": {
+      "sha256": "045ee87033c89b79d20edf06b35cb17b33a45806530d453862e19f3ef6832959",
+      "bytes": 49954
+    },
+    "CodexAIGC.verify_f7_112.py": {
+      "sha256": "109bafa4a9a567d146f34f213e28a83bb9a4e24245da82b6c5add06df05ecc84",
+      "bytes": 8442
+    },
+    "CodexAIGC.independent_f7_burnside.py": {
+      "sha256": "24aaa8b9b047f99b84b50142189b412cb551f028fd83dcf93674fae76b70922b",
+      "bytes": 28978
+    },
+    "CodexAIGC.independent_f7_burnside.json": {
+      "sha256": "56e797d1f09ec6407f1a569f4b20ca18200aef0a994992ca1eb526b62bf0e585",
+      "bytes": 34159
+    },
+    "CodexAIGC.f7_minimal_classification.json": {
+      "sha256": "f121282c7f18db63dd886c053ff64433d5dd708dfd1656b4ffb589f877457ae9",
+      "bytes": 322349
+    },
+    "CodexAIGC.summary.json": {
+      "sha256": "9fe328b4aab92f43cc1c810ccf99d7c32b82d4d823c2f51ba826a0ccc3550ebb",
+      "bytes": 2767
+    },
+    "CodexAIGC.f7_minimal_classification.zh-CN.md": {
+      "sha256": "8a04c0ca68c975d2ceda6adf3ecb17a8ef5eb6e784536c24f953a664043fe55e",
+      "bytes": 4362
+    }
+  }
+}

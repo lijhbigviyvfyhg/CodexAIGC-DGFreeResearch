@@ -1,0 +1,2803 @@
+                                            A LUNA ÉTALE SLICE THEOREM FOR ALGEBRAIC STACKS
+
+                                                                 JAROD ALPER, JACK HALL, AND DAVID RYDH
+
+
+                                                     Abstract. We prove that every algebraic stack, locally of ﬁnite type over an
+                                                     algebraically closed ﬁeld with aﬃne stabilizers, is étale-locally a quotient stack
+arXiv:1504.06467v3 [math.AG] 18 Jan 2021
+
+
+
+
+                                                     in a neighborhood of a point with linearly reductive stabilizer group. The
+                                                     proof uses an equivariant version of Artin’s algebraization theorem proved in
+                                                     the appendix. We provide numerous applications of the main theorems.
+
+
+
+
+                                                                                  1. Introduction
+                                              Quotient stacks form a distinguished class of algebraic stacks which provide
+                                           intuition for the geometry of general algebraic stacks. Indeed, equivariant algebraic
+                                           geometry has a long history with a wealth of tools at its disposal. Thus, it has long
+                                           been desired—and more recently believed [Alp10, AK16]—that certain algebraic
+                                           stacks are locally quotient stacks. This is fulﬁlled by the main result of this article:
+                                           Theorem 1.1. Let X be a quasi-separated algebraic stack, locally of finite type over
+                                           an algebraically closed field k, with affine stabilizers. Let x ∈ X(k) be a point and
+                                           H ⊆ Gx be a subgroup scheme of the stabilizer such that H is linearly reductive and
+                                           Gx /H is smooth (resp. étale). Then there exists an affine scheme Spec A with an
+                                           action of H, a k-point w ∈ Spec A fixed by H, and a smooth (resp. étale) morphism
+                                                                                           
+                                                                        f : [Spec A/H], w → (X, x)
+                                           such that BH ∼ = f −1 (BGx ); in particular, f induces the given inclusion H → Gx
+                                           on stabilizer group schemes at w. In addition, if X has affine diagonal, then the
+                                           morphism f can be arranged to be affine.
+                                              This justiﬁes the philosophy that quotient stacks of the form [Spec A/G], where
+                                           G is a linearly reductive group, are the building blocks of algebraic stacks near
+                                           points with linearly reductive stabilizers.
+                                              In the case of smooth algebraic stacks, we can provide a more reﬁned descrip-
+                                           tion (Theorem 1.2) which resolves the algebro-geometric counterpart to the We-
+                                           instein conjectures [Wei00]—now known as Zung’s Theorem [Zun06, CF11, CS13,
+                                           PPT14]—on the linearization of proper Lie groupoids in diﬀerential geometry. Be-
+                                           fore we state the second theorem, we introduce the following notation: if X is
+                                           an algebraic stack over a ﬁeld k and x ∈ X(k) is a closed point with stabilizer
+                                           group scheme Gx , then we let Nx denote the normal space to x viewed as a Gx -
+                                           representation. If I ⊆ OX denotes the sheaf of ideals deﬁning x, then Nx = (I/I2 )∨ .
+                                           If Gx is smooth, then Nx is identiﬁed with the tangent space of X at x; see Section
+                                           3.1.
+
+                                              Date: November 23, 2020.
+                                              2010 Mathematics Subject Classiﬁcation. Primary 14D23; Secondary 14B12, 14L24, 14L30.
+                                              During the preparation of this article, the ﬁrst author was partially supported by the Australian
+                                           Research Council grant DE140101519, the National Science Foundation grant DMS-1801976 and
+                                           by a Humboldt Fellowship. The second author was partially supported by the Australian Research
+                                           Council grant DE150101799. The third author was partially supported by the Swedish Research
+                                           Council grants 2011-5599 and 2015-05554.
+                                                                                             1
+2                          J. ALPER, J. HALL, AND D. RYDH
+
+
+Theorem 1.2. Let X be a quasi-separated algebraic stack, locally of finite type over
+an algebraically closed field k, with affine stabilizers. Let x ∈ |X| be a smooth and
+closed point with linearly reductive stabilizer group Gx . Then there exists an affine
+and étale morphism (U, u) → (Nx //Gx , 0), where Nx //Gx denotes the GIT quotient,
+and a cartesian diagram
+                                                      f
+                     [Nx /Gx ], 0         [W/Gx ], w          (X, x)
+
+                                    
+
+                    (Nx //Gx , 0)          (U, u)
+such that W is affine and f is étale and induces an isomorphism of stabilizer groups
+at w. In addition, if X has affine diagonal, then the morphism f can be arranged
+to be affine.
+   In particular, this theorem implies that X and [Nx /Gx ] have a common étale
+neighborhood of the form [Spec A/Gx ].
+   The main techniques employed in the proof of Theorem 1.2 are
+     (1) deformation theory,
+     (2) coherent completeness,
+     (3) Tannaka duality, and
+     (4) Artin approximation.
+Deformation theory produces an isomorphism between the nth inﬁnitesimal neigh-
+                                                                               [n]
+borhood N[n] of 0 in N = [Nx /Gx ] and the nth inﬁnitesimal neighborhood Xx of x
+in X. It is not at all obvious, however, that the system of morphisms {f [n] : N[n] →
+X} algebraizes. We establish algebraization in two steps.
+   The ﬁrst step is eﬀectivization. To accomplish this, we introduce coherent com-
+pleteness, a key concept of the article. Recall that if (A, m) is a complete local
+ring, then Coh(A) = limn Coh(A/mn+1 ). Coherent completeness (Deﬁnition 2.1)
+                        ←−
+is a generalization of this, which is more reﬁned than the formal GAGA results of
+[EGA, III.5.1.4] and [GZB15] (see §4.4). What we prove in §2.1 is the following.
+Theorem 1.3. Let G be a linearly reductive affine group scheme over a field k.
+Let Spec A be a noetherian affine scheme with an action of G, and let x ∈ Spec A
+be a closed point fixed by G. Suppose that AG is a complete local ring. Let X =
+                      [n]
+[Spec A/G] and let Xx be the nth infinitesimal neighborhood of x. Then the natural
+functor
+                                                    
+(1.1)                        Coh(X) → lim Coh X[n]x
+                                        ←−
+                                         n
+is an equivalence of categories.
+   Tannaka duality for algebraic stacks with aﬃne stabilizers was recently estab-
+lished by the second two authors [HR19, Thm. 1.1] (also see Theorem 2.7). This
+proves that morphisms between algebraic stacks Y → X are equivalent to sym-
+metric monoidal functors Coh(X) → Coh(Y). Therefore, to prove Theorem 1.2,
+we can combine Theorem 1.3 with Tannaka duality (Corollary 2.8) and the above
+deformation-theoretic observations to show that the morphisms {f [n] : N[n] → X}
+                               b = N ×N //G Spec O
+                  b → X, where N
+eﬀectivize to fb: N                                 b N //G ,0 . The morphism fb is
+                                          x   x        x   x
+then algebraized using Artin approximation [Art69a].
+   The techniques employed in the proof of Theorem 1.1 are similar, but the
+methods are more involved. Since we no longer assume that x ∈ X(k) is a non-
+                                                                         [n]
+singular point, we cannot expect an étale or smooth morphism N[n] → Xx where
+N = [Nx /H]. Using Theorem 1.3 and Tannaka duality, however, we can produce a
+              A LUNA ÉTALE SLICE THEOREM FOR ALGEBRAIC STACKS                      3
+
+
+closed substack H      b and a formally versal morphism fb: H
+                  b of N                                     b → X. To algebraize
+fb, we apply an equivariant version of Artin algebraization (Corollary A.19), which
+we believe is of independent interest.
+    For tame stacks with ﬁnite inertia, Theorem 1.1 is one of the main results of
+[AOV08]. The structure of algebraic stacks with inﬁnite stabilizers has been poorly
+understood until the present article. For algebraic stacks with inﬁnite stabilizers
+that are not—or are not known to be—quotient stacks, Theorems 1.1 and 1.2 were
+only known when X = Mss     g,n is the moduli stack of semistable curves. This is
+the central result of [AK16], where it is also shown that f can be arranged to be
+representable. For certain quotient stacks, Theorems 1.1 and 1.2 can be obtained
+using traditional methods in equivariant algebraic geometry, see §4.2 for details.
+1.1. Some remarks on the hypotheses. We mention here several examples il-
+lustrating the necessity of some of the hypotheses of Theorems 1.1 and 1.2.
+Example 1.4. Some reductivity assumption of the stabilizer Gx is necessary in
+Theorem 1.1. For instance, consider the group scheme G = Spec k[x, y]xy+1 →
+A1 = Spec k[x] (with multiplication deﬁned by y 7→ xyy ′ + y + y ′ ), where the
+generic ﬁber is Gm but the ﬁber over the origin is Ga . Let X = BG and x ∈ |X|
+be the point corresponding to the origin. There does not exist an étale morphism
+([W/Ga ], w) → (X, x), where W is an algebraic space over k with an action of Ga .
+Example 1.5. It is essential to require that the stabilizer groups are aﬃne in a
+neighborhood of x ∈ |X|. For instance, let X be a smooth curve and let E → X
+be a group scheme whose generic ﬁber is a smooth elliptic curve but the ﬁber over
+a point x ∈ X is isomorphic to Gm . Let X = BE. There is no étale morphism
+([W/Gm ], w) → (X, x), where W is an aﬃne k-scheme with an action of Gm .
+Example 1.6. In the context of Theorem 1.1, it is not possible in general to ﬁnd
+a Zariski-local quotient presentation of the form [Spec A/Gx ]. Indeed, if C is the
+projective nodal cubic curve with Gm -action, then there is no Zariski-open Gm -
+invariant aﬃne neighborhood of the node. If we view C (Gm -equivariantly) as the
+Z/2Z-quotient of the union of two P1 ’s glued along two nodes, then after removing
+one of the nodes, we obtain a (non-ﬁnite) étale morphism [Spec(k[x, y]/xy)/Gm ] →
+[C/Gm ] where x and y have weights 1 and −1. This is in fact the unique such
+quotient presentation (see Remark 4.18).
+   The following two examples illustrate that in Theorem 1.1 it is not always pos-
+sible to obtain a quotient presentation f : [Spec A/Gx ] → X, such that f is repre-
+sentable or separated without additional hypotheses; see also Question 1.10.
+Example 1.7. Consider the non-separated aﬃne line as a group scheme G → A1
+whose generic ﬁber is trivial but the ﬁber over the origin is Z/2Z. Then BG admits
+an étale neighborhood f : [A1 /(Z/2Z)] → BG which induces an isomorphism of
+stabilizer groups at 0, but f is not representable in a neighborhood.
+Example 1.8. Let Log (resp. Log al ) be the algebraic stack of log structures (resp.
+aligned log structures) over Spec k introduced in [Ols03] (resp. [ACFW13]). Let
+r ≥ 2 be an integer and let Nr be the free log structure on Spec k. There is an étale
+neighborhood [Spec k[Nr ]/(Grm ⋊Sr )] → Log of Nr which is not representable. Note
+that Log does not have separated diagonal. Similarly, there is an étale neighbor-
+hood [Spec k[Nr ]/Grm ] → Log al of Nr (with the standard alignment) which is repre-
+sentable but not separated. Because [Spec k[Nr ]/Grm ] → Log al is inertia-preserving,
+Log al has aﬃne inertia and hence separated diagonal; however, the diagonal is not
+aﬃne. In both cases, this is the unique such quotient presentation (see Remark
+4.18).
+4                          J. ALPER, J. HALL, AND D. RYDH
+
+
+1.2. Generalizations. Using similar arguments, one can in fact establish a gen-
+eralization of Theorem 1.1 to the relative and mixed characteristic setting. This
+requires developing some background material on deformations of linearly reduc-
+tive group schemes, a more general version of Theorem 1.3 and a generalization of
+the formal functions theorem for good moduli spaces. To make this article more
+accessible, we have decided to postpone the relative statement until the follow-up
+article [AHR19].
+   If Gx is not reductive, it is possible that one could ﬁnd an étale neighborhood
+([Spec A/ GLn ], w) → (X, x). However, this is not known even if X = Bk[ǫ] Gǫ where
+Gǫ is a deformation of a non-reductive algebraic group [Con10].
+   In characteristic p, the linearly reductive hypothesis in Theorems 1.1 and 1.2
+is quite restrictive. Indeed, a smooth aﬃne group scheme G over an algebraically
+closed ﬁeld k of characteristic p is linearly reductive if and only if G0 is a torus and
+|G/G0 | is coprime to p [Nag62]. We ask however:
+Question 1.9. Does a variant of Theorem 1.1 remain true if “linearly reductive”
+is replaced with “reductive”?
+   We remark that if X is a Deligne–Mumford stack, then the conclusion of Theorem
+1.1 holds. We also ask:
+Question 1.10. If X has separated (resp. quasi-affine) diagonal, then can the mor-
+phism f in Theorems 1.1 and 1.2 be chosen to be representable (resp. quasi-affine)?
+   If X does not have separated diagonal, then the morphism f cannot necessarily
+be chosen to be representable; see Examples 1.7 and 1.8. We answer Question 1.10
+aﬃrmatively when X has aﬃne diagonal (Proposition 3.2) or is a quotient stack
+(Corollary 3.3), or when H is diagonalizable (Proposition 3.4).
+
+1.3. Applications. Theorems 1.1 and 1.2 yield a number of applications to old
+and new problems.
+
+Immediate consequences. Let X be a quasi-separated algebraic stack, locally of ﬁnite
+type over an algebraically closed ﬁeld k with aﬃne stabilizers, and let x ∈ X(k) be
+a point with linearly reductive stabilizer Gx .
+    (1) There is an étale neighborhood of x with a closed embedding into a smooth
+        algebraic stack.
+    (2) There is an étale-local description of the cotangent complex LX/k of X in
+        terms of the cotangent complex LW/k of W = [Spec A/Gx ]. If x ∈ |X| is a
+        smooth point (so that W can be taken to be smooth) and Gx is smooth,
+        then LW/k admits an explicit description. If x is not smooth but Gx is
+        smooth, then the [−1, 1]-truncation of LW/k can be described explicitly by
+        appealing to (1).
+    (3) For any representation V of Gx , there exists a vector bundle over an étale
+        neighborhood of x extending V .
+    (4) If Gx is smooth, then there are Gx -actions on the formal miniversal de-
+                           d
+        formation space Def(x)    of x and its versal object, and the Gx -invariants
+           d
+        of Def(x)  is the completion of a ﬁnite type k-algebra. This observation is
+        explicitly spelled out in Remark 4.17.
+    (5) Any specialization y     x of k-points is realized by a morphism [A1 /Gm ] →
+        X. This follows by applying the Hilbert–Mumford criterion to an étale
+        quotient presentation constructed by Theorem 1.1.
+
+Local applications. The following consequences of Theorems 1.1 and 1.2 to the local
+geometry of algebraic stacks will be detailed in Section 4:
+              A LUNA ÉTALE SLICE THEOREM FOR ALGEBRAIC STACKS                       5
+
+
+    (1) a generalization of Sumihiro’s theorem on torus actions to Deligne–Mumford
+        stacks (§4.1), conﬁrming an expectation of Oprea [Opr06, §2];
+    (2) a generalization of Luna’s étale slice theorem to non-aﬃne schemes (§4.2);
+    (3) the existence of equivariant miniversal deformation spaces for singular curves
+        (§4.3), generalizing [AK16];
+    (4) the étale-local quotient structure of a good moduli space (§4.4), which in
+        particular establishes formal GAGA for good moduli space morphisms, re-
+        solving a conjecture of Geraschenko–Zureick-Brown [GZB15, Conj. 32];
+    (5) the existence of coherent completions of algebraic stacks at points with
+        linearly reductive stabilizer (§4.5);
+    (6) a criterion for étale-local equivalence of algebraic stacks (§4.6), extending
+        Artin’s corresponding results for schemes [Art69a, Cor. 2.6];
+    (7) the resolution property holds étale-locally for algebraic stacks near a point
+        whose stabilizer has linearly reductive connected component (§4.7), which
+        in particular provides a characterization of toric Artin stacks in terms of
+        stacky fans [GS15, Thm. 6.1].
+
+Global applications. In Section 5, we provide the following global applications:
+    (1) compact generation of derived categories of algebraic stacks (§5.1);
+    (2) a criterion for the existence of a good moduli space (§5.2), generalizing
+        [KM97, AFS17];
+    (3) algebraicity of stacks of coherent sheaves, Quot schemes, Hilbert schemes,
+        Hom stacks and equivariant Hom stacks (§5.3);
+    (4) a short proof of Drinfeld’s results [Dri13] on algebraic spaces with a Gm -
+        action and a generalization to Deligne–Mumford stacks with Gm -actions
+        (§5.4); and
+    (5) Bialynicki-Birula decompositions for separated Deligne–Mumford stacks
+        (§5.5).
+We also note that Theorem 1.1 was applied recently by Toda to resolve a wall-
+crossing conjecture for higher rank DT/PT invariants by Toda [Tod20].
+
+1.4. Leitfaden. The logical order of this article is as follows. In Section 2 we prove
+the key coherent completeness result (Theorem 1.3). In Appendix A we state Artin
+approximation and prove an equivariant version of Artin algebraization (Corollary
+A.19). These techniques are then used in Section 3 to prove the main local structure
+theorems (Theorems 1.1 and 1.2). In Sections 4 and 5 we give applications to the
+main theorems.
+
+1.5. Notation. An algebraic stack X is quasi-separated if the diagonal and the
+diagonal of the diagonal are quasi-compact. An algebraic stack X has affine sta-
+bilizers if for every ﬁeld K and point x : Spec K → X, the stabilizer group Gx is
+aﬃne. If X is an algebraic stack and Z ⊆ X is a closed substack, we will denote by
+  [n]
+XZ the nth nilpotent thickening of Z ⊆ X (i.e., if I ⊆ OX is the ideal sheaf deﬁning
+            [n]
+Z, then XZ → X is deﬁned by In+1 ). If x ∈ |X| is a closed point, then the nth
+infinitesimal neighborhood of x is the nth nilpotent thickening of the inclusion of
+the residual gerbe Gx → X.
+    Recall from [Alp13] that a quasi-separated and quasi-compact morphism f : X →
+Y of algebraic stacks is cohomologically affine if the push-forward functor f∗ on
+the category of quasi-coherent OX -modules is exact. If Y has quasi-aﬃne diag-
+onal and f has aﬃne diagonal, then f is cohomologically aﬃne if and only if
+Rf∗ : D+              +
+        QCoh (X) → DQCoh (Y) is t-exact, cf. [Alp13, Prop. 3.10 (vii)] and [HNR19,
+Prop. 2.1]; this equivalence is false if Y does not have aﬃne stabilizers [HR15,
+Rem. 1.6]. If G → Spec k is an aﬃne group scheme of ﬁnite type, then we say
+6                          J. ALPER, J. HALL, AND D. RYDH
+
+
+that G is linearly reductive if BG → Spec k is cohomologically aﬃne. A quasi-
+separated and quasi-compact morphism f : X → Y of algebraic stacks is a good
+moduli space if Y is an algebraic space, f is cohomologically aﬃne and OY → f∗ OX
+is an isomorphism.
+    If G is an aﬃne group scheme of ﬁnite type over a ﬁeld k acting on an algebraic
+space X, then we say that a G-invariant morphism π : X → Y of algebraic spaces is
+a good GIT quotient if the induced map [X/G] → Y is a good moduli space; we often
+write Y = X//G. In the case that G is linearly reductive, a G-equivariant morphism
+π : X → Y is a good GIT quotient if and only if π is aﬃne and OY → (π∗ OX )G is
+an isomorphism.
+    An algebraic stack X is said to have the resolution property if every quasi-coherent
+OX -module of ﬁnite type is a quotient of a locally free OX -module of ﬁnite type.
+By the Totaro–Gross theorem [Tot04, Gro17], a quasi-compact and quasi-separated
+algebraic stack is isomorphic to [U/ GLN ], where U is a quasi-aﬃne scheme and N
+is a positive integer, if and only if the closed points of X have aﬃne stabilizers
+and X has the resolution property. We will only use the easy implication (=⇒) in
+this article which can be strengthened as follows. If G is a group scheme of ﬁnite
+type over a ﬁeld k acting on a quasi-aﬃne scheme U , then [U/G] has the resolution
+property. This is a consequence of the following two simple observations: (1) BG
+has the resolution property; and (2) if f : X → Y is quasi-aﬃne and Y has the
+resolution property, then X has the resolution property.
+    If X is a noetherian algebraic stack, then we denote by Coh(X) the abelian
+category of coherent OX -modules.
+
+Acknowledgements. We thank Andrew Kresch for many useful conversations as
+well as Dragos Oprea and Michel Brion for some helpful comments. Finally, we
+thank the referee whose careful reading greatly improved this article.
+
+          2. Coherently complete stacks and Tannaka duality
+2.1. Coherently complete algebraic stacks. Motivated by Theorem 1.3, we
+begin this section with the following key deﬁnition.
+Deﬁnition 2.1. Let X be a noetherian algebraic stack with aﬃne stabilizers and
+                                                                                 [n]
+let Z ⊆ X be a closed substack. For a coherent OX -module F, the restriction to XZ
+is denoted Fn . We say that X is coherently complete along Z if the natural functor
+                                         [n] 
+                    Coh(X) → lim Coh XZ ,        F 7→ {Fn }n≥0
+                              ← −
+                                n
+
+is an equivalence of categories.
+   We now recall some examples of coherently complete algebraic stacks. Tradi-
+tionally, such results have been referred to as “formal GAGA” theorems.
+Example 2.2. Let A be a noetherian ring and let I ⊆ A be an ideal. Assume
+that A is I-adically complete, that is, A ≃ limn A/I n+1 . Then Spec A is coherently
+                                            ←−
+complete along Spec A/I. More generally if an algebraic stack X is proper over
+Spec A, then X is coherently complete along X×Spec A Spec A/I. See [EGA, III.5.1.4]
+for the case of schemes and [Ols05, Thm. 1.4], [Con05, Thm. 4.1] for algebraic stacks.
+Example 2.3. Let (R, m) be a complete noetherian local ring and let π : X →
+Spec R be a good moduli space of ﬁnite type. If X has the resolution property
+(e.g., X ≃ [Spec B/ GLn ], where B GLn = R), then X is coherently complete along
+π −1 (Spec R/m) [GZB15, Thm. 1.1].
+             A LUNA ÉTALE SLICE THEOREM FOR ALGEBRAIC STACKS                    7
+
+
+   Note that in the examples above, completeness was always along a substack that
+is pulled back from an aﬃne base. Theorem 1.3 is quite diﬀerent, however, as the
+following example highlights.
+Example 2.4. Let k be a ﬁeld, then the quotient stack [A1k /Gm ] has good moduli
+space Spec k. Theorem 1.3 implies that [A1k /Gm ] is coherently complete along the
+closed point BGm . In this special case, one can even give a direct proof of the
+coherent completeness (see Proposition 5.18).
+  We now prove Theorem 1.3.
+Proof of Theorem 1.3. Let m ⊂ A be the maximal ideal corresponding to x. A
+coherent OX -module F corresponds to a ﬁnitely generated A-module M with an
+action of G. Note that since G is linearly reductive, M G is a ﬁnitely generated
+AG -module [Alp13, Thm. 4.16(x)]. We claim that the following two sequences of
+AG -submodules {(mn M )G } and {(mG )n M G } of M G deﬁne the same topology, or
+in other words that
+                                                   G
+(2.1)                        M G → lim M G / mn M
+                                     ←−
+is an isomorphism of AG -modules.
+   To this end, we ﬁrst establish that
+                                  \        G
+(2.2)                                 mn M    = 0,
+                                   n≥0
+                                                                  T
+which immediately informs us that (2.1) is injective. Let N = n≥0 mn M . The
+Artin–Rees lemma implies that N = mN so N ⊗A A/m = 0. Since AG is a local
+ring, Spec A has a unique closed orbit {x}. Since the support of N is a closed
+G-invariant subscheme of Spec A which does not contain x, it follows that N = 0.
+   We next establish that (2.1) is an isomorphism if AG is artinian. In this case,
+{(mn M )G } automatically satisﬁes the Mittag-Leﬄer condition (it is a sequence of
+artinian AG -modules). Therefore, taking the inverse limit of the exact sequences
+0 → (mn M )G → M G → M G /(mn M )G → 0 and applying (2.2), yields an exact
+sequence
+                       0 → 0 → M G → lim M G /(mn M )G → 0.
+                                        ←−
+Thus, we have established (2.1) when AG is artinian.
+   To establish (2.1) in the general case, let J = (mG )A ⊆ A and observe that
+                                        n                     G
+(2.3)               M G = lim M G / mG M G = lim M/J n M ,
+                           ←−                     ←−
+since G is linearly reductive. For each n, we know that
+                                G                           G
+(2.4)                   M/J n M     = lim M G / (J n + ml )M
+                                      ←−
+                                         l
+using the artinian case proved above. Finally, combining (2.3) and (2.4) together
+with the observation that J n ⊆ ml for n ≥ l, we conclude that
+                                            G
+                        M G = lim M/J n M
+                               ←−
+                                n
+                                                         G
+                            = lim lim M G / (J n + ml )M
+                               ←−
+                                n
+                                  ← −
+                                    l
+                                              G
+                            = lim M G / ml M .
+                               ←−
+                               l
+  We now show that (1.1) is fully faithful. Suppose that G and F are coherent
+                                                           [n]
+OX -modules, and let Gn and Fn denote the restrictions to Xx , respectively. We
+need to show that
+                         Hom(G, F) → lim Hom(Gn , Fn )
+                                      ←−
+8                          J. ALPER, J. HALL, AND D. RYDH
+
+
+is bijective. Since X has the resolution property (see §1.5), we can ﬁnd locally free
+OX -modules E′ and E and an exact sequence
+                                  E′ → E → G → 0.
+This induces a diagram
+
+     0           Hom(G, F)                Hom(E, F)               Hom(E′ , F)
+
+
+
+     0        lim Hom(Gn , Fn )       lim Hom(En , Fn )        lim Hom(E′n , Fn )
+              ←−                      ←−                       ←−
+with exact rows. Therefore, it suﬃces to assume that G is locally free. In this case,
+                                                                                  
+ Hom(G, F) = Hom(OX , G∨ ⊗ F) and Hom(Gn , Fn ) = Hom OX[n] , (G∨        n ⊗ Fn ) .
+                                                                     x
+
+Therefore, we can also assume that G = OX and we need to verify that the map
+                                                         
+(2.5)                          Γ(X, F) → lim Γ X[n]
+                                                  x , Fn
+                                          ←−
+                                [n]    
+is an isomorphism. But Γ Xx , Fn = Γ(X, F)/Γ(X, mn+1        x    F) since G is linearly
+reductive, so the map (2.5) is identiﬁed with the isomorphism (2.1), and the full
+faithfulness of (1.1) follows.
+   We now prove that the functor (1.1) is essentially surjective. Let {Fn } ∈
+          [n]
+lim Coh(Xx ) be a compatible system of coherent sheaves. Since X has the res-
+←−
+olution property (see §1.5), there is a vector bundle E on X together with a sur-
+jection ϕ0 : E → F0 . We claim that ϕ0 lifts to a compatible system of morphisms
+ϕn : E → Fn for every n > 0. It suﬃces to show that for n > 0, the natural map
+Hom(E, Fn+1 ) → Hom(E, Fn ) is surjective. But this is clear: Ext1OX (E, mn+1 Fn+1 ) =
+0 since E is locally free and G is linearly reductive. It follows that we obtain an
+induced morphism of systems {ϕn } : {En } → {Fn } and, by Nakayama’s Lemma,
+each ϕn is surjective.
+   The system of morphisms {ϕn } admits an adic kernel {Kn } (see [HR19, §3.2],
+which is a generalization of [Stacks, Tag 087X] to stacks). Note that, in general,
+Kn 6= ker ϕn and Kn is actually the “stabilization” of ker ϕn (in the sense of the
+Artin–Rees lemma). Applying the procedure above to {Kn }, there is another vector
+bundle H and a morphism of systems {ψn } : {Hn } → {En } such that coker(ψn ) ∼      =
+Fn . By the full faithfulness of (1.1), the morphism {ψn } arises from a unique
+morphism ψ : H → E. Letting F       e = coker ψ, the universal property of cokernels
+proves that there is an isomorphism F   en ∼
+                                           = Fn ; the result follows.                
+
+Remark 2.5. In this remark, we show that with the hypotheses of Theorem 1.3
+                                                                             [n]
+the coherent OX -module F extending a given system {Fn } ∈ lim Coh(Xx ) can in
+                                                                  ←−
+fact be constructed explicitly. Let Γ denote the set of irreducible representations
+of G with 0 ∈ Γ denoting the trivial representation. For ρ ∈ Γ, we let Vρ be the
+corresponding irreducible representation. For any G-representation V , we set
+                                                G
+                               V (ρ) = V ⊗ Vρ∨ ⊗ Vρ .
+                   L       (ρ)
+Note that V =        ρ∈Γ V     and that V (0) = V G is the subspace of invariants.
+                                                 L       (ρ)
+In particular, there is a decomposition A =         ρ∈Γ A    . The data of a coherent
+OX -module F is equivalent to a ﬁnitely generated A-module M together with a
+G-action, i.e., an A-module M with a decomposition M = ⊕ρ∈Γ M (ρ) , where each
+M (ρ) is a direct sum of copies of the irreducible representation Vρ , such that the A-
+module structure on M is compatible with the decompositions of A and M . Given
+              A LUNA ÉTALE SLICE THEOREM FOR ALGEBRAIC STACKS                       9
+
+
+                          f and a representation ρ ∈ Γ, then M (ρ) is a ﬁnitely
+a coherent OX -module F = M
+            G
+generated A -module and
+                                                    (ρ)
+                              M (ρ) → lim M/mk M
+                                      ←−
+is an isomorphism (which follows from (2.1)).
+   Conversely, given a system of {Fn = M fn } ∈ lim Coh(X[n]
+                                                          x ) where each Mn is a
+                                                ←−
+ﬁnitely generated A/m  n+1                                                 f can
+                           -module with a G-action, then the extension F = M
+be constructed explicitly by deﬁning:
+                                                       M
+                  M (ρ) := lim Mn(ρ)    and      M :=      M (ρ) .
+                           ←−
+                                                           ρ∈Γ
+
+
+One can show directly that each M (ρ) is a ﬁnitely generated AG -module, M is a
+ﬁnitely generated A-module with a G-action, and M/mn+1 M = Mn .
+
+Remark 2.6. An argument similar to the proof of the essential surjectivity of (1.1)
+shows that every vector bundle on X is the pullback of a G-representation under
+the projection π : X → BG. Indeed, given a vector bundle E on X, we obtain
+by restriction a vector bundle E0 on BG. The surjection π ∗ E0 → E0 lifts to a
+map π ∗ E0 → E since X is cohomologically aﬃne. By Nakayama’s Lemma, the
+map π ∗ E0 → E is a surjection of vector bundles of the same rank and hence an
+isomorphism.
+   In particular, suppose that G is a diagonalizable group scheme. Then using the
+notation of Remark 2.5, every irreducible G-representation ρ L∈ Γ is one-dimensional
+                                                                       (ρ)
+so that a G-action on A corresponds to a Γ-grading A =          ρ∈Γ A      , and an A-
+module
+L        with  a G-action corresponds  to a Γ-graded  A-module.    Therefore,   if A =
+        (ρ)                                           (0)
+   ρ∈Γ A    is a Γ-graded noetherian k-algebra with A     a complete  local  k-algebra,
+then every ﬁnitely generated projective Γ-graded A-module is free. When G = Gm
+and AG = k, this is the well known statement (e.g., [Eis95, Thm. 19.2]) that every
+     L generated projective graded module over a Noetherian graded k-algebra
+ﬁnitely
+A = d≥0 Ad with A0 = k is free.
+
+2.2. Tannaka duality. The following Tannaka duality theorem proved by the sec-
+ond and third author is crucial in our argument.
+
+Theorem 2.7. [HR19, Thm. 1.1] Let X be an excellent stack and let Y be a noe-
+therian algebraic stack with affine stabilizers. Then the natural functor
+                                                              
+                      Hom(X, Y) → Homr⊗,≃ Coh(Y), Coh(X)
+
+is an equivalence of categories, where Homr⊗,≃ (Coh(Y), Coh(X)) denotes the cate-
+gory whose objects are right exact monoidal functors Coh(Y) → Coh(X) and mor-
+phisms are natural isomorphisms of functors.
+
+  We will apply the following consequence of Tannaka duality:
+
+Corollary 2.8. Let X be an excellent algebraic stack with affine stabilizers and let
+Z ⊆ X be a closed substack. Suppose that X is coherently complete along Z. If Y is
+a noetherian algebraic stack with affine stabilizers, then the natural functor
+                                                [n]  
+                           Hom(X, Y) → lim Hom XZ , Y
+                                       ← −
+                                         n
+
+is an equivalence of categories.
+10                          J. ALPER, J. HALL, AND D. RYDH
+
+
+Proof. There are natural equivalences
+                                       
+     Hom(X, Y) ≃ Homr⊗,≃ Coh(Y), Coh(X)                     (Tannaka duality)
+                                                  [n] 
+                ≃ Homr⊗,≃ Coh(Y), lim Coh XZ                (coherent completeness)
+                                  ←−
+                                           [n] 
+                ≃ lim Homr⊗,≃ Coh(Y), Coh XZ
+                  ←−
+                            [n] 
+                ≃ lim Hom XZ , Y                            (Tannaka duality).          
+                  ←−
+                      3. Proofs of Theorems 1.1 and 1.2
+3.1. The normal and tangent space of an algebraic stack. Let X be a quasi-
+separated algebraic stack, locally of ﬁnite type over a ﬁeld k, with aﬃne stabilizers.
+Let x ∈ X(k) be a closed point. Denote by i : BGx → X the closed immersion of
+the residual gerbe of x, and by I the corresponding ideal sheaf. The normal space
+to x is Nx := (I/I2 )∨ = (i∗ I)∨ viewed as a Gx -representation. The tangent space
+TX,x to X at x is the k-vector space of equivalence classes of pairs (τ, α) consisting
+of morphisms τ : Spec k[ǫ]/(ǫ2 ) → X and 2-isomorphisms α : x → τ |Spec k . The
+stabilizer Gx acts linearly on the tangent space TX,x by precomposition on the
+2-isomorphism. If Gx is smooth, then there is an identiﬁcation TX,x ∼    = Nx of Gx -
+representations. Moreover, if X = [X/G] is a quotient stack where G is a smooth
+group scheme and x ∈ X(k) (with Gx not necessarily smooth), then Nx is identiﬁed
+with the normal space TX,x /TG·x,x to the orbit G · x at x.
+3.2. The smooth case. We now prove Theorem 1.2 even though it follows directly
+from Theorem 1.1 coupled with Luna’s fundamental lemma [Lun73, p. 94]. We feel
+that since the proof of Theorem 1.2 is more transparent and less technical than
+Theorem 1.1, digesting the proof ﬁrst in this case will make the proof of Theorem
+1.1 more accessible.
+Proof of Theorem 1.2. We may replace X with an open neighborhood of x and thus
+assume that X is noetherian. Deﬁne the quotient stack N = [Nx /Gx ], where Nx is
+viewed as an aﬃne scheme via Spec(Sym Nx∨ ).
+    Since Gx is linearly reductive, we claim that there are compatible isomorphisms
+  [n]                                                   [0]
+Xx ∼  = N[n] . To see this, ﬁrst note that we can lift Xx = BGx to a unique morphism
+       [n]                                                                   [n]
+tn : Xx → BGx for all n. Indeed, the obstruction to a lift from tn : Xx → BGx
+              [n+1]
+to tn+1 : Xx        → BGx is an element of the group Ext1OBGx (LBGx /k , In+1 /In+2 )
+[Ols06], which is zero because BGx is cohomologically aﬃne and LBGx /k is a perfect
+complex supported in degrees [0, 1] as BGx → Spec k is smooth.
+                              [0]       [1]                                     [1]
+    In particular, BGx = Xx ֒→ Xx has a retraction. This implies that Xx ∼          = N[1]
+since both are trivial deformations by the same module. Since N → BGx is smooth,
+                                                 [1]                  [n]
+the obstructions to lifting the morphism Xx ∼        = N[1] ֒→ N to Xx → N for every
+n vanish as H 1 (BGx , Ω∨  N/BGx ⊗ I
+                                         n+1 n+2
+                                            /I   ) = 0. We have induced isomorphisms
+  [n] ∼    [n]
+Xx = N by Proposition A.8.
+    Let N → N = Nx //Gx be the good moduli space and denote by 0 ∈ N the image
+of the origin. Set N b := Spec O  b N,0 ×N N. Since Nb is coherently complete (Theorem
+1.3), we may apply Tannaka duality (Corollary 2.8) to ﬁnd a morphism N            b → X
+ﬁlling in the diagram
+
+                     [n]
+                    Xx ∼ = N[n]            b
+                                           N               N        X
+
+                                                    
+
+                                            b N,0
+                                       Spec O              N.
+              A LUNA ÉTALE SLICE THEOREM FOR ALGEBRAIC STACKS                       11
+
+
+    Let us now consider the functor F : (Sch/N )op → Sets which assigns to a mor-
+phism S → N the set of morphisms S ×N N → X modulo 2-isomorphisms. This
+functor is locally of ﬁnite presentation and we have an element of F over Spec Ob N,0 .
+By Artin approximation [Art69a, Cor. 2.2] (cf. Theorem A.12), there exist an
+étale morphism (U, u) → (N, 0) where U is an aﬃne scheme and a morphism
+f : (W, w) := (U ×N N, (u, 0)) → (X, x) agreeing with (N,b 0) → (X, x) to ﬁrst order.
+Since X is smooth at x, it follows by Proposition A.8 that f restricts to isomor-
+                 [n]     [n]
+phisms f [n] : Ww → Xx for every n, hence that f is étale at w. This establishes
+the theorem after shrinking U suitably; the ﬁnal statement follows from Proposition
+3.2 below.                                                                          
+
+
+3.3. The general case. We now prove Theorem 1.1 by a similar method to the
+proof in the smooth case but using equivariant Artin algebraization (Corollary
+A.19) in place of Artin approximation.
+
+
+Proof of Theorem 1.1. We may replace X with an open neighborhood of x and thus
+assume that X is noetherian and that x ∈ |X| is a closed point.
+   Let N := [Nx /H] and let N be the GIT quotient Nx //H; then the induced
+morphism N → N is a good moduli space. Further, let N  b := Spec Ob N,0 ×N N, where
+                                                              [0]
+0 denotes the image of the origin. Let η0 : BH → BGx = Xx be the morphism
+induced from the inclusion H ⊆ Gx ; this is a smooth (resp. étale) morphism. We
+ﬁrst prove by induction that there are compatible 2-cartesian diagrams
+
+                                  Hn              Hn+1
+                                 ηn                   ηn+1
+
+                                      [n]          [n+1]
+                                 Xx               Xx       ,
+
+where H0 = BH and the vertical maps are smooth (resp. étale). Indeed, given
+               [n]
+ηn : Hn → Xx , by [Ols06], the obstruction to the existence of ηn+1 is an element
+       2
+of ExtOBH (ΩBH/BGx , η0∗ (In+1 /In+2 )), but this group vanishes as H is linearly re-
+ductive and ΩBH/BGx is a vector bundle.
+    Let τ0 : H0 = BH ֒→ N be the inclusion of the origin. Since H is linearly
+reductive, the deformation H0 ֒→ H1 is a trivial extension with ideal Nx∨ and
+hence we have an isomorphism τ1 : H1 ∼    = N[1] (see proof of smooth case). Using
+linear reductivity of H once again and deformation theory, we obtain compatible
+morphisms τn : Hn → N extending τ0 and τ1 . These are closed immersions by
+Proposition A.8 (1).
+    The closed immersion τn : Hn ֒→ N factors through a closed immersion in : Hn ֒→
+  [n]
+N . Since N   b is coherently complete, the inverse system of epimorphisms O [n] →
+                                                                              N
+in,∗ OHn , in the category limn Coh(N[n] ), lifts uniquely to an epimorphism ON b →
+                            ←−
+OH                         b                                        b   b
+   b in the category Coh(N). This deﬁnes a closed immersion i : H → N rendering
+the following square 2-cartesian for all n:
+
+
+                                       Hn              b
+                                                       H
+                                      in               i
+
+                                       N[n]         b
+                                                    N.
+12                         J. ALPER, J. HALL, AND D. RYDH
+
+
+      b also is coherently complete, Tannaka duality (Corollary 2.8) yields a mor-
+Since H
+          b → X such that the following square is 2-commutative for all n:
+phism η : H
+
+                                     Hn         b
+                                                H
+                                   ηn             η
+
+                                        [n]
+                                    Xx          X.
+The morphism η is formally versal (resp. universal) by Proposition A.14. We may
+therefore apply Corollary A.19 to obtain a stack W = [Spec A/H] together with
+a closed point w ∈ |W|, a morphism f : (W, w) → (X, x) of ﬁnite type, a ﬂat
+morphism ϕ : H   b → W, identifying H  b with the completion of W at w, and a 2-
+isomorphism f ◦ ϕ ∼ =   η. In particular, f is smooth (resp. étale) at w. Moreover,
+             [0]
+       −1
+(f ◦ ϕ) (Xx ) = H0 so we have a ﬂat morphism BH = H0 → f −1 (BGx ) which
+equals the inclusion of the residual gerbe at w. It follows that w is an isolated point
+in the ﬁber f −1 (BGx ). We can thus replace W with an open neighborhood of w
+such that W → X becomes smooth (resp. étale) and f −1 (BGx ) = BH. Since w is
+a closed point of W, we may further shrink W so that it remains cohomologically
+aﬃne (see Lemma 3.1 below).
+   The ﬁnal statement follows from Proposition 3.2 below.                            
+3.4. The reﬁnement. The results in this section can be used to show that under
+suitable hypotheses, the quotient presentation f : W → X in Theorems 1.1 and 1.2
+can be arranged to be aﬃne (Proposition 3.2), quasi-aﬃne (Corollary 3.3), and
+representable (Proposition 3.4).
+   The following trivial lemma will be frequently applied to a good moduli space
+morphism π : X → X. Note that any closed subset Z ⊆ X satisﬁes the assumption
+in the lemma in this case.
+Lemma 3.1. Let π : X → X be a closed morphism of topological spaces and let
+Z ⊆ X be a closed subset. Assume that every open neighborhood of Z contains
+π −1 (π(Z)). If Z ⊆ U is an open neighborhood of Z, then there exists an open
+neighborhood U ′ ⊆ X of π(Z) such that π −1 (U ′ ) ⊆ U.
+Proof. Take U ′ = X \ π(X \ U).                                                      
+     We now come to our main reﬁnement result.
+Proposition 3.2. Let f : W → X be a morphism of noetherian algebraic stacks
+such that W is cohomologically affine with affine diagonal. Suppose w ∈ |W| is
+a closed point such that f induces an injection of stabilizer groups at w. If X has
+affine diagonal, then there exists a cohomologically affine open neighborhood U ⊆ W
+of w such that f |U is affine.
+Proof. By shrinking W, we may assume that ∆W/X is quasi-ﬁnite and after further
+shrinking, we may arrange so that W remains cohomologically aﬃne (Lemma 3.1).
+Let p : V → X be a smooth surjection, where V is aﬃne; then p is aﬃne because
+X has aﬃne diagonal. Take fV : WV → V to be the pullback of f along p. Then
+WV → W is aﬃne, and so WV is cohomologically aﬃne. Since WV also has
+quasi-ﬁnite and aﬃne diagonal, fV is separated [Alp14, Thm. 8.3.2]. By descent,
+f is separated. In particular, the relative inertia of f , IW/X → W, is ﬁnite. By
+Nakayama’s Lemma, there is an open substack U of W, containing w, with trivial
+inertia relative to X. Thus U → X is quasi-compact, representable and separated.
+Shrinking U further, U also becomes cohomologically aﬃne. Since X has aﬃne
+diagonal, it follows that f is also cohomologically aﬃne. By Serre’s Criterion [Alp13,
+Prop. 3.3], f is aﬃne.                                                              
+              A LUNA ÉTALE SLICE THEOREM FOR ALGEBRAIC STACKS                     13
+
+
+Corollary 3.3. Let S be a noetherian scheme. Let f : W → X be a morphism of
+noetherian algebraic stacks over S such that W is cohomologically affine with affine
+diagonal. Suppose w ∈ |W| is a closed point such that f induces an injection of
+stabilizer groups at w. If X = [X/G] where X is an algebraic space and G is an
+affine flat group scheme of finite type over S, then there exists a cohomologically
+affine open neighborhood U ⊆ W of w such that f |U is quasi-affine.
+Proof. Consider the composition W → [X/G] → BG. By Proposition 3.2, we may
+suitably shrink W so that the composition W → [X/G] → BG becomes aﬃne.
+Since X is a noetherian algebraic space, it has quasi-aﬃne diagonal; in particular
+[X/G] → BG has quasi-aﬃne diagonal. It follows immediately that W → [X/G] is
+quasi-aﬃne.                                                                     
+Proposition 3.4. Let S be a noetherian scheme. Let f : W → X be a morphism of
+locally noetherian algebraic stacks over S. Assume that X has separated diagonal
+and that W = [W/H], where W is affine over S and H is of multiplicative type
+over S. If w ∈ W is fixed by H and f induces an injection of stabilizer groups at
+w, then there exists an H-invariant affine open U of w in W such that [U/H] → X
+is representable.
+Remark 3.5. The separatedness of the diagonal is essential; see Examples 1.7 and
+1.8.
+Proof. There is an exact sequence of groups over W:
+                   1        IW/X        IW/S            IX/S ×X W.
+Since f induces an injection of stabilizer groups at w, it follows that (IW/X )w is
+trivial. Also, since IX/S → X is separated, IW/X → IW/S is a closed immersion.
+   Let I = IW/X ×W W and pull the inclusion IW/X → IW/S back to W . Since
+IW/S ×W W → H ×S W is a closed immersion, it follows that I → H ×S W is a
+closed immersion. Since H → S is of multiplicative type and Iw is trivial, it follows
+that I → W is trivial in a neighborhood of w [SGA3II , Exp. IX, Cor. 6.5]. By
+shrinking this open subset using Lemma 3.1, we obtain the result.                  
+
+                             4. Local applications
+4.1. Generalization of Sumihiro’s theorem on torus actions. In [Opr06,
+§2], Oprea speculates that every quasi-compact Deligne–Mumford stack X with
+a torus action has an equivariant étale atlas Spec A → X. He proves this when
+X = M0,n (Pr , d) is the moduli space of stable maps and the action is induced by
+any action of Gm on Pr and obtains some nice applications. We show that Oprea’s
+speculation holds in general.
+    For group actions on stacks, we follow the conventions of [Rom05]. Let T be
+a torus acting on an algebraic stack X, locally of ﬁnite type over a ﬁeld k, via
+σ : T × X → X. Let Y = [X/T ]. Let x ∈ X(k) be a point with image y ∈ Y(k).
+There is an exact sequence
+(4.1)                  1      Gx        Gy          Tx        1,
+where the stabilizer Tx ⊆ T is deﬁned by the ﬁber product
+                                             σx
+                               Tx × BGx            BGx
+(4.2)                                      
+                                             σ|x
+                               T × BGx              X
+                    id ×ι
+                      x            σ
+and σ|x : T × BGx −−−−→     → X.
+                        T ×X−
+14                          J. ALPER, J. HALL, AND D. RYDH
+
+
+  Observe that Gy = Spec k ×BGx Tx . The exact sequence (4.1) is trivially split if
+and only if the induced action σx of Tx on BGx is trivial. The sequence is split if
+and only if the action σx comes from a group homomorphism T → Aut(Gx ).
+Theorem 4.1. Let X be a quasi-separated algebraic (resp. Deligne–Mumford) stack
+with affine stabilizers, locally of finite type over an algebraically closed field k. Let
+T be a torus acting on X. Let x ∈ X(k) be a point such that Gx is smooth and
+the exact sequence (4.1) is split (e.g., X is an algebraic space). There exists a T -
+equivariant smooth (resp. étale) neighborhood (Spec A, u) → (X, x) that induces an
+isomorphism of stabilizers at u.
+Proof. Let Y = [X/T ] and y ∈ Y(k) be the image of x. As the sequence (4.1)
+splits, we can consider Tx as a subgroup of Gy . By applying Theorem 1.1 to Y at y
+with respect to the subgroup Tx ⊆ Gy , we obtain a smooth (resp. étale) morphism
+f : [W/Tx ] → Y, where W is an aﬃne scheme with an action of Tx , which induces
+the given inclusion Tx ⊆ Gy at stabilizer groups at a preimage w ∈ [W/Tx ] of y.
+Consider the cartesian diagram
+                         [W/Tx ] ×Y X          X        Spec k
+
+
+                            [W/Tx ]            Y         BT
+The map [W/Tx ] → Y → BT induces the injection Tx ֒→ T on stabilizers groups at
+w. Thus, by Proposition 3.2, there is an open neighborhood U ⊆ [W/Tx ] of w such
+that U is cohomologically aﬃne and U → BT is aﬃne. The ﬁber product X ×Y U
+is thus an aﬃne scheme Spec A and the induced map Spec A → X is T -equivariant.
+If u ∈ Spec A is a closed point above w and x, then the map Spec A → X induces
+an isomorphism Tx → Tx of stabilizer groups at u.                             
+   In the case that X is a normal scheme, Theorem 4.1 was proved by Sumi-
+hiro [Sum74, Cor. 2], [Sum75, Cor. 3.11]; then Spec A → X can be taken to be an
+open neighborhood. The nodal cubic with a Gm -action provides an example where
+an étale neighborhood is needed: there does not exist a Gm -invariant aﬃne open
+neighborhood of the node. Theorem 4.1 was also known if X is a quasi-projective
+scheme [Bri15, Thm. 1.1(iii)] or if X is a smooth, proper, tame and irreducible
+Deligne–Mumford stack, whose generic stabilizer is trivial and whose coarse moduli
+space is a scheme [Sko13, Prop. 3.2].
+Remark 4.2. The theorem above fails when (4.1) does not split because an equivari-
+ant, stabilizer-preserving, aﬃne, and étale neighborhood induces a splitting. For
+a simple example when (4.1) does not split, consider the Kummer exact sequence
+                 n
+1 → µ n → Gm −   → Gm → 1 for some invertible n. This gives rise to a T = Gm action
+on the Deligne–Mumford stack X = Bµ      µn with stack quotient Y = [X/T ] = BGm
+such that (4.1) becomes the Kummer sequence and hence does not split. The action
+of Gm on Bµ  µn has the following explicit description: for t ∈ Gm (S) = Γ(S, OS )×
+and (L, α) ∈ Bµ  µ n (S) (where L is a line bundle on S and α : L⊗n → OS is an
+isomorphism), then t · (L, α) = (L, t ◦ α).
+   There is nevertheless an étale presentation Spec k → Bµ  µn which is equivariant
+            n
+under Gm −  → Gm . The following theorem shows that such étale presentations exist
+more generally.
+Theorem 4.3. Let X be a quasi-separated Deligne–Mumford stack, locally of finite
+type over an algebraically closed field k. Let T be a torus acting on X. If x ∈
+X(k), then there exist a reparameterization α : T → T and an étale neighborhood
+(Spec A, u) → (X, x) that is equivariant with respect to α.
+              A LUNA ÉTALE SLICE THEOREM FOR ALGEBRAIC STACKS                       15
+
+
+Proof. In the exact sequence (4.1), Gx is étale and Tx is diagonalizable. This implies
+that (Gy )0 is diagonalizable. Indeed, ﬁrst note that we have exact sequences:
+
+              1       Gx ∩ (Gy )0         (Gy )0            (Tx )0          1
+
+
+
+              1       Gx ∩ (Gy )0        (Gy )0red         (Tx )0red        1.
+
+The second sequence shows that (Gy )0red is a torus (as it is connected, reduced
+and surjects onto a torus with ﬁnite kernel) and, consequently, that Gx ∩ (Gy )0
+is diagonalizable. It then follows that (Gy )0 is diagonalizable from the ﬁrst se-
+quence [SGA3II , Exp. XVII, Prop. 7.1.1 b)].
+   Theorem 1.1 produces an étale neighborhood f : ([Spec A/(Gy )0 ], w) → (Y, y)
+such that the induced morphism on stabilizers groups is (Gy )0 → Gy . Replacing
+X → Y with the pull-back along f , we may thus assume that Gy is connected and
+diagonalizable.
+   If we let Gy = D(N ), Tx = D(M ) and T = D(Zr ), then we have a surjective
+map q : Zr → M and an injective map ϕ : M → N . The quotient N/M is torsion
+but without p-torsion, where p is the characteristic of k. Since all torsion of M and
+N is p-torsion, we have that ϕ induces an isomorphism of torsion subgroups. We
+can thus ﬁnd splittings of ϕ and q as in the diagram
+                                      α=id ⊕ϕ2
+              Zr =Zs ⊕ M/Mtor                        Zs ⊕ N/Ntor = Zr
+                           q=q1 ⊕id                         q′ =ϕ1 q1 ⊕id
+                                      ϕ=ϕ1 ⊕ϕ2
+             M =Mtor ⊕ M/Mtor                        Ntor ⊕ N/Ntor = N.
+The map q ′ corresponds to an embedding Gy ֒→ T and the map α to a reparame-
+terization T → T . After reparameterizing the action of T on X via α, the surjection
+Gy ։ Tx becomes split. The result now follows from Theorem 4.1.                    
+  We can also prove:
+Theorem 4.4. Let X be a quasi-separated algebraic space, locally of finite type
+over an algebraically closed field k. Let G be an affine group scheme of finite type
+over k acting on X. Let x ∈ X(k) be a point with linearly reductive stabilizer Gx .
+Then there exists an affine scheme W with an action of G and a G-equivariant
+étale neighborhood (W, w) → (X, x) that induces an isomorphism of stabilizers at
+w.
+Proof. By Theorem 1.1, there exists an étale neighborhood f : (W, w) → ([X/G], x)
+such that W is cohomologically aﬃne, f induces an isomorphism of stabilizers at
+w, and w is a closed point. By Proposition 3.2, we can assume after shrinking W
+that the composition W → [X/G] → BG is aﬃne. It follows that W = W ×[X/G] X
+is aﬃne and that W → X is a G-equivariant étale neighborhood of x. If we also
+let w ∈ W denote the unique preimage of x, then Gw = Gx .                       
+   Theorem 4.4 is a partial generalization of another result of Sumihiro [Sum74,
+Lem. 8], [Sum75, Thm. 3.8]. He proves the existence of an open G-equivariant
+covering by quasi-projective subschemes when X is a normal scheme and G is
+connected.
+
+4.2. Generalization of Luna’s étale slice theorem. We now provide a reﬁne-
+ment of Theorem 1.1 in the case that X = [X/G] is a quotient stack, generalizing
+Luna’s étale slice theorem.
+16                         J. ALPER, J. HALL, AND D. RYDH
+
+
+Theorem 4.5. Let X be a quasi-separated algebraic space, locally of finite type over
+an algebraically closed field k. Let G be an affine smooth group scheme acting on
+X. Let x ∈ X(k) be a point with linearly reductive stabilizer Gx . Then there exists
+an affine scheme W with an action of Gx which fixes a point w, and an unramified
+Gx -equivariant morphism (W, w) → (X, x) such that fe: W ×Gx G → X is étale.1
+   If X admits a good GIT quotient X → X//G, then it is possible to arrange that
+the induced morphism W//Gx → X//G is étale and W ×Gx G ∼      = W//Gx ×X//G X.
+   Let Nx = TX,x /TG·x,x be the normal space to the orbit at x; this inherits a
+natural linear action of Gx . If x ∈ X is smooth, then it can be arranged that there
+is an étale Gx -equivariant morphism W → Nx such that W//Gx → Nx //Gx is étale
+and
+                                                            fe
+                        Nx × Gx G          W × Gx G              X
+                                      
+
+                          Nx //Gx              W//Gx
+is cartesian.
+Proof. By applying Theorem 4.4, we can ﬁnd an aﬃne scheme X ′ with an action of
+G and a G-equivariant, étale morphism X ′ → X. This reduces the theorem to the
+case when X is aﬃne, which was established in [Lun73, p. 97], cf. Remark 4.6. 
+Remark 4.6. The theorem above follows from Luna’s étale slice theorem [Lun73] if
+X is aﬃne. In this case, Luna’s étale slice theorem is stronger than Theorem 4.5 as
+it asserts additionally that W → X can be arranged to be a locally closed immersion
+(which is obtained by choosing a Gx -equivariant section of TX,x → Nx and then
+restricting to an open subscheme of the inverse image of Nx under a Gx -equivariant
+étale morphism X → TX,x ). Note that while [Lun73] assumes that char(k) = 0 and
+G is reductive, the argument goes through unchanged in arbitrary characteristic
+if G is smooth, and Gx is smooth and linearly reductive. Moreover, with minor
+modiﬁcations, the argument in [Lun73] is also valid if Gx is not necessarily smooth.
+Remark 4.7. More generally, if X is a normal scheme, it is shown in [AK16, §2.1]
+that W → X can be arranged to be a locally closed immersion. However, when X
+is not normal or is not a scheme, one cannot always arrange W → X to be a locally
+closed immersion and therefore we must allow unramiﬁed “slices” in the theorem
+above.
+4.3. Existence of equivariant versal deformations for curves. By a curve,
+we mean a proper scheme over k of pure dimension one. An n-pointed curve is a
+curve C together with n points p1 , . . . , pn ∈ C(k). The points are not required to
+be smooth nor distinct. We introduce the following condition on (C, {pj }):
+    (†) every connected component of C of arithmetic genus 1 contains a point pj .
+Theorem 4.8. Let k be an algebraically closed field and let (C, {pj }) be an n-
+pointed reduced curve over k satisfying (†). Suppose that a linearly reductive group
+scheme H acts on C. If Aut(C, {pj }) is smooth, then there exist an affine scheme
+W of finite type over k with an action of H fixing a point w ∈ W and a miniversal
+deformation
+                                    C          C
+                                 sj                   pj
+
+                                           w
+                                      W         Spec k
+
+  1Here, W ×Gx G denotes the quotient (W × G)/G . Note that there is an identiﬁcation of
+                                               x
+GIT quotients (W ×Gx G)//G ∼
+                           = W//Gx .
+               A LUNA ÉTALE SLICE THEOREM FOR ALGEBRAIC STACKS                            17
+
+
+of C ∼
+     = Cw such that there exists an action of H on the total family (C, {sj })
+compatible with the actions of H on W and C.
+
+   The theorem above was proven for Deligne–Mumford semistable curves in [AK16].
+
+Proof. The stack Un parameterizing all n-pointed proper schemes of dimension 1 is
+algebraic and quasi-separated [Smy13, App. B]. The substack Mn ⊂ Un parameter-
+izing reduced n-pointed curves is open and the substack M†n ⊂ Mn , parameterizing
+reduced n-pointed curves satisfying (†) is open and closed.
+   We claim that M†n has aﬃne stabilizers. To see this, let (C, {pj }) be an n-pointed
+curve satisfying (†). The stabilizer of (C, {pj }) is a closed subgroup Aut(C, {pj }) ⊆
+Aut(C, e Z) where η : C e → C is the normalization, Z = η −1 (Sing C ∪{p1 , p2 , . . . , pn })
+with the reduced structure and Aut(C,    e Z) denotes the automorphisms of C         e that
+                                  e                                           e
+maps Z onto Z. Since Aut(π0 (C)) is ﬁnite, it is enough to prove that Aut(Ci , Z ∩C       ei )
+                                  e    e
+is aﬃne for every component Ci of C. This holds since (†) guarantees that either
+g(C                 ei 6= ∅.
+   ei ) 6= 1 or Z ∩ C
+   Since H is linearly reductive and Aut(C, {pj })/H is smooth, Theorem 1.1 pro-
+vides an aﬃne scheme W with an action of H, a k-point w ∈ W ﬁxed by H and
+a smooth map [W/H] → M†n with w mapping to (C, {pj }). This yields a family
+of n-pointed curves C → W with an action of H on C compatible with the action
+on W and C ∼     = Cw . The map W → M†n is smooth and adic at w. Indeed, it is
+ﬂat by construction and the ﬁber at (C, {pj }) is Spec k → B Aut(C, {pj }) which
+is smooth. In particular, the tangent space of W at w coincides with the tangent
+space of M†n at (C, {pj }); that is, C → W is a miniversal deformation of C (see
+Remark A.7).                                                                                
+
+Remark 4.9. From the proof, it is clear that Theorem 4.8 is valid for pointed curves
+such that every deformation has an aﬃne automorphism group. It was pointed out
+to us by Bjorn Poonen that if (C, {pj }) is an n-pointed curve and no connected
+component of Cred is a smooth unpointed curve of genus 1, then Aut(C, {pj }) is an
+aﬃne group scheme over k. It follows that Theorem 4.8 is valid for pointed curves
+(C, {pj }) satisfying the property that for every deformation (C ′ , {p′j }) of (C, {pj }),
+                                          ′
+there is no connected component of Cred       which is a smooth unpointed curve of
+genus 1.
+
+   In a previous version of this article, we erroneously claimed that if no connected
+component of Cred is a smooth unpointed curve of genus 1, then this also holds for
+every deformation of C. The following example shows that this is not the case.
+
+Example 4.10. Let S = A1C = Spec C[t], let S ′ = Spec C[t, x]/(x2 − t2 ) and let
+C = E ×C S ′ where E is a smooth genus 1 curve and C → S ′ → S is the natural
+map. Then the ﬁber over t = 0 is E ×C Spec C[x]/(x2 ) and the ﬁber over t = 1
+is E ∐ E. Choosing a point p ∈ E and a section of S ′ → S, e.g., x = t, gives a
+section s of C which only passes through one of the two components over t = 1. In
+particular, the ﬁber of (C, s) over t = 1 does not have aﬃne automorphism group.
+Alternatively, one could in addition pick a pointed curve (C, c) of genus at least 1
+and glue C with C × S along s and c. This gives an unpointed counterexample.
+
+Remark 4.11. If C → S is a family of pointed curves such that there is no connected
+component of any ﬁber whose reduction is a smooth unpointed curve of genus 1,
+then the automorphism group scheme Aut(C/S) → S of C over S has aﬃne ﬁbers
+but need not be aﬃne (or even quasi-aﬃne). This even fails for families of Deligne–
+Mumford semistable curves; see [AK16, §4.1].
+18                          J. ALPER, J. HALL, AND D. RYDH
+
+
+4.4. Good moduli spaces. In the following result, we determine the étale-local
+structure of good moduli space morphisms.
+Theorem 4.12. Let X be a noetherian algebraic stack over an algebraically closed
+field k. Let X → X be a good moduli space with affine diagonal. If x ∈ X(k) is a
+closed point, then there exists an affine scheme Spec A with an action of Gx and a
+cartesian diagram
+                                [Spec A/Gx ]      X
+
+                                                        π
+
+
+                                 Spec A//Gx              X
+such that Spec A//Gx → X is an étale neighborhood of π(x).
+  In the proof of Theorem 4.12 we will use the following minor variation of [Alp10,
+Thm. 6.10]. We provide a direct proof here for the convenience of the reader.
+Proposition 4.13 (Luna’s fundamental lemma). Let f : X → Y be an étale, sepa-
+rated and representable morphism of noetherian algebraic stacks such that there is
+a commutative diagram
+                                            f
+                                       X            Y
+                                    πX              πY
+
+                                  X       Y
+where πX and πY are good moduli spaces. Let x ∈ |X| be a closed point. If f (x) ∈
+|Y| is closed and f induces an isomorphism of stabilizer groups at x, then there
+exists an open neighborhood U ⊂ X of πX (x) such that U → X → Y is étale and
+πX−1
+     (U ) ∼
+          = U ×Y Y.
+Proof. By Zariski’s main theorem [LMB, Cor. 16.4(ii)], there is a factorization
+X ֒→ X e → Y, where X ֒→ X   e is an open immersion and X  e → Y is ﬁnite. There is a
+good moduli space πX       e     e                                     e
+                       e : X → X such that the induced morphism X → Y is ﬁnite
+                                           e
+[Alp13, Thm. 4.16(x)]. Note that x ∈ |X| is closed. By Lemma 3.1 we may thus
+replace X with an open neighborhood U ⊂ X of x that is saturated with respect
+to πX               −1
+     e (i.e., U = π e (πX
+                                               e
+                         e (U))). Then X → X becomes an open immersion so that
+                    X
+X → Y is quasi-ﬁnite.
+   Further, the question is étale local on Y . Hence, we may assume that Y is the
+spectrum of a strictly henselian local ring with closed point πY (f (x)). Since Y is
+henselian, after possibly shrinking X further, we can arrange that X → Y is ﬁnite
+with X the spectrum of a local ring with closed point πX (x). Then X → X        e is a
+                                                 e
+closed and open immersion, hence so is X → X. It follows that X → Y is ﬁnite. As
+f is stabilizer-preserving at x and Y is strictly henselian, f induces an isomorphism
+of residual gerbes at x. We conclude that f is a ﬁnite, étale morphism of degree 1,
+hence an isomorphism.                                                               
+Proof of Theorem 4.12. By Theorem A.1, X → X is of ﬁnite type. We may assume
+that X = Spec R, where R is a noetherian k-algebra. By noetherian approximation
+along k → R, there is a ﬁnite type k-algebra R0 and an algebraic stack X0 of
+ﬁnite type over Spec R0 with aﬃne diagonal such that X ≃ X0 ×Spec R0 Spec R. We
+may also arrange that the image x0 of x in X0 is closed with linearly reductive
+stabilizer Gx . We now apply Theorem 1.1 to ﬁnd a pointed aﬃne étale k-morphism
+f0 : ([Spec A0 /Gx ], w0 ) → (X0 , x0 ) that induces an isomorphism of stabilizers at w0 .
+Pulling this back along Spec R → Spec R0 , we obtain an aﬃne étale morphism
+f : [Spec A/Gx ] → X inducing an isomorphism of stabilizers at all points lying over
+              A LUNA ÉTALE SLICE THEOREM FOR ALGEBRAIC STACKS                     19
+
+
+the preimage of w0 . The result now follows from Luna’s fundamental lemma for
+stacks (Proposition 4.13).                                                 
+   The following corollary answers negatively a question of Geraschenko–Zureick-
+Brown [GZB15, Qstn. 32]: does there exist an algebraic stack, with aﬃne diagonal
+and good moduli space a ﬁeld, that is not a quotient stack? In the equicharacteristic
+setting, this result also settles a conjecture of theirs: formal GAGA holds for good
+moduli spaces with aﬃne diagonal [GZB15, Conj. 28]. The general case will be
+treated in forthcoming work [AHR19].
+Corollary 4.14. Let X be a noetherian algebraic stack over a field k (not assumed
+to be algebraically closed) with affine diagonal. Suppose that there exists a good
+moduli space π : X → Spec R, where (R, m) is a complete local ring.
+    (1) Then X ∼ = [Spec B/ GLn ]; in particular, X has the resolution property; and
+    (2) the natural functor
+                                                               
+                    Coh(X) → lim Coh X ×Spec R Spec R/mn+1
+                               ←−
+        is an equivalence of categories.
+Proof. By [GZB15, Thm. 1], we have (1) =⇒ (2); thus, it suﬃces to prove (1).
+   If R/m = k and k is algebraically closed, then X = [Spec A/Gx ] by Theorem
+4.12. Embed Gx ⊆ GLN,k for some N . Then X = [U/ GLN,k ] where U = (Spec A ×
+GLN,k )/Gx is an algebraic space. Since U is aﬃne over X it is cohomologically
+aﬃne, hence aﬃne by Serre’s criterion [Alp13, Prop. 3.3]. In this case, (1) holds
+even if R is not complete but merely henselian.
+   If R/m = k and k is not algebraically closed, then we proceed as follows. Let k be
+an algebraic closure of k. By [EGA, 0III .10.3.1.3], R = R ⊗k k = limk⊆k′ ⊆k R ⊗k k ′
+                                                                  −→
+is a noetherian local ring with maximal ideal m = mR and residue ﬁeld R/m ∼      = k,
+and the induced map R/m → R/m coincides with k → k. Since each R ⊗k k ′ is
+henselian, R is henselian. By the case considered above, there is a vector bundle E
+on Xk such that the associated frame bundle is an algebraic space (even an aﬃne
+scheme). Equivalently, for every geometric point y of X, the stabilizer Gy acts
+faithfully on Ey , cf. [EHKV01, Lem. 2.12].
+   We can ﬁnd a ﬁnite extension k ⊆ k ′ ⊆ k and a vector bundle E on Xk′ that
+pulls back to E. If p : Xk′ → X denotes the natural map, then p∗ E is a vector
+bundle and the counit map p∗ p∗ E → E is surjective. In particular, the stabilizer
+actions on p∗ E are also faithful so the frame bundle U of p∗ E is an algebraic space
+and X = [U/ GLN ′ ] is a quotient stack. Since X is cohomologically aﬃne and
+U → [U/ GLN ′ ] is aﬃne, U is aﬃne by Serre’s criterion [Alp13, Prop. 3.3].
+   In general, let K = R/m. Since R is a complete k-algebra, it admits a coeﬃcient
+ﬁeld; thus, it is also a K-algebra. We are now free to replace k with K and the
+result follows.                                                                    
+Remark 4.15. If k is algebraically closed, then in Corollary 4.14(1) above, X is in
+fact isomorphic to a quotient stack [Spec A/Gx ] where Gx is the stabilizer of the
+unique closed point. If in addition X is smooth, then X ∼
+                                                        = [Nx /Gx ] where Nx is the
+normal space to x (or equivalently the tangent space of X at x if Gx is smooth).
+4.5. Existence of coherent completions. Recall that a complete local stack is an
+excellent local stack (X, x) with aﬃne stabilizers such that X is coherently complete
+along the residual gerbe Gx (Deﬁnition A.9).
+   The coherent completion of a noetherian stack X at a point x is a complete
+             b x, x
+local stack (X    b) together with a morphism η : (Xb x, x
+                                                         b) → (X, x) inducing isomor-
+phisms of nth inﬁnitesimal neighborhoods of x    b and x. If X has aﬃne stabilizers,
+20                          J. ALPER, J. HALL, AND D. RYDH
+
+
+then the pair (X b x , η) is unique up to unique 2-isomorphism by Tannaka duality
+(Corollary 2.8).
+   The next result asserts that the coherent completion always exists under very
+mild hypotheses.
+
+Theorem 4.16. Let X be a quasi-separated algebraic stack with affine stabilizers,
+locally of finite type over an algebraically closed field k. For any point x ∈ X(k)
+with linearly reductive stabilizer Gx , the coherent completion X  b x exists.
+    (1) The coherent completion is an excellent quotient stack X      b x = [Spec B/Gx ],
+         and is unique up to unique 2-isomorphism. The invariant ring B Gx is the
+         completion of an algebra of finite type over k and B Gx → B is of finite
+         type.
+    (2) If f : (W, w) → (X, x) is an étale morphism, such that W = [Spec A/Gx ],
+         the point w ∈ |W| is closed and f induces an isomorphism of stabilizer
+         groups at w; then Xb x = W×W Spec O  b W,π(w) , where π : W → W = Spec AGx
+         is the morphism to the GIT quotient.
+    (3) If π : X → X is a good moduli space with affine diagonal, then X      b x = X ×X
+               b
+         Spec OX,π(x) .
+
+Proof. Theorem 1.1 gives an étale morphism f : (W, w) → (X, x), where W =
+[Spec A/Gx ] and f induces an isomorphism of stabilizer groups at the closed point
+w. The main statement and Parts (1) and (2) follow by taking X          b x = W ×W
+Spec Ob W,π(w) and B = A ⊗AGx A  d              b x = [Spec B/Gx ] is coherently com-
+                                   Gx . Indeed, X
+
+plete by Theorem 1.3 and B is excellent since it is of ﬁnite type over the complete
+local ring B Gx = AdGx . Part (3) follows from (2) after applying Theorem 4.12.    
+
+Remark 4.17. With the notation of Theorem 4.16 (2), observe that if Gx is smooth,
+then (Spec A, w) → (X, x) is smooth and adic so the formal miniversal deformation
+              d
+space of x is Def(x)       b where A
+                     = Spf A        b denotes the completion of A at the Gx -ﬁxed
+point w (see Remark A.7). The stabilizer Gx acts on Spf A   b and its versal object,
+and it follows from Theorem 1.3 that there is an identiﬁcation A   bGx = A d Gx . In
+            b x is the completion of a k-algebra of ﬁnite type.
+particular, A G
+
+
+Remark 4.18. If there exists an étale neighborhood f : W = [Spec A/Gx ] → X of
+x such that AGx = k, then the pair (W, f ) is unique up to unique 2-isomorphism.
+This follows from Theorem 4.16 as W is the coherent completion of X at x.
+
+   The henselization of X at x is the stack Xhx = W×W Spec(AGx )h . This stack also
+satisﬁes a universal property (initial among pro-étale neighborhoods of the residual
+gerbe at x) and will be treated in forthcoming work [AHR19].
+
+4.6. Étale-local equivalences. Before we state the next result, let us recall that
+if X is an algebraic stack, and x ∈ X(k) is a point, then a formal miniversal de-
+                                                          d
+formation space of x is a one-point aﬃne formal scheme Def(x),    together with a
+                             d
+formally smooth morphism Def(x) → X that is an isomorphism on tangent spaces
+at x, see Remark 4.17. If the stabilizer group scheme Gx is smooth and linearly
+                d
+reductive, then Def(x)  inherits an action of Gx .
+
+Theorem 4.19. Let X and Y be quasi-separated algebraic stacks with affine stabi-
+lizers, locally of finite type over an algebraically closed field k. Suppose x ∈ X(k)
+and y ∈ Y(k) are points with smooth linearly reductive stabilizer group schemes Gx
+and Gy , respectively. Then the following are equivalent:
+              A LUNA ÉTALE SLICE THEOREM FOR ALGEBRAIC STACKS                        21
+
+
+    (1) There exist an isomorphism Gx → Gy of group schemes and an isomor-
+               d
+        phism Def(x)      d
+                      → Def(y)    of formal miniversal deformation spaces which is
+        equivariant with respect to Gx → Gy .
+    (2) There exists an isomorphism X  bx → Y
+                                            by .
+    (3) There exist an affine scheme Spec A with an action of Gx , a point w ∈
+        Spec A fixed by Gx , and a diagram of étale morphisms
+                                       [Spec A/Gx ]
+                                   f                  g
+
+
+                            X                             Y
+        such that f (w) = x and g(w) = y, and both f and g induce isomorphisms
+        of stabilizer groups at w.
+If additionally x ∈ |X| and y ∈ |Y| are smooth, then the conditions above are
+equivalent to the existence of an isomorphism Gx → Gy of group schemes and an
+isomorphism TX,x → TY,y of tangent spaces which is equivariant under Gx → Gy .
+Remark 4.20. If the stabilizers Gx and Gy are not smooth, then the theorem above
+remains true (with the same argument) if the formal miniversal deformation spaces
+are replaced with formal completions of equivariant ﬂat adic presentations (Def-
+inition A.4) and the tangent spaces are replaced with normal spaces. Note that
+the composition Spec A → [Spec A/Gx ] → X produced by Theorem 1.1 is a Gx -
+equivariant ﬂat adic presentation.
+Proof of Theorem 4.19. The implications (3) =⇒ (2) =⇒ (1) are immediate. We
+                            [n]    d [n] /Gx ] and Y[n]     d [n]
+also have (1) =⇒ (2) as Xx = [Def(x)                  y = [Def(y) /Gy ]. We now
+                                                        b   ∼ b
+show that (2) =⇒ (3). We are given an isomorphism α : Xx → Y    y . Let f : (W, w) →
+(X, x) be an étale neighborhood as in Theorem 1.1, that is, W = [Spec A/Gx ] and
+f induces an isomorphism of stabilizer groups at the closed point w. Let W =
+Spec AGx denote the good moduli space of W and let w0 be the image of w. Then
+b x = W×W Spec O
+X                  b W,w . The functor F : (T → W ) 7→ Hom(W×W T, Y) is locally of
+                          0
+
+ﬁnite presentation. Artin approximation applied to F and α ∈ F (Spec O   b W,w ) thus
+                                                                                0
+                              ′  ′                                  ′
+gives an étale morphism (W , w ) → (W, w) and a morphism ϕ : W := W×W W ′ →
+                     ′[1]    [1]
+Y such that ϕ[1] : Ww′ → Yy is an isomorphism. Since W   c′ w′ ∼
+                                                               =Xbx ∼ =Yby , it follows
+that ϕ induces an isomorphism W    c′ → Yb by Proposition A.10 (2). After replacing
+W ′ with an open neighborhood we thus obtain an étale morphism (W′ , w′ ) → (Y, y).
+The ﬁnal statement is clear from Theorem 1.2.                                        
+4.7. The resolution property holds étale-locally. In [Ryd15, Def. 2.1], an
+algebraic stack X is said to be of global type (resp. s-global type) if there is a repre-
+sentable (resp. representable and separated) étale surjective morphism p : [V / GLn ] →
+X of ﬁnite presentation where V is quasi-aﬃne. That is, the resolution property
+holds for X étale-locally. We will show that if X has linearly reductive stabilizers
+at closed points and aﬃne diagonal, then X is of s-global type. We begin with a
+more precise statement.
+Theorem 4.21. Let X be a quasi-separated algebraic stack, of finite type over a
+perfect (resp. arbitrary) field k, with affine stabilizers. Assume that for every closed
+point x ∈ |X|, the unit component G0x of the stabilizer group scheme Gx is linearly
+reductive. Then there exists
+    (1) a finite field extension k ′ /k;
+    (2) a linearly reductive group scheme G over k ′ ;
+    (3) a finitely generated k ′ -algebra A with an action of G; and
+22                         J. ALPER, J. HALL, AND D. RYDH
+
+
+   (4) an étale (resp. quasi-finite flat) surjection p : [Spec A/G] → X.
+Moreover, if X has affine diagonal, then p can be arranged to be affine.
+Proof. First assume that k is algebraically closed. Since X is quasi-compact, Theo-
+rem 1.1 gives an étale surjective morphism q : [U1 /G1 ] ∐ · · · ∐ [Un /Gn ] → X where
+Gi is a linearly reductive group scheme over k acting on an aﬃne scheme Ui . If we
+let G = G1 × G2 × · · · × Gn and let U be the disjoint union of the Ui × G/Gi , we
+obtain an étale surjective morphism p : [U/G] → X. If X has aﬃne diagonal, then
+we can assume that q, and hence p, are aﬃne.
+     For general k, write the algebraic closure k as a union of its ﬁnite subextensions
+k ′ /k. A standard limit argument gives a solution over some k ′ and we compose this
+with the étale (resp. ﬂat) morphism Xk′ → X.                                        
+Corollary 4.22. Let X be an algebraic stack with affine diagonal and of finite type
+over a field k (not necessarily algebraically closed). Assume that for every closed
+point x ∈ |X|, the unit component G0x of the stabilizer group scheme Gx is linearly
+reductive. Then X is of s-global type.
+Proof. By Theorem 4.21 there is an aﬃne, quasi-ﬁnite and faithfully ﬂat morphism
+W → X of ﬁnite presentation where W = [Spec A/G] for a linearly reductive group
+scheme G over k ′ . If we choose an embedding G ֒→ GLn,k′ , then we can write
+W = [Spec B/ GLn ], see proof of Corollary 4.14. By [Ryd15, Prop. 2.8 (iii)], it
+follows that X is of s-global type.                                            
+   Geraschenko and Satriano deﬁne generalized toric Artin stacks in terms of gen-
+eralized stacky fans. They establish that over an algebraically closed ﬁeld of char-
+acteristic 0, an Artin stack X with ﬁnite quotient singularities is toric if and only if
+it has aﬃne diagonal, has an open dense torus T acting on the stack, has linearly
+reductive stabilizers, and [X/T ] is of global type [GS15, GS19, Thm. 6.1]. If X has
+linearly reductive stabilizers at closed points, then so has [X/T ]. Corollary 4.22
+thus shows that the last condition is superﬂuous.
+
+                             5. Global applications
+5.1. Compact generation of derived categories. For results involving derived
+categories of quasi-coherent sheaves, perfect (or compact) generation of the un-
+bounded derived category DQCoh (X) continues to be an indispensable tool at one’s
+disposal [Nee96, BZFN10]. We prove:
+Theorem 5.1. Let X be an algebraic stack of finite type over a field k (not as-
+sumed to be algebraically closed) with affine diagonal. If the stabilizer group Gx has
+linearly reductive identity component G0x for every closed point of X, then X has the
+Thomason condition; that is,
+    (1) DQCoh (X) is compactly generated by a countable set of perfect complexes;
+         and
+    (2) for every open immersion U ⊆ X, there exists a compact and perfect complex
+         P ∈ DQCoh (X) with support precisely X \ U.
+Proof. This follows from Corollary 4.22 together with [HR17, Thm. B] (characteris-
+tic 0) and Theorem 4.21 together with [HR15, Thm. D] (positive characteristic). 
+   Theorem 5.1 was previously only known for stacks with ﬁnite stabilizers [HR17,
+Thm. A] or quotients of quasi-projective schemes by a linear action of an aﬃne
+algebraic group in characteristic 0 [BZFN10, Cor. 3.22].
+   In positive characteristic, the theorem is almost sharp: if the reduced identity
+component (Gx )0red is not linearly reductive, i.e., not a torus, at some point x, then
+DQCoh (X) is not compactly generated [HNR19, Thm. 1.1].
+              A LUNA ÉTALE SLICE THEOREM FOR ALGEBRAIC STACKS                          23
+
+
+   If X is an algebraic stack of ﬁnite type over k with aﬃne stabilizers such that
+either
+    (1) the characteristic of k is 0; or
+    (2) every stabilizer is linearly reductive;
+then X is concentrated, that is, a complex of OX -modules with quasi-coherent coho-
+mology is perfect if and only if it is a compact object of DQCoh (X) [HR15, Thm. C].
+If X admits a good moduli space π : X → X with aﬃne diagonal, then one of the
+two conditions hold by Theorem 4.12. If X does not admit a good moduli space and
+is of positive characteristic, then it is not suﬃcient that closed points have linearly
+reductive stabilizers as the following example shows.
+Example 5.2. Let X = [X/(Gm × Z/2Z)] be the quotient of the non-separated
+aﬃne line X by the natural Gm -action and the Z/2Z-action that swaps the origins.
+Then X has two points, one closed with stabilizer group Gm and one open point with
+stabilizer group Z/2Z. Thus if k has characteristic two, then not every stabilizer
+group is linearly reductive and there are non-compact perfect complexes [HR15,
+Thm. C].
+5.2. Characterization of when X admits a good moduli space. Using the
+existence of completions, we can give an intrinsic characterization of those algebraic
+stacks that admit a good moduli space.
+   We will need one preliminary deﬁnition. We say that a geometric point y : Spec K →
+X is geometrically closed if the image of (y, id) : Spec K → X ⊗k K is a closed point
+of |X ⊗k K|.
+Theorem 5.3. Let X be an algebraic stack with affine diagonal, locally of finite
+type over an algebraically closed field k. Then X admits a good moduli space if and
+only if
+    (1) For every point y ∈ X(k), there exists a unique closed point in the closure
+        {y}.
+    (2) For every closed point x ∈ X(k), the stabilizer group scheme Gx is linearly
+        reductive and the morphism X     b x → X from the coherent completion of X at
+        x satisfies:
+         (a) The morphism X      b x → X is stabilizer preserving at every point; that is,
+             b
+             Xx → X induces an isomorphism of stabilizer groups for every point
+             ξ ∈ |Xb x |.
+         (b) The morphism X      b x → X maps geometrically closed points to geometri-
+             cally closed points.
+         (c) The map X    b x (k) → X(k) is injective.
+
+Remark 5.4. The quotient [P1 /Gm ] (where Gm acts on P1 via multiplication) does
+not satisfy (1). If X = [X/(Z/2Z)] is the quotient of the non-separated aﬃne line
+X by the Z/2Z-action which swaps the origins (and acts trivially elsewhere), then
+the map Spec kJxK = X  b 0 → X from the completion at the origin does not satisfy
+                 2
+(2a). If X = [(A \ 0)/Gm ] where Gm -acts via t · (x, y) = (x, ty) and p = (0, 1) ∈ |X|,
+then the map Spec kJxK = X   b p → X does not satisfy (2b). If X = [C/Gm ] where
+C is the nodal cubic curve with a Gm -action and p ∈ |X| denotes the image of the
+node, then [Spec(k[x, y]/xy)/Gm ] = X  b p → X does not satisfy (2c). (Here Gm acts
+on coordinate axes via t · (x, y) = (tx, t−1 y).) These pathological examples in fact
+appear in many natural moduli stacks; see [AFS17, App. A].
+Remark 5.5. Consider the non-separated aﬃne line as a group scheme G → A1
+whose generic ﬁber is trivial but the ﬁber over the origin is Z/2Z and let X = [A1 /G].
+24                             J. ALPER, J. HALL, AND D. RYDH
+
+
+In this case (2a) is not satisﬁed. Nevertheless, the stack X does have a good moduli
+space X = A1 but X → X has non-separated diagonal.
+Remark 5.6. When X has ﬁnite stabilizers, then conditions (1), (2b) and (2c) are
+always satisﬁed. Condition (2a) is satisﬁed if and only if the inertia stack is ﬁnite
+over X. In this case, the good moduli space of X coincides with the coarse space of
+X, which exists by [KM97].
+Proof of Theorem 5.3. For the necessity of the conditions, properties of good mod-
+uli spaces imply (1) [Alp13, Thm. 4.16(ix)] and that Gx is linearly reductive for a
+closed point x ∈ |X| [Alp13, Prop. 12.14]. The rest of (2) follows from the explicit
+description of the coherent completion in Theorem 4.16 (3).
+   For the suﬃciency, we claim it is enough to verify:
+     (I) For every closed point x ∈ |X|, there exists an aﬃne étale morphism
+                                     f : (X1 , w) → (X, x),
+        such that X1 = [Spec A/Gx ] and for each closed point w′ ∈ X1 ,
+         (a) f induces an isomorphism of stabilizer groups at w′ ; and
+         (b) f (w′ ) is closed.
+   (II) For every y ∈ X(k), the closed substack {y} admits a good moduli space.
+This is proven in [AFS17, Thm. 1.2] but we provide a quick proof here for the
+convenience of the reader. For a closed point x ∈ |X|, consider the Čech nerve of
+an aﬃne étale morphism f satisfying (I)
+                                           p1            f
+                    · · · X3         X2         X1           X0 = im(f ).
+                                           p2
+
+Since f is aﬃne, there are good moduli spaces Xi → Xi for each i ≥ 1, and
+morphisms · · · X3         X2         X1 .
+   We claim that both projections p1 , p2 : X2 → X1 send closed points to closed
+points. If x2 ∈ |X2 | is a closed point, to check that pj (x2 ) ∈ |X1 | is also closed
+for either j = 1 or j = 2, we may replace the Xi with the base changes along
+{f (pj (x2 ))} ֒→ X0 . In this case, there is a good moduli space X0 → X0 by (II)
+and X1 → X0 sends closed points to closed points and are stabilizer preserving at
+closed points by (I). Luna’s fundamental lemma (Proposition 4.13) then implies
+that X1 ∼ = X0 ×X0 X1 and the claim follows.
+   Luna’s fundamental lemma (Proposition 4.13) now applies to pj : X2 → X1 and
+says that X2 → X1 is étale and that pj is the base change of this map along
+X1 → X1 . The analogous fact holds for the maps X3 → X2 . The universality of
+good moduli spaces induces an étale groupoid structure X2 ⇒ X1 . To check that
+this is an étale equivalence relation, it suﬃces to check that X2 → X1 × X1 is
+injective on k-points but this follows from the observation the |X2 | → |X1 | × |X1 |
+is injective on closed points. It follows that there is an algebraic space quotient
+X0 := X1 /X2 and a commutative cube
+                                          X2                  X1
+
+                                X1                X0
+
+                                          X2                  X1
+
+                                X1                X0 .
+Since the top, left, and bottom faces are cartesian, it follows from étale descent
+that the right face is also cartesian and that X0 → X0 is a good moduli space.
+               A LUNA ÉTALE SLICE THEOREM FOR ALGEBRAIC STACKS                          25
+
+
+Moreover, each closed point of X0 remains closed in X by (Ib). Therefore, if we
+apply the construction above to ﬁnd such an open neighborhood Xx around each
+closed point x, the good moduli spaces of Xx glue to form a good moduli space
+of X.
+   We now verify condition (I). Let x ∈ X(k) be a closed point. By Theorem 1.1,
+there exist a quotient stack W = [Spec A/Gx ] with a closed point w ∈ |W| and
+an aﬃne étale morphism f : (W, w) → (X, x) such that f is stabilizer preserving
+at w. As the coherent completion of W at w is identiﬁed with X   b x , we have a
+2-commutative diagram
+                                       bx
+                                       X
+(5.1)
+                                            f
+                                       W          X.
+The subset Qa ⊆ |W| consisting of points ξ ∈ |W| such that f is stabilizer preserving
+at ξ is constructible. Since Qa contains every point in the image of X          bx → W
+by hypothesis (2a), it follows that Qa contains a neighborhood of w. Thus after
+replacing W with an open saturated neighborhood containing w (Lemma 3.1), we
+may assume that f : W → X satisﬁes condition (Ia).
+   Let π : W → W be the good moduli space of W and consider the morphism
+g = (f, π) = W → X × W . For a point ξ ∈ |W |, let ξ 0 ∈ |W| denote the unique
+point that is closed in the ﬁber Wξ . Let Qb ⊆ |W | be the locus of points ξ ∈ |W |
+such that g(ξ 0 ) is closed in |(X×W )ξ | = |Xκ(ξ) |. This locus is constructible. Indeed,
+the subset W0 = {ξ 0 : ξ ∈ |W |} ⊆ |W| is easily seen to be constructible; hence
+so is g(W0 ) by Chevalley’s theorem. The locus Qb equals the set of points ξ ∈ |W |
+such that g(W0 )ξ is closed which is constructible by [EGA, IV.9.5.4]. The locus Qb
+contains Spec OW,π(w) by hypothesis (2b) (recall that X      b x = W ×W Spec O   b W,π(w) ).
+Therefore, after replacing W with an open saturated neighborhood of w, we may
+assume that f : W → X satisﬁes condition (Ib).
+   For condition (II), we may replace X by {y}. By (1), there is a unique closed
+point x ∈ {y} and we can ﬁnd a commutative diagram as in (5.1) for x. By (2b) we
+can, since f is étale, also assume that W has a unique closed point. Now let B =
+Γ(W, OW ); then B is a domain of ﬁnite type over k [Alp13, Thm. 4.16(viii),(xi)]; in
+particular, B is a Jacobson domain. Since W has a unique closed point, so too does
+Spec B [Alp13, Thm. 4.16(iii)]. Hence, B is also local and so Γ(W, OW ) = k. By
+Theorem 4.16(2), X    b x = W. By hypothesis (2c), f : W → X is an étale monomor-
+phism which is also surjective by hypothesis (1). We conclude that f : W → X is
+an isomorphism establishing condition (II).                                              
+5.3. Algebraicity results. In this subsection, we ﬁx a ﬁeld k (not necessarily
+algebraically closed), an algebraic space X locally of ﬁnite type over k, and an
+algebraic stack X of ﬁnite type over X with aﬃne diagonal over X such that X → X
+is a good moduli space. We prove the following algebraicity results.
+Theorem 5.7 (Stacks of coherent sheaves). The X-stack CohX/X , whose objects
+over T → X are finitely presented quasi-coherent sheaves on X ×X T flat over T ,
+is an algebraic stack, locally of finite type over X, with affine diagonal over X.
+Corollary 5.8 (Quot schemes). Let F be a quasi-coherent OX -module. The X-sheaf
+QuotX/X (F), whose objects over T → X are quotients p∗1 F → G, where p1 : X ×X
+T → X is the projection and G is a finitely presented quasi-coherent OX×X T -module
+that is flat over T , is a separated algebraic space over X. In addition, if F is
+coherent, then QuotX/X (F) is locally of finite type over X.
+26                         J. ALPER, J. HALL, AND D. RYDH
+
+
+Corollary 5.9 (Hilbert schemes). The X-sheaf HilbX/X , whose objects over T →
+X are closed substacks Z ⊆ X ×X T such that Z is flat and locally of finite presen-
+tation over T , is a separated algebraic space locally of finite type over X.
+Theorem 5.10 (Hom stacks). Let Y be a quasi-separated algebraic stack, locally
+of finite type over X with affine stabilizers. If X → X is flat, then the X-stack
+HomX (X, Y), whose objects are pairs consisting of a morphism T → X of alge-
+braic spaces and a morphism X ×X T → Y of algebraic stacks over X, is an alge-
+braic stack, locally of finite type over X, with quasi-separated diagonal. If Y → X
+has affine (resp. quasi-affine, resp. separated) diagonal, then the same is true for
+HomX (X, Y) → X.
+   A general algebraicity theorem for Hom stacks was also considered in [HLP14].
+In the setting of Theorem 5.10—without the assumption that X → X is a good
+moduli space—[HLP14, Thm. 1.6] establishes the algebraicity of HomX (X, Y) under
+the additional hypotheses that Y has aﬃne diagonal and that X → X is cohomo-
+logically projective [HLP14, Def. 1.12]. We note that as a consequence of Theorem
+4.12, if X → X is a good moduli space, then X → X is necessarily étale-locally
+cohomologically projective.
+   We also prove the following, which we have not seen in the literature before.
+Corollary 5.11 (G-equivariant Hom stacks). Let Z and S be quasi-separated al-
+gebraic spaces, locally of finite type over k. Let X be a quasi-separated Deligne–
+Mumford stack, locally of finite type over k. Let G be a linearly reductive affine
+group scheme acting on Z and X. Let Z → S and X → S be G-invariant mor-
+phisms. Suppose that Z → S is flat and a good GIT quotient. Then the S-
+groupoid HomG  S (Z, X), whose objects over T → S are G-equivariant S-morphisms
+Z ×S T → X, is a Deligne–Mumford stack, locally of finite type over S. In addition,
+if X is an algebraic space, then so is HomG  S (Z, X), and if X has quasi-compact and
+separated diagonal, then so has HomG   S (Z, X).
+
+   The results of this section will largely be established using Artin’s criterion, as
+formulated in [Hal17, Thm. A]. This uses the notion of coherence, in the sense of
+Auslander [Aus66], which we now brieﬂy recall.
+   Let A be a ring. An additive functor F : Mod(A) → Ab is coherent if there is a
+morphism of A-modules ϕ : M → N and a functorial isomorphism:
+                                                ϕ∗
+                  F (−) ≃ coker(HomA (N, −) −−→ HomA (M, −)).
+Coherent functors are a remarkable collection of functors, and form an abelian sub-
+category of the category of additive functors Mod(A) → Ab that is closed under
+limits [Aus66]. It is obvious that coherent functors preserve small (i.e., inﬁnite)
+products and work of Krause [Kra03, Prop. 3.2] implies that this essentially char-
+acterizes them. They frequently arise in algebraic geometry as cohomology and
+Ext-functors [Har98]. Fundamental results, such as cohomology and base change,
+are very simple consequences of the coherence of cohomology functors [Hal14a].
+Example 5.12. Let A be a ring and M an A-module. Then the functor I 7→
+HomA (M, I) is coherent. Taking M = A, we see that the functor I 7→ I is coherent.
+Example 5.13. Let R be a noetherian ring and Q a ﬁnitely generated R-module.
+Then the functor I 7→ Q ⊗R I is coherent. Indeed, there is a presentation A⊕r →
+A⊕s → Q → 0 and an induced functorial isomorphism
+                           Q ⊗A I = coker(I ⊕r → I ⊕s ).
+Since the category of coherent functors is abelian, the claim follows from Example
+5.12. More generally, if Q• is a bounded above complex of coherent R-modules,
+               A LUNA ÉTALE SLICE THEOREM FOR ALGEBRAIC STACKS                        27
+
+
+then for each j ∈ Z the functor:
+                                   I 7→ H j (Q• ⊗LR I)
+is coherent [Har98, Ex. 2.3]. Such a coherent functor is said to arise from a complex.
+An additive functor F : Mod(A) → Ab is half-exact if for every short exact sequence
+0 → I ′′ → I → I ′ → 0 the sequence F (I ′′ ) → F (I) → F (I ′ ) is exact. Functors
+arising from complexes are half-exact. Moreover, if F : Mod(A) → Ab is coherent,
+half-exact and preserves direct limits of A-modules, then it is the direct summand
+of a functor that arises from a complex [Har98, Prop. 4.6].
+  The following proposition is a variant of [Hal14a, Thm. C] and [HR17, Thm. D].
+Proposition 5.14. Let F• ∈ DQCoh (X) and G• ∈ DbCoh (X). If X = Spec R is affine,
+then the functor
+                                                       
+                                               ∗
+           HF• ,G• (−) := HomOX F• , G• ⊗LOX LπQCoh (−) : Mod(R) → Ab
+is coherent.
+Proof. This follows immediately from Theorem 5.1, [Alp13, Thm. 4.16(x)] and
+[HR17, Cor. 4.19]. The argument is reasonably straightforward, however, so we
+sketch it here. To this end if F• = OX , then the projection formula [HR17,
+Prop. 4.11] implies that
+                                                                    
+                              ∗
+        HomOX OX , G• ⊗LOX LπQCoh                              ∗
+                                  (−) = H 0 RΓ(X, G• ⊗LOX LπQCoh (−))
+                                                             
+                                       ≃ H 0 RΓ(X, G• ) ⊗LR − .
+
+Since G• ∈ DbCoh (X) and X → X is a good moduli space, it follows that RΓ(X, G• ) ∈
+DbCoh (R). Indeed H j (RΓ(X, G• )) ≃ Γ(X, Hj (G• )), because RΓ(X, −) is t-exact on
+quasi-coherent sheaves (see §1.5); now apply [Alp13, Thm. 4.16(x)]. By Example
+5.13, the functor HOX ,G• is coherent. If F• is perfect, then HF• ,G• ≃ HOX ,F•∨ ⊗LO G•
+                                                                                   X
+is also coherent by the case just established. Now let T ⊆ DQCoh (X) be the full sub-
+category consisting of those F• such that HF• ,G• is coherent for every G• ∈ DbCoh (X).
+                             Q subcategory that contains the perfect complexes. If
+Certainly, T is a triangulated
+{Fλ• }λ∈Λ ⊆ DQCoh (X), then λ∈Λ HFλ• ,G• ≃ H⊕λ Fλ• ,G• . Since small products of co-
+herent functors are coherent [Hal14a, Ex. 4.9], it follows that T is closed under small
+coproducts. By Thomason’s Theorem (e.g., [HR17, Cor. 3.14]), T = DQCoh (X). The
+result follows.                                                                      
+
+  The following corollary is a variant of [Hal14a, Thm. D].
+Corollary 5.15. Let F be a quasi-coherent OX -module and let G be a coherent OX -
+module. If G is flat over X, then the X-presheaf HomOX /X (F, G) whose objects over
+   τ                            ∗      ∗
+  → X are homomorphisms τX
+T −                               F → τX G of OX×X T -modules (where τX : X ×X T →
+X is the projection) is representable by an affine X-scheme.
+Proof. We argue exactly as in the proof of [Hal14a, Thm. D], but using Proposition
+5.14 in place of [Hal14a, Thm. C]. Again, the argument is quite short, so we sketch
+it here for completeness. First, we may obviously reduce to the situation where
+                                                                         ∗
+X = Spec R. Next, since G is ﬂat over X, it follows that G ⊗LOX LπQCoh       (−) ≃
+         ∗                                                            ∗
+G ⊗OX π (−) ≃ G ⊗R (−). The functor H(−) = HomOX (F, G ⊗OX π (−)) is also
+coherent and left-exact (Proposition 5.14). But coherent functors preserve small
+products [Hal14a, Ex. 4.8], so the functor above preserves all limits. It follows
+from the Eilenberg–Watts Theorem [Wat60, Thm. 6] (also see [Hal14a, Ex. 4.10]
+for further discussion) that there is an R-module Q and an isomorphism of functors
+28                           J. ALPER, J. HALL, AND D. RYDH
+
+
+H(−) ≃ HomR (Q, −). Finally, consider an R-algebra C and let T = Spec C; then
+there are functorial isomorphisms:
+                                                    ∗     ∗
+               HomOX /X (F, G)(T → X) = HomOX×X T (τX F, τX G)
+                                                                ∗
+                                            ≃ HomOX (F, (τX )∗ τX G)
+                                            ≃ HomOX (F, G ⊗R C)
+                                            ≃ HomR (Q, C)
+                                            ≃ HomR−Alg (Sym•R Q, C)
+                                            ≃ HomX (T, Spec(Sym•R Q)).
+Hence, HomOX /X (F, G) is represented by the aﬃne X-scheme Spec(Sym•R Q).            
+Proof of Theorem 5.7. The argument is very similar to the proof of [Hal17, Thm. 8.1].
+We may assume that X = Spec R is aﬃne. If C is an R-algebra, it will be conve-
+nient to let XC = X ×X Spec C. We also let Cohflb (XC ) = CohX/X (Spec C); that
+is, it denotes the full subcategory of Coh(XC ) with objects those coherent sheaves
+that are C-ﬂat.
+    Note that R is of ﬁnite type over a ﬁeld k, so X is an excellent scheme. We may
+now use the criterion of [Hal17, Thm. A]. There are six conditions to check.
+     (1) [Stack] CohX/X is a stack for the étale topology. This is immediate from
+         étale descent of quasi-coherent sheaves.
+     (2) [Limit preservation] If {Aj }j∈J is a direct system of R-algebras with limit A,
+         then the natural functor limj Cohflb (XAj ) → Cohflb (XA ) is an equivalence
+                                    −→
+         of categories. This is immediate from standard limit results [EGA, §§IV.8,
+         IV.11].
+     (3) [Homogeneity] Given a diagram of R-algebras [B → A ← A′ ], where A′ →
+         A is surjective with nilpotent kernel, then the natural functor:
+                Cohflb (XB×A A′ ) → Cohflb (XB ) ×Cohflb (XA ) Cohflb (XA′ )
+         induces an equivalence of categories. This is just a strong version of Sch-
+         lessinger’s conditions, which is proved in [Hal17, Lem. 8.3] (see [Hal17,
+         p. 166] for further discussion).
+     (4) [Eﬀectivity] If (A, m) is an m-adically complete noetherian local ring, then
+         the natural functor:
+                          Cohflb (XA ) → lim Cohflb (XA/mn+1 )
+                                         ← −
+                                           n
+
+         is an equivalence of categories. This is immediate from Corollary 4.14(2)
+         and the local criterion of ﬂatness.
+     (5) [Conditions on automorphisms and deformations] If A is a ﬁnite type R-
+         algebra and F ∈ Cohflb (XA ), then the inﬁnitesimal automorphism and de-
+         formation functors associated to F are coherent. It is established in [Hal17,
+         §8] that as additive functors from Mod(A) → Ab:
+                                                      ∗
+                AutCohX/X (F, −) = HomOXA (F, F ⊗OXA πA (−)) and
+                Def CohX/X (F, −) = Ext1OX (F, F ⊗OXA πA
+                                                       ∗
+                                                         (−)).
+                                            A
+
+         By Proposition 5.14, the functors above are coherent.
+     (6) [Conditions on obstructions] If A is a ﬁnite type R-algebra and F ∈ Cohflb (XA ),
+         then there is an integer n and a coherent n-step obstruction theory for F.
+         The obstruction theory is described in [Hal17, §8]. If X → X is ﬂat, then
+         there is the usual 1-step obstruction theory
+                       O2 (F, −) = Ext2OX (F, F ⊗OXA πA
+                                                      ∗
+                                                        (−)).
+                                            A
+              A LUNA ÉTALE SLICE THEOREM FOR ALGEBRAIC STACKS                       29
+
+
+        If X → X is not ﬂat, then O2 (F, −) is the second step in a 2-step obstruction
+        theory, whose primary obstruction lies in:
+                                                              ∗
+           O1 (F, −) = HomOXA (F ⊗OXA Tor1X (A, OX ), F ⊗OXA πA (−)).
+        By Proposition 5.14, these functors are coherent.
+Hence, CohX/X is an algebraic stack that is locally of ﬁnite presentation over X.
+Corollary 5.15 now implies that the diagonal is aﬃne. This completes the proof. 
+   Corollaries 5.8 and 5.9 follow immediately from Theorem 5.7. Indeed, the natural
+functor QuotX/X (F) → CohX/X is quasi-aﬃne by Corollary 5.15 and Nakayama’s
+Lemma (see [Lie06, Lem. 2.6] for details).
+Proof of Theorem 5.10. This only requires small modiﬁcations to the proof of [HR19,
+Thm. 1.2], which again uses Artin’s criterion as formulated in [Hal17, Thm. A]. In
+more detail: We may assume that X = Spec R is aﬃne; in particular, X is excellent
+so we may apply [Hal17, Thm. A]. As in the proof of Theorem 5.7, there are six
+conditions to check. The conditions (1) [Stack], (2) [Limit preservation] and (3)
+[Homogeneity] are largely routine, and ultimately rely upon [Hal17, §9]. Condition
+(4) [Eﬀectivity] follows from an idea due to Lurie, and makes use of Tannaka dual-
+ity. Indeed, if (A, m) is a noetherian and m-adically complete local R-algebra, then
+the eﬀectivity condition corresponds to the natural functor:
+                HomSpec A (XA , YA ) → lim HomSpec A (XA/mn+1 , YA )
+                                       ← −
+                                         n
+
+being an equivalence. The eﬀectivity thus follows from coherent completeness
+(Corollary 4.14) and Tannaka duality (Corollary 2.8). Conditions (5) and (6) on
+the coherence of the automorphisms, deformations, and obstructions follows from
+[Ols06], Proposition 5.14, and the discussion in [Hal17, §9] describing the 2-term ob-
+struction theory. A somewhat subtle point is that we do not deform the morphisms
+directly, but their graph, because [Ols06] is only valid for representable morphisms.
+This proves that the stack HomX (X, Y) is algebraic and locally of ﬁnite presentation
+over X. The conditions on the diagonal follow from Corollary 5.15, together with
+some standard manipulations of Weil restrictions.                                   
+Proof of Corollary 5.11. A G-equivariant morphism Z → X is equivalent to a mor-
+phism of stacks [Z/G] → [X/G] over BG. This gives the 2-cartesian diagram
+                                                         
+                     HomGS (Z, X)      HomS [Z/G], [X/G]
+
+                                        
+                                                          
+                            S               HomS [Z/G], BG
+
+where the bottom map is given by the structure map [Z/G] → BG and the right
+map is given by postcomposition with the structure map [X/G] →BG. By The-
+orem 5.10, the stacks HomS [Z/G], [X/G] and HomS [Z/G], BG are algebraic
+and locally of ﬁnite type over S. The latter always has quasi-aﬃne diagonal and
+the former has quasi-aﬃne diagonal when X has separated diagonal. In particular,
+the bottom map is always quasi-aﬃne. It follows that HomG        S (Z, X) is always an
+algebraic stack locally of ﬁnite type over S and has quasi-aﬃne (in particular, quasi-
+compact and separated) diagonal whenever X has quasi-aﬃne diagonal; since X is
+Deligne–Mumford and quasi-separated, this is equivalent to it having separated di-
+agonal. Clearly, HomG  S (Z, X) has no non-trivial inﬁnitesimal automorphisms, hence
+is a Deligne–Mumford stack. Similarly, if X is an algebraic space, then HomG   S (Z, X)
+has no non-trivial automorphisms, hence is an algebraic space.                       
+30                              J. ALPER, J. HALL, AND D. RYDH
+
+
+5.4. Deligne–Mumford stacks with Gm -actions. Let X be a quasi-separated
+Deligne–Mumford stack, locally of ﬁnite type over a ﬁeld k (not assumed to be
+algebraically closed), with an action of Gm . Deﬁne the following stacks on Sch/k:
+                      X0 := HomGm (Spec k, X)           (the ‘ﬁxed’ locus)2
+                     X+ := HomGm (A1 , X)               (the attractor)
+                                                           e on Sch/A1 by
+where Gm acts on A1 by multiplication, and deﬁne the stack X
+                         e := HomG1m (A2 , X × A1 ),
+                         X                    A
+where Gm acts on A2 via t · (x, y) = (tx, t−1 y) and acts on A1 trivially, and the
+morphism A2 → A1 is deﬁned by (x, y) 7→ xy.
+Theorem 5.16. With the hypotheses above, X0 and X+ are quasi-separated Deligne–
+Mumford stacks, locally of finite type over k. Moreover, the natural morphism
+X0 → X is a closed immersion, and the natural morphism ev0 : X+ → X0 obtained
+by restricting to the origin is affine. In addition, X e is a Deligne–Mumford stack,
+locally of finite type over k, which is quasi-separated whenever X has quasi-compact
+and separated diagonal (e.g., an algebraic space).
+Remark 5.17. When X is an algebraic space, then X0 , X+ and X         e are algebraic
+spaces and the above result is due to Drinfeld [Dri13, Prop. 1.2.2, Thm. 1.4.2 and
+Thm. 2.2.2].
+   The algebraicity of X0 , X+ and X     e follows directly from Corollary 5.11. To
+establish the ﬁnal statements, we will need to establish several preliminary results.
+Proposition 5.18. If S is a noetherian affine scheme, then [A1S /Gm ] is coherently
+complete along [S/Gm ], where S ֒→ A1S is the zero section.
+Proof. Let A = Γ(S, OS ); then A1S = Spec A[t] and V (t) = [S/Gm ]. If F ∈
+Coh([A1S /Gm ]), then we claim that there exists an integer n ≫ 0 such that the
+natural surjection Γ(F) → Γ(F/tn F) is bijective. Now every coherent sheaf on
+[A1S /Gm ] is a quotient of a ﬁnite direct sum of coherent sheaves of the form p∗ El ,
+where El is the weight l representation of Gm and p : [A1S /Gm ] → [S/Gm ] is the
+natural map. It is enough to prove that Γ(p∗ El ) → Γ(p∗ El /tn p∗ El ) is bijective,
+or equivalently, that Γ((tn ) ⊗ p∗ El ) = 0. But (tn ) = p∗ En and Γ(p∗ En+l ) = 0 if
+n+ l > 0, hence for all n ≫ 0. We conclude that Γ(F) → limn Γ(F/tn F) is bijective.
+                                                          ←−
+What remains can be proven analogously to Theorem 1.3.                             
+Proposition 5.19. Let W be an excellent algebraic space over a field k and let G
+be an algebraic group acting on W . Let Z ⊆ W be a G-invariant closed subspace.
+Suppose that [W/G] is coherently complete along [Z/G]. Let X be a noetherian
+algebraic stack over k with affine stabilizers with an action of G. Then the natural
+map
+                                                        [n]  
+                        HomG (W, X) → lim HomG WZ , X
+                                          ←n
+                                            −
+is an equivalence of groupoids.
+Proof. As in the proof of Corollary 5.11, we have a cartesian diagram of groupoids
+                                                             
+                     HomG (W, X)          Hom [W/G], [X/G]
+
+
+                                                               
+                                 ∗                Hom [W/G], BG
+
+     2If X is an algebraic space, this is the ﬁxed locus. If X is a Deligne–Mumford stack, we will
+deﬁne the ﬁxed locus XGm after allowing reparameterizations of the action; see Deﬁnition 5.25.
+             A LUNA ÉTALE SLICE THEOREM FOR ALGEBRAIC STACKS                     31
+
+                                                               [n]
+and a similar cartesian diagram for W replaced with WZ for any n which gives
+the cartesian diagram
+                            [n]                    [n]        
+              limn HomG WZ , X         limn Hom [WZ /G], [X/G]
+              ←−                       ←−
+
+
+                                                       [n]      
+                       ∗                    limn Hom [WZ /G], BG .
+                                            ←−
+Since [W/G] is coherently complete along [Z/G], it follows by Tannaka duality that
+the natural maps from the ﬁrst square to the second square are isomorphisms. 
+Proposition 5.20. If f : X → Y is an étale and representable Gm -equivariant
+morphism of quasi-separated Deligne–Mumford stacks of finite type over a field k,
+then X0 = Y0 ×Y X and X+ = Y+ ×Y0 X0 .
+Proof. For the ﬁrst statement, let x : S → X be a morphism from a scheme S
+such that the composition f ◦ x : S → Y is Gm -equivariant. To see that x is Gm -
+equivariant, it suﬃces to base change f by S → Y and check that a section S → XS
+of XS → S is necessarily equivariant. As XS → S is étale and representable, S →
+XS is an open immersion, and since any Gm -orbit in XS is necessarily connected,
+S is an invariant open of XS .
+   For the second statement, we need to show that there exists a unique Gm -
+equivariant morphism ﬁlling in the Gm -equivariant diagram
+                               Spec k × S        X
+(5.2)                                              f
+
+                                 A1 × S          Y
+where S is an aﬃne scheme of ﬁnite type over k, and the vertical left arrow is the
+inclusion of the origin. For each n ≥ 1, the formal lifting property of étaleness
+yields a unique Gm -equivariant map Spec(k[x]/xn ) × S → X such that
+                               Spec k × S              X
+                                                           f
+
+                           Spec(k[x]/xn ) × S          Y
+commutes. By Propositions 5.18 and 5.19, there exists a unique Gm -equivariant
+morphism A1 × S → X such that (5.2) commutes.                               
+Remark 5.21. If f : X → Y is not representable, then it is not true in general that
+X0 = Y0 ×Y X, e.g., let f : Bµ
+                             µ n → Spec k where Gm acts on Bµ µn as in Remark 4.2.
+Remark 5.22. It is not true in general that X+ is the ﬁber product of f : X → Y
+along the morphism ev1 : Y+ → Y deﬁned by λ 7→ λ(1). Indeed, consider the
+Gm -equivariant open immersion X = Gm ֒→ A1 = Y, where Gm acts by scaling
+positively. Then Y+ = Y but X+ is empty.
+Proof of Theorem 5.16. The algebraicity of X0 , X+ and X   e follows directly from
+Corollary 5.11. To verify the ﬁnal statements, we may assume that k is algebraically
+closed. For any Gm -equivariant map x : Spec k → X, the stabilizer Tx of x (as
+deﬁned in (4.2)) is Gm and the map on quotients BGm → Y := [X/Gm ] induces a
+map Gm → Gy on stabilizers providing a splitting of (4.1). Our generalization of
+Sumihiro’s theorem (Theorem 4.1) provides an étale Gm -equivariant neighborhood
+(Spec A, u) → (X, x). Proposition 5.20 therefore reduces the statements to the case
+of an aﬃne scheme, which can be established directly; see [Dri13, §1.3.4].        
+32                                J. ALPER, J. HALL, AND D. RYDH
+
+
+  We will now investigate how X0 and X+ change if we reparameterize the torus.
+We denote by Xhdi the Deligne–Mumford stack X with Gm -action induced by the
+                              d
+                      → Gm . For integers d | d′ , there are maps X0hdi → X0hd′ i
+reparameterization Gm −
+                                                                              ′
+and X+         +                                     1    1
+       hdi → Xhd′ i (deﬁned by precomposing with A → A , x 7→ x
+                                                                   d /d
+                                                                        ) that are
+compatible with the natural maps to X.
+   Recall from Theorem 5.16 that X0hdi → X is a closed immersion. Also recall that
+for x ∈ X(k), there is an exact sequence
+(5.3)                    1           Gx         Gy       Tx        1,
+where y is the image of x in Y = [X/Gm ]; and Tx := Gm ×X BGx ⊂ Gm is the
+                      id ×x        σX
+stabilizer, where Gm −−−→ Gm × X −−→  X is the restriction of the action map; see
+also (4.2).
+Proposition 5.23. Let X be a quasi-separated Deligne–Mumford stack, locally of
+finite type over a field k, with an action of Gm . Let x ∈ X(k) and let Tx ⊂ Gm be
+its stabilizer.
+     (1) x ∈ X0 if and only if Tx = Gm and (5.3) splits.
+     (2) The following conditions are equivalent: (a) x ∈ X0hdi for sufficiently divis-
+         ible integers d; (b) Tx = Gm ; and (c) dim Gy = 1.
+Proof. For (1), if x : Spec k → X is Gm -equivariant, then clearly Tx = Gm and the
+map on quotients BGm → Y := [X/Gm ] induces a map Gm → Gy on stabilizers
+providing a splitting of (5.3). Conversely, a section Gm → Gy providing a splitting
+of (5.3) induces a section BGm → BGy of BGy → BGm , and taking the base
+change of the composition BGm → BGy → Y → BGm along Spec k → BGm
+induces a unique Gm -equivariant map Spec k → X.
+   For (2), it is clear that (2b) and (2c) are equivalent, and that they are implied
+by (2a). On the other hand, if (2b) holds, then the sequence (5.3) splits after
+                                            d
+reparameterizing the action by Gm − → Gm for suﬃciently divisible integers d (see
+proof of Theorem 4.3). It now follows from (1) that x ∈ X0hdi .                
+Proposition 5.24. Let X be a quasi-separated Deligne–Mumford stack, locally of
+finite type over a field k, with an action of Gm .
+     (1) For d | d′ , the map X0hdi → X0hd′ i is an open and closed immersion, and
+         X+        +           0
+           hdi = Xhd′ i ×X ′ Xhdi .
+                          0
+                             hd i
+
+      (2) If X is quasi-compact, then for sufficiently divisible integers d and d′ , X0hdi =
+          X0hd′ i and X+      +
+                       hdi = Xhd′ i .
+
+Proof. We may assume k is algebraically closed. For (1), since X0hdi → X is a
+closed immersion for all d (Theorem 5.16), we see that X0hdi → X0hd′ i is a closed
+immersion. For any x ∈ X0 (k), Theorem 4.1 provides an étale Gm -equivariant
+morphism (U, u) → (X, x) where U is an aﬃne scheme. By Proposition 5.20, the
+maps X0 → X0hdi and X+ → X+                                               0
+                                   hdi pullback to the isomorphisms U → Uhdi and
+                                                                                   0
+
+   +       +                               0       0
+U → Uhdi . This shows both that X → Xhdi is an open immersion and that
+X+ = X+              0
+         hdi ×Xhdi X , which implies (1).
+                0
+
+    For (2), the locus of points in Y = [X/Gm ] with a positive dimensional stabilizer
+is a closed substack. It follows from Proposition 5.23(2) that the locus of points in X
+contained in X0hdi for some d is also closed. In particular, the substacks X0hdi stabilize
+for suﬃciently divisible integers d and by (1) the stacks X+   hdi also stabilize.      
+     Proposition 5.24(2) justiﬁes the following deﬁnition.
+              A LUNA ÉTALE SLICE THEOREM FOR ALGEBRAIC STACKS                       33
+
+
+Deﬁnition 5.25. Let X be a quasi-separated Deligne–Mumford stack, locally of
+ﬁnite type over a ﬁeld k, with an action of Gm . The fixed locus is the closed substack
+of X deﬁned as                              [
+                                   XGm :=     X0hdi .
+                                            d
+
+Remark 5.26. Consider the action of Gm on X = Bµ      µn as in Remark 4.2. Then X0
+is empty but X0hdi = X for all integers d divisible by n. Thus, XGm = X.
+5.5. Bialynicki-Birula decompositions for Deligne–Mumford stacks. We
+provide the following theorem establishing the existence of Bialynicki-Birula de-
+compositions for a Deligne–Mumford stack X. Our proof relies on the algebraicity
+of the stacks X0 = HomGm (Spec k, X) and X+ = HomGm (A1 , X) (Theorem 5.16)
+and the existence of Gm -equivariant étale aﬃne neighborhoods (Theorem 4.1). In
+particular, our argument recovers the classical result from [BB73, Thm. 4.1]. Due
+to subtleties arising from group actions on stacks, the proof is substantially simpler
+in the case that X is an algebraic space, and the reader may want to consider this
+special case on a ﬁrst reading.
+Theorem 5.27. Let X be a separated Deligne–Mumford        ` stack, of finite type over
+an arbitrary field k, with an action of Gm . Let XGm = i Fi be the fixed locus (see
+Definition 5.25) with connected components    ` Fi . There exists an affine morphism
+Xi → Fi for each i and a monomorphism i Xi → X. Moreover,
+                               `
+    (1) If X is proper, then i Xi → X is surjective.
+    (2) If X is smooth, then Fi is smooth and Xi → Fi is an affine fibration (i.e.,
+        Xi is affine space étale locally over Fi ).
+    (3) Let X → X be the coarse moduli space.
+         (a) If X is affine, then Xi ֒→ X is a closed immersion.
+         (b) If X has a Gm -equivariant affine open cover (e.g., X is a normal
+             scheme), then
+                 (i) Xi ֒→ X is a local immersion (i.e., a locally closed immersion
+                     Zariski-locally on the source) and Xi → X × Fi is a locally closed
+                     immersion; and
+                (ii) if Z ⊂ Xi is an irreducible component, then Z ֒→ X is a locally
+                     closed immersion.
+         (c) If X is smooth and X is a scheme, then Xi ֒→ X is a locally closed
+             immersion.
+         (d) If there exists a Gm -equivariant locally closed immersion X ֒→ P(V )
+             where V is a Gm -representation (e.g., X normal and X is quasi-
+             projective), then Xi ֒→ X is a locally closed immersion.
+Remark 5.28. If X is a smooth scheme and k is algebraically closed, then this
+statement (except Case (3b)) is the classical Bialynicki-Birula decomposition theo-
+rem [BB73, Thm. 4.1] (using Sumihiro’s theorem [Sum74, Cor. 2] ensuring that X
+has a Gm -equivariant aﬃne open cover). If X is an algebraic space, then this was
+established in [Dri13, Thm. B.0.3] (except Case (3b)). Our formulation of Case
+(3b)(i) was motivated by [Hes81, Thm. 4.5, p. 69] and [Mil17, Prop. 13.58] and
+Case (3b)(ii) was motivated by [JS19, Prop. 7.6].
+   Using Drinfeld’s results and our Theorem 4.1, Jelisiejew and Sienkiewicz establish
+the theorem above when X is an algebraic space as a special case of [JS19, Thm. 1.5]
+and their proof in particular recovers the main result of [BB73]. Our proof follows
+a similar strategy by relying on results of the previous section and Theorem 4.1 to
+reduce to the aﬃne case.
+Remark 5.29. It is not true in general that Xi ֒→ X is a locally closed immersion.
+34                           J. ALPER, J. HALL, AND D. RYDH
+
+
+    (1) The condition in (3c) that X is a scheme is necessary. Sommese has given
+         an example of a smooth algebraic space X such that Xi ֒→ X is not a
+         locally closed immersion [Som82]. This is based on Hironaka’s example of
+         a proper, non-projective, smooth 3-fold.
+    (2) The condition in (3d) that X is quasi-projective is necessary. Konarski has
+         provided an example of a normal proper scheme X (a toric variety) such
+         that Xi ֒→ X is not a locally closed immersion [Kon82].
+   For a smooth Deligne–Mumford stack X with a Gm -action, [Opr06, Prop. 5]
+states that the existence of a Bialynicki-Birula decomposition with each Xi ֒→ X
+locally closed follows from the existence of a Gm -equivariant, étale atlas Spec A → X
+(as provided by Theorem 4.3). The counterexamples above show that [Opr06,
+Prop. 5] is incorrect. Nevertheless, the main result [Opr06, Thm. 2] still holds as
+a consequence of Theorem 5.27 since the Deligne–Mumford stack M0,n (Pr , d) of
+stable maps is smooth and its coarse moduli space is a scheme (Case (3c)).
+   Moreover, [Sko13, Thm. 3.5] states the above theorem in the case that X is a
+smooth, proper and tame Deligne–Mumford stack with X a scheme but the proof
+is not valid as it relies on [Opr06, Prop. 5]. A similar error appeared in a previous
+version of our article where it was claimed incorrectly that Xi ֒→ X is a locally
+closed immersion for any smooth, proper Deligne–Mumford stack.
+Remark 5.30. Let X be a separated scheme of ﬁnite type over k with ﬁnite quotient
+singularities and with a Gm -action. There is a canonical smooth Deligne–Mumford
+stack X whose coarse moduli space is X (see [FMN10, §4.1]). The Gm -action lifts
+canonically to X. Applying Theorem 5.27(3c) to X and appealing to Proposition
+5.32(2), we can conclude that the components Xi of X + are locally closed in X.
+   The following proposition establishes properties of the evaluation map ev1 : X+ →
+X, λ 7→ λ(1) in terms of properties of X. We ﬁnd it prudent to state a relative version
+that for a given morphism f : X → Y between Deligne–Mumford stacks establishes
+properties of the relative evaluation map
+                         evf : X+ → Y+ ×Y X, λ 7→ (f ◦ λ, λ(1))
+in terms of properties of f . In the proof of Theorem 5.27 we will only use the
+absolute case where Y = Spec k.
+Proposition 5.31. Let f : X → Y be a Gm -equivariant morphism of quasi-separated
+Deligne–Mumford stacks that are locally of finite type over an arbitrary field k.
+    (1) X+ → Y+ ×Y X is unramified.
+    (2) If f : X → Y has separated diagonal, then X+ → Y+ ×Y X is representable.
+    (3) If f : X → Y is separated, then X+ → Y+ ×Y X is a monomorphism.
+    (4) If f : X → Y is proper and Y is quasi-compact, then X+          +
+                                                                hdi → Yhdi ×Y X is
+        surjective for sufficiently divisible integers d.
+Proof. We may assume that k is algebraically closed. For (1), it suﬃces to show
+that X+ → X is unramiﬁed. We follow the argument of [Dri13, Prop. 1.4.11(1)]. We
+                                   λ
+need to check that for any (A1 − → X) ∈ X+ (k), the induced map Tλ X+ → Tλ(1) X
+on tangent spaces is injective. This map can be identiﬁed with the restriction map
+              HomG     ∗ 1              Gm     ∗ 1
+                 O 1 (λ ΩX , OA1 ) → HomO 1 ((λ ΩX )|A1 \0 , OA1 \0 ),
+                  m
+                     A                        A \0
+
+which is clearly injective.
+   For (2), let (λ : A1 → X) ∈ X+ (k). Automorphisms τ1 , τ2 ∈ AutX+ (λ) mapping
+to the same automorphism of evf (λ) induce two sections τe1 , τe2 of IsomX/Y (λ) → A1
+agreeing over A1 \ 0. The valuative criterion for separatedness implies that τe1 = τe2
+and thus τ1 = τ2 .
+             A LUNA ÉTALE SLICE THEOREM FOR ALGEBRAIC STACKS                     35
+
+
+   For (3), since X+ → Y+ ×Y X is unramiﬁed and representable, it is enough to
+prove that is universally injective. A k-point of Y+ ×Y X with two preimages in X+
+corresponds to a Gm -equivariant 2-commutative square
+
+                                  A1 \ 0                     X
+                                        h1
+                                                             f
+                                                    h2
+                                   A1                        Y
+with two Gm -equivariant lifts h1 , h2 : A1 → X. We need to produce a Gm -equivariant
+                     ∼
+2-isomorphism h1 → h2 . As f : X → Y is separated, I := IsomX/Y (h1 , h2 ) → A1
+                                           ∼
+is proper. The 2-isomorphism h1 |A1 \0 → h2 |A1 \0 gives a Gm -equivariant section of
+       1         1
+I → A over A \ 0 and the closure of its graph gives a Gm -equivariant section of
+                                                    ∼
+I → A1 , i.e., a Gm -equivariant 2-isomorphism h1 → h2 .
+   For (4), by Proposition 5.24(2), it suﬃces to show that a Gm -equivariant com-
+mutative diagram
+                                  A1 \ 0                     X
+                                            ′
+                                           λ
+                                                             f
+
+                                                λ
+                                   A1                        Y
+                                                         ′
+of solid arrows admits a Gm -equivariant lift λ : A1 → X after reparameterizing the
+action. Let x ∈ X(k) be the image of 1 under A1 \ 0 → X. After replacing X with
+the closure of im(A1 \ 0 → X) we may assume that X is integral of dimension ≤ 1.
+Let X′ → X be the normalization and choose a preimage x′ of x. Since X′ → Y
+is proper, the induced map A1 \ 0 → X′ , deﬁned by t 7→ t · x′ , admits a unique
+lift h : C → X′ compatible with λ after a ramiﬁed extension (C, c) → (A1 , 0). Let
+x′0 = h(c) ∈ X′ (k).
+    By Theorem 4.3, there exists d > 0 and a Gm -equivariant map (Spec A, w0 ) →
+(X′hdi , x′0 ) with w0 ﬁxed by Gm . If dim X = 0, then we may assume A = k and so in
+                                        x
+this case the composition A1 → Spec k −
+                                      → Xhdi gives the desired map. If dim X = 1,
+then we may assume that Spec(A) is a smooth and irreducible aﬃne curve with
+two orbits—one open and one closed. It follows that Spec(A) is Gm -equivariantly
+isomorphic to A1 and the composition A1 → X′hdi → Xhdi gives the desired map. 
+
+Proposition 5.32. Let π : X → Y be a Gm -equivariant morphism of quasi-separated
+Deligne–Mumford stacks, of finite type over an arbitrary field k. If π is proper and
+quasi-finite (e.g., π is a coarse moduli space), then
+    (1) X+ → Y+ is proper and
+    (2) the maps X0hdi → Y0hdi ×Y X and X+        +
+                                          hdi → Yhdi ×Y X are closed immersions
+        for all d > 0 and nilimmersions for d sufficiently divisible. In particular,
+        XGm → YGm ×Y X is a nilimmersion.
+Proof. For (1) it is enough to prove that evπ : X+ → Y+ ×Y X is proper. First
+observe that X+ and Y+ are quasi-compact: via ev0 , they are aﬃne over X and
+Y, respectively (Theorem 5.16). Since X and Y are quasi-separated, it follows that
+evπ : X+ → Y+ ×Y X is quasi-compact. We may now use the valuative criteria to
+verify that evπ is proper. Let
+                              Spec K                         X+
+(5.4)                                                            evπ
+
+
+                              Spec R                 Y+ ×Y X
+36                         J. ALPER, J. HALL, AND D. RYDH
+
+
+be a diagram of solid arrows where R is a DVR with fraction ﬁeld K. This corre-
+sponds to a Gm -equivariant diagram
+                                   A1R \ 0       X
+
+(5.5)                                                π
+
+
+                                     A1R         Y
+
+of solid arrows, where 0 ∈ A1R denotes the unique closed point ﬁxed by Gm . Equiv-
+alently, we have a diagram
+                            [(A1R \ 0)/Gm ]        [X/Gm]
+
+(5.6)                                                    π
+
+
+                               [A1R /Gm ]            [Y/Gm ]
+of solid arrows. A dotted arrow providing a lift of (5.6) is the same as a Gm -
+equivariant dotted arrow providing a lift of (5.5) or a lift in (5.4). Now let U =
+[(A1R \ 0)/Gm ] and S = [A1R /Gm ]. By base change, a dotted arrow providing a
+lift of (5.6) is the same as a section to the projection S ×[Y/Gm ] [X/Gm ] → S
+extending the induced section over U . Since S is regular and U contains all points
+of S of codimension 1, we may apply Lemma 5.33(2) to deduce the claim. (It is
+worthwhile to point out that the existence of lifts in (5.6) is equivalent to the map
+[X/Gm ] → [Y/Gm ] being Θ-reductive, as introduced in [Hal14b], and that Lemma
+5.33(2) implies that [X/Gm ] → [Y/Gm ] is Θ-reductive.)
+    For (2), Theorem 5.16 implies that X0hdi → X and Y0hdi → Y are closed immersions
+for all d > 0; thus, X0hdi → Y0hdi ×Y X is a closed immersion. For d suﬃciently
+divisible, it is now easily checked using the quasi-ﬁniteness of π that the morphisms
+in question are also surjective. Also, for all d > 0, the map X+             +
+                                                                     hdi → Yhdi ×Y X
+is proper by (1) and a monomorphism by Proposition 5.31(3), and thus a closed
+immersion. The surjectivity of X+           +
+                                    hdi → Yhdi ×Y X for suﬃciently divisible d follows
+from Proposition 5.31(4).                                                           
+Lemma 5.33. Let S be a regular algebraic stack and let U ⊂ S be an open substack
+containing all points of codimension 1. Let f : X → S be a quasi-finite morphism
+that is relatively Deligne–Mumford.
+                                                                             e U denotes
+                                                    e U → S is étale, where X
+    (1) If f |U : f −1 (U ) → U is étale, then f : X
+         the normalization of X in f −1 (U ).
+    (2) If f : X → S is proper and f |U has a section, then f : X → S has a section.
+Proof. For (1), as the question is smooth-local on S and étale-local on X, we may
+assume that X and S are irreducible schemes. Now the statement follows from
+Zariski–Nagata purity [SGA1, Exp. X, Cor. 3.3]. For (2), by Zariski’s Main Theorem
+[LMB, Thm. 16.5(ii)], we may factor a section U → X as U ֒→ V → X where U ֒→ V
+is a dense open immersion and V → X is a ﬁnite morphism. Since V → S is proper,
+quasi-ﬁnite and an isomorphism over U , it follows that V  e U → S is proper and étale
+by (1). As IV  e U /S → e
+                        V U is ﬁnite, étale and generically  an isomorphism, it is an
+isomorphism and we conclude that V      e U → S is representable. Then V   e U → S is
+ﬁnite, étale and generically an isomorphism, thus an isomorphism.                   
+                                                                          d
+                                                               → Gm for d
+Proof of Theorem 5.27. After reparameterizing the action by Gm −
+suﬃciently divisible, we may assume that X0 = XGm (Proposition 5.24). Theo-
+rem 5.16 yields quasi-separated Deligne–Mumford stacks X0 = HomGm (Spec k, X)
+               A LUNA ÉTALE SLICE THEOREM FOR ALGEBRAIC STACKS                          37
+
+
+and X+ = HomGm (A1 , X), locally`of ﬁnite type over k, such that the morphism
+ev0 : X+ → X0 is aﬃne. Let X0 = i Fi be the decomposition into connected com-
+                                                           `
+ponents and set Xi := ev−1 0 (Fi ). Since X is separated,    i Xi → X is a monomor-
+phism (Proposition 5.31(3)). This establishes the main part of the theorem. Part
+(1) follows from Proposition 5.31(4).
+    We now establish (2) and (3) in stages of increasing generality. If X is an aﬃne
+                                                               +     0
+                                                         L X → X is a projection
+space with a linear Gm -action, then it is easy to see that
+of linear subspaces. If X = Spec(A) is aﬃne and A = d AdPdenotes the induced
+Z-grading,
+    P        then a direct calculation shows that X+ = V ( d<0 Ad ) and X0 =
+V ( d6=0 Ad ) are closed subschemes; see [Dri13, §1.3.4].
+    To see (2), we may assume that k is algebraically closed. When X = Spec A
+is aﬃne, let x ∈ X0 (k) be a ﬁxed point deﬁned by a maximal ideal m ⊂ A. The
+surjection m → m/m2 admits a Gm -equivariant section which in turn induces a
+morphism X → TX,x = Spec(Sym m/m2 ) which is étale at x, and (2) follows from
+étale descent using the case above of aﬃne space and Proposition 5.20. In general,
+Proposition 5.23 and Sumihiro’s theorem (Theorem 4.1) imply that any point of
+X0 has an equivariant aﬃne étale neighborhood and thus Proposition 5.20 reduces
+(2) to the case of an aﬃne scheme.
+    For (3), let X + and Xi be the coarse moduli spaces of X+ and Xi . For (3a),
+the above discussion shows that since X is aﬃne, X + → X is a closed immersion.
+Since X+ → X + ×X X is a nilimmersion (Proposition 5.32(2)), X+ → X is also a
+closed immersion.
+    For (3b), by Proposition 5.32(2), we may assume that X = X. For any point
+x ∈ X + , let x0 be the image of x under ev0 : X + → X 0 , and choose a Gm -invariant
+aﬃne open neighborhood U ⊂ X of x0 . This induces a diagram
+
+
+                              U+         ev−1
+                                           1 (U )          U
+(5.7)
+                                                    ev1
+                                            X+            X.
+
+Since U + → U is a closed immersion (as U is aﬃne) and X + → X is separated (it is
+a monomorphism), U + → ev−1      1 (U ) is a closed immersion. Since U
+                                                                           +
+                                                                             = X + ×X 0 U 0
+                             +           +       +
+(Proposition 5.20), x ∈ U and U → X is an open immersion. In particular,
+U + ⊂ ev1−1 (U ) is an open and closed subscheme containing x.
+   For (i), for any x ∈ X + , we observe from Diagram (5.7) that U + → X + → X is a
+locally closed immersion. Moreover, U ×U 0 is an open neighborhood of (ev1 (x), x0 ).
+Since the restriction of (ev1 , ev0 ) : X + → X×X 0 over U ×U 0 is the closed immersion
+U + → U × U 0 , it follows that X + → X × X 0 is a locally closed immersion.
+   For (ii), let Z ⊂ X + be an irreducible component and x ∈ Z. Then Z ∩ U +
+is a nonempty open and closed subscheme of the irreducible scheme Z ∩ ev−1           1 (U ).
+This shows that Z ∩ U + = Z ∩ ev−1       1  (U ) and that  Z  ∩ ev −1
+                                                                   1  (U ) → U  is a  closed
+                                           ev1
+immersion. It follows that Z ֒→ X + −−→         X is a locally closed immersion.
+   For (3c), observe that (2) implies that Xi is smooth and connected, thus irre-
+ducible. Since the coarse moduli space X is necessarily normal and thus admits
+a Gm -equivariant open aﬃne cover by Sumihiro’s theorem [Sum74, Cor. 2], the
+conclusion follows from (3b)(ii).
+   For (3d), it suﬃces to show that Xi ֒→ X is a locally closed immersion by
+Proposition 5.32(2). This statement is easily reduced to the case of X = P(V ),
+using a special case of Proposition 5.32(2). For X = P(V ) a direct calculation shows
+that each Xi is of the form P(W ) \ P(W ′ ) for linear subspaces W ′ ⊂ W ⊂ V . 
+38                        J. ALPER, J. HALL, AND D. RYDH
+
+
+              Appendix A. Equivariant Artin algebraization
+   In this appendix, we give an equivariant generalization of Artin’s algebraiza-
+tion theorem [Art69b, Thm. 1.6]. We follow the approach of [CJ02] using Artin
+approximation and an eﬀective version of the Artin–Rees lemma.
+   The main results of this appendix (Theorems A.17 and A.18) are formulated in
+greater generality than necessary to prove Theorem 1.1. We feel that these results
+are of independent interest and will have further applications. In particular, in the
+subsequent article [AHR19] we will apply the results of this appendix to prove a
+relative version of Theorem 1.1.
+
+A.1. Good moduli space morphisms are of ﬁnite type. Let G be a group act-
+ing on a noetherian ring A. Goto–Yamagishi [GY83] and Gabber [ILO14, Exp. IV,
+Prop. 2.2.3] have proven that A is ﬁnitely generated over AG when G is either diag-
+onalizable (Goto–Yamagishi) or ﬁnite and tame (Gabber). Equivalently, the good
+moduli space morphism X = [Spec A/G] → Spec AG is of ﬁnite type. The following
+theorem generalizes this result to every noetherian stack with a good moduli space.
+Theorem A.1. Let X be a noetherian algebraic stack. If π : X → X is a good
+moduli space with affine diagonal, then π is of finite type.
+Proof. We may assume that X = Spec A is aﬃne. Let p : U = Spec B → X be an
+aﬃne presentation. Then π∗ (p∗ OU ) = B.e We need to show that B is a ﬁnitely
+generated A-algebra. This follows from the following lemma.                
+
+Lemma A.2. If X is a noetherian algebraic stack and π : X → X is a good moduli
+space, then π∗ preserves finitely generated algebras.
+Proof. Let A be a ﬁnitely generated OX -algebra. Write A = limλ Fλ as a union of its
+                                                             −→
+ﬁnitely generated OX -submodules. Then A is generated as an OX -algebra by Fλ for
+suﬃciently large λ; that is, we have a surjection Sym(Fλ ) → A. Since π∗ is exact, it
+is enough to prove that π∗ Sym(Fλ ) is ﬁnitely generated. But C := Γ(X, Sym(Fλ )) is
+a Z-graded ring which is noetherian by [Alp13, Thm. 4.16(x)] since SpecX (Sym(Fλ ))
+is noetherian and Spec(C) is its good moduli space. It is well-known that C is then
+ﬁnitely generated over C0 = Γ(X, OX ) = A.                                         
+
+A.2. Artinian stacks and adic morphisms.
+Deﬁnition A.3. We say that an algebraic stack X is artinian if it is noetherian
+and |X| is discrete. We say that a quasi-compact and quasi-separated algebraic
+stack X is local if there exists a unique closed point x ∈ |X|.
+    Let X be a noetherian algebraic stack and let x ∈ |X| be a closed point with
+maximal ideal mx ⊂ OX . The nth infinitesimal neighborhood of x is the closed
+                    [n]                                   [n]
+algebraic stack Xx ֒→ X deﬁned by mn+1  x    . Note that Xx is artinian and that
+  [0]
+Xx = Gx is the residual gerbe. A local artinian stack X is a local artinian scheme
+                [0]
+if and only if Xx is the spectrum of a ﬁeld.
+Deﬁnition A.4. Let X and Y be algebraic stacks, and let x ∈ |X| and y ∈ |Y| be
+                                                                   [n]        [n]
+closed points. If f : (X, x) → (Y, y) is a pointed morphism, then Xx ⊆ f −1 (Yy )
+               [n]     [n]  [n]
+and we let f : Xx → Yy denote the induced morphism. We say that f is adic
+          [0]      [0]
+if f −1 (Yy ) = Xx .
+   Note that f is adic precisely when f ∗ my → mx is surjective. When f is adic, we
+                      [n]     [n]
+thus have that f −1 (Yy ) = Xx for all n ≥ 0. Every closed immersion is adic.
+              A LUNA ÉTALE SLICE THEOREM FOR ALGEBRAIC STACKS                        39
+
+
+Proposition A.5. Let X be a quasi-separated algebraic stack and let x ∈ |X| be
+a closed point. Then there exists an adic flat presentation; that is, there exists an
+adic flat morphism of finite presentation p : (Spec A, v) → (X, x). If the stabilizer
+group of x is smooth, then there exists an adic smooth presentation.
+Proof. The question is local on X so we can assume that X is quasi-compact. Start
+with any smooth presentation q : V = Spec A → X. The ﬁber Vx = q −1 (Gx ) =
+Spec A/I is smooth over the residue ﬁeld κ(x) of the residual gerbe. Pick a closed
+point v ∈ Vx such that κ(v)/κ(x) is separable. After replacing V with an open
+neighborhood of v, we may pick a regular sequence f 1 , f 2 , . . . , f n ∈ A/I that
+generates mv . Lift this to a sequence f1 , f2 , . . . , fn ∈ A and let Z ֒→ V be the
+closed subscheme deﬁned by this sequence. The sequence is transversely regular
+over X in a neighborhood W ⊆ V of v. In particular, U = W ∩ Z → V → X is ﬂat.
+By construction Ux = Zx = Spec κ(v) so (U, v) → (X, x) is an adic ﬂat presentation.
+Moreover, Ux = Spec κ(v) → Gx → Spec κ(x) is étale so if the stabilizer group is
+smooth, then Ux → Gx is smooth and U → X is smooth at v.                           
+Corollary A.6. Let X be a noetherian algebraic stack. The following statements
+are equivalent.
+    (1) There exists an artinian ring A and a flat presentation p : Spec A → X
+        which is adic at every point of X.
+    (2) There exists an artinian ring A and a flat presentation p : Spec A → X.
+    (3) X is artinian.
+Proof. The implications (1) =⇒ (2) =⇒ (3) are trivial. The implication (3) =⇒ (1)
+follows from the proposition.                                                  
+Remark A.7. Let p be a smooth morphism p : (U, u) → (X, x). We say that p
+is miniversal at u if the induced morphism TU,u → TX,x on tangent spaces is an
+isomorphism. Equivalently, Spec O     b U,u → X is a formal miniversal deformation
+space. If the stabilizer at x is smooth, then TX,x identiﬁes with the normal space
+Nx . Hence, p is miniversal at u if and only if u is a connected component of p−1 (Gx ),
+that is, if and only if p is adic after restricting U to a neighborhood of u. If the
+stabilizer at x is not smooth, then there does not exist smooth adic presentations
+but there exists smooth miniversal presentations as well as ﬂat adic presentations.
+   If X is an algebraic stack, I ⊆ OX is a sheaf of ideals and F is a quasi-coherent
+sheaf, we set GrI (F) := ⊕n≥0 In F/In+1 F, which is a quasi-coherent sheaf of graded
+modules on the closed substack deﬁned by I.
+Proposition A.8. Let f : (X, x) → (Y, y) be a morphism of noetherian local stacks.
+   (1) If f [1] is a closed immersion, then f is adic and f [n] is a closed immersion
+       for all n ≥ 0.
+   (2) If f [1] is a closed immersion and there exists an isomorphism ϕ : Grmx (OX ) →
+       (f [0] )∗ Grmy (OY ) of graded OX[0] -modules, then f [n] is an isomorphism for
+                                        x
+       all n ≥ 0.
+Proof. Pick an adic ﬂat presentation p : Spec A → Y. After pulling back f along
+p, we may assume that Y = Spec A is a scheme. If f [0] is a closed immersion, then
+  [0]                                   [n]
+Xx is also a scheme, hence so is Xx for all n ≥ 0. After replacing f with f [n] for
+some n we may thus assume that X = Spec B and Y = Spec A are aﬃne and local
+artinian. If in addition f [1] is a closed immersion, then mA → mB /m2B is surjective;
+hence so is mA B → mB by Nakayama’s Lemma. We conclude that f is adic and
+that A → B is surjective (Nakayama’s Lemma again).
+    Assume that in addition we have an isomorphism ϕ : GrmA A ∼        = GrmB B of
+graded k-vector spaces where k = A/mA = B/mB . Then dimk mnA /mn+1            A     =
+40                         J. ALPER, J. HALL, AND D. RYDH
+
+
+dimk mnB /mn+1                                     n
+            B . It follows that the surjections mA /mA
+                                                       n+1
+                                                            → mnB /mn+1
+                                                                    B   induced
+by f are isomorphisms. It follows that f is an isomorphism.                   
+Deﬁnition A.9. Let X be an algebraic stack. We say that X is a complete local
+stack if
+    (1) X is local with closed point x,
+    (2) X is excellent with aﬃne stabilizers, and
+    (3) X is coherently complete along the residual gerbe Gx .
+Recall from Deﬁnition 2.1 that (3) means that the natural functor
+                                                    
+                              Coh(X) → lim Coh X[n]
+                                                  x
+                                        ←−
+                                           n
+is an equivalence of categories.
+Proposition A.10. Let f : (X, x) → (Y, y) be a morphism of complete local stacks.
+   (1) f is a closed immersion if and only if f [1] is a closed immersion.
+   (2) f is an isomorphism if and only if f [1] is a closed immersion and there
+       exists an isomorphism ϕ : Grmx (OX ) → (f [0] )∗ Grmy (OY ) of graded OX[0] -
+                                                                               x
+       modules.
+Proof. The conditions are clearly necessary. Conversely, if f [1] is a closed im-
+mersion, then f is adic and f [n] is a closed immersion for all n ≥ 0 by Propo-
+                                                                        [n]     [n]
+sition A.8 (1). We thus obtain a system of closed immersions f [n] : Xx ֒→ Yy
+                                        [m]                      [n]
+which is compatible in the sense that f     is the pull-back of f for every m ≤ n.
+Since Y is coherently complete, we obtain a unique closed substack Z ֒→ Y such
+       [n]         [n]
+that Xx = Z ×Y Yy for all n. If there exists an isomorphism ϕ as in the second
+statement, then f [n] is an isomorphism for all n ≥ 0 by Proposition A.8 (2) and
+Z = Y. Finally, since X, Y and Z are complete local stacks, it follows by Tannaka
+duality (Theorem 2.7) that we have an isomorphism X → Z over Y and the result
+follows.                                                                         
+A.3. Artin approximation. Artin’s original approximation theorem applies to
+the henselization of an algebra of ﬁnite type over a ﬁeld or an excellent Dedekind
+domain [Art69a, Thm. 1.12]. This is suﬃcient for the main body of this article
+but for the generality of this appendix we need Artin approximation over arbitrary
+excellent schemes. It is well-known that this follows from Popescu’s theorem (gen-
+eral Néron desingularization), see e.g. [Pop86, Thm. 1.3], [Spi99, Thm. 11.3] and
+[Stacks, Tag 07QY]. We include a proof here for completeness.
+Theorem A.11 (Popescu). A regular homomorphism A → B between noetherian
+rings is a filtered colimit of smooth homomorphisms.
+   Here regular means ﬂat with geometrically regular ﬁbers. See [Pop86, Thm. 1.8]
+for the original proof and [Swa98, Spi99] or [Stacks, Tag 07BW] for more recent
+proofs.
+Theorem A.12 (Artin approximation). Let S = Spec A be the spectrum of a G-
+ring (e.g., excellent), let s ∈ S be a point and let Sb = Spec A    b be the completion
+                        op
+at s. Let F : (Sch/S) → Sets be a functor locally of finite presentation. Let
+ξ ∈ F (S)b and let N ≥ 0 be an integer. Then there exists an étale neighborhood
+                                                                                    [N ]
+   ′ ′
+(S , s ) → (S, s) and an element ξ ′ ∈ F (S ′ ) such that ξ ′ and ξ coincide in F (Ss ).
+Proof. We may replace A by the localization at the prime ideal p corresponding
+to the point s. Since A is a G-ring, the morphism A → A    b is regular and hence
+a ﬁltered colimit of smooth homomorphisms A → Aλ (Popescu’s theorem). Since
+F is locally of ﬁnite presentation, we can thus ﬁnd a factorization A → A1 → A,b
+               A LUNA ÉTALE SLICE THEOREM FOR ALGEBRAIC STACKS                          41
+
+
+where A → A1 is smooth, and an element ξ1 ∈ F (A1 ) lifting ξ. After replacing A1
+with a localization (A1 )f there is a factorization A → A[x1 , x2 , . . . , xn ] → A1 where
+the second map is étale [EGA, IV.17.11.4]. Choose a lift ϕ : A[x1 , x2 , . . . , xn ] → A
+of
+                    ϕN : A[x1 , x2 , . . . , xn ] → A1 → A b → A/pN +1 .
+Let A′ = A1 ⊗A[x1 ,x2 ,...,xn ] A and let ξ ′ ∈ F (A′ ) be the image of ξ1 . By construction
+we have an A-algebra homomorphism ϕ′N : A′ → A/pN +1 such that the images of
+ξ ′ and ξ are equal in F (A/pN +1 ). Since A → A′ is étale the result follows with
+S ′ = Spec A′ .                                                                            
+A.4. Formal versality.
+Deﬁnition A.13. Let W be a noetherian algebraic stack, let w ∈ |W| be a closed
+                 [n]
+point and let Ww denote the nth inﬁnitesimal neighborhood of w. Let X be a
+category ﬁbered in groupoids and let η : W → X be a morphism. We say that η
+is formally versal (resp. formally universal ) at w if the following lifting condition
+holds. Given a 2-commutative diagram of solid arrows
+                                      [0]   ι         f
+                                 Ww             Z         W
+                                                     f′
+                                                 g        η
+
+
+                                                Z′        X
+                ′
+where Z and Z are local artinian stacks and ι and g are closed immersions, there
+exists a morphism (resp. a unique morphism) f ′ and 2-isomorphisms such that the
+whole diagram is 2-commutative.
+Proposition A.14. Let η : (W, w) → (X, x) be a morphism of noetherian algebraic
+stacks. Assume that w and x are closed points.
+    (1) If η [n] is étale for every n, then η is formally universal at w.
+    (2) If η [n] is smooth for every n and the stabilizer Gw is linearly reductive, then
+        η is formally versal at w.
+Proof. We begin with the following observation: if (Z, z) is a local artinian stack
+and h : (Z, z) → (Q, q) is a morphism of algebraic stacks, where q is a closed point,
+                                                            [n]
+then there exists an n such that h factors through Qq . Now, if we are given
+a lifting problem, then the previous observation shows that we may assume that
+                                       [n]     [n]
+Z and Z′ factor through some Ww → Xx . The ﬁrst part is now clear from
+descent. For the second part, the obstruction to the existence of a lift belongs
+to the group Ext1OZ (f ∗ LW[n]/X[n] , I), where I is the square zero ideal deﬁning the
+                             w    x
+
+closed immersion g. When η [n] is representable, this follows directly from [Ols06,
+Thm. 1.5]. In general, this follows from the fundamental exact triangle of the
+                                [n]
+cotangent complex for Z → Ww ×X[n] Z′ → Z′ and two applications of [Ols06,
+                                      x
+Thm. 1.1]. But Z is cohomologically aﬃne and LW[n]/X[n] is a perfect complex of
+                                                    w    x
+Tor-amplitude [0, 1], so the Ext-group vanishes. The result follows.             
+A.5. Reﬁned Artin–Rees for algebraic stacks. The results in this section are
+a generalization of [CJ02, §3] (also see [Stacks, Tag 07VD]) from rings to algebraic
+stacks.
+Deﬁnition A.15. Let X be a noetherian algebraic stack and let Z ֒→ X be a
+closed substack deﬁned by the ideal I ⊆ OX . Let ϕ : E → F be a homomorphism
+of coherent sheaves on X. Let c ≥ 0 be an integer. We say that (AR)c holds for ϕ
+along Z if
+                        ϕ(E) ∩ In F ⊆ ϕ(In−c E), ∀n ≥ c.
+42                           J. ALPER, J. HALL, AND D. RYDH
+
+
+   When X is a scheme, (AR)c holds for all suﬃciently large c by the Artin–Rees
+lemma. If π : U → X is a ﬂat presentation, then (AR)c holds for ϕ along Z if and
+only if (AR)c holds for π ∗ ϕ : π ∗ E → π ∗ F along π −1 (Z). In particular (AR)c holds
+for ϕ along Z for all suﬃciently large c. If f : E′ ։ E is a surjective homomorphism,
+then (AR)c for ϕ holds if and only if (AR)c for ϕ ◦ f holds.
+   In the following section, we will only use the case when |Z| is a closed point.
+                             α       β                   α′        β′
+Theorem A.16. Let E2 −           → E1 − → E0 and E′2 −→ E′1 −→ E′0 be two complexes of
+coherent sheaves on a noetherian algebraic stack X. Let Z ֒→ X be a closed substack
+defined by the ideal I ⊆ OX . Let c be a positive integer. Assume that
+    (1) E0 , E′0 , E1 , E′1 are vector bundles,
+    (2) the sequences are isomorphic after tensoring with OX /Ic+1 ,
+    (3) the first sequence is exact, and
+    (4) (AR)c holds for α and β along Z.
+Then
+    (a) the second sequence is exact in a neighborhood of Z;
+    (b) (AR)c holds for β ′ along Z; and
+    (c) given an isomorphism ϕ : E0 → E′0 , there exists a unique isomorphism ψ of
+        GrI (OX )-modules in the diagram
+                                           Gr(γ)
+                             GrI (E0 )             GrI (coker β)
+                                 ∼
+                                 = Gr(ϕ)                ∼
+                                                        = ψ
+                                              ′
+                                          Gr(γ )
+                             GrI (E′0 )            GrI (coker β ′ )
+        where γ : E0 → coker β and γ ′ : E′0 → coker β ′ denote the induced maps.
+Proof. Note that there exists an isomorphism ψ if and only if ker Gr(γ) = ker Gr(γ ′ ).
+All three statements can thus be checked after pulling back to a presentation U → X.
+We may also localize and assume that X = U = Spec A where A is a local ring. Then
+all vector bundles are free and we may choose isomorphisms Ei ∼     = E′i for i = 0, 1
+                  ′         c+1
+such that β = β modulo I . We can also choose a surjection ǫ′ : OnU ։ E′2 and
+a lift ǫ : OnU ։ E2 modulo Ic+1 , so that α ◦ ǫ = α′ ◦ ǫ′ modulo Ic+1 . Thus, we may
+assume that Ei = E′i for i = 0, 1, 2 are free. The result then follows from [CJ02,
+Lem. 3.1 and Thm. 3.2] or [Stacks, Tags 07VE and 07VF].                             
+A.6. Equivariant algebraization. We now consider the equivariant generaliza-
+tion of Artin’s algebraization theorem, see [Art69b, Thm. 1.6] and [CJ02, Thm. 1.5,
+Rem. 1.7]. In fact, we give a general algebraization theorem for algebraic stacks.
+Theorem A.17. Let S be an excellent scheme and let T be a noetherian algebraic
+space over S. Let Z be an algebraic stack of finite presentation over T and let
+z ∈ |Z| be a closed point such that Gz → S is of finite type. Let t ∈ T be the
+image of z. Let X1 , . . . , Xn be categories fibered in groupoids over S, locally of finite
+presentation. Let η : Z → X = X1 ×S · · · ×S Xn be a morphism. Fix an integer
+N ≥ 0. Then there exists
+    (1) an affine scheme S ′ of finite type over S and a closed point s′ ∈ S ′ mapping
+        to the same point in S as t ∈ T ;
+    (2) an algebraic stack W → S ′ of finite type;
+    (3) a closed point w ∈ |W| over s′ ;
+    (4) a morphism ξ : W → X;
+                                      [N ] ∼             ′[N ]
+    (5) an isomorphism Z ×T Tt             = W ×S ′ Ss′ over X mapping z to w; in
+                                                    [N ]       [N ]
+        particular, there is an isomorphism Zz ∼         = Ww over X; and
+               A LUNA ÉTALE SLICE THEOREM FOR ALGEBRAIC STACKS                               43
+
+                                                                  [0]    [0]
+                               = Grmw OW of graded algebras over Zz ∼
+    (6) an isomorphism Grmz OZ ∼                                      = Ww .
+Moreover, if Xi is a quasi-compact algebraic stack and ηi : Z → Xi is affine for
+some i, then it can be arranged so that ξi : W → Xi is affine.
+
+Proof. We may assume that S = Spec A is aﬃne. Let t ∈ T be the image of z.
+By replacing T with the completion Tb = Spec Ob T,t and Z with Z ×T Tb, we may
+                   b
+assume that T = T = Spec B where B is a complete local ring. By standard limit
+methods, we have an aﬃne scheme S0 = Spec B0 and an algebraic stack Z0 → S0
+of ﬁnite presentation and a commutative diagram
+
+                                     Z               Z0       X
+                                             
+
+                                    T                S0       S
+
+If Xi is algebraic and quasi-compact and Z → Xi is aﬃne for some i, we may also
+arrange so that Z0 → Xi is aﬃne [Ryd15, Thm. C].
+    Since Gz → S is of ﬁnite type, so is Spec κ(t) → S. We may thus choose a
+factorization T → S1 = AnS0 → S0 , such that T → Sb1 = Spec O       b S ,s is a closed
+                                                                       1 1
+immersion; here s1 ∈ S1 denotes the image of t ∈ T . After replacing S1 with an
+open neighborhood, we may assume that s1 is a closed point. Let Z1 = Z0 ×S0 S1
+and Z b 1 = Z1 ×S Sb1 . Consider the functor F : (Sch/S1 )op → Sets where F (U → S1 )
+                 1
+is the set of isomorphism classes of complexes
+                                         α            β
+                                      → E1 −
+                                   E2 −    → O Z 1 ×S 1 U
+
+of ﬁnitely presented quasi-coherent OZ1 ×S1 U -modules with E1 locally free. By stan-
+dard limit arguments, F is locally of ﬁnite presentation.
+   We have an element (α, β) ∈ F (Sb1 ) such that im(β) deﬁnes Z ֒→ Z    b 1 . Indeed,
+choose a resolution
+                                          β      e
+                                 b ⊕r −−−
+                                 O          b S ,s ։ B.
+                                           →O
+                                   S1 ,s1      1 1
+
+
+                         b 1 , we obtain a resolution
+After pulling back βe to Z
+                                         α                β
+                            ker(β) ֒−−→ O⊕r
+                                         b −−→ OZ
+                                                b 1 ։ OZ .
+                                                 Z1
+
+After increasing N , we may assume that (AR)N holds for α and β at z.
+   Artin approximation (Theorem A.12) gives an étale neighborhood (S ′ , s′ ) →
+                                                                                       [N ]
+(S1 , s1 ) and an element (α′ , β ′ ) ∈ F (S ′ ) such that (α, β) = (α′ , β ′ ) in F (S1,s1 ). We
+                                                                                             [N ]
+let W ֒→ Z1 ×S1 S ′ be the closed substack deﬁned by im(β ′ ). Then Z ×T Tt
+              ′[N ]                                     [n]
+and W ×S ′ Ss′ are equal as closed substacks of Z1 ×S1 S1,s1 and (1)–(5) follows.
+Finally (6) follows from Theorem A.16.                                         
+
+Theorem A.18. Let S, T , Z, η, N , W and ξ be as in Theorem A.17. If η1 : Z → X1
+                                                                 [n] ∼    [n]
+is formally versal, then there are compatible isomorphisms ϕn : Zz → Ww over
+X1 for all n ≥ 0. For n ≤ N , the isomorphism ϕn is also compatible with η and ξ.
+
+Proof. We can assume that N ≥ 1. By Theorem A.17, we have an isomorphism
+      [N ]    [N ]
+ϕN : Zz → Ww over X. By formal versality and induction on n ≥ N , we can
+             −1                              [n]
+extend ψN = ϕN to compatible morphisms ψn : Ww → Z over X1 . Indeed, formal
+44                            J. ALPER, J. HALL, AND D. RYDH
+
+
+versality allows us to ﬁnd a dotted arrow such the diagram
+                                       [n]           ψn
+                                    Ww                        Z
+                                              ψn+1
+                                                               η
+
+                                      [n+1]
+                                   Ww                         X1
+                                              ξ1 |    [n+1]
+                                                     Ww
+
+                                                                                         [n]
+is 2-commutative. By Proposition A.8 (2), ψn induces an isomorphism ϕn : Zz →
+   [n]
+Ww .                                                                        
+   We now formulate the theorem above in a manner which is transparently an equi-
+variant analogue of Artin algebraization [Art69b, Thm. 1.6]. It is this formulation
+that is directly applied to prove Theorem 1.1.
+Corollary A.19. Let H be a linearly reductive affine group scheme over an alge-
+braically closed field k. Let X be a noetherian algebraic stack of finite type over k
+                             b = [Spec C/H] be a noetherian algebraic stack over k.
+with affine stabilizers. Let H
+                 H
+Suppose that C is a complete local k-algebra. Let η : H      b → X be a morphism that
+                                          b
+is formally versal at a closed point z ∈ |H|. Let N ≥ 0. Then there exists
+     (1) an algebraic stack W = [Spec A/H] of finite type over k;
+     (2) a closed point w ∈ |W|;
+     (3) a morphism f : W → X;
+     (4) a morphism ϕ : (H,b z) → (W, w);
+     (5) a 2-isomorphism τ : η ⇒ f ◦ ϕ; and
+     (6) a 2-isomorphism νN : α[N ] ⇒ β [N ] ◦ ϕ[N ] where α : Hb → BH and β : W →
+         BH denote the structure morphisms.
+such that for all n, the induced morphism ϕ[n] : H   b z[n] → W[n]
+                                                                w is an isomorphism.
+In particular, ϕ induces an isomorphism ϕ     b: Hb → W             b is the coherent
+                                                            b where W
+                                b                   b
+completion of W at w (i.e., W = W ×W Spec OW,w0 where W = Spec AH and
+w0 ∈ W is the image of w under W → W ).
+Proof. By Theorem A.1, the good moduli space H b → Spec C H is of ﬁnite type. If we
+                                                        b X1 = X and X2 = BH,
+apply Theorem A.18 with S = Spec k, T = Spec C H , Z = H,
+then we immediately obtain (1)–(3) together with isomorphisms ϕn : H b z[n] → W[n]
+                                                                                w ,
+                                             [n]    [n]   [n]
+a compatible system of 2-isomorphisms {τn : η ⇒ f ◦ ϕ }n≥0 for all n, and a
+                                        b are coherently complete (Theorem 1.3),
+                                  b and W
+2-isomorphism νN as in (6). Since H
+the isomorphisms ϕn yield an isomorphism ϕ b: Hb →W b and an induced morphism
+ϕ: Hb → W by Tannaka duality (Corollary 2.8). Likewise, the system {τn } induces
+a 2-isomorphism τ : η ⇒ f ◦ ϕ by Tannaka duality (full faithfulness in Corollary
+2.8).                                                                             
+Remark A.20. If X is merely a category ﬁbered in groupoids over k that is locally
+of ﬁnite presentation (analogously to the situation in [Art69b, Thm. 1.6]), then
+Corollary A.19 and its proof remain valid except that instead of the 2-isomorphism
+τ we only have the system {τn }.
+
+                                        References
+[ACFW13] D. Abramovich, C. Cadman, B. Fantechi, and J. Wise, Expanded degenerations and
+        pairs, Comm. Algebra 41 (2013), no. 6, 2346–2386.
+[AFS17] J. Alper, M. Fedorchuk, and D. I. Smyth, Second ﬂip in the Hassett-Keel program:
+        existence of good moduli spaces, Compos. Math. 153 (2017), no. 8, 1584–1609.
+[AHR19] J. Alper, J. Hall, and D. Rydh, The étale local structure of algebraic stacks, December
+        2019, arXiv:1912.06162.
+              A LUNA ÉTALE SLICE THEOREM FOR ALGEBRAIC STACKS                      45
+
+
+[AK16]   J. Alper and A. Kresch, Equivariant versal deformations of semistable curves, Michigan
+         Math. J. 65 (2016), no. 2, 227–250.
+[Alp10] J. Alper, On the local quotient structure of Artin stacks, J. Pure Appl. Algebra 214
+         (2010), no. 9, 1576–1591.
+[Alp13] J. Alper, Good moduli spaces for Artin stacks, Ann. Inst. Fourier (Grenoble) 63 (2013),
+         no. 6, 2349–2402.
+[Alp14] J. Alper, Adequate moduli spaces and geometrically reductive group schemes, Algebr.
+         Geom. 1 (2014), no. 4, 489–531.
+[AOV08] D. Abramovich, M. Olsson, and A. Vistoli, Tame stacks in positive characteristic, Ann.
+         Inst. Fourier (Grenoble) 58 (2008), no. 4, 1057–1091.
+[Art69a] M. Artin, Algebraic approximation of structures over complete local rings, Inst. Hautes
+         Études Sci. Publ. Math. (1969), no. 36, 23–58.
+[Art69b] M. Artin, Algebraization of formal moduli. I, Global Analysis (Papers in Honor of K.
+         Kodaira), Univ. Tokyo Press, Tokyo, 1969, pp. 21–71.
+[Aus66] M. Auslander, Coherent functors, Proc. Conf. Categorical Algebra (La Jolla, Calif.,
+         1965), Springer, New York, 1966, pp. 189–231.
+[BB73] A. Bialynicki-Birula, Some theorems on actions of algebraic groups, Ann. of Math. (2)
+         98 (1973), 480–497.
+[Bri15] M. Brion, On linearization of line bundles, J. Math. Sci. Univ. Tokyo 22 (2015), no. 1,
+         113–147.
+[BZFN10] D. Ben-Zvi, J. Francis, and D. Nadler, Integral transforms and Drinfeld centers in
+         derived algebraic geometry, J. Amer. Math. Soc. 23 (2010), no. 4, 909–966.
+[CF11]   M. Crainic and R. L. Fernandes, A geometric approach to Conn’s linearization theorem,
+         Ann. of Math. (2) 173 (2011), no. 2, 1121–1139.
+[CJ02]   B. Conrad and A. J. de Jong, Approximation of versal deformations, J. Algebra 255
+         (2002), no. 2, 489–515.
+[Con05] B. Conrad, Formal GAGA for Artin stacks, http://math.stanford.edu/~ conrad/papers/formalgaga.pdf,
+         2005.
+[Con10] B. Conrad, Smooth linear algebraic groups over the dual numbers, MathOverﬂow ques-
+         tion at http://mathoverflow.net/questions/22078/smooth-linear-algebraic-groups-over-the-dual-numbers,
+         2010.
+[CS13]   M. Crainic and I. Struchiner, On the linearization theorem for proper Lie groupoids,
+         Ann. Sci. Éc. Norm. Supér. (4) 46 (2013), no. 5, 723–746.
+[Dri13] V. Drinfeld, On algebraic spaces with an action of Gm , 2013, arXiv:1308.2604.
+[EGA]    A. Grothendieck, Éléments de géométrie algébrique, I.H.E.S. Publ. Math. 4, 8, 11, 17,
+         20, 24, 28, 32 (1960, 1961, 1961, 1963, 1964, 1965, 1966, 1967).
+[EHKV01] D. Edidin, B. Hassett, A. Kresch, and A. Vistoli, Brauer groups and quotient stacks,
+         Amer. J. Math. 123 (2001), no. 4, 761–777.
+[Eis95]  D. Eisenbud, Commutative algebra, Graduate Texts in Mathematics, vol. 150, Springer-
+         Verlag, New York, 1995, With a view toward algebraic geometry.
+[FMN10] B. Fantechi, E. Mann, and F. Nironi, Smooth toric Deligne-Mumford stacks, J. Reine
+         Angew. Math. 648 (2010), 201–244.
+[Gro17] P. Gross, Tensor generators on schemes and stacks, Algebr. Geom. 4 (2017), no. 4,
+         501–522.
+[GS15]   A. Geraschenko and M. Satriano, Toric stacks II: Intrinsic characterization of toric
+         stacks, Trans. Amer. Math. Soc. 367 (2015), no. 2, 1073–1094.
+[GS19]   A. Geraschenko and M. Satriano, Toric stacks II: Intrinsic characterization of toric
+         stacks: erratum, in preparation (2019).
+[GY83] S. Goto and K. Yamagishi, Finite generation of Noetherian graded rings, Proc. Amer.
+         Math. Soc. 89 (1983), no. 1, 41–44.
+[GZB15] A. Geraschenko and D. Zureick-Brown, Formal GAGA for good moduli spaces, Algebr.
+         Geom. 2 (2015), no. 2, 214–230.
+[Hal14a] J. Hall, Cohomology and base change for algebraic stacks, Math. Z. 278 (2014), no. 1-2,
+         401–429.
+[Hal14b] D. Halpern-Leistner, On the structure of instability in moduli theory, 2014,
+         arXiv:1411.0627.
+[Hal17] J. Hall, Openness of versality via coherent functors, J. Reine Angew. Math. 722 (2017),
+         137–182.
+[Har98] R. Hartshorne, Coherent functors, Adv. Math. 140 (1998), no. 1, 44–94.
+[Hes81] W. H. Hesselink, Concentration under actions of algebraic groups, Paul Dubreil and
+         Marie-Paule Malliavin Algebra Seminar, 33rd Year (Paris, 1980), Lecture Notes in
+         Math., vol. 867, Springer, Berlin, 1981, pp. 55–89.
+46                             J. ALPER, J. HALL, AND D. RYDH
+
+
+[HLP14] D. Halpern-Leistner and A. Preygel, Mapping stacks and categorical notions of proper-
+          ness, 2014, arXiv:1402.3204.
+[HNR19] J. Hall, A. Neeman, and D. Rydh, One positive and two negative results for derived
+          categories of algebraic stacks, J. Inst. Math. Jussieu 18 (2019), no. 5, 1087–1111.
+[HR15] J. Hall and D. Rydh, Algebraic groups and compact generation of their derived categories
+          of representations, Indiana Univ. Math. J. 64 (2015), no. 6, 1903–1923.
+[HR17] J. Hall and D. Rydh, Perfect complexes on algebraic stacks, Compositio Math. 153
+          (2017), no. 11, 2318–2367.
+[HR19] J. Hall and D. Rydh, Coherent Tannaka duality and algebraicity of Hom-stacks, Algebra
+          Number Theory 13 (2019), no. 7, 1633–1675.
+[ILO14] L. Illusie, Y. Laszlo, and F. Orgogozo (eds.), Travaux de Gabber sur l’uniformisation
+          locale et la cohomologie étale des schémas quasi-excellents, Société Mathématique de
+          France, Paris, 2014, Séminaire à l’École Polytechnique 2006–2008. [Seminar of the Poly-
+          technic School 2006–2008], With the collaboration of Frédéric Déglise, Alban Moreau,
+          Vincent Pilloni, Michel Raynaud, Joël Riou, Benoı̂t Stroh, Michael Temkin and Weizhe
+          Zheng, Astérisque No. 363-364 (2014).
+[JS19]    J. Jelisiejew and L. Sienkiewicz, Bialynicki-Birula decomposition for reductive groups,
+          J. Math. Pures Appl. (9) 131 (2019), 290–325.
+[KM97] S. Keel and S. Mori, Quotients by groupoids, Ann. of Math. (2) 145 (1997), no. 1,
+          193–213.
+[Kon82] J. Konarski, A pathological example of an action of k ∗ , Group actions and vector ﬁelds
+          (Vancouver, B.C., 1981), Lecture Notes in Math., vol. 956, Springer, Berlin, 1982,
+          pp. 72–78.
+[Kra03] H. Krause, Coherent functors and covariantly ﬁnite subcategories, Algebr. Represent.
+          Theory 6 (2003), no. 5, 475–499.
+[Lie06]   M. Lieblich, Remarks on the stack of coherent algebras, Int. Math. Res. Not. (2006),
+          Art. ID 75273, 12.
+[LMB]     G. Laumon and L. Moret-Bailly, Champs algébriques, Ergebnisse der Mathematik und
+          ihrer Grenzgebiete. 3. Folge., vol. 39, Springer-Verlag, Berlin, 2000.
+[Lun73] D. Luna, Slices étales, Sur les groupes algébriques, Bull. Soc. Math. France, Mém.,
+          vol. 33, Soc. Math. France, Paris, 1973, pp. 81–105.
+[Mil17] J. S. Milne, Algebraic groups, Cambridge Studies in Advanced Mathematics, vol. 170,
+          Cambridge University Press, Cambridge, 2017, The theory of group schemes of ﬁnite
+          type over a ﬁeld.
+[Nag62] M. Nagata, Complete reducibility of rational representations of a matric group., J.
+          Math. Kyoto Univ. 1 (1961/1962), 87–99.
+[Nee96] A. Neeman, The Grothendieck duality theorem via Bousﬁeld’s techniques and Brown
+          representability, J. Amer. Math. Soc. 9 (1996), no. 1, 205–236.
+[Ols03] M. Olsson, Logarithmic geometry and algebraic stacks, Ann. Sci. École Norm. Sup. (4)
+          36 (2003), no. 5, 747–791.
+[Ols05] M. Olsson, On proper coverings of Artin stacks, Adv. Math. 198 (2005), no. 1, 93–106.
+[Ols06] M. Olsson, Deformation theory of representable morphisms of algebraic stacks, Math.
+          Z. 253 (2006), no. 1, 25–62.
+[Opr06] D. Oprea, Tautological classes on the moduli spaces of stable maps to Pr via torus
+          actions, Adv. Math. 207 (2006), no. 2, 661–690.
+[Pop86] D. Popescu, General Néron desingularization and approximation, Nagoya Math. J. 104
+          (1986), 85–115.
+[PPT14] M. J. Pﬂaum, H. Posthuma, and X. Tang, Geometry of orbit spaces of proper Lie
+          groupoids, J. Reine Angew. Math. 694 (2014), 49–84.
+[Rom05] M. Romagny, Group actions on stacks and applications, Michigan Math. J. 53 (2005),
+          no. 1, 209–236.
+[Ryd15] D. Rydh, Noetherian approximation of algebraic spaces and stacks, J. Algebra 422
+          (2015), 105–147.
+[SGA1] A. Grothendieck and M. Raynaud, Revêtements étales et groupe fondamental, Séminaire
+          de Géométrie Algébrique, I.H.E.S., 1963.
+[SGA3II ] Schémas en groupes. II: Groupes de type multiplicatif, et structure des schémas en
+          groupes généraux, Séminaire de Géométrie Algébrique du Bois Marie 1962/64 (SGA 3).
+          Dirigé par M. Demazure et A. Grothendieck. Lecture Notes in Mathematics, Vol. 152,
+          Springer-Verlag, Berlin, 1970.
+[Sko13] J. Skowera, Bialynicki-Birula decomposition of Deligne-Mumford stacks, Proc. Amer.
+          Math. Soc. 141 (2013), no. 6, 1933–1937.
+[Smy13] D. I. Smyth, Towards a classiﬁcation of modular compactiﬁcations of Mg,n , Invent.
+          Math. 192 (2013), no. 2, 459–503.
+               A LUNA ÉTALE SLICE THEOREM FOR ALGEBRAIC STACKS                               47
+
+
+[Som82] A. J. Sommese, Some examples of C∗ actions, Group actions and vector ﬁelds (Vancou-
+         ver, B.C., 1981), Lecture Notes in Math., vol. 956, Springer, Berlin, 1982, pp. 118–124.
+[Spi99] M. Spivakovsky, A new proof of D. Popescu’s theorem on smoothing of ring homomor-
+         phisms, J. Amer. Math. Soc. 12 (1999), no. 2, 381–444.
+[Stacks] The Stacks Project Authors, Stacks Project, http://stacks.math.columbia.edu/ .
+[Sum74] H. Sumihiro, Equivariant completion, J. Math. Kyoto Univ. 14 (1974), 1–28.
+[Sum75] H. Sumihiro, Equivariant completion. II, J. Math. Kyoto Univ. 15 (1975), no. 3, 573–
+         605.
+[Swa98] R. G. Swan, Néron–Popescu desingularization, Algebra and geometry (Taipei, 1995),
+         Lect. Algebra Geom., vol. 2, Internat. Press, Cambridge, MA, 1998, pp. 135–192.
+[Tod20] Y. Toda, Hall algebras in the derived category and higher-rank DT invariants, Algebr.
+         Geom. 7 (2020), no. 3, 240–262.
+[Tot04] B. Totaro, The resolution property for schemes and stacks, J. Reine Angew. Math. 577
+         (2004), 1–22.
+[Wat60] C. E. Watts, Intrinsic characterizations of some additive functors, Proc. Amer. Math.
+         Soc. 11 (1960), 5–8.
+[Wei00] A. Weinstein, Linearization problems for Lie algebroids and Lie groupoids, Lett. Math.
+         Phys. 52 (2000), no. 1, 93–102, Conference Moshé Flato 1999 (Dijon).
+[Zun06] N. T. Zung, Proper groupoids and momentum maps: linearization, aﬃnity, and con-
+         vexity, Ann. Sci. École Norm. Sup. (4) 39 (2006), no. 5, 841–869.
+
+   Department of Mathematics, University of Washington, Box 354350, Seattle, WA
+98195-4350, USA
+   Email address: jarod@uw.edu
+
+   Department of Mathematics, University of Arizona, Tucson, AZ 85721-0089, USA
+   Email address: jackhall@math.arizona.edu
+
+   School of Mathematics & Statistics, The University of Melbourne, Parkville, VIC,
+3010, Australia
+   Email address: jack.hall@unimelb.edu.au
+
+   Department of Mathematics, KTH Royal Institute of Technology, SE-100 44 Stock-
+holm, Sweden
+   Email address: dary@math.kth.se
+

@@ -1,0 +1,714 @@
+{
+  "schema_version": "1.0.0",
+  "material_passport": {
+    "origin_skill": "experiment-agent",
+    "origin_mode": "validate",
+    "origin_date": "2026-08-26",
+    "verification_status": "VERIFIED",
+    "version_label": "validation_v1",
+    "reproducibility_verdict": "REPRODUCIBLE",
+    "upstream_dependencies_read_only": [
+      "CodexAIGC.profile_11r_framework",
+      "CodexAIGC.f2_113_classification",
+      "CodexAIGC.zero_block_burnside"
+    ]
+  },
+  "status": {
+    "structure_reduction": "PROVED in the read-only profile_11r framework",
+    "zero_block_PORC": "PROVED by rational-conjugacy Burnside sum",
+    "nonzero_blocks": "PROVED by integral Smith certificates plus etale separability",
+    "listed_finite_fields": "COMPUTED-EXACT by an independent all-group-element finite-field scan",
+    "claims_beyond_weight_113": "NONE"
+  },
+  "object": {
+    "field": "F_q for an arbitrary prime power q",
+    "profile": [
+      1,
+      1,
+      3
+    ],
+    "zero_block_space": "U^tensor4, dim(U)=2",
+    "zero_block_group": "GL(U) x F_q^times",
+    "action": "(g,c).tau=c*g^tensor4(tau); c and c^-1 define the same orbit relation",
+    "classification_quotient": "disjoint union over 2D associative algebras and ordered character pairs of HH^4_nu, modulo Aut(B) x F_q^times"
+  },
+  "zero_block_theorem": {
+    "PORC_modulus": 6,
+    "branches": {
+      "q_mod_6_2": "q^12+q^11+2*q^10+2*q^9+3*q^8+3*q^7+5*q^6+6*q^5+6*q^4+7*q^3+6*q^2+5*q+6",
+      "q_mod_6_4": "q^12+q^11+2*q^10+2*q^9+3*q^8+3*q^7+5*q^6+6*q^5+6*q^4+9*q^3+8*q^2+7*q+8",
+      "q_mod_6_1": "q^12+q^11+2*q^10+2*q^9+3*q^8+3*q^7+6*q^6+7*q^5+9*q^4+12*q^3+11*q^2+9*q+11",
+      "q_mod_6_3_or_5": "q^12+q^11+2*q^10+2*q^9+3*q^8+3*q^7+6*q^6+7*q^5+9*q^4+10*q^3+9*q^2+7*q+9"
+    },
+    "counts_include_zero_tensor": true,
+    "nonzero_projective_count": "N_0(q)-1",
+    "Burnside_denominator": "q*(q-1)^3*(q+1)",
+    "Jordan_Smith_factors": "1^8,2^2,0^6 for J_2(1)^tensor4-I",
+    "class_sum": {
+      "scalar": "(q-1)*(q^16+q-2)",
+      "jordan": "(q-1)*(q^2-1)*(q^kappa+q-2), kappa=8 in char 2 and 6 otherwise",
+      "split": "q*(q+1)*(q-1)/2 * [n2*F2+n3*F3+n4*F4+(q-2-n2-n3-n4)*Fg]",
+      "split_terms": {
+        "F2": "2q^8+q-3",
+        "F3": "q^6+2q^5+q-4",
+        "F4": "q^6+2q^4+q^2+q-5",
+        "Fg": "q^6+2q^4+3q-6"
+      },
+      "irreducible": "q*(q-1)*[C2*I2+C4*I4+(q*(q-1)/2-C2-C4)*Ig]",
+      "irreducible_terms": {
+        "C2": "(q-1)/2 for odd q, else 0",
+        "C4": "q-1 if 4|(q+1), else 0",
+        "I2": "2q^8+q-3",
+        "I4": "q^6+q^2+q-3",
+        "Ig": "q^6+q-2"
+      }
+    },
+    "symbolic_simplification_certificate": {
+      "method": "degree <= 17 identity checked at 18 distinct exact rational-integer points",
+      "order_four_cancellation_identity": "F4-Fg=(q-1)^2 and I4-Ig=(q-1)(q+1)",
+      "order_three_branch_difference": "2*(q+1)*(q^2+1)",
+      "branches": [
+        {
+          "formal_branch": "char2_qmod3_2",
+          "output_branch": "q_mod_6_2",
+          "degree_bound_for_numerator_identity": 17,
+          "distinct_exact_points": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "verified": true
+        },
+        {
+          "formal_branch": "char2_qmod3_1",
+          "output_branch": "q_mod_6_4",
+          "degree_bound_for_numerator_identity": 17,
+          "distinct_exact_points": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "verified": true
+        },
+        {
+          "formal_branch": "odd_qmod3_1_qmod4_1",
+          "output_branch": "q_mod_6_1",
+          "degree_bound_for_numerator_identity": 17,
+          "distinct_exact_points": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "verified": true
+        },
+        {
+          "formal_branch": "odd_qmod3_1_qmod4_3",
+          "output_branch": "q_mod_6_1",
+          "degree_bound_for_numerator_identity": 17,
+          "distinct_exact_points": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "verified": true
+        },
+        {
+          "formal_branch": "odd_qmod3_2_qmod4_1",
+          "output_branch": "q_mod_6_3_or_5",
+          "degree_bound_for_numerator_identity": 17,
+          "distinct_exact_points": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "verified": true
+        },
+        {
+          "formal_branch": "odd_qmod3_2_qmod4_3",
+          "output_branch": "q_mod_6_3_or_5",
+          "degree_bound_for_numerator_identity": 17,
+          "distinct_exact_points": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "verified": true
+        },
+        {
+          "formal_branch": "char3_qmod4_1",
+          "output_branch": "q_mod_6_3_or_5",
+          "degree_bound_for_numerator_identity": 17,
+          "distinct_exact_points": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "verified": true
+        },
+        {
+          "formal_branch": "char3_qmod4_3",
+          "output_branch": "q_mod_6_3_or_5",
+          "degree_bound_for_numerator_identity": 17,
+          "distinct_exact_points": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "verified": true
+        }
+      ]
+    },
+    "values": [
+      {
+        "q": 2,
+        "characteristic": 2,
+        "q_mod_6": 2,
+        "PORC_branch": "q_mod_6_2",
+        "GL2_order": 6,
+        "acting_group_order": 6,
+        "GL2_conjugacy_class_count": 3,
+        "Burnside_fixed_point_sum": 66432,
+        "zero_block_orbits_including_zero": 11072,
+        "nonzero_projective_orbits": 11071,
+        "fixed_kernel_nullity_histogram": {
+          "6": 2,
+          "8": 3,
+          "16": 1
+        },
+        "contribution_fixed_point_sums": {
+          "scalar": 65536,
+          "jordan": 768,
+          "split_semisimple": 0,
+          "irreducible_semisimple": 128
+        },
+        "conjugacy_type_parameters": {
+          "jordan_tensor_four_fixed_dimension": 8,
+          "split_ratio_counts": {
+            "order_2": 0,
+            "order_3": 0,
+            "order_4": 0,
+            "order_gt_4": 0
+          },
+          "split_class_counts": {
+            "order_2": 0,
+            "order_3": 0,
+            "order_4": 0,
+            "order_gt_4": 0
+          },
+          "irreducible_ratio_class_counts": {
+            "order_2": 0,
+            "order_4": 0,
+            "generic": 1
+          }
+        }
+      },
+      {
+        "q": 3,
+        "characteristic": 3,
+        "q_mod_6": 3,
+        "PORC_branch": "q_mod_6_3_or_5",
+        "GL2_order": 48,
+        "acting_group_order": 96,
+        "GL2_conjugacy_class_count": 8,
+        "Burnside_fixed_point_sum": 86350176,
+        "zero_block_orbits_including_zero": 899481,
+        "nonzero_projective_orbits": 899480,
+        "fixed_kernel_nullity_histogram": {
+          "0": 18,
+          "2": 12,
+          "6": 28,
+          "8": 36,
+          "16": 2
+        },
+        "contribution_fixed_point_sums": {
+          "scalar": 86093444,
+          "jordan": 11680,
+          "split_semisimple": 157464,
+          "irreducible_semisimple": 87588
+        },
+        "conjugacy_type_parameters": {
+          "jordan_tensor_four_fixed_dimension": 6,
+          "split_ratio_counts": {
+            "order_2": 1,
+            "order_3": 0,
+            "order_4": 0,
+            "order_gt_4": 0
+          },
+          "split_class_counts": {
+            "order_2": 1,
+            "order_3": 0,
+            "order_4": 0,
+            "order_gt_4": 0
+          },
+          "irreducible_ratio_class_counts": {
+            "order_2": 1,
+            "order_4": 2,
+            "generic": 0
+          }
+        }
+      },
+      {
+        "q": 4,
+        "characteristic": 2,
+        "q_mod_6": 4,
+        "PORC_branch": "q_mod_6_4",
+        "GL2_order": 180,
+        "acting_group_order": 540,
+        "GL2_conjugacy_class_count": 15,
+        "Burnside_fixed_point_sum": 12888514800,
+        "zero_block_orbits_including_zero": 23867620,
+        "nonzero_projective_orbits": 23867619,
+        "fixed_kernel_nullity_histogram": {
+          "0": 240,
+          "5": 120,
+          "6": 132,
+          "8": 45,
+          "16": 3
+        },
+        "contribution_fixed_point_sums": {
+          "scalar": 12884901894,
+          "jordan": 2949210,
+          "split_semisimple": 368640,
+          "irreducible_semisimple": 295056
+        },
+        "conjugacy_type_parameters": {
+          "jordan_tensor_four_fixed_dimension": 8,
+          "split_ratio_counts": {
+            "order_2": 0,
+            "order_3": 2,
+            "order_4": 0,
+            "order_gt_4": 0
+          },
+          "split_class_counts": {
+            "order_2": 0,
+            "order_3": 3,
+            "order_4": 0,
+            "order_gt_4": 0
+          },
+          "irreducible_ratio_class_counts": {
+            "order_2": 0,
+            "order_4": 0,
+            "generic": 6
+          }
+        }
+      },
+      {
+        "q": 5,
+        "characteristic": 5,
+        "q_mod_6": 5,
+        "PORC_branch": "q_mod_6_3_or_5",
+        "GL2_order": 480,
+        "acting_group_order": 1920,
+        "GL2_conjugacy_class_count": 24,
+        "Burnside_fixed_point_sum": 610435716480,
+        "zero_block_orbits_including_zero": 317935269,
+        "nonzero_projective_orbits": 317935268,
+        "fixed_kernel_nullity_histogram": {
+          "0": 980,
+          "2": 120,
+          "4": 240,
+          "6": 376,
+          "8": 200,
+          "16": 4
+        },
+        "contribution_fixed_point_sums": {
+          "scalar": 610351562512,
+          "jordan": 1500288,
+          "split_semisimple": 48903120,
+          "irreducible_semisimple": 33750560
+        },
+        "conjugacy_type_parameters": {
+          "jordan_tensor_four_fixed_dimension": 6,
+          "split_ratio_counts": {
+            "order_2": 1,
+            "order_3": 0,
+            "order_4": 2,
+            "order_gt_4": 0
+          },
+          "split_class_counts": {
+            "order_2": 2,
+            "order_3": 0,
+            "order_4": 4,
+            "order_gt_4": 0
+          },
+          "irreducible_ratio_class_counts": {
+            "order_2": 2,
+            "order_4": 0,
+            "generic": 8
+          }
+        }
+      },
+      {
+        "q": 7,
+        "characteristic": 7,
+        "q_mod_6": 1,
+        "PORC_branch": "q_mod_6_1",
+        "GL2_order": 2016,
+        "acting_group_order": 12096,
+        "GL2_conjugacy_class_count": 48,
+        "Burnside_fixed_point_sum": 199401187938624,
+        "zero_block_orbits_including_zero": 16484886569,
+        "nonzero_projective_orbits": 16484886568,
+        "fixed_kernel_nullity_histogram": {
+          "0": 7518,
+          "1": 672,
+          "2": 252,
+          "4": 672,
+          "5": 672,
+          "6": 1716,
+          "8": 588,
+          "16": 6
+        },
+        "contribution_fixed_point_sums": {
+          "scalar": 199397583417636,
+          "jordan": 33884352,
+          "split_semisimple": 2028947760,
+          "irreducible_semisimple": 1541688876
+        },
+        "conjugacy_type_parameters": {
+          "jordan_tensor_four_fixed_dimension": 6,
+          "split_ratio_counts": {
+            "order_2": 1,
+            "order_3": 2,
+            "order_4": 0,
+            "order_gt_4": 2
+          },
+          "split_class_counts": {
+            "order_2": 3,
+            "order_3": 6,
+            "order_4": 0,
+            "order_gt_4": 6
+          },
+          "irreducible_ratio_class_counts": {
+            "order_2": 3,
+            "order_4": 6,
+            "generic": 12
+          }
+        }
+      },
+      {
+        "q": 8,
+        "characteristic": 2,
+        "q_mod_6": 2,
+        "PORC_branch": "q_mod_6_2",
+        "GL2_order": 3528,
+        "acting_group_order": 24696,
+        "GL2_conjugacy_class_count": 63,
+        "Burnside_fixed_point_sum": 1970333055555984,
+        "zero_block_orbits_including_zero": 79783489454,
+        "nonzero_projective_orbits": 79783489453,
+        "fixed_kernel_nullity_histogram": {
+          "0": 15120,
+          "1": 3024,
+          "4": 3024,
+          "6": 3080,
+          "8": 441,
+          "16": 7
+        },
+        "contribution_fixed_point_sums": {
+          "scalar": 1970324836974634,
+          "jordan": 7398754902,
+          "split_semisimple": 408775248,
+          "irreducible_semisimple": 411051200
+        },
+        "conjugacy_type_parameters": {
+          "jordan_tensor_four_fixed_dimension": 8,
+          "split_ratio_counts": {
+            "order_2": 0,
+            "order_3": 0,
+            "order_4": 0,
+            "order_gt_4": 6
+          },
+          "split_class_counts": {
+            "order_2": 0,
+            "order_3": 0,
+            "order_4": 0,
+            "order_gt_4": 21
+          },
+          "irreducible_ratio_class_counts": {
+            "order_2": 0,
+            "order_4": 0,
+            "generic": 28
+          }
+        }
+      },
+      {
+        "q": 9,
+        "characteristic": 3,
+        "q_mod_6": 3,
+        "PORC_branch": "q_mod_6_3_or_5",
+        "GL2_order": 5760,
+        "acting_group_order": 46080,
+        "GL2_conjugacy_class_count": 80,
+        "Burnside_fixed_point_sum": 14824220040299520,
+        "zero_block_orbits_including_zero": 321706164069,
+        "nonzero_projective_orbits": 321706164068,
+        "fixed_kernel_nullity_histogram": {
+          "0": 31752,
+          "1": 2880,
+          "2": 720,
+          "4": 4320,
+          "6": 5104,
+          "8": 1296,
+          "16": 8
+        },
+        "contribution_fixed_point_sums": {
+          "scalar": 14824161510814784,
+          "jordan": 340126720,
+          "split_semisimple": 32169988800,
+          "irreducible_semisimple": 26019369216
+        },
+        "conjugacy_type_parameters": {
+          "jordan_tensor_four_fixed_dimension": 6,
+          "split_ratio_counts": {
+            "order_2": 1,
+            "order_3": 0,
+            "order_4": 2,
+            "order_gt_4": 4
+          },
+          "split_class_counts": {
+            "order_2": 4,
+            "order_3": 0,
+            "order_4": 8,
+            "order_gt_4": 16
+          },
+          "irreducible_ratio_class_counts": {
+            "order_2": 4,
+            "order_4": 0,
+            "generic": 32
+          }
+        }
+      }
+    ]
+  },
+  "seven_nonzero_blocks": {
+    "blocks": [
+      {
+        "block": "B1_idempotent_plus_annihilator",
+        "pair_orbits": 4,
+        "nonzero_HH4_pair_orbits": 1,
+        "contribution": 5
+      },
+      {
+        "block": "B2_nilpotent_square",
+        "pair_orbits": 1,
+        "nonzero_HH4_pair_orbits": 1,
+        "contribution": 2
+      },
+      {
+        "block": "B3_left_unital",
+        "pair_orbits": 4,
+        "nonzero_HH4_pair_orbits": 0,
+        "contribution": 4
+      },
+      {
+        "block": "B4_right_unital",
+        "pair_orbits": 4,
+        "nonzero_HH4_pair_orbits": 0,
+        "contribution": 4
+      },
+      {
+        "block": "B5_dual_numbers",
+        "pair_orbits": 4,
+        "nonzero_HH4_pair_orbits": 1,
+        "contribution": 5
+      },
+      {
+        "block": "B6_split_etale",
+        "pair_orbits": 5,
+        "nonzero_HH4_pair_orbits": 0,
+        "contribution": 5
+      },
+      {
+        "block": "B7_quadratic_field",
+        "pair_orbits": 1,
+        "nonzero_HH4_pair_orbits": 0,
+        "contribution": 1
+      }
+    ],
+    "contribution_vector": [
+      5,
+      2,
+      4,
+      4,
+      5,
+      5,
+      1
+    ],
+    "total": 26,
+    "HH4_nonzero_pairs": [
+      "B1:(0,0), dim 1",
+      "B2:(0,0), dim 1",
+      "B5:(epsilon,epsilon), dim 1"
+    ],
+    "proof": "B1--B5: delta3 and delta4 have only unit nonzero Smith factors; B6--B7: external unitizations are separable; scaling has two orbits on every one-dimensional HH4 fiber"
+  },
+  "all_strict_DG_counts": [
+    {
+      "q": 2,
+      "zero_block": 11072,
+      "seven_nonzero_blocks": 26,
+      "all_strict_DG_classes": 11098
+    },
+    {
+      "q": 3,
+      "zero_block": 899481,
+      "seven_nonzero_blocks": 26,
+      "all_strict_DG_classes": 899507
+    },
+    {
+      "q": 4,
+      "zero_block": 23867620,
+      "seven_nonzero_blocks": 26,
+      "all_strict_DG_classes": 23867646
+    },
+    {
+      "q": 5,
+      "zero_block": 317935269,
+      "seven_nonzero_blocks": 26,
+      "all_strict_DG_classes": 317935295
+    },
+    {
+      "q": 7,
+      "zero_block": 16484886569,
+      "seven_nonzero_blocks": 26,
+      "all_strict_DG_classes": 16484886595
+    },
+    {
+      "q": 8,
+      "zero_block": 79783489454,
+      "seven_nonzero_blocks": 26,
+      "all_strict_DG_classes": 79783489480
+    },
+    {
+      "q": 9,
+      "zero_block": 321706164069,
+      "seven_nonzero_blocks": 26,
+      "all_strict_DG_classes": 321706164095
+    }
+  ],
+  "independent_certificates": {
+    "zero_block": "CodexAIGC.direct_zero_block_verification.json",
+    "nonzero_blocks": "CodexAIGC.nonzero_blocks_hh4_verification.json"
+  }
+}

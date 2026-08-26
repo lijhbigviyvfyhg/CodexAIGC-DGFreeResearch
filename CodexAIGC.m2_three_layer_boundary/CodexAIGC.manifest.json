@@ -1,0 +1,84 @@
+{
+  "schema": "CodexAIGC.m2-three-layer-boundary.manifest.v1",
+  "created_date": "2026-08-26",
+  "task": "Q002 boundary classification, coproduct, and cancellation for support {2,2n-1,2n}",
+  "write_scope": "D:\\CS rival\\CodexAIGC.DGFreeResearch\\CodexAIGC.m2_three_layer_boundary only",
+  "result": {
+    "status": "proved",
+    "arbitrary_field_parameters": "C:X->Z only for n=2; L:Z->Y; Q:Z->X^tensor n; A:Y->X tensor Z; B:Y->Z tensor X, with the complete d^2 equations and triangular action in the theorem file",
+    "complete_normal_form": "A is D_2^(rank C) * D_(2n-1)^(rank L) * N_n(H2,H3,H4;q,a,b), where H2=ker C, H3=ker L/im C, H4=coker L, rank C=0 for n>=3, and (id tensor q)a+(q tensor id)b=0",
+    "complete_strict_invariant": "rank C, rank L, and the linear isomorphism class of the reduced three-colored datum (H2,H3,H4;q,a,b)",
+    "coproduct": "pure-block direct sum on reduced colored data plus additive disk multiplicities",
+    "ambient_factor_heredity": true,
+    "krull_schmidt": "proved for each fixed-n family by an explicit finite colored multioperator centroid/Fitting argument after homology reduction",
+    "cancellation_scope": "If A, B, and C lie in the same fixed-n factor-closed family, A*C isomorphic to B*C implies A isomorphic to B; no arbitrary outside-family common factor is claimed",
+    "normal_form_failure_is_cancellation_counterexample": false,
+    "importance_rating": 5,
+    "relevance_rating": 5,
+    "proof_confidence": "A",
+    "finite_F2_profile_111": {
+      "stable_n_ge_3": {
+        "raw_parameter_points": 16,
+        "square_zero_points": 8,
+        "strict_orbits": 7,
+        "atomic_orbits": 4,
+        "decomposable_orbits": 3
+      },
+      "corner_n_eq_2": {
+        "raw_parameter_points": 32,
+        "square_zero_points": 10,
+        "strict_orbits": 8,
+        "atomic_orbits": 4,
+        "decomposable_orbits": 4
+      },
+      "primary_payload_sha256": "e9d2f0a03bf9230ea1e37887765323854d5ad59b39a3ee23d78b1a07a1ccea7f",
+      "independent_literal_payload_sha256": "36425172359f87c5c64c657a71a6d4f997ae9380336eca66b5fafe8a99916360"
+    }
+  },
+  "files": [
+    {
+      "path": "CodexAIGC.enumerate_m2_boundary.py",
+      "bytes": 10963,
+      "sha256": "ab9ffae55ba1f0fd4e489ac74ebce1caf1eef3b339165ad68903b54c6761a91e"
+    },
+    {
+      "path": "CodexAIGC.m2_boundary_literal_certificate.json",
+      "bytes": 26132,
+      "sha256": "d6e51733dbc357e20b79d3c70087314a4e8c9fee1d1876c75f1fb5de226bf747"
+    },
+    {
+      "path": "CodexAIGC.m2_boundary_results.json",
+      "bytes": 10120,
+      "sha256": "e251e7302700071a1a7c8c0cdf002a6523f1ca4c89eaaf68b6930176ee9ac8eb"
+    },
+    {
+      "path": "CodexAIGC.m2_three_layer_boundary_certificate.json",
+      "bytes": 3491,
+      "sha256": "8ecd825d8f24f2302f1c7d23d7d96d79fca5cb73021bb43c79b4943bfd6cca01"
+    },
+    {
+      "path": "CodexAIGC.m2_three_layer_boundary_theorem.zh-CN.md",
+      "bytes": 23882,
+      "sha256": "17f4d37e7e0692bb7147ea139a4b341003621b95fe6fe5f7b79308630b4b27ea"
+    },
+    {
+      "path": "CodexAIGC.verify_m2_boundary_literal.py",
+      "bytes": 9603,
+      "sha256": "335104297ab3784365da0c2399d94a9843678edcd4528d9c3f3086c590e92584"
+    }
+  ],
+  "replay": [
+    "python -B CodexAIGC.enumerate_m2_boundary.py --check-only",
+    "python -B CodexAIGC.verify_m2_boundary_literal.py --check-only"
+  ],
+  "logic_boundary": [
+    "The arbitrary-field theorem is proved by weight arithmetic, literal Leibniz signs, homology reduction, and finite colored multioperator Krull--Schmidt theory; it is not inferred from finite computation.",
+    "The support is not generator-separated. Only the multioperator centroid core, not the generator-separated support theorem, is used after triangular gauge becomes inert on reduced data.",
+    "Reduced DG isomorphism classes and colored-datum isomorphism classes correspond, but their groupoids are not equivalent because a triangular unipotent stabilizer remains.",
+    "All tensor words are ordered and noncommutative; no symmetric-power replacement is used.",
+    "The n=2 Z tensor Z equation retains its minus sign over arbitrary fields.",
+    "All statements concern strict degree-preserving unital DG isomorphism, not quasi-isomorphism.",
+    "The finite computation covers only F2 profile (1,1,1).",
+    "No file outside this directory was modified."
+  ]
+}

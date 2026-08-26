@@ -1,0 +1,1810 @@
+                                                            EXISTENCE AND PROPERTIES
+                                                             OF GEOMETRIC QUOTIENTS
+
+                                                                              DAVID RYDH
+
+
+                                                 Abstract. In this paper, we study quotients of groupoids and coarse
+arXiv:0708.3333v2 [math.AG] 5 May 2012
+
+
+
+
+                                                 moduli spaces of stacks in a general setting. Geometric quotients are not
+                                                 always categorical, but we present a natural topological condition under
+                                                 which a geometric quotient is categorical. We also show the existence
+                                                 of geometric quotients of ﬁnite ﬂat groupoids and give explicit local
+                                                 descriptions. Exploiting similar methods, we give an easy proof of the
+                                                 existence of quotients of ﬂat groupoids with ﬁnite stabilizers. As the
+                                                 proofs do not use noetherian methods and are valid for general algebraic
+                                                 spaces and algebraic stacks, we obtain a slightly improved version of Keel
+                                                 and Mori’s theorem.
+
+
+
+
+                                                                            Introduction
+                                             Quotients appear frequently in almost every branch of algebraic geometry,
+                                         most notably in moduli problems. It has been known for a long time that
+                                         the category of algebraic spaces is better suited for quotient problems than
+                                         the category of schemes. In fact, even the easiest instances of quotients,
+                                         such as quotients of schemes by free actions of ﬁnite groups, need not exist
+                                         as schemes. In the category of algebraic spaces, on the other hand, quotients
+                                         of free actions exist almost by deﬁnition.
+                                             In the category of schemes, it is easy to prove that geometric quotients are
+                                         categorical and hence unique [GIT]. Surprisingly, this is not the case in the
+                                         category of algebraic spaces as pointed out by Kollár [Kol97]. In particular,
+                                         geometric quotients need not be unique.
+                                             The purpose of this paper is threefold. Firstly, we introduce a natu-
+                                         ral subclass of geometric quotients which we call strongly geometric and
+                                         show that these quotients are categorical among algebraic spaces. Sec-
+                                         ondly, we show the existence of quotients by ﬁnite groups and give explicit
+                                         étale-local descriptions. Thirdly, we show the existence of quotients of ar-
+                                         bitrary ﬂat groupoids with ﬁnite stabilizers, generalizing Keel and Mori’s
+                                         theorem [KM97].
+                                             A geometric quotient X → X/G is required to be topological, that is, the
+                                         ﬁbers should be the orbits and the quotient should have the quotient topol-
+                                         ogy. A strongly geometric quotient is a geometric quotient that is strongly
+                                         topological. This means that in addition to requiring that the quotient has
+                                         the correct topology we also require that the equivalence relation determined
+                                         by the quotient has the correct topology.
+                                            Date: 2012-05-04.
+                                            2000 Mathematics Subject Classification. Primary 14L30; Secondary 14A20.
+                                            Key words and phrases. Quotients, descent condition, ﬁxed-point reﬂecting, symmetric
+                                         products, Keel–Mori theorem, coarse moduli spaces, strongly geometric.
+                                                                                     1
+2                                DAVID RYDH
+
+
+    Deligne has proved the existence of geometric quotients of separated alge-
+braic spaces by arbitrary actions of ﬁnite groups, but without any published
+proof, cf. [Knu71, p. 183]. Deligne’s idea was to use fixed-point reflecting
+étale covers to deduce the existence from the aﬃne case. Matsuura indepen-
+dently proved the aforementioned result using the same method [Mat76].
+Kollár developed Deligne’s ideas in [Kol97] and showed that a geometric
+quotient of a proper group action is categorical in the category of algebraic
+spaces.
+    We extend Deligne and Kollár’s results on ﬁxed-point reﬂecting cover-
+ings. Using eﬀective descent results for submersions [Ryd10] we then show
+that strongly geometric quotients are categorical in almost every situation
+(Theorem 3.16). We also settle Kollár’s conjecture [Kol97, Rmk. 2.20] that
+geometric quotients are categorical among locally separated algebraic spaces.
+    We then proceed to show the existence of quotients of separated algebraic
+spaces by ﬁnite groups. Important to us is that we obtain an explicit étale-
+local description of the quotient space which does not follow from Keel and
+Mori’s result. This local description is particularly nice for the symmetric
+product (Corollary 5.5) and such an explicit description is needed to deduce
+properties of Symn (X/S) from the aﬃne case, as is done in [ES04, Ryd08b,
+RS10].
+    The techniques developed in this paper lead to a simple proof of Keel and
+Mori’s theorem (Theorem 6.12).
+                                                     s,t
+Theorem. Let S be an algebraic space and let R           //// X be a groupoid of
+algebraic spaces over S such that s and t are flat and locally of finite  pre-
+sentation and let j = (s, t) : R → X ×S X. If the stabilizer j −1 ∆(X) → X
+is ﬁnite, then there is a uniform strongly geometric and categorical quotient
+X → X/R such that:
+      (i) X/R → S is separated (resp. quasi-separated) if and only if j is
+          finite (resp. quasi-compact);
+     (ii) X/R → S is locally of finite type if S is locally noetherian and
+          X → S is locally of finite type; and
+    (iii) R → X ×X/R X is proper.
+   Note that we are able to remove the ﬁniteness hypotheses present in earlier
+proofs. In the original theorem [KM97, Thm. 1], it is assumed that the base
+scheme S is locally noetherian, that X → S is locally of ﬁnite type and that
+j is quasi-compact. In Conrad’s treatment [Con05], the base scheme S is
+arbitrary, but X → S is locally of ﬁnite presentation and j is quasi-compact.
+   The hypothesis that the stabilizer is ﬁnite implies that the diagonal j
+is separated and locally quasi-ﬁnite [KM97, Lem. 2.7]. The stack X =
+[R //// X] is thus an algebraic stack with separated and locally quasi-ﬁnite
+diagonal. The quotient X/R is the coarse moduli space of X . The stabilizer
+is a pull-back of the inertia stack IX → X . Rephrased in the language of
+stacks our generalization of the Keel–Mori theorem takes the following form.
+Theorem. Let X be an algebraic stack. A coarse moduli space π : X →
+X such that π is separated exists if and only if X has finite inertia. In
+particular, any separated Deligne–Mumford stack has a coarse moduli space.
+                           GEOMETRIC QUOTIENTS                                3
+
+
+   This paper resulted from an attempt to understand fundamental questions
+about group actions and quotients. As a consequence, Sections 1–3 are
+written in a more general setting than needed for our generalization of the
+Keel–Mori theorem. For example, the results apply to non-ﬂat equivalence
+relations [Kol11]. The impatient reader mainly interested in the Keel–Mori
+theorem is encouraged to go directly to §6.
+   The ﬁrst step in the proof of the Keel–Mori theorem is to ﬁnd a ﬂat and
+locally quasi-ﬁnite presentation of a stack X with quasi-ﬁnite diagonal. This
+result is classical for noetherian stacks, cf. [Gab63, Lem. 7.2] and [KM97,
+Lem. 3.3]. The general case can be found in [Ryd11a, Thm. 7.1] and [SP,
+Lem. 04N0].
+Assumptions and terminology. We work with general algebraic spaces
+and algebraic stacks as in [SP, Ryd11a, Ryd11b]. In particular, we do not
+assume, as in [Knu71, LMB00], that algebraic spaces are quasi-separated
+and that algebraic stacks have quasi-compact and separated diagonals. If
+the inertia stack is ﬁnite, then the diagonal is locally quasi-ﬁnite and sepa-
+rated but not necessarily quasi-compact. Nevertheless, the reader may, if so
+inclined, assume that all algebraic spaces and stacks have quasi-compact and
+separated diagonals. This would, however, necessitate tedious veriﬁcations
+that certain equivalence relations and groupoids have quasi-compact diag-
+onals, e.g., in Theorem (3.19). The quasi-separatedness is typically better
+treated at subsequent stages using global methods.
+   We follow the terminology of EGA with one exception. As in [Ray70,
+LMB00] we mean by unramiﬁed a morphism locally of ﬁnite type and for-
+mally unramiﬁed but not necessarily locally of ﬁnite presentation. By a
+presentation of an algebraic stack X , we always mean an algebraic space U
+together with a faithfully ﬂat morphism U → X locally of ﬁnite presenta-
+tion.
+Structure of the article. We begin with some general deﬁnitions and
+properties of quotients in §§1–2. Quotients are treated in full generality and
+we do not assume that the groupoids are ﬂat. From Section 4 and on, all
+groupoids are ﬂat and locally of ﬁnite presentation.
+   In §3 we generalize the results of Kollár [Kol97] on topological quotients,
+ﬁxed-point reﬂecting morphisms and the descent condition. We show that
+universally open strongly geometric quotients satisfy the descent condition
+and hence are categorical. An important observation is that the ﬁxed-point
+reﬂecting locus of a square étale morphism between groupoids is open if the
+stabilizer of the target groupoid is proper. This is the only place where the
+properness of the stabilizer is utilized.
+   In §4 we give an overview of well-known results on the existence and
+properties of quotients of aﬃne schemes by ﬁnite ﬂat groupoids. In this
+generality, the results are due to Grothendieck.
+   In §5 we use the results of §3 to deduce the existence of ﬁnite quotients
+for arbitrary algebraic spaces from the aﬃne case treated in §4. The ﬁxed-
+point reﬂecting étale cover with an essentially aﬃne scheme that we need is
+constructed as a Weil restriction.
+   In §6 we restate the results of §3 in terms of stacks. We then deduce
+the existence of a coarse moduli space to any stack X with ﬁnite inertia
+4                                  DAVID RYDH
+
+
+stack, from the case where X has a ﬁnite ﬂat presentation. Here, what we
+need is a ﬁxed-point reﬂecting étale cover W of the stack X such that the
+cover W admits a ﬁnite ﬂat presentation. After ﬁnding a quasi-ﬁnite ﬂat
+presentation, this is accomplished using Hilbert schemes. We also give an
+example of a stack with quasi-ﬁnite, but not ﬁnite, inertia that does not
+have a coarse moduli space.
+    The existence results of §5 follow from the independent and more general
+results of §6 but the presentations of the quotients are quite diﬀerent. In §5
+we begin with an algebraic space X with an action of a ﬁnite groupoid and
+construct an essentially aﬃne cover U with an action of the same groupoid.
+In §6 we begin by modifying the groupoid obtaining a quasi-ﬁnite groupoid
+action on an essentially aﬃne scheme X. Then we take a covering which
+has an action of a ﬁnite groupoid.
+    In the appendices we have collected some results on eﬀective descent of
+étale morphisms, AF-schemes, strong homeomorphisms and Weil restric-
+tions.
+
+Acknowledgment. I would like to thank J. Alper, O. Gabber, J. Hall,
+Y. Huang, D. Laksov, Y. Matsuura, R. Skjelnes and two referees for many
+useful suggestions and comments.
+
+                          1. Groupoids and stacks
+   Let G be a group scheme over S, or more generally an algebraic group
+space (a group object in the category of algebraic spaces), and let X be an
+algebraic space over S. An action of G on X is a morphism σ : G ×S X → X
+compatible with the group structure on G. The group action σ gives rise to a
+                                   σ //
+pre-equivalence relation G × X S        // X, where π is the second projection,
+                                                       2
+                                      π2
+i.e., a groupoid in algebraic spaces.
+Definition (1.1). Let S be an algebraic space. An S-groupoid in algebraic
+spaces consists of two algebraic S-spaces, R and U , together with morphisms
+      (i) source and target s, t : R → U ,
+     (ii) composition c : R ×t,U,s R → R,
+    (iii) identity e : U → R and
+    (iv) inverse i : R → R,
+                                      
+such that R(T ), U (T ), s, t, c, e, i is a groupoid in sets for every aﬃne S-
+                                                                        s //
+scheme T in a functorial way. We will denote the groupoid by R               // U or
+                                                                           t
+(R, U ). A morphism of groupoids f : (R, U ) → (R′ , U ′ ) consists of two mor-
+phisms R → R′ and U → U ′ , also denoted f , such that f : (R(T ), U (T )) →
+(R′ (T ), U ′ (T )) is a morphism of groupoids in sets for every aﬃne S-scheme T .
+Remark (1.2). The inverse i : R → R is an involution such that s = t ◦ i.
+Thus s has a property if and only if t has the same property. Let G → S be a
+                                                                       s //
+group scheme acting on an algebraic space X → S and let G × X         S  // X
+                                                                               t
+be the associated groupoid. If G → S has a property stable under base
+change, then s and t have the same property.
+                              GEOMETRIC QUOTIENTS                               5
+
+
+Notation (1.3). By a groupoid we will always mean a groupoid in algebraic
+spaces. If R //// U is a groupoid, then we let j be the diagonal morphism
+                              j = (s, t) : R → U ×S U.
+Let T be an S-space and let g : T → U be a morphism. The stabilizer of
+g, denoted stab(g), is the pull-back of j along (g, g) : T → U ×S U and is a
+group space over T . If h : T ′ → T , then stab(g ◦ h) = stab(g) ×T T ′ . The
+stabilizer of the groupoid is the universal stabilizer
+                    stab(U ) := stab(idU ) : j −1 ∆(U ) → U .
+                                                       
+
+If r : T → R is a morphism, then conjugation by r induces an isomorphism
+stab(s ◦ r) → stab(t ◦ r). An inverse is given by conjugation by i ◦ r.
+   We say that R //// U is ﬂat, locally of ﬁnite presentation, quasi-ﬁnite, etc.
+if s, or equivalently t, is ﬂat, locally of ﬁnite presentation, quasi-ﬁnite, etc.
+(1.4) Topological equivalence relation induced by a groupoid — Let R //// U
+be a groupoid and let u1 , u2 ∈ |U | be points. We say that u1 and u2 are
+R-equivalent, written u1 ∼R u2 , if there exists a point r ∈ |R| such that
+s(r) = u1 and t(r) = u2 . It follows immediately from the groupoid axioms
+that ∼R is an equivalence relation on |U | since |R ×U R| → |R| ×|U | |R|
+is surjective. The orbit R(u) of u ∈ |U | is the R-equivalence class of u.
+Explicitly we have that R(u) = t(s−1 (u)). The map of sets |U | → |U |/ ∼R
+is the coequalizer of |R| //// |U |. We say that a subset W ⊆ |U | is R-stable
+if W is closed under ∼R , or equivalently, if s−1 (W ) = t−1 (W ) as subsets of
+|R|.
+Remark (1.5). If R //// U is a groupoid that is ﬂat and locally of ﬁnite
+presentation, then the associated fppf stack [R //// U ] is algebraic [LMB00,
+Cor. 10.6] or [SP, Thm. 06DC]. In particular, when G → S is a ﬂat group
+scheme of ﬁnite presentation acting on an algebraic space X → S, the stack
+[X/G] = [G ×S X //// X] is algebraic.
+Definition (1.6). Let X be an algebraic stack. The inertia stack IX → X
+is the pull-back of the diagonal ∆X /S along the same morphism ∆X /S . The
+inertia stack is independent of the base S.
+Remark (1.7). Let X be an algebraic stack with a presentation p : U → X
+and let R = U ×X U . Then X ∼       //
+                            = [R // U ] and we have 2-cartesian diagrams
+                      j
+              R               // U ×S U         stab(U )        // U
+
+                                  p×p    and                         p
+                  ∆X /S                                      
+              X           // X ×S X                IX          // X .
+
+                    2. General remarks on quotients
+2.1. Topological, geometric and categorical quotients. Recall that a
+morphism of topological spaces f : X → Y is submersive if it is surjective
+and Y has the quotient topology, i.e., a subset Z ⊆ Y is open if and only if
+its inverse image f −1 (Z) is open. Equivalently, Z ⊆ Y is closed if and only
+if f −1 (Z) is closed.
+6                                   DAVID RYDH
+
+
+(2.1) Constructible topology — Let f : X → Y be a morphism of algebraic
+spaces. We say that f is submersive if the associated map of topological
+spaces |f | : |X| → |Y | is submersive [EGAIV , 15.7.8]. By slight abuse of
+notation we say that f cons is submersive if the induced map of topological
+spaces |f |cons : |X|cons → |Y |cons is submersive. Here “cons” denotes the
+constructible topology, cf. [EGAI , 7.2.11] or [EGAIV , 1.9.13] and [Ryd10,
+§1]. If X is an algebraic stack (or an algebraic space) and p : U → X is
+a presentation, then W ⊆ |X | is open in the constructible topology if and
+only if p−1 (W ) is open in the constructible topology. A subset W ⊆ |X | is
+constructible if and only if it is open and closed in the constructible topology.
+   The groupoid-averse reader may beneﬁt from the comparison of the fol-
+lowing deﬁnition with the corresponding Deﬁnition (6.1) for stacks.
+Definition (2.2). Let R //// X be an S-groupoid. A morphism q : X → Y
+is equivariant if q ◦ s = q ◦ t. Then R //// X is also a Y -groupoid and
+j : R → X ×S X factors through X ×Y X ֒→ X ×S X. We denote the
+morphism R → X ×Y X by j/Y .
+    If Y ′ → Y is a morphism, we let R′ = R ×Y Y ′ and X ′ = X ×Y Y ′ .
+Then q ′ : X ′ → Y ′ is equivariant with respect to the groupoid R′ //// X ′ . If
+a property of q is stable under ﬂat base change Y ′ → Y , then we say that
+the property is uniform. If it is stable under arbitrary base change, we say
+that it is universal. If q is an equivariant morphism, then we say that
+       (i) q is a categorical quotient (with respect to a full subcategory C
+           of the category of algebraic spaces) if q is an initial object among
+           equivariant morphisms (with target in C). Concretely, this means
+           that for any equivariant morphism r : X → Z (with Z ∈ C) there
+           is a unique morphism Y → Z such that the diagram
+                                              q
+                                     X❆          ✤
+                                                   // Y
+                                         ❆❆
+                                           ❆❆      ✤
+                                             ❆
+                                          r ❆❆ ✤
+                                                     
+                                                       Z
+          commutes.
+     (ii) q is a Zariski quotient if |q| : |X| → |Y | is the coequalizer of |R| //// |X|
+          in the category of topological spaces. Equivalently, the ﬁbers of q
+          are the R-orbits of |X| and q is submersive.
+    (iii) q is a constructible quotient if |q|cons : |X|cons → |Y |cons is the co-
+          equalizer of |R|cons //// |X|cons in the category of topological spaces.
+          Equivalently the ﬁbers of q are the R-orbits of |X| and q cons is
+          submersive.
+    (iv) q is a topological quotient if it is both a universal Zariski quotient
+          and a universal constructible quotient.
+     (v) q is a strongly topological quotient if it is a topological quotient and
+          j/Y : R → X ×Y X is universally submersive.
+    (vi) q is a geometric quotient if it is a topological quotient and OY =
+          (q∗ OX )R , i.e., if the sequence of sheaves in the étale topology
+                                                  s∗       //// (q ◦ s) O
+(2.2.1)                 OY         // q∗ OX                         ∗   R
+                                                  t∗
+                             GEOMETRIC QUOTIENTS                                  7
+
+
+         is exact.
+   (vii) q is a strongly geometric quotient if it is geometric and strongly
+         topological.
+Lemma (2.3). Let q : X → Y be an equivariant morphism and let as before
+j/Y : R → X ×Y X denote the diagonal. The following are equivalent.
+       (i) For any field k and point y : Spec(k) → Y , the set |X ×Y Spec(k)|
+           has at least (resp. at most, resp. exactly) one R ×Y Spec(k)-orbit.
+      (ii) The morphism q is surjective (resp. the morphism j/Y is surjective,
+           resp. the morphisms q and j/Y are surjective).
+If, in addition, q and j/Y are locally of finite type or integral, then these two
+conditions are equivalent to:
+     (iii) For any algebraically closed field K, the map q(K) : X(K)/R(K) →
+           Y (K) is surjective (resp. injective, resp. bijective).
+Proof. That (ii) =⇒ (i) follows from the deﬁnitions. We will show that
+(i) =⇒ (ii) and (iii) =⇒ (ii) without any assumptions on q and j/Y . If q(K)
+is surjective or if every ﬁber has at least one orbit, then clearly q is surjective.
+Assume instead that q(K) is injective or that every ﬁber has at most one
+orbit. Choose a point z : Spec(K) → X ×Y X and let y : Spec(K) → Y be
+the induced point of Y . We also let z denote the induced point Spec(K) →
+Xy ×Spec(K) Xy and let z1 , z2 : Spec(K) → Xy be the induced points of Xy .
+By assumption, there is a point r ∈ |Ry |, or even a point r ∈ Ry (K), such
+that s(r) = z1 and t(r) = z2 in |Xy |. As the residue ﬁelds of z1 and z2 are
+K, we have that z is the unique point of |Xy ×Spec(K) Xy | above (z1 , z2 ) ∈
+|Xy | × |Xy |. It follows that the image of r along jy : Ry → Xy ×Spec(K) Xy
+is z and we conclude that j/Y is surjective.
+   Finally, assume that q and j/Y are locally of ﬁnite type or integral and that
+K is an algebraically closed ﬁeld. Then (ii) =⇒ (iii) since the surjectivity of
+q and j/Y implies the surjectivity of q(K) and j/Y (K) respectively.              
+   The lemma gives the following alternative description of topological quo-
+tients:
+         q univ. Zariski ⇐⇒ q univ. submersive and j/Y surjective
+           q topological ⇐⇒ q, q cons univ. submersive and j/Y surjective
+ q strongly topological ⇐⇒ q, q cons , j/Y univ. submersive.
+
+Proposition (2.4). Let q : X → Y be a topological quotient of the groupoid
+R //// X. If s has one of the properties: universally open, universally closed,
+quasi-compact; then so does q. For the first two properties, it is sufficient
+that q is a universal Zariski quotient.
+Proof. If s is universally open (resp. universally closed, resp. quasi-compact),
+then so is the projection π1 : X ×Y X → X as j/Y is surjective. Since q and
+q cons are universally submersive, we have that q is universally open (resp.
+universally closed, resp. quasi-compact) by [Ryd10, Prop. 1.7].               
+Remark (2.5). Examples of surjective morphisms that are universally sub-
+mersive in the constructible topology are quasi-compact morphisms, univer-
+sally open morphisms and morphisms locally of ﬁnite presentation [Ryd10,
+8                                DAVID RYDH
+
+
+Prop. 1.6]. Therefore, by Proposition (2.4), a universal Zariski quotient is a
+topological quotient in the following cases:
+      (i) q is quasi-compact;
+     (ii) q is locally of ﬁnite presentation;
+    (iii) q is universally open;
+    (iv) s is proper (then q is universally closed with quasi-compact ﬁbers,
+          hence quasi-compact); or
+     (v) s is universally open (then q is universally open).
+In most applications, s is universally open or even ﬂat and locally of ﬁnite
+presentation so that q is also universally open.
+Remark (2.6). The deﬁnitions of topological and geometric quotients given
+above are not standard but generalize other common deﬁnitions. In [Kol97],
+the conditions on topological and geometric quotients are slightly stronger:
+all algebraic spaces are assumed to be locally noetherian, and topological
+and geometric quotients are required to be locally of ﬁnite type.
+   In [GIT] the word topological is not deﬁned explicitly but if we take
+topological to mean the ﬁrst three conditions of a geometric quotient in [GIT,
+Def. 0.6], taking into account that iii) should be universally submersive, then
+a topological quotient is what here is called a universal Zariski quotient.
+Remark (2.7). The condition, for a strongly topological quotient, that j/Y
+should be universally submersive is natural. Indeed, this ensures that the
+equivalence relation X ×Y X ֒→ X ×S X has the quotient topology in-
+duced from the groupoid. When Y is a scheme, or more generally a locally
+separated algebraic space, the monomorphism X ×Y X ֒→ X ×S X is an
+immersion. In this case, the topology on X ×Y X is induced by X ×S X
+and does not necessarily coincide with the quotient topology induced by
+R ։ X ×Y X.
+   If the groupoid has proper diagonal j : R → X ×S X, then every topologi-
+cal quotient is strongly topological. This explains why proper group actions
+are more tractable. An important class of strongly topological quotients are
+topological quotients such that j/Y : R → X ×Y X is proper.
+
+Remark (2.8). A geometric quotient of schemes is always categorical in the
+category of schemes, cf. [GIT, Prop. 0.1, p. 4], but not necessarily in the
+category of algebraic spaces. As Kollár mentions in [Kol97, Rmk. 2.20] it is
+likely that every geometric quotient is categorical in the category of locally
+separated algebraic spaces. This is indeed the case, at least for universally
+open quotients, as shown in Theorem (3.16).
+   A natural condition, ensuring that a geometric quotient is categorical
+among all algebraic spaces, is that the descent condition, cf. Deﬁnition (3.6),
+is fulﬁlled. Universally open strongly geometric quotients satisfy the descent
+condition and are hence categorical, cf. Theorem (3.16).
+Remark (2.9). Conversely a (strongly) topological and uniformly categorical
+quotient is (strongly) geometric. This is easily seen by considering equivari-
+ant maps X → A1Z . Kollár has also shown that if G is an aﬃne group, ﬂat
+and locally of ﬁnite type over S acting properly on X, cf. Remark (2.11), such
+                            GEOMETRIC QUOTIENTS                                  9
+
+
+that a topological quotient exists, then a geometric quotient exists [Kol97,
+Thm. 3.13].
+Proposition (2.10). Let R //// X be a groupoid and let q : X → Y be an
+equivariant morphism. Furthermore, let f : Y ′ → Y be a morphism and let
+q ′ : X ′ → Y ′ be the pull-back of q along f .
+     (i) If q is a topological quotient, then so is q ′ .
+    (ii) Assume that f is flat. If q is a geometric quotient, then so is q ′ .
+   (iii) Assume that f is covering in the fpqc topology (e.g., let f be faith-
+         fully flat and quasi-compact or locally of finite presentation). If q ′ is
+         a topological (resp. geometric, resp. universal geometric) quotient,
+         then so is q.
+In particular, a geometric quotient is always uniform. The statements re-
+main valid if we replace “topological” and “geometric” with “strongly topo-
+logical” and “strongly geometric”.
+Proof. Topological and strongly topological quotients are universal by def-
+inition. Part (iii) for topological and strongly topological quotients follows
+immediately as a morphism covering in the fpqc topology is submersive
+in both the Zariski and the constructible topology. As exactness of a se-
+quence of sheaves is preserved by ﬂat base change and can be checked fpqc
+locally, the statements on geometric quotients follow by considering the se-
+quence (2.2.1).                                                             
+
+2.2. Separation properties. Even if X is separated a quotient Y need
+not be. A suﬃcient criterion is that the groupoid has proper diagonal and
+a precise condition, for schemes, is that the image of the diagonal is closed.
+Remark (2.11). Consider the following properties of the diagonal of a group-
+oid R //// X:
+     (i) the diagonal j : R → X ×S X is proper;
+    (ii) the diagonal j/Y : R → X ×Y X, with respect to an equivariant
+         morphism q : X → Y , is proper;
+   (iii) the diagonal j : R → X ×S X is quasi-compact;
+   (iv) the stabilizer stab(X) : j −1 ∆(X) → X is proper; and
+                                          
+
+    (v) the diagonal j : R → X ×S X is a monomorphism.
+If the groupoid is ﬂat and locally of ﬁnite presentation, then, by the carte-
+sian diagrams in Remark (1.7), these properties correspond to the following
+separation properties of the algebraic stack X = [R //// X]:
+     (i) X is separated (over S);
+    (ii) X → Y is separated;
+   (iii) X has quasi-compact diagonal (over S);
+   (iv) the inertia stack IX → X is proper; and
+    (v) X is an algebraic space.
+If q : X → Y is a topological quotient, then, by Proposition (2.12) below,
+these properties imply that:
+     (i) Y is separated (over S); and
+   (iii) Y is quasi-separated (over S).
+10                                 DAVID RYDH
+
+
+If (R, X) is the groupoid associated to a group action, then the group action
+is called proper if (i) holds. There is also the notion of a separated group
+action which means that the diagonal j has closed image.
+Proposition (2.12). Let R //// X be a groupoid and let q : X → Y be a
+topological quotient.
+      (i) j is proper if and only if Y is separated and j/Y is proper.
+     (ii) j is quasi-compact if and only if Y is quasi-separated and j/Y is
+          quasi-compact.
+    (iii) If j/Y is proper, then the stabilizer is proper.
+    (iv) If Y is locally separated, then Y is separated if and only if the image
+          of j is closed.
+Proof. As q is a topological quotient we have that q and q cons are universally
+submersive and that j/Y is surjective. The statements then easily follow
+from [Ryd10, Prop. 1.7] and the cartesian diagram
+                            j/Y
+                     j: R         // X ×Y X         // X ×S X
+
+                                                          q×q
+                                         ∆Y /S       
+                                      Y          // Y ×S Y.                  
+
+Remark (2.13). [Con05, Cor. 5.2] — Assume that there exists an equivari-
+ant morphism q : X → Y with respect to the groupoid (R, X) such that the
+diagonal j/Y is proper. Then the groupoid has a proper stabilizer. More-
+over, if r : X → Z is a categorical quotient, then it follows that j/Z is proper
+as well. In particular, if X is an algebraic stack admitting a separated
+morphism r : X → Y to an algebraic space Y , then X has a proper inertia
+stack and the categorical quotient q : X → Z, if it exists, is separated.
+   The Keel–Mori theorem asserts that, conversely, if R //// X is a ﬂat groupoid
+locally of ﬁnite presentation such that the stabilizer map j −1 ∆(X) → X
+                                                                          
+is finite, then there exists a geometric and categorical quotient X → Z and
+j/Z is proper, cf. Theorem (6.12).
+   As we will be particularly interested in ﬁnite groupoids, we make the
+following observations.
+Proposition (2.14). Let R //// X be a proper groupoid, i.e., s and t are
+proper, and let q : X → Y be a topological quotient.
+     (i) The diagonal j is proper (resp. quasi-compact) if and only if X is
+         separated (resp. quasi-separated).
+    (ii) The diagonal j/Y is proper (resp. quasi-compact) if and only if q is
+         separated (resp. quasi-separated).
+Proof. As s is separated the section e : X → R is closed. Thus ∆X/S = j ◦
+e : X ֒→ R → X ×S X is proper (resp. quasi-compact) if j is so. Conversely, if
+X is separated (resp. quasi-separated), then, as s = π1 ◦j is proper, it follows
+that j is proper (resp. quasi-compact). (ii) follows from (i) considering the
+S-groupoid as a Y -groupoid.                                                  
+
+2.3. Free actions.
+                           GEOMETRIC QUOTIENTS                              11
+
+
+Definition (2.15). We say that a groupoid R //// X is an equivalence rela-
+tion if j : R → X ×S X is a monomorphism. Let X be an algebraic space
+over S with an action of a group scheme G → S. We say that G acts freely
+if the associated groupoid is an equivalence relation, i.e., if the morphism
+j : G ×S X → X ×S X is a monomorphism.
+Theorem (2.16). Let R //// X be a flat and locally finitely presented equiv-
+alence relation. Then there is a universal strongly geometric and categorical
+quotient q : X → X/R in the category of algebraic spaces. Furthermore, q
+is the quotient of the equivalence relation in the category of fppf sheaves.
+Hence, q is flat and locally of finite presentation.
+Proof. Let X/R be the quotient sheaf of the equivalence relation R //// X in
+the fppf topology. Then X/R is an algebraic space by [Art74, Cor. 6.3] as
+explained in [LMB00, Cor. 10.4] and [SP, Thm. 04S6]. As X/R is a cate-
+gorical quotient in the category of fppf sheaves, it is a categorical quotient
+in the category of algebraic spaces. As taking the quotient sheaf commutes
+with arbitrary base change, it is also a universal categorical quotient.
+   The quotient q : X → X/R is ﬂat and locally of ﬁnite presentation and
+thus universally submersive in both the Zariski and the constructible topol-
+ogy. As j/(X/R) : R → X ×X/R X is an isomorphism, we thus have that q
+is a strongly topological quotient. It is then a universal strongly geometric
+quotient by Remark (2.9).                                                   
+Corollary (2.17). Let G → S be a group scheme, flat and locally of finite
+presentation over S. Let X → S be an algebraic space with a free action
+of G. Then there is a universal strongly geometric and categorical quotient
+q : X → X/G in the category of algebraic spaces and q is flat and locally of
+finite presentation.
+Proof. This follows immediately from Theorem (2.16).                        
+
+3. Fixed-point reflecting morphisms and the descent condition
+   Let X and Y be algebraic spaces with actions of a group G such that
+geometric quotients X/G and Y /G exist. If f : X → Y is any étale G-
+equivariant morphism, then, in general, the induced morphism f /G : X/G →
+Y /G is not étale. The notion of ﬁxed-point reﬂecting morphisms was intro-
+duced to remedy this problem. Under a mild assumption, f /G is étale if f
+is ﬁxed-point reﬂecting. Moreover, the existence of X/G then follows from
+the existence of Y /G and X = X/G ×Y /G Y , that is, f is strongly étale. The
+mild assumption that we need is that q : Y → Y /G satisﬁes eﬀective descent
+for étale morphisms. This is almost always the case, cf. Appendix A.
+   An interpretation of this section in terms of stacks is given in §6.
+Remark (3.1). Recall that the stabilizer of a point x : Spec(k(x)) → X is
+the ﬁber stab(x) = j −1 (x, x) = stab(X) ×X Spec(k(x)), which is a group
+scheme over k(x), cf. Notation (1.3). Assume that R //// X is the groupoid
+associated to the action of a group G on X. Then stab(x) ⊆ G is the
+subgroup of elements g ∈ G such that g(x) = x (as morphisms Spec(k(x)) →
+X, not as points in |X|).
+12                                                  DAVID RYDH
+
+
+Definition (3.2). Let f : (RX , X) → (RY , Y ) be a morphism of groupoids.
+We say that f is square if the two commutative diagrams
+                                   f                                       f
+                         RX            // RY                   RX              // RY
+                           s                        s   and       t                      t
+                                 f                                   f        
+                         X                 // Y                X                // Y
+are cartesian.
+   Note that if one of the diagrams above is cartesian, then so is the other
+diagram, since the involution of the groupoid exchanges the two diagrams.
+Definition (3.3). Let f : (RX , X) → (RY , Y ) be a morphism of groupoids.
+We say that f is fixed-point reflecting at x ∈ |X|, abbreviated fpr, if the
+canonical morphism of stabilizers stab(x) → stab(f ◦ x) is an isomorphism
+for some, or equivalently every, representative x : Spec(k) → X. We let
+fpr(f ) ⊆ |X| denote the subset over which f is ﬁxed-point reﬂecting.
+    The ﬁxed-point reﬂecting set fpr(f ) ⊆ |X| is RX -stable. Indeed, if
+r : Spec(k) → RX is a point, then there is a commutative diagram
+                               stab(s ◦ r)                // stab(s ◦ f ◦ r)
+                                       ∼
+                                       =                               ∼
+                                                                       =
+                                                                  
+                               stab(t ◦ r)                // stab(t ◦ f ◦ r)
+
+so that f is fpr at s ◦ r if and only if f is fpr at t ◦ r. Some authors prefer
+the terminology stabilizer preserving rather than ﬁxed-point reﬂecting.
+Remark (3.4). If X → Z is an equivariant morphism with respect to the
+groupoid (RX , X) and Z ′ → Z is any morphism, then (RX ×Z Z ′ , X×Z Z ′ ) →
+(RX , X) is fpr.
+   The following proposition sheds some light over the importance of proper
+stabilizer.
+Proposition (3.5). Let f : (RX , X) → (RY , Y ) be a square morphism of
+groupoids such that f : X → Y is unramiﬁed. If the stabilizer stab(Y ) → Y
+is universally closed, then the subset fpr(f ) is open in X.
+Proof. There are cartesian diagrams
+                     
+         stab(X)              // stab(Y ) ×Y X                     // RX                    // RY
+
+                                                                         j
+                ∆X/Y                                            
+            X                    // X ×Y X                  // X ×S X                          j
+
+                                               π2         
+                                                                                              
+                                       X                       // Y ×S X                    // Y ×S Y.
+
+The morphism ϕ : stab(Y ) ×Y X → X, which is the second column above,
+is closed. A point x ∈ |X| is fpr if and only if x is not in ϕ |stab(Y ) ×Y X| \
+|stab(X)| . As f is unramiﬁed, ∆X/Y is an open immersion and hence
+|stab(Y ) ×Y X| \ |stab(X)| is closed. Thus fpr(f ) is open.                  
+                           GEOMETRIC QUOTIENTS                              13
+
+
+Definition (3.6). Let RX        //// X be a groupoid and let q : X → ZX be
+a topological quotient. We say that the quotient q satisﬁes the descent
+condition if for any étale, square and ﬁxed-point reﬂecting morphism of
+groupoids f : (RW , W ) → (RX , X), there exists an algebraic space ZW and
+a cartesian square
+                                       f
+                                W           // X
+(3.6.1)                                             q
+                                              
+                                ZW         // ZX
+
+where ZW → ZX is étale. We say that q satisﬁes the weak descent condition
+if the descent condition holds when restricted to morphisms f such that
+there is a cartesian square
+                                       f
+                                 W         // X
+
+                                               q
+                                             
+                                 Q′        // Q
+
+where X → Q is an equivariant morphism to a locally separated algebraic
+space Q and Q′ → Q is an étale morphism.
+   Moreover, we say that q satisﬁes the (weak) descent condition for ÉtP (X)
+for P ∈ {qc, qsep, cons, sep, sep + qc, ﬁn} if the (weak) descent condition
+holds when restricted to étale morphisms W → X with property P , cf.
+Appendix A.
+Remark (3.7). If a space ZW exists as above, then W → ZW is a topological
+quotient. If q is a geometric quotient, then W → ZW is also a geometric
+quotient by Proposition (2.10). A morphism f : W → X is strongly étale
+if the induced morphism on categorical quotients ZW → ZX is étale and
+the diagram (3.6.1) is cartesian [GIT, p. 198]. Thus, the descent condition
+ensures that every ﬁxed-point reﬂecting étale square morphism is strongly
+étale. In [KM97, 2.4] the existence of ZW is not a part of the descent
+condition.
+    For most purposes, such as in the following proposition, it is suﬃcient to
+restrict the descent condition to separated étale morphisms.
+Proposition (3.8) ([Kol97, Cor. 2.15]). Let R //// X be a groupoid and let
+q : X → Z be a geometric quotient satisfying the descent condition (resp.
+the weak descent condition) for the category Étsep (X) of separated étale
+morphisms W → X. Then q is a categorical quotient (resp. a categorical
+quotient among locally separated algebraic spaces).
+    Moreover, it is enough that q satisfies the (weak) descent condition for
+Étsep+qc (X) if we restrict the discussion to the category of quasi-separated
+algebraic spaces.
+
+Proof. Let Q be an algebraic space (resp. a locally separated algebraic space)
+and let r : X → Q be an equivariant morphism. We have to prove that
+there is a unique morphism g : Z → Q such that r = g ◦ q. As geometric
+14                                     DAVID RYDH
+
+
+quotients commute with open immersions, we can assume that Q is quasi-
+compact. Let Q′ → Q be an étale presentation with Q′ an aﬃne scheme.
+Let X ′ = X ×Q Q′ so that X ′ → X is separated and étale and also quasi-
+compact if Q is quasi-separated. As q satisﬁes the descent condition (resp.
+the weak descent condition), there is a geometric quotient q ′ : X ′ → Z ′ such
+that X ′ = X ×Z Z ′ .
+    As Q′ is aﬃne, the morphism X ′ → Q′ is determined by Γ(Q′ ) → Γ(X ′ ).
+Moreover, as q ′ is geometric, we have that the image of Γ(Q′ ) lies in Γ(Z ′ ) =
+         ′
+Γ(X ′ )R . The induced homomorphism Γ(Q′ ) → Γ(Z ′ ) gives a morphism
+g′ : Z ′ → Q′ such that r ′ = g′ ◦ q ′ and this is the only morphism g′ with this
+property. By étale descent, the morphism g ′ descends to a unique morphism
+g : Z → Q such that r = g ◦ q.                                                  
+Definition (3.9). Let f : X → Y be a morphism of algebraic spaces. Let
+W ⊆ |X| be a subset. We say that f is universally injective (resp. universally
+bijective, resp. a universal homeomorphism, resp. universally submersive)
+over W if for any cartesian diagram
+                                               g′
+                                        X′                // X
+                                       f′                         f
+                                              g             
+                                        Y′                // Y
+
+we have that the map f ′ |g′−1 (W ) : g ′−1 (W ) → |Y ′ | is injective (resp. bijective,
+resp. a homeomorphism, resp. submersive).
+Lemma (3.10). Let f : X → Y be an unramified morphism of algebraic
+spaces. Let W ⊆ |X| be a subset such that f is a universal homeomorphism
+over W . Then W ⊆ |X| is open.
+Proof. Let π1 , π2 : X ×Y X → X be the projections and let W1 = π1−1 (W ).
+Then, by assumption, we have that π2 |W1 : W1 → |X| is a homeomorphism.
+The diagonal ∆f : X → X ×Y X is an open immersion.    Thus W1 ∩ ∆f (X)
+is open in W1 . It follows that W = π2 W1 ∩ ∆f (X) is open in X.       
+   We will now describe the descent condition in terms of eﬀective descent
+of étale morphisms.
+Setup (3.11). Let f : (RW , W ) → (RX , X) be an étale and square mor-
+phism of groupoids and let X → ZX be a topological quotient. Consider
+the following diagram
+                                              W × ZX X
+                            (s,f ◦t)❤❤❤44           ✤                  ❱❱❱❱f❱×idX
+                           ❤❤ ❤❤❤❤❤                 ✤
+                                                                             ❱❱❱❱
+                                                                                  ❱**
+                       ❤❤❤
+(3.11.1)            RW ❱❱❱❱                         ✤ ϕ                                 X ×ZX X.
+                            ❱❱❱❱                                                ❤44
+                                  ❱❱❱❱              ✤                    ❤❤❤❤❤
+                          (f ◦s,t)
+                                      ❱**                              ❤❤❤❤
+                                                                           idX ×f
+                                              X × ZX W
+As X → ZX is topological, the two morphisms on the left are surjective. To
+give a X ×ZX X-morphism
+                            ϕ : W × ZX X → X × ZX W
+                            GEOMETRIC QUOTIENTS                               15
+
+
+is equivalent to specifying its graph
+           Γϕ ֒→ W ×ZX W ∼    = (W ×ZX X) ×X×ZX X (X ×ZX W ),
+which is an open subspace as f : W → X is étale. The morphism ϕ makes
+the diagram above commutative if and only if
+                      jW/ZX = (s, t) : RW → W ×ZX W
+factors through Γϕ . Let ΓW/ZX ⊆ |W ×ZX W | denote the image of jW/ZX .
+Then ϕ makes the diagram commutative if and only if ΓW/ZX ⊆ Γϕ , or
+equivalently, if and only if ΓW/ZX = Γϕ since (s, f ◦ t) is surjective. In par-
+ticular, there is at most one morphism ϕ making the diagram commutative.
+Proposition (3.12). Let f : W → X and X → ZX be as in Setup (3.11).
+There is a one-to-one correspondence between, on the one hand, topological
+quotients W → ZW together with an étale morphism ZW → ZX such that
+the diagram (3.6.1) is cartesian and, on the other hand, eﬀective descent
+data ϕ for f : W → X fitting into the diagram (3.11.1). In particular, as
+there is at most one such morphism ϕ, there is at most one quotient ZW in
+the descent condition (3.6).
+   Assume that f is fixed-point reflecting. Then the following holds.
+     (i) The morphisms
+                      f × idW : W ×ZX W → X ×ZX W
+                       idW × f : W ×ZX W → W ×ZX X
+          are universally bijective over the subset ΓW/ZX .
+     (ii) The subset ΓW/ZX is open if and only if f × idW (or idW × f ) is
+          universally submersive over ΓW/ZX .
+    (iii) An isomorphism ϕ fitting into the diagram (3.11.1) exists if and
+          only if ΓW/ZX is open and then ΓW/ZX is the graph of ϕ.
+Proof. There is a one-to-one correspondence between étale morphisms ZW →
+ZX and étale morphisms f : W → X together with an eﬀective descent da-
+tum ϕ, i.e., an isomorphism ϕ : W ×ZX X → X ×ZX W over X ×ZX X
+satisfying the cocycle condition. This is because q is universally submersive
+and hence a morphism of descent for étale morphisms, cf. Proposition (A.1).
+Given a quotient ZW of RW          //// W together with an étale morphism ZW →
+ZX as in Deﬁnition (3.6), we have that the corresponding isomorphism ϕ is
+the composition of the canonical isomorphisms W ×ZX X ∼            = W × ZW W ∼=
+X ×ZX W and that ϕ ﬁts into the commutative diagram (3.11.1).
+    (i): By symmetry, it is enough to show that the ﬁrst morphism is univer-
+sally bijective over ΓW/ZX . Let (x1 , w2 ) : Spec(k) → X ×ZX W be a point.
+We have to show that there is exactly one lifting to W ×ZX W in the image
+of RW . As RW → X ×ZX W is surjective, we can enlarge k and assume
+that there exists a lifting r : Spec(k) → RW . We are free to enlarge k, so
+it is enough to show that any two liftings to RW have the same image in
+W × ZX W .
+    Let (w1 , w2 ) be the image of r in W ×ZX W . The liftings of (w1 , w2 ) to
+RW are in bijection, via conjugation by r, to k-points of the stabilizer group
+scheme stab(w1 ). On the other hand, as f : W → X is square, we have that
+liftings of (x1 , w2 ) to RW are in bijection with k-points of stab(x1 ). As f is
+16                                    DAVID RYDH
+
+
+ﬁxed-point reﬂecting, these two sets are canonically bijective so that every
+lifting of (x1 , w2 ) to RW comes from a lifting of (w1 , w2 ) to RW . Hence
+(w1 , w2 ) is the unique lifting of (x1 , w2 ) in the image of RW .
+    (ii) follows from (i) and Lemma (3.10).
+    (iii): In the setup we have seen that if a morphism ϕ exists, then neces-
+sarily ΓW/ZX = Γϕ is open. Conversely, if ΓW/ZX is open, then ΓW/ZX →
+W ×ZX X and ΓW/ZX → X ×ZX W are universally bijective by (i) and hence
+isomorphisms [SGA1 , Exp. IX, Cor. 1.6]. It follows that ΓW/ZX is the graph
+of an isomorphism ϕ ﬁtting into diagram (3.11.1).                          
+Corollary (3.13). Let R //// X be a groupoid and let q : X → Z be a topo-
+logical quotient. Also let g : Z ′ → Z be a morphism and let q ′ : X ′ → Z ′
+be the pull-back of q along g. Then q ′ is a topological quotient by Proposi-
+tion (2.10). Let P ∈ {qc, qsep, cons, sep, sep + qc, ﬁn} be a property of étale
+morphisms.
+      (i) Assume that g is étale and has property P . If q satisfies the descent
+          condition with respect to ÉtP , then so does q ′ .
+     (ii) Assume that g is covering in the fppf topology. Then q satisfies the
+          descent condition for ÉtP , if q ′ satisfies the descent condition for
+          ÉtP .
+Proof. To prove (i), let f ′ : W ′ → X ′ be an étale, square and fpr morphism
+of groupoids with property P . Then W ′ → X ′ → X is also étale, square
+and fpr with property P . As q satisﬁes the descent condition there is a
+topological quotient W ′ → ZW ′ and an étale morphism ZW ′ → Z.
+    We need to construct a Z-morphism ZW ′ → Z ′ such that W ′ = ZW ′ ×Z ′
+   ′
+X , that is, we need to descend the morphism f ′ along q. The local descrip-
+tion of this morphism is q ′ ◦f ′ : W ′ → Z ′ and since q is a morphism of descent,
+it is enough to verify that q ′ ◦ f ′ ◦ π1 , q ′ ◦ f ′ ◦ π2 : W ′ ×ZW ′ W ′ → Z ′ coincide.
+Equivalently, it is enough to show that f ′ × f ′ : W ′ ×ZW ′ W ′ → X ′ ×Z X ′
+factors through the open subspace X ′ ×Z ′ X ′ . This follows from the com-
+mutative diagram
+                                                     f ′ ×f ′
+                     RW ′        // W ′ ×Z      W′              // X ′ ×Z X ′
+                                             W′
+                                                        ♦♦         ♦♦77
+                                                   ♦♦♦♦♦
+                                             * ♦♦
+                      RX ′         // X ′ ×Z ′ X ′
+
+as RW ′ → W ′ ×ZW ′ W ′ is surjective.
+   (ii) follows from an easy application of fppf descent, taking into account
+that, by Proposition (3.12), the quotient ZW ﬁguring in the descent condi-
+tion is unique.                                                            
+
+  The following theorem generalizes [Kol97, Thm. 2.14]. In Kollár’s result,
+the group action has to be proper, i.e., the diagonal j : R → X ×S X has to
+be proper, so that every topological quotient is strongly topological.
+Theorem (3.14). Let R //// X be a groupoid and let q : X → Z be a topo-
+logical quotient (resp. a strongly topological quotient) such that q satisfies
+                                   GEOMETRIC QUOTIENTS                                            17
+
+
+eﬀective descent for ÉtP (X). Then q satisfies the weak descent condition
+(resp. the descent condition) for ÉtP (X).
+Proof. Let f : W → X be an étale, square and fpr morphism with prop-
+erty P . As q satisﬁes eﬀective descent for f it is, by Proposition (3.12),
+enough to show that the image ΓW/Z of jW/Z : RW → W ×Z W is open, or
+equivalently, that f × idW : W ×Z W → X ×Z W is universally submersive
+over ΓW/Z . If q is a strongly topological quotient, then (f × idW ) ◦ jW/Z is
+universally submersive since it is the pull-back of the universally submersive
+morphism j/Z : RX → X ×Z X. Thus f × idW is universally submersive over
+ΓW/Z . This shows that q satisﬁes the descent condition.
+   Now, let q : X → Z be a topological quotient that satisﬁes eﬀective de-
+scent for ÉtP (X) and let r : X → Q be an equivariant morphism such that
+Q is a locally separated algebraic space. Then X ×Q X ֒→ X ×S X is an
+immersion. Thus
+                  π1 : (X ×Z X) ×X×S X (X ×Q X) → X ×Z X
+is an immersion. Moreover, as RX → X ×Z X is surjective we have that π1
+is surjective. Hence we obtain a monomorphism (X ×Z X)red → X ×Q X
+over X ×S X.
+   Let Q′ → Q be an étale morphism with property P and let W = X ×Q Q′
+and RW = RX ×Q Q′ so that (RW , W ) → (RX , X) is ﬁxed-point reﬂecting
+and square étale, cf. Remark (3.4). To show that q satisﬁes the weak descent
+condition, it is by Proposition (3.12) enough to show that ΓW/Z ⊆ |W ×Z W |
+is open. We have a cartesian diagram
+                                    (s,t)
+                                                                   ,,
+       (RW )red              // (W ×Z X)red                    // W ×Q′ W          // Q′
+                  (s,f ◦t)                     _                      _                _
+                                               ψ                                       ∆Q′ /Q
+                                                                                    
+                            (W ×Z W )red                       // W ×Q W        // Q′ ×Q Q′
+
+                                                             
+                 j/Z                                               
+                                                    
+       (RX )red              // (X ×Z X)red                      // X ×Q X.
+
+As ∆Q′ /Q is an open immersion so is ψ and as (s, f ◦ t) is surjective it
+follows that the image of (jW/Z )red = ψ ◦ (s, f ◦ t) is the open subspace
+ΓW/Z = ψ(W ×Z X).                                                       
+
+Theorem (3.15). Let R //// X be a groupoid and let q : X → Z be a topo-
+logical (resp. strongly topological) quotient.
+      (i) If q is universally open, then q satisfies the weak descent (resp.
+          descent) condition for Étqsep (X).
+     (ii) If q is proper or integral, then q satisfies the weak descent (resp.
+          descent) condition for Ét(X).
+Proof. This follows from Theorem (3.14) as q is a morphism of eﬀective
+descent by Theorem (A.2).                                                   
+  The following theorem generalizes [Kol97, Cor. 2.15] and answers the
+conjecture in [Kol97, Rmk. 2.20].
+18                                DAVID RYDH
+
+
+Theorem (3.16). Let R //// X be a groupoid and let q : X → Z be a geomet-
+ric (resp. strongly geometric) quotient. Consider the following conditions on
+the quotient q:
+     (1a) q is universally open;
+     (1b) q is proper or integral;
+     (2a) q is quasi-compact and Z is locally noetherian; and
+     (2b) q is quasi-compact and universally subtrusive (e.g., univ. closed).
+If (1a) or (1b) holds, then q is a categorical quotient among locally separated
+algebraic spaces (resp. a categorical quotient). If (2a) or (2b) holds, then q is
+a categorical quotient among locally separated and quasi-separated algebraic
+spaces (resp. a categorical quotient among quasi-separated algebraic spaces).
+Proof. If (1a) or (1b) holds, then q is a morphism of eﬀective descent for
+étale and separated morphisms, by Theorem (A.2). Likewise, if (2a) or (2b)
+holds, then q is a morphism of eﬀective descent for étale, quasi-compact
+and separated morphisms. Therefore q satisﬁes the weak descent condition
+(resp. descent condition) for Étsep (X) or Étsep+qc (X), by Theorem (3.14),
+and is a categorical quotient by Proposition (3.8).                        
+Definition (3.17). An equivariant morphism is called a GC quotient if
+it is a strongly geometric quotient that satisﬁes the descent condition for
+separated étale morphisms uniformly. As a GC quotient is categorical by
+Proposition (3.8), we will speak about the GC quotient when it exists.
+Remark (3.18). The deﬁnition of GC quotient given by Keel and Mori dif-
+fers slightly from ours. In [KM97] it simply means a geometric and uni-
+form categorical quotient. However, every quotient q : X → Y appearing
+in [KM97] is such that j/Y : R → X ×Y X is proper, hence every quotient is
+strongly topological. As every groupoid in loc. cit. is ﬂat and locally of ﬁnite
+presentation, it follows that every quotient is universally open. Every GC
+quotient in [KM97] thus satisﬁes the descent condition for Étsep uniformly
+by Theorem (3.15).
+Theorem (3.19) ([Kol97, Cor. 2.17]). Let f : (RW , W ) → (RX , X) be a
+surjective, étale, separated, square and fpr morphism of groupoids and let
+Q = W ×X W . Assume that a GC quotient W → ZW of (RW , W ) exists.
+Then GC quotients Q → ZQ and X → ZX exist and ZX is the quotient of
+the étale equivalence relation ZQ      //// Z . Moreover, the natural squares of
+                                              W
+the diagram
+                                                f
+                             Q        //// W        // X
+(3.19.1)
+                                                    
+                            ZQ       //// ZW        // ZX
+
+are cartesian.
+Proof. Since f : W → X is square, étale and ﬁxed-point reﬂecting so are
+the two projections π1 , π2 : Q = W ×X W → W . As W → ZW satisﬁes
+the descent condition, there exists topological quotients Q → (ZQ )1 and
+                           GEOMETRIC QUOTIENTS                               19
+
+
+Q → (ZQ )2 induced by the two projections π1 and π2 . Moreover, by Corol-
+lary (3.13) the quotients Q → (ZQ )1 and Q → (ZQ )2 satisfy the descent
+condition and it follows by Proposition (3.8) that (ZQ )1 ∼   = (ZQ )2 is the
+unique GC quotient. The two canonical morphisms ZQ → ZW are étale and
+the corresponding squares are cartesian.
+    We will now show that ZQ //// ZW is an equivalence relation. First note
+that we have an equivalence relation Q //// W that is described by étale ﬁxed-
+point reﬂecting morphisms e : W → Q (the diagonal), i : Q → Q (switching
+the two factors) and c : Q ×W Q → Q (projection onto the ﬁrst and third
+factors of W ×X W ×X W ). As the descent condition is satisﬁed, these
+morphisms descend to étale morphisms e : ZW → ZQ , i : ZQ → ZQ and
+c : ZQ ×ZW ZQ → ZQ so that ZQ //// ZW is a groupoid in algebraic spaces. It
+remains to verify that ZQ → ZW × ZW is a monomorphism, or equivalently,
+that the stabilizer ZQ ×ZW ×ZW ZW → ZW is an isomorphism.
+    It is enough to show that the open immersion e×idZW : W ×ZW ×ZW ZW →
+Q ×ZW ×ZW ZW is surjective. Let q : W → ZW denote the quotient map and
+let (w1 , w2 ) : Spec(k) → Q = W ×X W be a point such that q ◦ w1 = q ◦ w2 .
+After replacing k with a ﬁeld extension, we can assume that (w1 , w2 ) is in
+the image of an element r : Spec(k) → RW . Now consider the cartesian
+diagram
+                               // stab(X) ×X W  
+                   stab(W )                           // RW
+
+                                                
+                          e
+                                                         
+                   W                 // Q         // W × W.
+As f is ﬁxed-point reﬂecting, the leftmost arrow in the ﬁrst row is an isomor-
+phism and it follows that (w1 , w2 ) factors through the diagonal e : W → Q.
+  Let ZX be the quotient sheaf of the equivalence relation in the étale
+topology. This is an algebraic space and there is a canonical morphism
+X → ZX making the diagram (3.19.1) cartesian. As strongly geometric
+quotients and the descent condition are descended by étale base change by
+Proposition (2.10) and Corollary (3.13), it follows that X → ZX is a GC
+quotient.                                                                   
+
+           4. Finite quotients of affine and AF-schemes
+   In this section, we review the known results on quotients of ﬁnite lo-
+cally free groupoids of aﬃne schemes. These are then easily extended to
+groupoids of schemes such that every orbit is contained in an aﬃne open
+subscheme. The general existence results were announced in [FGA, No. 212]
+by Grothendieck and proven in [Gab63] by Gabriel. An exposition of these
+results with full proofs can also be found in [DG70, Ch. III, §2].
+   Besides the existence results, a list of properties of the quotient when
+it exists is given in Proposition (4.7). This proposition is also valid for
+algebraic spaces.
+Theorem (4.1) ([FGA, No. 212, Thm. 5.1]). Let S = Spec(A), X =
+Spec(B) and R = Spec(C) be affine schemes and let R //// X be a finite
+locally free S-groupoid. Let p1 , p2 : B → C be the homomorphisms corre-
+sponding to s and t. Let Y = Spec B R where B R is the equalizer of the
+20                                DAVID RYDH
+
+
+homomorphisms p1 and p2 . Let q : X → Y be the morphism corresponding
+to the inclusion B R ֒→ B. Then q is integral and a GC quotient.
+
+Proof. That q is integral and a geometric quotient is proven in [Gab63,
+Thm. 4.1]. As j/Y is proper we have that q is a strongly geometric quo-
+tient. It satisﬁes the descent condition by Theorem (3.15) and is thus a GC
+quotient by deﬁnition.                                                    
+Remark (4.2). Theorem (4.1) has a long history and there are several proofs,
+e.g. [KM97, Prop. 5.1] and [Con05, §3]. In the classical situation, the
+groupoid is induced by a ﬁnite group or, more generally, a ﬁnite ﬂat group
+scheme. A good exposition of the theorem for ﬁnite groups is given in [SGA1 ,
+Exp. V]. For algebraic group schemes, the result can be found in [Mum70,
+Thm. 1, p. 111]. For general group schemes, a proof is given in [GM11, §4].
+Lemma (4.3). Let R //// X be a finite locally free groupoid of schemes.
+Let Z ⊆ |X| be a finite set of points and let U ⊆ X be an affine open
+neighborhood of the orbit R(Z). Then there exists an R-stable affine open
+neighborhood U ′ ⊆ U of the orbit R(Z).
+
+Proof. This is proved in [Gab63, 5b)], based on the proof of [SGA1 , Exp. VIII,
+Cor. 7.6].                                                                  
+Theorem (4.4) ([FGA, No. 212, Thm. 5.3]). Let R //// X be a finite locally
+free groupoid of schemes. Then a GC quotient q : X → Y with q affine and
+Y a scheme exists if and only if every R-orbit of |X| is contained in an
+affine open subscheme.
+
+Proof. The necessity is obvious. To prove suﬃciency, let x ∈ |X|. Then by
+assumption and Lemma (4.3), there is an aﬃne open R-stable neighborhood
+U of the orbit R(x). It is enough to prove the theorem after replacing (R, X)
+with (R|U , U ) as a GC quotient is categorical. This is Theorem (4.1).     
+Remark (4.5). In Theorem (5.3), we will show that if X → S is a separated
+algebraic space, then a GC quotient q : X → Y exists and is affine. Thus, if
+X → S is a separated scheme, then it follows, from Theorem (4.4), that a
+geometric quotient Y = X/R exists as a scheme if and only if every R-orbit
+of |X| is contained in an aﬃne open subset.
+Remark (4.6). When we replace the groupoid with a ﬁnite group, then The-
+orem (4.4) is a classical result. It can be traced back to Serre [Ser59, Ch. III,
+§12, Prop. 19] when X is an algebraic variety. Also see [Mum70, Thm. 1,
+p. 111] for the case when X is an algebraic scheme and [SGA1 , Exp. V §1]
+or [GM11, Thm. 4.16] for arbitrary schemes.
+   Recall that a scheme is AF if every ﬁnite set of points has an open aﬃne
+neighborhood. Clearly, Theorem (4.4) applies to any AF-scheme X. For the
+deﬁnition and properties of AF morphisms we refer to Appendix B.
+Proposition (4.7). Let R //// X be a finite locally free groupoid of algebraic
+spaces and assume that a geometric quotient q : X → Y exists and that q is
+                              GEOMETRIC QUOTIENTS                                    21
+
+
+aﬃne1. Then q is an integral and universally open GC quotient and j/Y is
+proper. Consider the following properties of a morphism of algebraic spaces:
+     (A) quasi-compact, universally closed, universally open,
+          separated, quasi-separated, affine, quasi-affine, AF;
+     (B) finite type, locally of finite type, proper;
+    (B′ ) projective, quasi-projective.
+If X → S has one of the properties in (A), then Y → S has the corresponding
+property. The same holds for the properties in (B) if S is locally noetherian
+and for those in (B′ ) if S is noetherian.
+Proof. As s is universally open and proper, it follows by Proposition (2.4)
+that q is universally open and universally closed. In particular q is inte-
+gral [EGAIV , Prop. 18.2.8]. As j/Y is proper we have that q is strongly topo-
+logical. Furthermore, q satisﬁes the descent condition by Theorem (3.15) and
+is thus a GC quotient.
+   The statement about the ﬁrst three properties in (A) follows immediately
+as q is surjective. The properties “separated” and “quasi-separated” follow
+from Propositions (2.12) and (2.14). For properties “aﬃne” and “quasi-
+aﬃne” we can assume that S is aﬃne and then the property “aﬃne” follows
+from Theorem (4.1).
+   Assume that X is quasi-aﬃne. To show that Y is quasi-aﬃne it is enough
+to show that there is an aﬃne open covering of the form {Yf } with f ∈
+Γ(Y ). Let y ∈ Y be a point and let q −1 (y) be the corresponding orbit in
+X. Then, as X is quasi-aﬃne, there is a global section g ∈ Γ(X) such
+that Xg is an aﬃne neighborhood of q −1 (y), cf. [EGAII , Cor. 4.5.4]. Let
+f = Nt (s∗ g) ∈ Γ(X) be the norm of s∗ g along t [EGAII , 6.4.8]. Then f is
+invariant, i.e., s∗ f = t∗ f , and Xf ⊆ Xg is an aﬃne neighborhood of q −1 (y),
+cf. the proof of [SGA1 , Exp. VIII, Cor. 7.6]. Thus f ∈ Γ(Y ) and q(Xf ) = Yf
+is a geometric quotient of the groupoid Rf          //// X . As X is aﬃne so is Y
+                                                          f      f                f
+by (A) for “aﬃne”. This shows that Y is quasi-aﬃne.
+   Finally, assume that X → S is AF. Let S ′ be an aﬃne scheme and let
+S ′ → S be a morphism so that X ′ = X ×S S ′ is an AF-scheme. Let
+Y ′ = Y ×S S ′ and R′ = R ×S S ′ so that q ′ : X ′ → Y ′ is a topological quotient
+of R′ //// X ′ . We will show that Y ′ is an AF-scheme. Let Z ⊆ |Y ′ | be a
+ﬁnite subset. Then q ′−1 (Z) is a ﬁnite subset of X ′ and therefore admits an
+R′ -stable aﬃne open neighborhood U ′ ⊆ X ′ according to Lemma (4.3). By
+Theorem (4.1), there is a GC quotient U ′ → V ′ where V ′ is an aﬃne scheme.
+As q ′ is a topological quotient, the induced morphism r : V ′ → q ′ (U ′ ) is a
+separated universal homeomorphism. Then r is integral [Ryd10, Cor. 5.22]
+and it follows that q ′ (U ′ ) is aﬃne by Chevalley’s theorem [Ryd09, Thm. 8.1].
+   Now assume that S is locally noetherian. As we have already shown the
+statement for quasi-compact, universally closed and separated, it is enough
+to show the statement for the property “locally of ﬁnite type” in group (B).
+Assume that X → S is locally of ﬁnite type. Then q is ﬁnite. As the
+quotient is uniform, we can, in order to prove that Y → S is locally of ﬁnite
+type, assume that S and Y are aﬃne and hence also X. It is then easily
+
+   1The assumption that q is aﬃne can be replaced with the condition that q is separated
+using [Ryd09, Thm. 8.5].
+22                                  DAVID RYDH
+
+
+seen that Y → S is of ﬁnite type. For details, see the argument in [SGA1 ,
+Exp. V, Cor. 1.5].
+   For the properties in (B′ ), we cannot assume that S is aﬃne as projectiv-
+ity and quasi-projectivity are not local on the base. The statement about
+(quasi-)projectivity is probably well-known but I am not aware of any full
+proof. A sketch is given in [Knu71, Ch. IV, Prop. 1.5] and is also discussed
+in [Ryd08c], but these proofs are for quotients by ﬁnite groups. We will now
+prove the general case.
+   Let L be an ample sheaf on X and let L′ = Nt (s∗ L) = Nt∗ OR /OX (t∗ s∗ L).
+This is an ample invertible sheaf by [EGAII , Cor. 6.6.2]. Moreover, it comes
+with a canonical R-linearization [GIT, Ch. 1, §3], i.e., a canonical isomor-
+phism φ : s∗ L′ → t∗ L′ satisfying a cocycle condition. This is obvious from
+the description L′ = p∗ NX/X (L) where p : X → X is the stack quotient of
+R //// X. Consider the graded OX -algebra A = ⊕n≥0 L′n . As L′ is ample,
+we have a canonical (closed) immersion X ֒→ Proj(f∗ A) where f : X → S
+is the structure morphism.
+   Let (f∗ A)R be the invariant ring, where (f∗ L′n )R is the equalizer of
+
+                         s∗                        φ
+                f∗ L′n        // (f ◦ s)∗ s∗ L′n                    ∗ ′n
+                                                       22 (f ◦ s)∗ t L .
+                                                         //
+                                         t∗
+
+It can then be shown, analogous to the case of a ﬁnite group action, that
+the quotient Y is a subscheme of ProjS ((f∗ A)R ). As S is locally noether-
+ian, it follows that (f∗ A)R is a ﬁnitely generated OS -algebra, but it is not
+necessarily generated by elements of degree 1. As S is noetherian there is
+an integer m such that (f∗ AR )(m) = ⊕n≥0 f∗ (L′mn )R is generated in degree
+1. Hence Y is (quasi-)projective.                                           
+Remark (4.8). If S is of characteristic zero, i.e., a Q-space, then the GC
+quotient q : X → Y of the proposition is universal, i.e., it commutes with
+any base change. In fact, there exists a Reynolds operator, i.e., an OY -
+module retraction R : q∗ OX → OY of the inclusion OY = (q∗ OX )R ֒→ q∗ OX .
+The sequence (2.2.1) is thus split exact which shows that q is a universal
+geometric quotient. We construct the Reynolds operator as follows: the
+rank r of s is constant on each connected component and constant on R-
+orbits. Locally the Reynolds operator R is deﬁned by 1r Trs∗ ◦ t∗ where
+s∗ , t∗ : q∗ OX → (q ◦ s)∗ OR are the OY -homomorphisms induced by s and t.
+    More generally, in any characteristic, the quotient is universal if the stack
+[R //// X] is tame [AOV08].
+Remark (4.9). When S is a scheme and X → S is AF, then any R-orbit
+of |X| is contained in an aﬃne open subscheme and the conclusion of The-
+orem (4.4) holds. In particular, this is true for X → S (quasi-)aﬃne or
+(quasi-)projective. Furthermore, Proposition (4.7) shows that geometric
+quotients exist in the following categories:
+     (1) schemes aﬃne over S;
+     (2) schemes quasi-aﬃne over S;
+     (3) schemes that are AF over S;
+     (4) schemes that are projective over a noetherian base scheme S; and
+                               GEOMETRIC QUOTIENTS                                      23
+
+
+     (5) schemes that are quasi-projective over a noetherian base scheme S.
+
+                 5. Finite quotients of algebraic spaces
+   Let RX    //// X be a groupoid. For any étale morphism U → X we will con-
+struct a groupoid RW         //// W with a square étale morphism h : (R , W ) →
+                                                                                  W
+(RX , X). The construction requires that RX                    //// X is proper, ﬂat and of
+ﬁnite presentation. If RX          //// X is finite and U → X is surjective, then h|fpr
+will be surjective. Using Theorem (3.19) and the results of Section 4, we
+then deduce the existence of a quotient X/R.
+Proposition (5.1). Let R        X         //// X be a groupoid that is proper, flat and of
+finite presentation and let f : U → X be an étale and separated morphism.
+Then there is a groupoid (RW , W ) together with a square separated étale
+morphism h : (RW , W ) → (RX , X) and an étale and separated morphism
+W → U . In particular, if U is an AF-scheme (e.g., a disjoint union of
+affine schemes), then so is W . If, in addition, RX    //// X is ﬁnite and f is
+surjective, then h|fpr(h) is surjective.
+Proof. We will construct W functorially such that a point in the ﬁber Wx
+over a point x ∈ |X| corresponds to the choice of a point in the ﬁber Ux′ for
+every point x′ in the orbit of x. More precisely, given an X-scheme T , an
+X-morphism T → W corresponds to a section of
+                    π12 : T ×g,X,s RX ×t,X,f U → T ×g,X,s RX
+where g : T → X is the structure morphism. Thus, W is the Weil restriction
+Rs (RX ×t,X,f U/RX ), cf. Appendix D. As s : RX → X is proper, ﬂat and of
+ﬁnite presentation, the functor W is an algebraic space, that is separated and
+locally of ﬁnite presentation over X. By Proposition (D.3), the morphism
+W → X is étale and separated. Furthermore, by the same proposition, the
+unit section of s : RX → X gives rise to a factorization of W → X into an
+étale and separated morphism W → U followed by f . If U is an AF-scheme,
+then so is W since W → U is AF.
+    We obtain an easier description of W using the stack X = [RX          //// X].
+Then W = W ×X X where W = RX/X (U/X). This induces a groupoid
+(RW , W ) with RW = W ×W W and the morphism W → X induces a
+square morphism (RW , W ) → (RX , X). The morphism W → U is given by
+the adjunction formula HomX (T ×X X, U ) = HomX (T, W ) with T = W .
+    Finally, we show that h|fpr(h) is surjective when RX → X is ﬁnite and
+f : U → X is surjective. Let x : Spec(k) → X be a geometric point of X.
+A lifting w : Spec(k) → W of x corresponds to a morphism ϕ : s−1 (x) → U
+such that t = f ◦ ϕ. Let Rx = s−1 (x)red which we consider as an X-scheme
+using t. As U → X is étale, any X-morphism Rx → U induces a unique
+morphism ϕ as above. If RX → X is ﬁnite, then Rx is a ﬁnite set of points.
+We may then choose an X-morphism Rx → U such that its image contains
+at most one point in every ﬁber of f : U → X. This corresponds to a point
+w in the ﬁxed-point reﬂecting locus of W → X.                                   
+Remark (5.2). Let G = {g1 , g2 , . . . , gn } be a ﬁnite group acting on an al-
+gebraic space X and let RX = G × X //// X be the induced groupoid. Let
+f : U → X be an étale and separated morphism. Then the étale cover
+24                                   DAVID RYDH
+
+
+W → X of Proposition (5.1) is the ﬁber product of g1 ◦ f, g2 ◦ f, . . . , gn ◦ f .
+The morphism W → U is the projection on the factor corresponding to the
+identity element gi = e ∈ G.
+Theorem (5.3). Let R //// X be a finite locally free groupoid with finite
+stabilizer stab(X) = j −1 ∆(X) → X. Then a GC quotient q : X → X/R
+exists and q is affine. Hence it has the properties of Proposition (4.7).
+Proof. The question is étale-local over S so we can assume that S is aﬃne.
+Let ϕ : U → X be an étale presentation such that U is a disjoint union of
+aﬃne schemes. Let h : W → X be the étale cover constructed in Proposi-
+tion (5.1) using U . As the stabilizer is ﬁnite, the subset fpr(h) ⊆ |W | is
+open by Proposition (3.5). Furthermore, W |fpr → X is surjective by Propo-
+sition (5.1). Thus W |fpr → X is an étale square fpr cover such that W |fpr is
+an AF-scheme. By Theorem (4.4) and Remark (4.9), a GC quotient of W |fpr
+exists. Hence a geometric quotient X/R exists by Theorem (3.19).             
+Corollary (5.4) (Deligne). Let G → S be a finite locally free group scheme
+acting on a separated algebraic space X → S. Then a GC quotient q : X →
+X/G exists, q is affine and X/G → S is separated.
+Proof. As X is separated, the ﬁnite locally free groupoid G × X //// X has
+                                                                     S
+ﬁnite diagonal. In particular, its stabilizer is ﬁnite. The existence of a GC
+quotient q thus follows from Theorem (5.3).                                 
+
+     For symmetric products we can ﬁnd more explicit étale covers as follows.
+Corollary (5.5). Let X → S be a separated morphism of algebraic spaces.
+Then a GC quotient Symd (X/S) := (X/S)d /Sd exists as a separated al-
+gebraic space. Let {Sα → S}α and {Uα → X ×S Sα }α be sets of étale
+morphisms of separated algebraic spaces. Then the diagram
+                                 d           // (X/S)d
+                   `
+                      α (Uα /Sα ) |fpr
+
+(5.5.1)                                          
+                                                            
+                    `        d                       // Symd (X/S)
+                        α Sym  (U  α /Sα )|fpr
+
+is cartesian and the horizontal morphisms are étale. If the Uα ’s are such
+that for every s ∈ |S|, any set of d points in Xs lies in the image of some
+Uα , then the horizontal morphisms are surjective. In particular, there is an
+étale cover of Symd (X/S) of the form Symd (Uα /Sα )|Vα with Uα and Sα
+affine and Vα an open subset.
+Proof. Corollary (5.4) shows the existence of the GC quotient Symd (X/S).
+As (Uα /Sα )d → (X/S)d is étale, the diagram (5.5.1) is cartesian by the
+descent condition. Let x = (x1 , x2 , . . . , xd ) : Spec(k) → (X/S)d be a geo-
+metric point. If x1 , x2 , . . . , xd lies in the image of some Uα we can choose
+a lifting u = (u1 , u2 , . . . , ud ) : Spec(k) → (Uα /Sα )d such that ui = uj if
+and only if xi = xj . Then u is a point in the ﬁxed-point reﬂecting lo-
+cus of (Uα /Sα )d → (X/S)d . This shows the surjectivity of the horizontal
+morphisms.                                                                     
+                           GEOMETRIC QUOTIENTS                               25
+
+
+Remark (5.6). Note that the stabilizer of the permutation action of Sd on
+(X/S)d is proper exactly when X → S is separated. Thus, the proof of
+Corollary (5.5) deﬁnitively fails unless X → S is separated.
+
+
+                  6. Coarse moduli spaces of stacks
+  In this section, we will prove the existence of a coarse moduli space to
+any algebraic stack X with ﬁnite inertia. We proceed as follows.
+     (i) We ﬁnd a quasi-ﬁnite ﬂat presentation of X [Ryd11a, Thm. 7.1].
+    (ii) We ﬁnd an étale representable cover W → X such that there exists
+         an AF-scheme V and a ﬁnite ﬂat presentation V → W (Proposi-
+         tion 6.11).
+   (iii) We show that W → X is ﬁxed-point reﬂecting over an open sub-
+         stack W |fpr ⊆ W and that W |fpr → X is surjective. (Proposi-
+         tion 6.5).
+   (iv) We deduce the existence of a coarse moduli space to X from the
+         existence of a coarse moduli space to W (Theorem 6.10).
+The assumption that X has ﬁnite inertia, and not merely quasi-ﬁnite inertia,
+is only used in step (iii).
+   Keel and Mori [KM97] more or less proceed in the same way. Using
+stacks, as in [Con05], instead of groupoids, as in [KM97], gives a more
+streamlined presentation and simpliﬁes many arguments. In particular, the
+reduction from the quasi-ﬁnite case to the ﬁnite case becomes much more
+transparent. In step (iv), we use the descent condition (Deﬁnition 6.6),
+which simpliﬁes earlier proofs, cf. [Con05, Thm. 3.1 and Thm. 4.2]. We
+also avoid the somewhat complicated limit methods used in [Con05, §5] and
+obtain a slightly more general result.
+   We begin by rephrasing the results of §3 in stack language. If U → X is a
+ﬂat presentation and R = U ×X U , then there is a one-to-one correspondence
+between equivariant morphisms U → Z with respect to the groupoid R //// U
+and morphisms X → Z. We say that a morphism X → Z is a topological
+(resp. geometric, resp. categorical, . . . ) quotient if U → X → Z is such
+a quotient. This deﬁnition does not depend on the choice of presentation
+U → X and can be rephrased as follows.
+Definition (6.1). Let X be an algebraic stack, let Z be an algebraic space
+and let q : X → Z be a morphism. Then q is:
+     (i) categorical if q is initial among morphisms from X to algebraic
+         spaces;
+    (ii) topological if q is a universal homeomorphism;
+   (iii) strongly topological if q is a strong homeomorphism, cf. Appendix C;
+   (iv) geometric if q is a universal homeomorphism and OZ → q∗ OX is
+         an isomorphism; and
+    (v) strongly geometric if q is a strong homeomorphism and OZ → q∗ OX
+         is an isomorphism.
+Remark (6.2). If q ′ : X → Z ′ and r : Z ′ → Z are universal homeomor-
+phisms (so that q ′ and q = r ◦ q ′ are topological quotients), then r need not
+26                                DAVID RYDH
+
+
+be separated. If q is a strong homeomorphism (i.e., q is a strongly topo-
+logical quotient), then r is necessarily separated by Corollary (C.3). Thus,
+a strongly topological quotient q : X → Z is “maximally non-separated”
+among topological quotients.
+   Let f : X → Y be a morphism of stacks. There is then an induced
+morphism ϕ : IX → IY ×Y X . If x : Spec(k) → X is a point and y = f ◦ x,
+then ϕx is the natural morphism of k-groups IsomX (x, x) → IsomY (y, y).
+Definition (6.3). Let f : X → Y be a morphism of stacks. We say that f
+is fixed-point reflecting (or stabilizer preserving), abbreviated fpr, at a point
+x ∈ |X | if ϕx : IX ×X Spec(k) → IY ×Y X ×X Spec(k) is an isomorphism
+for some representative Spec(k) → X of x. We say that f is ﬁxed-point
+reﬂecting if f is ﬁxed-point reﬂecting at every point. We let fpr(f ) ⊆ |X |
+be the subset over which f is ﬁxed-point reﬂecting.
+   It is well-known that f is representable if and only if ϕ is a monomorphism.
+If f is unramiﬁed, then f is ﬁxed-point reﬂecting at every point if and only
+if ϕ is an isomorphism.
+Remark (6.4). Let X and Y be stacks with presentations U → X and
+V → Y and let RU = U ×X U and RV = V ×Y V . Then there is a one-
+to-one correspondence between square morphisms (RU , U ) → (RV , V ) and
+morphisms X → Y together with an isomorphism U → V ×Y X . Under
+this correspondence, U → V is ﬁxed-point reﬂecting if and only if X → Y
+is so.
+   The following is a reformulation of Proposition (3.5) for stacks.
+Proposition (6.5). Let f : X → Y be a representable and unramified mor-
+phism of stacks. If the inertia stack IY → Y is universally closed, then the
+subset fpr(f ) ⊆ |X | is open.
+Definition (6.6). Let X be an algebraic stack and let q : X → X be a
+topological quotient. We say that q satisﬁes the descent condition if for any
+étale ﬁxed-point reﬂecting morphism f : W → X there exists a topological
+quotient W → W and a 2-cartesian square
+                                        f
+                                  W         // X
+                                                q
+                                              
+                                  W         // X
+
+where W → X is étale.
+Proposition (6.7). A strongly geometric quotient X → X satisfies the
+descent condition for Étqsep (X ) and is categorical.
+Proof. See Theorem (3.15) and Proposition (3.8).                               
+Definition (6.8). We say that X → X is a coarse moduli space if X →
+X is a strongly geometric quotient. As a strongly geometric quotient is
+categorical, we will speak about the coarse moduli space when it exists.
+                            GEOMETRIC QUOTIENTS                                  27
+
+
+Remark (6.9). Let X be an algebraic stack with a ﬂat presentation U → X
+and let R = U ×X U . Let q : X → X be a topological quotient. Then q
+satisﬁes the descent condition (resp. is a coarse moduli space) if and only if
+U → X → X satisﬁes the descent condition of Deﬁnition (3.6) (resp. is a
+GC quotient) for the groupoid (R, U ).
+Theorem (6.10). Let f : W → X be a surjective, étale, separated and
+fpr morphism of algebraic stacks. Let Q = W ×X W . If W has a coarse
+moduli space W , then coarse moduli spaces Q → Q and X → X exist.
+Furthermore, the diagram
+                                                  f
+                              Q        //// W         // X
+
+                                                      
+                              Q        //// W         // X
+
+is cartesian.
+
+Proof. This follows immediately from Theorem (3.19) and Remark (6.9). 
+Proposition (6.11) ([KM97, §4], [Con05, Lem. 2.2], [Ryd11a, Thm. 6.3]).
+Let X be an algebraic stack with locally quasi-finite and separated diagonal.
+Then there is a representable étale separated morphism h : W → X such that
+W has a ﬁnite flat presentation V → W with V an AF-scheme. Moreover,
+fpr(h) ⊆ |W | → |X | is surjective.
+
+Proof. By [Ryd11a, Thm. 7.1] (or [SP, Lem. 04N0] if ∆X is not quasi-
+compact) there is a locally quasi-ﬁnite ﬂat presentation p : U → X with
+U a scheme. Taking an open covering, we can assume that U is a disjoint
+union of aﬃne schemes, hence AF. Let H = Hilb(U/X ) → X be the
+Hilbert functor. As U → X is locally of ﬁnite presentation and separated, it
+follows by fppf descent and the usual algebraicity result for Hilbert functors
+of algebraic spaces [Art69a, Cor. 6.2] that H → X is representable, locally
+of ﬁnite presentation and separated.
+   As U → X is locally quasi-ﬁnite, a morphism T → H corresponds to a
+closed subscheme g : Z ֒→ U ×X T such that the morphism f = π2 ◦g : Z → T
+is ﬁnite, ﬂat and of ﬁnite presentation over T . Note that g is an open
+immersion if and only if g is étale. As f is ﬂat and f and π2 : U ×X T → T are
+both locally of ﬁnite presentation, we have that the morphism g is étale at z
+if and only if the ﬁber gf (z) is étale at z by [EGAIV , Rem. 17.8.3]. Let Zét be
+the open subset of Z where g is étale. Then the open subset T \f (Z\Zét ) ⊆ T
+is the set of t ∈ |T | such that gt is open and closed. It follows that the
+substack W ⊂ H , parameterizing open and closed subschemes, is an open
+substack. It is also immediately clear that W → X is formally étale and
+hence étale. In fact, W can also be described as the étale sheaf of pointed
+sets p! {0, 1}U .
+   Let V be the universal family over W . Then V is an AF-scheme. In fact,
+as V ֒→ U ×X W is an open and closed immersion and W → X is étale
+and separated, we have that V → U is AF so that V is an AF-scheme, cf.
+Appendix B.
+28                               DAVID RYDH
+                                                 `
+   Moreover, we have a decomposition W = d≥0 Wd into open and closed
+substacks where Wd parameterizes open and closed subschemes of rank d
+over the base. After replacing W with W \ W0 we have that V → W is
+surjective.
+   To see that W |fpr → X is surjective, let x : Spec(k) → X be a point. The
+stabilizer group scheme IsomX (x, x) acts on the ﬁber Ux . If Z ⊆ Ux is an
+open subscheme that is stable under this action and ﬁnite over Spec(k), then
+the corresponding point [Z] : Spec(k) → W is in the ﬁxed-point reﬂecting
+locus of W → X . As Ux is discrete and IsomX (x, x) is ﬁnite, we can
+choose Z as any orbit of |Ux |.                                           
+  We are now ready to prove the full generalization of Keel and Mori’s
+theorem [KM97].
+Theorem (6.12). Let X be an algebraic stack with finite inertia stack.
+Then X has a coarse moduli space q : X → X and q is a separated universal
+homeomorphism. Let S be an algebraic space and let X → S be a morphism.
+If X → S is locally of finite type, then q is proper and quasi-finite. Consider
+the following properties:
+    (A) quasi-compact, universally closed, universally open, separated, quasi-
+         separated;
+    (B) finite type, locally of finite type, proper.
+If X → S has one of the properties in (A), then X → S has the correspond-
+ing property. If S is locally noetherian, the same holds for the properties in
+(B).
+Proof. By Propositions (6.5) and (6.11), there is a representable, étale, ﬁxed-
+point reﬂecting and surjective morphism W → X and a ﬁnite ﬂat presenta-
+tion V → W with V an AF-scheme. A coarse moduli space W → W exists
+by Theorem (4.4). It then follows, from Theorem (6.10), that a coarse mod-
+uli space q : X → X exists, that the morphism W → X is étale and that
+W = X ×X W .
+   As W → W is separated, so is q. If X → S is locally of ﬁnite type, then
+X → X is locally of ﬁnite type and hence proper. We also then have that
+V → X is locally quasi-ﬁnite so that X → X is quasi-ﬁnite.
+   Among the properties in (A), “separated” and “quasi-separated” follow
+from Proposition (2.12) and the rest are obvious. In (B), we only need to
+prove that if S is locally noetherian and X → S is locally of ﬁnite type,
+then so is X → S. As W → S is locally of ﬁnite type, then so is W → S by
+Proposition (4.7). As W → X is étale and surjective, it follows that X → S
+is locally of ﬁnite type.                                                     
+Remark (6.13). If X is an algebraic stack such that the inertia stack IX →
+X is ﬂat and locally of ﬁnite presentation, then the fppf sheaf X associated
+to the stack X is a coarse moduli space of X . Indeed, X is an algebraic
+space and X → X is an fppf gerbe [LMB00, Cor. 10.8]. It follows that
+X → X is strongly geometric and that the formation of X commutes with
+arbitrary base change.
+   Thus, if X has ﬁnite or ﬂat inertia, then it has a coarse moduli space. It
+is then easily seen that for the existence of a coarse moduli space, it is not
+                           GEOMETRIC QUOTIENTS                               29
+
+
+necessary that X has proper inertia. In fact, if X is any algebraic space,
+U ⊆ X is an open subset and G is a ﬁnite group, then there is an algebraic
+stack X with coarse moduli space X, stabilizer group G over U and trivial
+stabilizer group over X \ U . It is clear that the inertia stack IX → X is
+ﬂat but not proper unless U is also closed.
+   The following example shows that if X is an algebraic stack with quasi-
+ﬁnite inertia, which is neither proper nor ﬂat, then a coarse moduli space
+need not exist. In fact, the example does not admit a topological quotient,
+nor a categorical quotient. The proof hinges on the following lemma which
+is closely related to Artin’s example of a non-algebraic functor [Art69b,
+Ex. 5.11].
+Lemma (6.14). Let A2 = Spec(k[x, y]) be the affine plane, let U = D(x) be
+the complement of the y-axis and let Z = V (y) be the x-axis. Let X be an
+algebraic space and let i : X ֒→ A2 be a monomorphism, locally of finite type,
+such that i|U and i|Z are isomorphisms. Then there is an open neighborhood
+V ⊆ A2 of |U | ∪ |Z| such that i|V is an isomorphism.
+Proof. We begin by noting that X is a scheme [LMB00, Thm. A.2] and that
+we can replace X with a quasi-compact open neighborhood of the quasi-
+compact subset |U | ∪ |Z| ⊆ |X| so that i becomes quasi-compact. Then i is
+quasi-ﬁnite and the lemma readily follows from Zariski’s Main Theorem. 
+Example (6.15). Let k be a ﬁeld of characteristic diﬀerent from 2 and let
+S = Spec(k[x, y 2 ]) be the aﬃne plane. Let U = Spec(k[x, y]) be another
+aﬃne plane, seen as a ramiﬁed double covering of S. Let τ : U → U be
+the S-involution on U given by y 7→ −y. Finally, let W be the union of
+two copies of U glued along x 6= 0. On W we have an involution given by
+simultaneously applying τ and interchanging the two copies of U . This gives
+an action of Z/2Z on W and we let X = [W/(Z/2Z)].
+   For us, it will more convenient to study the presentation U → X given
+by one of the copies of U in W . Then U ×X U = G ×S U where G is the
+group scheme S ∐ (S \ {x = 0}) ⊆ (Z/2Z)S and the action of a non-trivial
+section of G on U is given by τ .
+   Let S ′ = S \ {y = 0} and let X ′ = X ×S S ′ . Note that the stack X ′ has
+trivial inertia, so it is an algebraic space. The morphism X ′ → S ′ is étale
+but not separated. It is an isomorphism outside {x = 0} and restricted to
+x = 0 it coincides with the étale double cover U |S ′ → S ′ .
+   Let Q be an algebraic space over S and let X → Q be an S-morphism.
+Then there is an induced factorization
+                       G ×S U → U ×Q U ֒→ U ×S U .
+We have that
+                   U ×S U = Spec k[x, y1 , y2 ]/(y12 − y22 ) ,
+                                                            
+
+so that U ×S U is the union of two aﬃne planes Ui = Spec(k[x, ti ]) glued
+along the lines ti = 0. In coordinates, we have that t1 = y1 + y2 and
+t2 = y1 − y2 . The image of G ×S U → U ×S U is the union of U1 and
+U2 \ {x = 0}.
+   We now restrict everything to U2 . Then (G×S U )|U2 is the disjoint union of
+the open subscheme D(x) and the closed subscheme V (t2 ). This observation,
+30                                  DAVID RYDH
+
+
+combined with Lemma (6.14), shows that G×S U → U ×Q U is not surjective.
+Thus, the stack X has no topological quotient.
+    In addition, the stack X has no categorical quotient. In fact, for any
+closed point s ∈ S on the y 2 -axis but not on the x-axis, let Qs → S be
+the non-separated algebraic space which is isomorphic to S outside s but an
+étale extension of degree 2 at s. To be precise, over S ′ the space Qs is the
+quotient of U |S ′ by the group S ′ ∐ (S ′ \ Ss′ ) where the second component
+acts by τ . If k is algebraically closed, then Qs is even a scheme—the aﬃne
+plane with a double point at s. It is clear that X → S factors canonically
+through Qs .
+    If a categorical quotient X → Q existed, then, by deﬁnition, we would
+have morphisms Q → Qs for every s as above. This shows that U ×Q U ֒→
+U ×Qs U ֒→ U ×S U would be contained in the union of U1 and U2 \ B where
+B is the set of all closed points on the t2 -axis except the origin. This is
+again impossible according to the lemma.
+
+               Appendix A. Descent of étale morphisms
+   In this appendix, we review and combine the descent results for étale
+morphisms found in [SGA1 , Exp. IX], [SGA4 , Exp. VIII, §9] and [Ryd10,
+§5]. For an algebraic space S, we let Ét(S) = Étall (S) denote the category
+of all étale morphisms X → S of algebraic spaces. We also consider the
+following full subcategories of Ét(S):
+        Étqc (S) = {étale and quasi-compact morphisms}
+       Étqsep (S) = {étale and quasi-separated morphisms}
+       Étcons (S) = {étale, quasi-compact and quasi-separated morphisms}
+        Étsep (S) = {étale and separated morphisms}
+     Étsep+qc (S) = {étale, separated and quasi-compact morphisms}
+        Étfin (S) = {étale and ﬁnite morphisms}.
+
+Note that Ét(S) is equivalent to the category of sheaves on the small étale
+site of S and that under this equivalence, Étcons (S) is identiﬁed with the
+category of constructible sheaves, cf. [Mil80, Ch. V, Thm. 1.5] or [Art73,
+Ch. VII, §1].
+   For any morphism of algebraic spaces f : S ′ → S there is a pull-back
+functor f ∗ : Ét(S) → Ét(S ′ ) and this makes Ét(−) : AlgSpop → Cat into a
+pseudo-functor. By the usual theory of descent [Gir64, Vis05] there is also a
+functor fD∗ : Ét(S) → Ét(S ′ → S) where Ét(S ′ → S) denotes the category
+
+of pairs (X ′ → S ′ , ϕ) where (X ′ → S ′ ) ∈ Ét(S ′ ) and ϕ : X ′ ×S S ′ → S ′ ×S X ′
+is a descent datum. If (X ′ → S ′ , ϕ) is in the essential image of fD     ∗ , then we
+
+say that ϕ is an effective descent datum.
+   For the deﬁnition of universally submersive morphisms and f cons , see (2.1)
+or [Ryd10, §1]. For the deﬁnition of universally subtrusive morphisms,
+see [Ryd10, §2]. Examples of universally subtrusive morphisms are (i) mor-
+phisms that are covering in the fpqc topology, (ii) universally open and
+surjective morphisms and (iii) universally closed and surjective morphisms.
+                           GEOMETRIC QUOTIENTS                              31
+
+
+If S is locally noetherian, then f : S ′ → S is universally subtrusive if and
+only if f and f cons are universally submersive (e.g., f quasi-compact and
+universally submersive).
+Proposition (A.1) (Descent). Let f : S ′ → S be a universally submersive
+morphism. Then the functor fD     ∗ : Ét(S) → Ét(S ′ → S) is fully faithful.
+
+Moreover, if f cons is also universally submersive, (X → S) ∈ Ét(S) and
+P ∈ {qc, qsep, cons, sep, sep + qc, ﬁn}, then (X → S) ∈ ÉtP (S) if and only
+if f ∗ (X → S) ∈ ÉtP (S ′ ).
+Proof. The ﬁrst assertion is [SGA4 , Exp. VIII, Prop. 9.1]. The second as-
+sertion follows from [Ryd10, Prop. 1.7], cf. [Ryd10, Prop. 5.4].        
+Theorem (A.2) (Eﬀective descent). Let f : S ′ → S be a surjective mor-
+phism of algebraic spaces. Then fD  ∗ : Ét (S) → Ét (S ′ → S) is an equiva-
+                                           P         P
+lence of categories in the following cases:
+   (1a) P = all and f is proper or integral;
+   (1b) P = all and f is universally subtrusive and of finite presentation;
+    (1c) P = all and f is universally open and locally of finite presentation;
+   (1d) P = all and f is covering in the fppf topology;
+     (2) P = qsep and f is universally open;
+   (3a) P = cons and f is universally subtrusive and quasi-compact; or
+   (3b) P = cons and f is covering in the fpqc topology.
+Proof. (1a) and (1d) are [SGA4 , Exp. VIII, Thm. 9.4] and (1d) also follows
+from the more general descent result [LMB00, Cor. 10.4.2]. Using (1d)
+we can work Zariski-locally and then (1c) follows from (1b). To prove
+(1b) we can assume that S is aﬃne and then f can be reﬁned into an
+open covering followed by a proper and ﬁnitely presented surjective mor-
+phism [Ryd10, Thm. 3.12] and we conclude by (1a) and (1d). Finally (2)
+and (3a) are [Ryd10, Thm. 5.19 and Thm. 5.17] and (3b) is a special case
+of (3a).                                                                 
+   I do not know if eﬀective descent holds for all étale morphisms when f is
+universally open or ﬂat and quasi-compact. It is also possible that “univer-
+sally subtrusive” can be replaced with “universally submersive”, cf. [Ryd10,
+Ex. 5.24].
+
+                    Appendix B. The AF condition
+Definition (B.1). We say that a scheme X is AF (aﬃne ﬁnie) if every
+ﬁnite set of points is contained in an aﬃne open subscheme. We say that a
+morphism f : X → S of algebraic spaces is AF if X ×S T is an AF-scheme
+for every aﬃne scheme T and morphism T → S.
+   The AF condition is a natural condition for a wide range of problems. It
+guarantees the existence of many objects in the category of schemes such as
+ﬁnite quotients, cf. [SGA1 , Exp. V] and Theorem (4.4), push-outs [Fer03]
+and the Hilbert scheme of points [Ryd11b]. Moreover, on AF-schemes étale
+cohomology can be calculated using Čech cohomology [Art71, Cor. 4.2],
+[Sch03]. The AF condition (for 2 points) also guarantees the existence of
+embeddings into toric varieties [Wlo93].
+32                                DAVID RYDH
+
+
+Proposition (B.2). Let f : X → Y and g : Y → Z be morphisms of alge-
+braic spaces.
+       (i) Let Y ′ → Y be arbitrary. If f is AF, then so is f ′ : X ×Y Y ′ → Y ′ .
+      (ii) An AF-scheme is separated.
+     (iii) An AF-morphism is strongly representable and separated.
+     (iv) If Y is AF, then f is AF if and only if X is AF.
+      (v) If there exists an f -ample invertible OX -module, then f is AF. In
+           particular, (quasi-)affine and (quasi-)projective morphisms are AF.
+     (vi) If f is locally quasi-finite and separated, then f is AF.
+    (vii) If f and g are AF, then so is g ◦ f .
+   (viii) If g ◦ f is AF, then so is f .
+Proof. (i) is obvious and (ii) is straightforward. (iii) and (iv) immediately
+follows from (ii) and the deﬁnitions. (v) follows from [EGAII , Cor. 4.5.4]
+and (vi) follows from [LMB00, Thm. A.2] and (v). We deduce (vii) from
+(iv) and as the diagonal of g is locally quasi-ﬁnite and separated, we have
+that (viii) follows from (vi) and (vii).                                   
+Warning (B.3). The property AF for a morphism is not local on the base in
+the Zariski topology. For a counter-example, let Y be a projective three-fold
+with two smooth curves C and C ′ intersecting transversely at two points P
+and Q. Then let X be Hironaka’s proper non-projective three-fold given by
+ﬁrst blowing-up C and then the strict transform of C ′ in a neighborhood
+of P and by ﬁrst blowing-up C ′ and then the strict transform of C in a
+neighborhood of Q. It is well-known that X is not AF, so the morphism
+p : X → Y is not AF. On the other hand, p|Y \P and p|Y \Q are compositions
+of two blow-ups and hence projective.
+    There is an analogue of Chevalley’s theorem for AF-schemes: if p : Z → X
+is a ﬁnite and surjective morphism of algebraic spaces and Z is AF, then so
+is X, cf. [Gro10, Thm. 5.1.5] or Kollár [Kol11, Cor. 48].
+    The following criterion for projectivity was conjectured by Chevalley and
+proved by Kleiman [Kle66].
+Theorem (B.4) (Chevalley–Kleiman criterion). Let X/k be a proper regu-
+lar algebraic scheme. Then X is projective if and only if X is an AF-scheme.
+   The AF condition is therefore also known as the Chevalley–Kleiman prop-
+erty [Kol11, Def. 47]. Note that proper singular AF-schemes need not
+be projective. In fact, there are singular, proper but non-projective AF-
+surfaces [Hor71, Nor78].
+
+                 Appendix C. Strong homeomorphisms
+   If f : X → Y is a homeomorphism of topological spaces, then the diagonal
+map is a homeomorphism. If f : X → Y is a universal homeomorphism
+of schemes, then the diagonal morphism is a universal homeomorphism.
+Indeed, it is a surjective immersion, i.e., a nil-immersion.
+   If f : X → Y is a universal homeomorphism of algebraic spaces, however,
+then the diagonal is universally bijective but not necessarily a universal
+homeomorphism. A counterexample is given by Y as the aﬃne line and X
+as a non-locally separated line. This motivates the following deﬁnition.
+                           GEOMETRIC QUOTIENTS                               33
+
+
+Definition (C.1). A morphism of algebraic stacks f : X → Y is a strong
+homeomorphism if f is a universal homeomorphism and the diagonal ∆f is
+universally submersive.
+Proposition (C.2). Let f : X → Y and g : Y → Z be morphisms of
+algebraic stacks.
+      (i) A separated universal homeomorphism is a strong homeomorphism.
+     (ii) If f is a representable universal homeomorphism, then f is a strong
+          homeomorphism if and only if f is locally separated, or equivalently,
+          if and only if f is separated.
+    (iii) If f and g are strong homeomorphisms, then so is g ◦ f .
+    (iv) If g ◦ f is a strong homeomorphism and f is universally submersive,
+          then g is a strong homeomorphism.
+     (v) If g ◦ f is a strong homeomorphism and g is a representable strong
+          homeomorphism, then f is a strong homeomorphism.
+Proof. Standard.                                                             
+Corollary (C.3). Let X be an algebraic stack and let X and Y be algebraic
+spaces together with morphisms f : X → X and g : X → Y . If g ◦ f is
+a strong homeomorphism and f is a universal homeomorphism, then g is
+separated.
+
+                     Appendix D. Weil restriction
+  In Section 5, we will have use of the Weil restriction, cf. [BLR90, §7.6],
+which is deﬁned as follows.
+Definition (D.1). Let X → S and Z → X be morphisms of algebraic
+spaces. The Weil restriction of Z along X → S is the contravariant functor
+RX/S (Z) which takes an S-scheme T to the set HomX×S T (X ×S T , Z ×S T ),
+that is, the set of sections of Z ×S T → X ×S T .
+Remark (D.2). When the functor RX/S (Z) is representable by a scheme,
+it is denoted by ΠX/S Z in [FGA, No. 195, §C 2]. Let X → S and Y →
+S be algebraic spaces. Then RX/S (Z) is a generalization of the functor
+T 7→ HomT (XT , YT ) where XT = X ×S T and YT = Y ×S T . In fact,
+HomT (XT , YT ) = RX/S (X ×S Y )(T ).
+   It is easily seen that if X → S is ﬂat, proper and of ﬁnite presentation
+and Z → X is separated, then RX/S (Z) is an open subfunctor of the Hilbert
+functor Hilb(Z/S). If in addition Z → S is locally of ﬁnite presentation,
+then RX/S (Z) is an algebraic space, locally of ﬁnite presentation and sepa-
+rated over S. In fact, Artin has shown the algebraicity of Hilb(Z/S) under
+these hypotheses [Art69a, Cor. 6.2]. If X → S is ﬂat, finite and of ﬁnite
+presentation and Z → X is arbitrary, then RX/S (Z) is also an algebraic
+space [Ryd11b].
+Proposition (D.3). Let f : X → S be a flat and proper morphism of finite
+presentation between algebraic spaces and let Z → X be an étale and sepa-
+rated morphism. Then RX/S (Z) → S is étale and separated. If X → S has a
+section, then there is an étale and separated morphism RX/S (Z) → Z ×X S.
+34                                      DAVID RYDH
+
+
+Proof. As RX/S (Z) → S is locally of ﬁnite presentation and separated, it
+is enough to show that RX/S (Z) → S is also formally étale. This follows
+easily from the functorial description of RX/S (Z). Actually, if we identify
+étale morphisms with sheaves of sets in the small étale site, then RX/S (Z)
+is nothing but the étale sheaf f∗ Z. If X → S has a section s : S → X and
+T is any S-scheme, then there is a natural map
+            HomX (X ×S T, Z) → HomX (T, Z) = HomS (T, Z ×X S)
+which induces an S-morphism RX/S (Z) → Z ×X S. As RX/S (Z) and Z ×X S
+are étale over S, it follows that RX/S (Z) → Z ×X S is étale.    
+
+                                       References
+[AOV08] Dan Abramovich, Martin Olsson, and Angelo Vistoli, Tame stacks in posi-
+         tive characteristic, Ann. Inst. Fourier (Grenoble) 58 (2008), no. 4, 1057–1091,
+         arXiv:math/0703310.
+[Art69a] M. Artin, Algebraization of formal moduli. I, Global Analysis (Papers in Honor
+         of K. Kodaira), Univ. Tokyo Press, Tokyo, 1969, pp. 21–71.
+[Art69b]          , The implicit function theorem in algebraic geometry, Algebraic Geom-
+         etry (Internat. Colloq., Tata Inst. Fund. Res., Bombay, 1968), Oxford Univ.
+         Press, London, 1969, pp. 13–34.
+[Art71]           , On the joins of Hensel rings, Advances in Math. 7 (1971), 282–296
+         (1971).
+[Art73]           , Théorèmes de représentabilité pour les espaces algébriques, Les Presses
+         de l’Université de Montréal, Montreal, Que., 1973, En collaboration avec Alexan-
+         dru Lascu et Jean-François Boutot, Séminaire de Mathématiques Supérieures,
+         No. 44 (Été, 1970).
+[Art74]           , Versal deformations and algebraic stacks, Invent. Math. 27 (1974), 165–
+         189.
+[BLR90] Siegfried Bosch, Werner Lütkebohmert, and Michel Raynaud, Néron models,
+         Springer-Verlag, Berlin, 1990.
+[Con05] Brian Conrad, The Keel–Mori theorem via stacks, Nov 2005, Preprint, p. 12.
+[DG70] Michel Demazure and Pierre Gabriel, Groupes algébriques. Tome I: Géométrie
+         algébrique, généralités, groupes commutatifs, Masson & Cie, Éditeur, Paris, 1970,
+         Avec un appendice Corps de classes local par Michiel Hazewinkel.
+[EGAI ] A. Grothendieck, Éléments de géométrie algébrique. I. Le langage des schémas,
+         second ed., Die Grundlehren der mathematischen Wissenschaften in Einzel-
+         darstellungen, vol. 166, Springer-Verlag, Berlin, 1971.
+[EGAII ]          , Éléments de géométrie algébrique. II. Étude globale élémentaire de
+         quelques classes de morphismes, Inst. Hautes Études Sci. Publ. Math. (1961),
+         no. 8, 222.
+[EGAIV ]          , Éléments de géométrie algébrique. IV. Étude locale des schémas et des
+         morphismes de schémas, Inst. Hautes Études Sci. Publ. Math. (1964-67), nos. 20,
+         24, 28, 32.
+[ES04] Torsten Ekedahl and Roy Skjelnes, Recovering the good component of the Hilbert
+         scheme, Preprint, May 2004, arXiv:math.AG/0405073.
+[Fer03] Daniel Ferrand, Conducteur, descente et pincement, Bull. Soc. Math. France 131
+         (2003), no. 4, 553–585.
+[FGA]    A. Grothendieck, Fondements de la géométrie algébrique. [Extraits du Séminaire
+         Bourbaki, 1957–1962.], Secrétariat mathématique, Paris, 1962.
+[Gab63] Pierre Gabriel, Construction de préschémas quotient, Schémas en Groupes (Sém.
+         Géométrie Algébrique, Inst. Hautes Études Sci., 1963/64), Fasc. 2a, Exposé 5,
+         Inst. Hautes Études Sci., Paris, 1963, p. 37.
+[Gir64] Jean Giraud, Méthode de la descente, Bull. Soc. Math. France Mém. 2 (1964),
+         viii+150.
+                                GEOMETRIC QUOTIENTS                                        35
+
+
+[GIT]    D. Mumford, J. Fogarty, and F. Kirwan, Geometric invariant theory, third ed.,
+         Springer-Verlag, Berlin, 1994.
+[GM11] Gerard van der Geer and Ben Moonen, Abelian Varieties, Book in preparation,
+         2011.
+[Gro10] Philipp Gross, Vector bundles as generators on schemes and stacks, PhD. Thesis,
+         Düsseldorf, May 2010.
+[Hor71] G. Horrocks, Birationally ruled surfaces without embeddings in regular schemes,
+         Bull. London Math. Soc. 3 (1971), 57–60.
+[Kle66] Steven L. Kleiman, Toward a numerical theory of ampleness, Ann. of Math. (2)
+         84 (1966), 293–344.
+[KM97] Seán Keel and Shigefumi Mori, Quotients by groupoids, Ann. of Math. (2) 145
+         (1997), no. 1, 193–213, arXiv:alg-geom/9508012.
+[Knu71] Donald Knutson, Algebraic spaces, Springer-Verlag, Berlin, 1971, Lecture Notes
+         in Mathematics, Vol. 203.
+[Kol97] János Kollár, Quotient spaces modulo algebraic groups, Ann. of Math. (2) 145
+         (1997), no. 1, 33–79, arXiv:alg-geom/9503007.
+[Kol11] János Kollár, Quotients by finite equivalence relations, Current Developments
+         in Algebraic Geometry, Math. Sci. Res. Inst. Publ., vol. 59, Cambridge Univ.
+         Press, Cambridge, 2011, pp. 227–256.
+[LMB00] Gérard Laumon and Laurent Moret-Bailly, Champs algébriques, Springer-Verlag,
+         Berlin, 2000.
+[Mat76] Yutaka Matsuura, On a construction of quotient spaces of algebraic spaces, Pro-
+         ceedings of the Institute of Natural Sciences, Nihon University 11 (1976), 1–6.
+[Mil80] James S. Milne, Étale cohomology, Princeton Mathematical Series, vol. 33,
+         Princeton University Press, Princeton, N.J., 1980.
+[Mum70] David Mumford, Abelian varieties, Tata Institute of Fundamental Research
+         Studies in Mathematics, No. 5, Published for the Tata Institute of Fundamental
+         Research, Bombay, 1970.
+[Nor78] M. V. Nori, Varieties with no smooth embeddings, C. P. Ramanujam—a tribute,
+         Tata Inst. Fund. Res. Studies in Math., vol. 8, Springer, Berlin, 1978, pp. 241–
+         246.
+[Ray70] Michel Raynaud, Anneaux locaux henséliens, Lecture Notes in Mathematics, Vol.
+         169, Springer-Verlag, Berlin, 1970.
+[RS10] David Rydh and Roy Skjelnes, An intrinsic construction of the principal com-
+         ponent of the Hilbert scheme, J. Lond. Math. Soc. (2) 82 (2010), no. 2, 459–481.
+[Ryd08a] David Rydh, Families of cycles and the Chow scheme, Ph.D. thesis, Royal In-
+         stitute of Technology, Stockholm, May 2008, p. 218.
+[Ryd08b]           , Families of zero-cycles and divided powers: I. Representability,
+         Preprint, Part of [Ryd08a], Mar 2008, arXiv:0803.0618v1.
+[Ryd08c]          , Hilbert and Chow schemes of points, symmetric products and divided
+         powers, Part of [Ryd08a], May 2008.
+[Ryd09]           , Noetherian approximation of algebraic spaces and stacks, Preprint, Apr
+         2009, arXiv:0904.0227v2.
+[Ryd10]           , Submersions and effective descent of étale morphisms, Bull. Soc. Math.
+         France 138 (2010), no. 2, 181–230.
+[Ryd11a]           , Étale dévissage, descent and pushouts of stacks, J. Algebra 331 (2011),
+         194–223, arXiv:1005.2171.
+[Ryd11b]           , Representability of Hilbert schemes and Hilbert stacks of points, Comm.
+         Algebra 39 (2011), no. 7, 2632–2646.
+[Sch03] Stefan Schröer, The bigger Brauer group is really big, J. Algebra 262 (2003),
+         no. 1, 210–225.
+[Ser59] Jean-Pierre Serre, Groupes algébriques et corps de classes, Publications de
+         l’institut de mathématique de l’université de Nancago, VII. Hermann, Paris,
+         1959.
+36                                   DAVID RYDH
+
+
+[SGA1 ] A. Grothendieck (ed.), Revêtements étales et groupe fondamental, Springer-
+        Verlag, Berlin, 1971, Séminaire de Géométrie Algébrique du Bois Marie 1960–
+        1961 (SGA 1), Dirigé par Alexandre Grothendieck. Augmenté de deux exposés
+        de M. Raynaud, Lecture Notes in Mathematics, Vol. 224.
+[SGA4 ] M. Artin, A. Grothendieck, and J. L. Verdier (eds.), Théorie des topos et co-
+        homologie étale des schémas, Springer-Verlag, Berlin, 1972–1973, Séminaire de
+        Géométrie Algébrique du Bois Marie 1963–1964 (SGA 4). Dirigé par M. Artin,
+        A. Grothendieck et J. L. Verdier. Avec la collaboration de P. Deligne et B.
+        Saint-Donat, Lecture Notes in Mathematics, Vol. 269, 270, 305.
+[SP]    The         Stacks         Project       Authors,           Stacks       project,
+        http://math.columbia.edu/algebraic_geometry/stacks-git.
+[Vis05] Angelo Vistoli, Grothendieck topologies, fibered categories and descent theory,
+        Fundamental algebraic geometry, Math. Surveys Monogr., vol. 123, Amer. Math.
+        Soc., Providence, RI, 2005, pp. 1–104.
+[Wlo93] Jaroslaw Wlodarczyk, Embeddings in toric varieties and prevarieties, J. Alge-
+        braic Geom. 2 (1993), no. 4, 705–726.
+
+     Department of Mathematics, KTH, 100 44 Stockholm, Sweden
+     E-mail address: dary@math.kth.se
+

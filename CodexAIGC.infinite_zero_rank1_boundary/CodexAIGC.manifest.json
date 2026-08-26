@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "package": "CodexAIGC.infinite_zero_rank1_boundary",
+  "scope": "Complete char(k) != 3 classification of the fixed-row rank-one degenerate union E=0 or (E!=0,K=0)",
+  "source_package": "../CodexAIGC.infinite_zero_block",
+  "files": {
+    "CodexAIGC.verify_rank1_boundary.py": {
+      "bytes": 19076,
+      "sha256": "73480f34602d7958930a408fa13ad4f5e1cd453750ef4e8d3e1efdf3e284721f"
+    },
+    "CodexAIGC.rank1_boundary_theorem.zh-CN.md": {
+      "bytes": 16490,
+      "sha256": "906d7b281d0e902cb5567042d9129d56463989490e20c021a18c1b5430f8d7cb"
+    },
+    "CodexAIGC.rank1_boundary_certificate.json": {
+      "bytes": 4086,
+      "sha256": "9eb4860e7ebdf300713e8561f8ccfa1005f1bdecab9067da4098fd004c698db0"
+    }
+  },
+  "verification": {
+    "command": "python .\\CodexAIGC.verify_rank1_boundary.py --check-only",
+    "expected": "PASS: rank-one boundary certificate recomputation agrees",
+    "standard_library_only": true
+  },
+  "mathematical_boundaries": [
+    "rank(W)=0 is not classified here",
+    "characteristic 3 is not classified here",
+    "k-point orbit sets, reduced geometric fibers, scheme-theoretic fibers, and categorical quotients are explicitly distinguished"
+  ]
+}

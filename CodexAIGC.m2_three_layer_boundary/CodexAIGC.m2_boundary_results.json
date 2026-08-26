@@ -1,0 +1,440 @@
+{
+  "payload": {
+    "corner_n_eq_2": {
+      "atomic_orbits": 4,
+      "decomposable_orbits": 4,
+      "formula_literal_agreement": true,
+      "orbits": [
+        {
+          "decomposable_in_profile_111": true,
+          "differential": {
+            "x": "0",
+            "y": "0",
+            "z": "0"
+          },
+          "members": [
+            {
+              "a": 0,
+              "b": 0,
+              "c": 0,
+              "l": 0,
+              "q": 0
+            }
+          ],
+          "orbit_size": 1,
+          "representative": {
+            "a": 0,
+            "b": 0,
+            "c": 0,
+            "l": 0,
+            "q": 0
+          },
+          "stabilizer_size_in_H_F2": 2
+        },
+        {
+          "decomposable_in_profile_111": false,
+          "differential": {
+            "x": "0",
+            "y": "zx",
+            "z": "0"
+          },
+          "members": [
+            {
+              "a": 0,
+              "b": 1,
+              "c": 0,
+              "l": 0,
+              "q": 0
+            }
+          ],
+          "orbit_size": 1,
+          "representative": {
+            "a": 0,
+            "b": 1,
+            "c": 0,
+            "l": 0,
+            "q": 0
+          },
+          "stabilizer_size_in_H_F2": 2
+        },
+        {
+          "decomposable_in_profile_111": false,
+          "differential": {
+            "x": "0",
+            "y": "xz",
+            "z": "0"
+          },
+          "members": [
+            {
+              "a": 1,
+              "b": 0,
+              "c": 0,
+              "l": 0,
+              "q": 0
+            }
+          ],
+          "orbit_size": 1,
+          "representative": {
+            "a": 1,
+            "b": 0,
+            "c": 0,
+            "l": 0,
+            "q": 0
+          },
+          "stabilizer_size_in_H_F2": 2
+        },
+        {
+          "decomposable_in_profile_111": false,
+          "differential": {
+            "x": "0",
+            "y": "xz+zx",
+            "z": "0"
+          },
+          "members": [
+            {
+              "a": 1,
+              "b": 1,
+              "c": 0,
+              "l": 0,
+              "q": 0
+            }
+          ],
+          "orbit_size": 1,
+          "representative": {
+            "a": 1,
+            "b": 1,
+            "c": 0,
+            "l": 0,
+            "q": 0
+          },
+          "stabilizer_size_in_H_F2": 2
+        },
+        {
+          "decomposable_in_profile_111": true,
+          "differential": {
+            "x": "0",
+            "y": "0",
+            "z": "xx"
+          },
+          "members": [
+            {
+              "a": 0,
+              "b": 0,
+              "c": 0,
+              "l": 0,
+              "q": 1
+            }
+          ],
+          "orbit_size": 1,
+          "representative": {
+            "a": 0,
+            "b": 0,
+            "c": 0,
+            "l": 0,
+            "q": 1
+          },
+          "stabilizer_size_in_H_F2": 2
+        },
+        {
+          "decomposable_in_profile_111": false,
+          "differential": {
+            "x": "0",
+            "y": "xz+zx",
+            "z": "xx"
+          },
+          "members": [
+            {
+              "a": 1,
+              "b": 1,
+              "c": 0,
+              "l": 0,
+              "q": 1
+            }
+          ],
+          "orbit_size": 1,
+          "representative": {
+            "a": 1,
+            "b": 1,
+            "c": 0,
+            "l": 0,
+            "q": 1
+          },
+          "stabilizer_size_in_H_F2": 2
+        },
+        {
+          "decomposable_in_profile_111": true,
+          "differential": {
+            "x": "0",
+            "y": "0",
+            "z": "y"
+          },
+          "members": [
+            {
+              "a": 0,
+              "b": 0,
+              "c": 0,
+              "l": 1,
+              "q": 0
+            },
+            {
+              "a": 0,
+              "b": 0,
+              "c": 0,
+              "l": 1,
+              "q": 1
+            }
+          ],
+          "orbit_size": 2,
+          "representative": {
+            "a": 0,
+            "b": 0,
+            "c": 0,
+            "l": 1,
+            "q": 0
+          },
+          "stabilizer_size_in_H_F2": 1
+        },
+        {
+          "decomposable_in_profile_111": true,
+          "differential": {
+            "x": "z",
+            "y": "0",
+            "z": "0"
+          },
+          "members": [
+            {
+              "a": 0,
+              "b": 0,
+              "c": 1,
+              "l": 0,
+              "q": 0
+            },
+            {
+              "a": 1,
+              "b": 1,
+              "c": 1,
+              "l": 0,
+              "q": 0
+            }
+          ],
+          "orbit_size": 2,
+          "representative": {
+            "a": 0,
+            "b": 0,
+            "c": 1,
+            "l": 0,
+            "q": 0
+          },
+          "stabilizer_size_in_H_F2": 1
+        }
+      ],
+      "raw_parameter_points": 32,
+      "square_zero_points": 10,
+      "strict_orbits": 8,
+      "strict_orbits_equal_homology_reduced_invariant_partition": true
+    },
+    "field": "F2",
+    "finite_computation_boundary": "The finite calculation verifies only F2 profile (1,1,1); it is not a proof of the arbitrary-field equations.",
+    "profile": {
+      "dim_X": 1,
+      "dim_Y": 1,
+      "dim_Z": 1
+    },
+    "schema": "CodexAIGC.m2-three-layer-boundary.results.v1",
+    "stable_n_ge_3": {
+      "atomic_orbits": 4,
+      "decomposable_orbits": 3,
+      "formula_literal_agreement": true,
+      "orbits": [
+        {
+          "decomposable_in_profile_111": true,
+          "differential": {
+            "x": "0",
+            "y": "0",
+            "z": "0"
+          },
+          "members": [
+            {
+              "a": 0,
+              "b": 0,
+              "l": 0,
+              "q": 0
+            }
+          ],
+          "orbit_size": 1,
+          "representative": {
+            "a": 0,
+            "b": 0,
+            "l": 0,
+            "q": 0
+          },
+          "stabilizer_size_in_H_F2": 2
+        },
+        {
+          "decomposable_in_profile_111": false,
+          "differential": {
+            "x": "0",
+            "y": "zx",
+            "z": "0"
+          },
+          "members": [
+            {
+              "a": 0,
+              "b": 1,
+              "l": 0,
+              "q": 0
+            }
+          ],
+          "orbit_size": 1,
+          "representative": {
+            "a": 0,
+            "b": 1,
+            "l": 0,
+            "q": 0
+          },
+          "stabilizer_size_in_H_F2": 2
+        },
+        {
+          "decomposable_in_profile_111": false,
+          "differential": {
+            "x": "0",
+            "y": "xz",
+            "z": "0"
+          },
+          "members": [
+            {
+              "a": 1,
+              "b": 0,
+              "l": 0,
+              "q": 0
+            }
+          ],
+          "orbit_size": 1,
+          "representative": {
+            "a": 1,
+            "b": 0,
+            "l": 0,
+            "q": 0
+          },
+          "stabilizer_size_in_H_F2": 2
+        },
+        {
+          "decomposable_in_profile_111": false,
+          "differential": {
+            "x": "0",
+            "y": "xz+zx",
+            "z": "0"
+          },
+          "members": [
+            {
+              "a": 1,
+              "b": 1,
+              "l": 0,
+              "q": 0
+            }
+          ],
+          "orbit_size": 1,
+          "representative": {
+            "a": 1,
+            "b": 1,
+            "l": 0,
+            "q": 0
+          },
+          "stabilizer_size_in_H_F2": 2
+        },
+        {
+          "decomposable_in_profile_111": true,
+          "differential": {
+            "x": "0",
+            "y": "0",
+            "z": "xxx"
+          },
+          "members": [
+            {
+              "a": 0,
+              "b": 0,
+              "l": 0,
+              "q": 1
+            }
+          ],
+          "orbit_size": 1,
+          "representative": {
+            "a": 0,
+            "b": 0,
+            "l": 0,
+            "q": 1
+          },
+          "stabilizer_size_in_H_F2": 2
+        },
+        {
+          "decomposable_in_profile_111": false,
+          "differential": {
+            "x": "0",
+            "y": "xz+zx",
+            "z": "xxx"
+          },
+          "members": [
+            {
+              "a": 1,
+              "b": 1,
+              "l": 0,
+              "q": 1
+            }
+          ],
+          "orbit_size": 1,
+          "representative": {
+            "a": 1,
+            "b": 1,
+            "l": 0,
+            "q": 1
+          },
+          "stabilizer_size_in_H_F2": 2
+        },
+        {
+          "decomposable_in_profile_111": true,
+          "differential": {
+            "x": "0",
+            "y": "0",
+            "z": "y"
+          },
+          "members": [
+            {
+              "a": 0,
+              "b": 0,
+              "l": 1,
+              "q": 0
+            },
+            {
+              "a": 0,
+              "b": 0,
+              "l": 1,
+              "q": 1
+            }
+          ],
+          "orbit_size": 2,
+          "representative": {
+            "a": 0,
+            "b": 0,
+            "l": 1,
+            "q": 0
+          },
+          "stabilizer_size_in_H_F2": 1
+        }
+      ],
+      "raw_parameter_points": 16,
+      "square_zero_points": 8,
+      "strict_orbits": 7,
+      "strict_orbits_equal_homology_reduced_invariant_partition": true,
+      "tested_literal_n_values": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "valid_state_lists_are_n_independent_for_tested_n": true
+    }
+  },
+  "payload_sha256": "e9d2f0a03bf9230ea1e37887765323854d5ad59b39a3ee23d78b1a07a1ccea7f"
+}

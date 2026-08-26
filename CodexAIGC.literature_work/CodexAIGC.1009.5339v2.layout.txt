@@ -1,0 +1,1270 @@
+                                           CLASSIFICATION OF NILPOTENT ASSOCIATIVE ALGEBRAS
+                                                          OF SMALL DIMENSION
+
+                                                                            WILLEM A. DE GRAAF
+
+
+                                                  Abstract. We classify nilpotent associative algebras of dimensions up to 4
+arXiv:1009.5339v2 [math.RA] 22 May 2017
+
+
+
+
+                                                  over any field. This is done by constructing the nilpotent associative algebras
+                                                  as central extensions of algebras of smaller dimension, analogous to methods
+                                                  known for nilpotent Lie algebras.
+
+
+
+
+                                                                              1. Introduction
+                                              The classification of associative algebras is an old and often recurring problem.
+                                          The first investigation into it was perhaps done by Peirce ([13]). Many other publi-
+                                          cations related to the problem have appeared. Without any claim of completeness,
+                                          we mention work by Hazlett ([7], nilpotent algebras of dimension ≤ 4 over C),
+                                          Kruse and Price ([9], nilpotent associative algebras of dimension ≤ 4 over any
+                                          field), Mazzola ([10] - associative unitary algebras of dimension 5 over algebraically
+                                          closed fields of characteristic not 2, [11] - nilpotent commutative associative alge-
+                                          bras of dimension ≤ 5, over algebraically closed fields of characteristic not 2,3) and
+                                          Poonen ([15] - nilpotent commutative associative algebras of dimension ≤ 5, over
+                                          algebraically closed fields). Recently, Eick and Moede ([4]) have developed a coclass
+                                          theory for nilpotent associative algebras, offering a different perspective on their
+                                          classification.
+                                              The purpose of this paper is, similar to the work of Kruse and Price, to describe
+                                          a classification of nilpotent associative algebras of dimensions up to 4 over any
+                                          field. We rewrite this classification using a more uniform method (constructing
+                                          nilpotent associative algebras as central extensions of algebras of lower dimension),
+                                          and provide some small corrections to the classification in [9]. Although the method
+                                          employed here is quite different, many details have been taken from the proofs of
+                                          Kruse and Price. This goes especially for the proofs in Section 6.4; examples are
+                                          the invariant σ for solving the isomorphism problem for the algebras Aα,β,γ 4,23 , the
+                                          substitution u = ω2 τ + ω1 ψσ, v = ω1 ψ − 1 in the proof of Lemma 6.12, the group
+                                          Hα in Lemma 6.14.
+                                              On many occasions we use the algorithmic technique of Gröbner bases, executed
+                                          with help of the computer algebra system Magma ([1]), to obtain conditions for
+                                          isomorphism. This may not entirely satisfy the theoretically minded reader who
+                                          wants to verify the results without the help of a computer. However, as illustrated
+                                          in Section 5, it is possible to compute polynomials that make such a verification
+                                          equivalent to checking arithmetic identities in polynomial rings. Because they can
+                                          be a bit bulky we do not include these polynomials here (except for one instance
+                                          in Section 4).
+                                              It may not be entirely obvious what exactly is meant by a classification of 4-
+                                          dimensional nilpotent associative algebras. Let V be a 4-dimensional vector space
+                                          over the field F . Let A be the 64-dimensional space of bilinear maps V × V → V ,
+                                          that is, A is the space of algebra structures on V . Define an action of GL(V ) on A
+                                          by g·ϕ(v, w) = ϕ(g −1 v, g −1 w) (where g ∈ GL(V ), ϕ ∈ A, v, w ∈ V ). Then ϕ, ψ ∈ A
+                                          are isomorphic if and only if they lie in the same GL(V )-orbit. Let N ⊂ A consist
+                                                                                        1
+2                                WILLEM A. DE GRAAF
+
+
+of the associative and nilpotent algebra structures. Then N is Zariski-closed in A;
+moreover, polynomials defining N can explicitly be written down. A classification
+of 4-dimensional nilpotent associative algebras over F is a map Γ : S → N , where
+S is a set, such that each ϕ ∈ N is isomorphic to exactly one element of Γ(S).
+One such classification is very easy to give. Indeed, let S0 ⊂ N be a fundamental
+domain for the action of GL(V ) and let Γ : S0 → N be the inclusion map. However,
+it is clear that such a classification is not very explicit. Firstly, it is not clear what
+the set S0 looks like; for instance, if F is finite then S0 is finite, but we have no
+direct way to determine its size. Secondly, this classification does nothing to help
+us solve the isomorphism problem: given a ϕ ∈ N , to which element of Γ(S0 ) is it
+isomorphic?
+    In Section 3 a list will be given of 4-dimensional nilpotent associative algebras.
+Some of them depend on parameters running through (a subset of) the ground
+field. In each such case a precise condition will be given characterizing the pairs of
+isomorphic algebras, obtained relative to different values of the parameters. Using
+these conditions it is straightforward to define a set S as above, that is much more
+explicit than the set S0 . The proof of the correctness of this list is contained in
+Sections 4, 5, 6. In Section 7 the set S is made completely explicit for the cases
+where F is a finite field and F = R. In the case where q = |F | is finite its size is
+determined: it is 5q + 20 for q odd and 5q + 17 for q even. This is confirmed by
+experimental data obtained by Moede for q up to 32, using the ccalgs package ([3])
+for GAP4 ([5]). Moreover, the proof of the correctness of the list of Section 3 is
+constructive: for a given 4-dimensional nilpotent associative algebra it is possible,
+by following the steps in the proof, to find the algebra of the list to which it is
+isomorphic. In Section 8 this is illustrated in a small example.
+    Acknowledgement: I thank Andrea Caranti for suggesting this problem to
+me. Also I am grateful to Heiko Dietrich for a useful email exchange on the proof
+of Lemma 7.2, and to Tobias Moede for sharing his computational data with me.
+
+                          2. The classification method
+   The proofs of the main results in this section are simply translations of those for
+Lie algebras (cf. [18], [6]), and are therefore omitted.
+   Throughout the ground field of the vector spaces and algebras will be denoted
+F.
+
+2.1. Central extensions. Let A be an associative algebra, V a vector space, and
+θ : A × A → V a bilinear map. Set Aθ = A ⊕ V . For a, b ∈ A, v, w ∈ V we define
+(a + v)(b + w) = ab + θ(a, b). Then Aθ is an associative algebra if and only if
+                         θ(ab, c) = θ(a, bc) for all a, b, c ∈ A.
+The bilinear θ satisfying this are called cocycles. The set of all cocycles is denoted
+Z 2 (A, V ). The algebra Aθ is called a (dim V -dimensional) central extension of A
+by V (note that Aθ V = V Aθ = 0).
+    Let ν : A → V be a linear map, and define η(a, b) = ν(ab). Then η is a
+cocycle, called a coboundary. The set of all coboundaries is denoted B 2 (A, V ). Let
+η be a coboundary; then Aθ ∼   = Aθ+η . Therefore we consider the set H 2 (A, V ) =
+  2           2
+Z (A, V )/B (A, V ). If we view V as a trivial A-bimodule, then H 2 (A, V ) is the
+second Hochschild-cohomology space (cf. [14]).
+    Now let B be an associative algebra. By C(B) we denote the ideal consisting of
+all b ∈ B with bB = Bb = 0. This is called the annihilator of B. Suppose that C(B)
+is nonzero, and set V = C(B), and A = B/C(B). Then there is a θ ∈ H 2 (A, V )
+such that B ∼  = Aθ .
+   CLASSIFICATION OF NILPOTENT ASSOCIATIVE ALGEBRAS OF SMALL DIMENSION                  3
+
+
+   We conclude that any algebra with a nontrivial annihilator can be obtained as a
+central extension of a algebra of smaller dimension. So in particular, all nilpotent
+algebras can be constructed this way.
+   When constructing nilpotent algebras as Aθ = A ⊕ V , we want to restrict to θ
+such that C(Aθ ) = V . If the annihilator of Aθ is bigger, then it can be constructed
+as a central extension of a different algebra. (This way we avoid constructing
+the same algebra as central extension of different algebras.) Now the radical of a
+θ ∈ Z 2 (A, V ) is
+                   θ⊥ = {a ∈ A | θ(a, b) = θ(b, a) = 0 for all b ∈ A}.
+   Then C(Aθ ) = (θ⊥ ∩ C(A)) + V , proving the following proposition.
+Proposition 2.1. θ⊥ ∩ C(A) = 0 if and only if C(Aθ ) = V .
+   Let e1 , . . . , es be a basis of V , and θ ∈ Z 2 (A, V ). Then
+                                              s
+                                              X
+                                  θ(a, b) =         θi (a, b)ei ,
+                                              i=1
+
+where θi ∈ Z 2 (A, F ). Furthermore, θ is a coboundary if and only if all θi are.
+    Let φ ∈ Aut(A). For η ∈ Z 2 (A, V ) define φη(a, b) = η(φ(a), φ(b)). Then φη ∈
+  2
+Z (A, V ). So Aut(A) acts on Z 2 (A, V ). Also, η ∈ B 2 (A, V ) if and only if φη ∈
+B 2 (A, V ) so Aut(A) acts on H 2 (A, V ).
+                                   Ps                         Ps
+Proposition 2.2. Let θ(a, b) = i=1 θi (a, b)ei and η(a, b) = i=1 ηi (a, b)ei . Sup-
+pose that θ⊥ ∩ C(A) = η ⊥ ∩ C(A) = 0. Then Aθ ∼      = Aη if and only if there is a
+φ ∈ Aut(A) such that the φηi span the same subspace of H 2 (A, F ) as the θi .
+   Let A = I1 ⊕ I2 be the direct sum of two ideals. Suppose that I2 is contained in
+the annihilator of A. Then I2 is called a central component of A.
+Proposition 2.3. Let θ be such that θ⊥ ∩ C(A) = 0. Then Aθ has no central
+components if and only if θ1 , . . . , θs are linearly independent.
+   Based on Propositions 2.1, 2.2, 2.3 we formulate a procedure that takes as in-
+put a nilpotent algebra A of dimension n − s. It outputs all nilpotent algebras
+B of dimension n such that B/C(B) ∼            = A, and B has no central components.
+For this we need some more terminology. Let Ω be an s-dimensional subspace of
+H 2 (A, F ) spanned by θ1 , . . . , θs . Let V be an s-dimensional
+                                                                P vector space spanned
+by e1 , . . . , es . Then we define θ ∈ H 2 (A, V ) by θ(a, b) = i θi (a, b)ei . We call θ
+the cocycle corresponding to Ω (or more precisely, to the chosen basis of Ω). Fur-
+thermore, we say that Ω is useful if θ⊥ ∩ C(A) = 0. Note that θ⊥ is the intersection
+of the θi⊥ .
+   Now the procedure runs as follows:
+     (1) Determine Z 2 (A, F ), B 2 (A, F ) and H 2 (A, F ).
+     (2) Determine the orbits of Aut(A) on the set of useful s-dimensional subspaces
+           of H 2 (A, F ).
+     (3) For each orbit let θ be the cocycle corresponding to a representative of it,
+           and construct Aθ .
+   Of course the hard part is Step 2. Note that Aut(A) is an algebraic group. This
+means that whether two useful subspaces lie in the same Aut(A)-orbit is equivalent
+to the existence of a solution over F of a set of polynomial equations. On some
+occasions we cannot decide solvability by hand. Then we use the technique of
+Gröbner bases (cf. [2]). This is an algorithmic procedure to compute an equivalent
+set of polynomial equations that is sometimes easier to solve. On all occasions where
+we use this the equations have coefficients in Z. For the Gröbner basis calculation
+4                                WILLEM A. DE GRAAF
+
+
+we take the ground field to be Q. A priori this yields results that are only valid
+over fields of characteristic 0. However, the Magma computational algebra system
+([1]) has the facility to compute the coefficients of an element of the Gröbner basis
+relative to the input basis. We use this in order to derive conclusions valid in all
+characteristics. This will be illustrated in more detail in Section 5.
+   The procedure only gives those algebras without central components. So we have
+to add the algebras obtained by taking the direct sum of a smaller-dimensional
+algebra with a nil-algebra (that has trivial multiplication).
+
+2.2. Notation and terminology. The base field of all algebras will be denoted
+F . Furthermore, F ∗ is the set of nonzero elements of F .
+    Let A be an associative algebra with basis elements a1 , . . . , an . Then by ∆ai ,aj
+we denote the bilinear map A × A → F with ∆ai ,aj (ak , al ) = 1 if i = k and j = l,
+and otherwise it takes the value 0.
+    Throughout the basis elements of the algebras will be denoted by the letters
+a, b, . . .. We specify an algebra by an expression in angled brackets. First we list
+the basis elements, and then the nonzero products among the basis elements. For
+example:
+                                A = ha, b, c | a2 = b2 = ci
+specifies the algebra with basis a, b, c, with a2 = b2 = c and the other products
+among the basis elements are zero.
+    Let A be a nilpotent associative algebra, M = H 2 (A, F ), G = Aut(A). The
+main problem that we will be dealing with is to list the orbits of G on the set
+of s-dimensional usable subspaces of M . (In fact, we will always have s = 1 or
+s = 2.) These subspaces correspond to points in the Grassmannian Gr(M, s) of
+s-dimensional subspaces of M . We say that two such points are conjugate if they
+lie in the same G-orbit.
+    Often we will be dealing with a Grassmannian of 1-dimensional subspaces. In
+that situation we say that θ1 , θ2 ∈ M are conjugate if there is a φ ∈ G and a λ ∈ F ∗
+such that φθ1 = λθ2 .
+
+      3. The list of nilpotent associative algebras of dimension 4
+   In this section we give the list of 4-dimensional nilpotent associative algebras.
+The list consists of single algebras and of parametrized series of algebras. The latter
+are followed by restrictions on the parameters, on the ground field, and by a precise
+description of the isomorphisms that exist between different members of the series.
+The algebras A4,k , A4,l for k 6= l are not isomorphic.
+      • A4,1 = ha, b, c, d |i.
+      • A4,2 = ha, b, c, d | a2 = bi.
+      • Aδ4,3 = ha, b, c, d | a2 = c, b2 = δci, δ 6= 0, Aδ4,3 ∼
+                                                              = Aǫ4,3 if and only if there
+         is a ν ∈ F ∗ with δ = ν 2 ǫ.
+      • Aδ4,4 = ha, b, c, d | a2 = c, b2 = δc, ab = ci,
+      • A4,5 = ha, b, c, d | ab = c, ba = −ci.
+      • A4,6 = ha, b, c, d | a2 = b, ab = ba = ci.
+      • A4,7 = ha, b, c, d | a2 = bc = −cb = di, char(F ) 6= 2.
+      • Aα,β                      2        2           2
+           4,8 = ha, b, c, d | a = d, b = αd, c = βdi, where α, β 6= 0. We
+                       α,β ∼     γ,δ
+         have that A4,8 = A4,8 if and only if if and only if the quadratic forms
+         αx2 + βy 2 + αβz 2 , γx2 + δy 2 + γδz 2 are equivalent.
+      • Aα,β                     2          2                   2
+           4,9 = ha, b, c, d | a = αd, b = d, bc = d, c = βdi, where α 6= 0,
+         Aα,β  ∼ γ,δ
+           4,9 = A4,9 (α, γ 6= 0) if and only if β = δ and there are s, t ∈ F with
+         t − st + δs2 = αγ .
+          2
+  CLASSIFICATION OF NILPOTENT ASSOCIATIVE ALGEBRAS OF SMALL DIMENSION                       5
+
+                               2                2
+     • Aα4,10 = ha, b, c, d | a = d, ab = d, b = αd, bc = d, cb = di; if char(F ) 6= 2
+       then Aα       ∼ 0                             α    ∼ β
+                4,10 = A4,10 ; if char(F ) = 2 then A4,10 = A4,10 if and only if there is
+                          2
+       a T ∈ F with T + T + α + β = 0.
+     • A4,11 = ha, b, c, d | a2 = d, ab = d, cb = d, c2 = −di.
+     • A4,12 = ha, b, c, d | a2 = b, ab = ba = d, ac = d, c2 = di.
+     • A4,13 = ha, b, c, d | a2 = b, ab = ba = d, c2 = di.
+     • A4,14 = ha, b, c, d | a2 = b, ab = ba = d, ac = di.
+     • A4,15 = ha, b, c, d | a2 = b, ab = ba = c, b2 = ac = ca = di.
+     • A4,16 = ha, b, c, d | a2 = c, ba = di.
+     • Aδ4,17 = ha, b, c, d | a2 = c, ab = ba = d, b2 = δc + di, char(F ) = 2, Aδ4,17 ∼=
+       Aǫ4,17 if and only if there is a T ∈ F with T 2 + T + δ + ǫ = 0.
+     • Aδ4,18 = ha, b, c, d | a2 = c, ab = d, ba = −d, b2 = δci. If char(F ) 6= 2 then
+       Aδ4,18 ∼
+              = Aǫ4,18 if and only if there is a ν ∈ F ∗ with ǫ = ν 2 δ. If char(F ) = 2
+       A4,18 ∼
+         δ
+               = Aǫ4,18 if and only if there are u, v, x, y ∈ F with uy + vx 6= 0,
+                                      2   2
+       u2 + v 2 δ 6= 0 and ǫ = ux2 +y   δ
+                                   +v 2 δ .
+     • Aδ4,19 = ha, b, c, d | a2 = c, ab = d, ba = c + d, b2 = δci; char(F ) = 2 and
+       Aδ4,19 ∼
+              = Aǫ4,19 if and only if there is a T ∈ F with T 2 + T + δ + ǫ = 0.
+     • A4,20 = ha, b, c, d | a2 = c, ab = d, ba = ci.
+     • Aδ4,21 = ha, b, c, d | a2 = c, ab = d, ba = δdi, δ 6= −1.
+     • A4,22 = ha, b, c, d | a2 = c, ab = d, ba = c + d, b2 = ci, F = F3 .
+     • Aδ4,23 = ha, b, c, d | a2 = c, ab = ba = d, b2 = −δci, δ 6= 0, char(F ) 6= 2 and
+       Aδ4,23 ∼
+              = Aǫ4,23 if and only if there is a ν ∈ F ∗ with ǫ = ν 2 δ.
+     • A4,24 = ha, b, c, d | a2 = c, ab = d, ba = −c, b2 = ci, char(F ) 6= 2.
+     • Aα,β,γ                   2                                2
+         4,25 = ha, b, c, d | a = c, ab = d, ba = −βc + αd, b = −γci, char(F ) 6= 2,
+                                                                                 α′ ,β ′ ,γ ′
+       α 6= ±1, γ 6= 0, σ 2 6= −γ, where σ =       β
+                                                      . Furthermore, Aα,β,γ ∼
+                                                         1−α              4,25=A     4,25
+        if and only if there are ϕ, ν ∈ F ∗ with (σ ′ )2 + γ ′ = ϕ2 (σ 2 + γ) (where
+               β′           2 ′
+        σ ′ = 1−α ′ ), γ = ν γ and, setting ψ = νϕ, letting ω1 = ±1 be such that
+
+        −ω1 6= 1+α
+                1−α ψ and defining
+
+                         ψ(1 + α) − ω1 (1 − α)
+                    λ=                         and µ = σ ′ (1 − λ),
+                         ψ(1 + α) + ω1 (1 − α)
+       we have α′ = λ, β ′ = µ or α′ = λ−1 , β ′ = −µλ−1 .
+     • Aα,β,γ                 2                                 2
+        4,26 = ha, b, c, d | a = c, ab = d, ba = βc + αd, b = γci, char(F ) = 2,
+                                                    ′  ′   ′
+       α 6= 1, γ 6= 0. Furthermore, Aα,β,γ ∼  = A
+                                              4,26
+                                                   α ,β ,γ
+                                                             if and only if there is a
+                                                               4,26
+                                                                                 ′
+              ∗                 2 ′               β  ′        β
+        ν ∈ F with γ = ν γ and σ = νσ (where σ = 1+α , σ ′ = 1+α′ ), and a
+                         1      1
+        h ∈ Hα,β,γ with 1+α′ = 1+α + h, where
+
+
+                               σuv + γv 2
+                  Hα,β,γ = {              | u, v ∈ F and u2 + γv 2 6= 0},
+                                u2 + γv 2
+        which is an additive subgroup of F .
+                                                            −1
+Remark 3.1. The algebras A4,k , 1 ≤ k ≤ 6 and A04,17 , A4,23   are decomposable
+(i.e., they are direct sums of ideals). The others are not.
+Remark 3.2. As remarked in Section 1, many details of the proof of the correctness
+of this list have been taken from [9]. There are, however, also some differences in
+the final result. It appears that in [9] it is stated that Aα,β ∼ γ,δ
+                                                            4,8 = A4,8 if and only
+if the quadratic forms x2 + αy 2 + βz 2 , x2 + γy 2 + δz 2 are equivalent, which is
+different from the condition obtained here. Furthermore, the algebras Aα,β 4,8 such
+that x2 + αy 2 + βz 2 has a nontrivial zero, are omitted. I can only explain that
+6                                 WILLEM A. DE GRAAF
+
+
+by the fact that in [9] only the indecomposable algebras are classified. However,
+the algebras Aα,β 4,8 are not decomposable, regardless of the existence of a zero of
+x2 + αy 2 + βz 2 . In [9] it is claimed that Aα,β   ∼ γ,δ
+                                                4,9 = A4,9 if and only if β = δ and
+α = ν 2 γ for some ν ∈ F ∗ . This is sufficient but not necessary. Finally, in [9] the
+classification is presented using sets that precisely parametrize the non-isomorphic
+algebras. For example, we have Aδ4,3 for δ ∈ F ∗ /(F ∗ )2 . Here we have stated the
+conditions under which two algebras are isomorphic, as this helps in solving the
+isomorphism problem and also immediately characterizes the parameter sets (like
+F ∗ /(F ∗ )2 . For this we have taken the analysis of the isomorphism of the algebras
+Aα,β,γ
+  4,23 one step further than in [9].
+
+
+                               4. Dimensions 1 and 2
+    There is only one nilpotent algebra of dimension 1: it is spanned by a, and
+a2 = 0. We denote it by A1,1 .
+    Now H 2 (A1,1 , F ) is spanned by ∆a,a . So we get two nilpotent algebras of di-
+mension 2, corresponding to θ = 0 and θ = ∆a,a respectively. They are A2,1 , which
+is spanned by a, b, and all products are zero, and
+                                  A2,2 = ha, b | a2 = bi.
+
+
+                                    5. Dimension 3
+    In this section we classify nilpotent associative algebras of dimension 3, over any
+field.
+    First we get the algebras that are the direct sum of an algebra of dimension 2
+and a 1-dimensional ideal, isomorphic to A1,1 , spanned by c. We denote them A3,1
+(all products zero), and
+                                A3,2 = ha, b, c | a2 = bi.
+   There are no 2-dimensional central extensions of A1,1 . So we consider 1-dimensional
+central extensions of A2,1 . Here H 2 (A2,1 , F ) consists of θ = α∆a,a +β∆a,b +γ∆b,a +
+δ∆b,b . The automorphism group consists of all
+                                      
+                                 u x
+                           φ=            , with uy − vx 6= 0.
+                                 v y
+Write φθ = α′ ∆a,a + · · · + δ ′ ∆b,b . Then
+
+                             α′ = u2 α + uvβ + uvγ + v 2 δ
+                             β ′ = uxα + uyβ + vxγ + vyδ
+                             γ ′ = uxα + vxβ + uyγ + vyδ
+                              δ ′ = x2 α + xyβ + xyγ + y 2 δ.
+    We distinguish a few cases.
+    Case 1: suppose that there are f ∈ A2,1 with θ(f, f ) 6= 0. Then we may assume
+that α 6= 0, and we can divide to get α = 1. Choose u = y = 1, v = 0, x = −γ to
+get γ ′ = 0 and α′ = 1. So we may assume that α = 1 and γ = 0. Choose x = v = 0,
+u = 1; this leads to α′ = 1, γ ′ = 0, and β ′ = yβ. We can still freely choose y 6= 0.
+So we are left with two cases: β = 0, 1.
+    Case 1a. If β = 0, then we get the cocycles θδ1 = ∆a,a + δ∆b,b . If we choose
+x = v = 0, u = 1, then α′ = 1, γ ′ = β ′ = 0 and δ ′ = y 2 δ. So we see that θδ1 and
+θy12 δ are conjugate for any y 6= 0. In order to show the converse let φ be as above.
+   CLASSIFICATION OF NILPOTENT ASSOCIATIVE ALGEBRAS OF SMALL DIMENSION                      7
+
+
+Then φθδ1 = λθǫ1 (for some λ ∈ F ∗ ) amounts to the following polynomial equations
+                                 f1 := u2 + v 2 δ − λ = 0,
+                                 f2 := ux + vyδ = 0,
+                                 f3 := x2 + y 2 δ − λǫ = 0.
+   To these we add
+                                f4 := D(uy − vx) − 1 = 0,
+which ensures that det φ 6= 0.
+   Now a reduced Gröbner basis of the ideal generated by f1 , . . . , f4 contains the
+polynomials u2 ǫ − y 2 δ, and v 2 δǫ − x2 . Using Magma it is not only possible to
+compute this Gröbner basis, but also to write its elements in terms of the fi . In
+this case we have
+ u2 ǫ − y 2 δ = (Dvxǫ + ǫ)f1 + (Dxyβ − Duvǫ)f2 − (Dvxβ + 1)f3 + (v 2 δǫ − x2 )f4
+ v 2 δǫ − x2 = −Dvxǫf1 + (Duvǫ − Dxy)f2 + Dvxf3 − (v 2 δǫ − x2 )f4 .
+    We see that the coefficients that appear all lie in Z; so these equations are valid
+over any field F . Hence if there is a φ ∈ Aut(A2,1 ) with φθδ1 = λθǫ1 , then there are
+u, v, x, y ∈ F with u2 ǫ − y 2 δ = v 2 δǫ − x2 = 0 and uy − vx 6= 0. This implies that
+there exists y ∈ F ∗ with δ = y 2 ǫ. The conclusion is that θδ1 and θǫ1 are conjugate if
+and only if there is a y ∈ F ∗ with δ = y 2 ǫ.
+    Case 1b. If β = 1, then we get the cocycles θδ2 = ∆a,a + ∆a,b + δ∆b,b . Note that
+these cannot be Aut(A2,1 )-conjugate to a θδ1 as the latter is symmetric. Also here
+we use a Gröbner basis calculation, of which we do not give all the details. In this
+case when we write the polynomial equations that are equivalent to φθδ2 = λθǫ2 and
+compute a Gröbner basis, then we find that it contains δ − ǫ. Also, writing δ − ǫ
+in terms of the initial polynomials (as above) we conclude that this is valid over all
+fields. So, in this case θδ2 and θǫ2 are conjugate if and only if δ = ǫ.
+    Case 2: θ(f, f ) = 0 for all f ∈ A2,1 . In that case, α = δ = 0 and β = −γ. So,
+after dividing we may assume β = 1, γ = −1, and we get θ3 = ∆a,b − ∆b,a . We
+have that φθ3 is a multiple of θ3 . Hence it is not conjugate to any of the previous
+cocycles.
+    So we get the nonzero cocycles θδ1 , θδ2 , and θ3 . For the first we need δ 6= 0,
+otherwise b lies in the radical. This leads to the algebras:
+                        Aδ3,3 = ha, b, c | a2 = c, b2 = δci, δ 6= 0,
+
+                        Aδ3,4 = ha, b, c | a2 = c, b2 = δc, ab = ci,
+                            A3,5 = ha, b, c | ab = c, ba = −ci.
+From the above discussion it follows that Aδ3,3 is isomorphic to Aǫ3,3 if and only if
+there is an y ∈ F ∗ with δ = y 2 ǫ.
+    Next we consider 1-dimensional central extensions of A2,2 . Here we get that
+Z 2 (A2,2 , F ) is spanned by ∆a,a and ∆a,b + ∆b,a . Moreover, B 2 (A2,2 , F ) is spanned
+by ∆a,a . So we get only one cocycle θ = ∆a,b + ∆b,a , yielding the algebra
+                          A3,6 = ha, b, c | a2 = b, ab = ba = ci.
+   Concluding, we have the following nilpotent 3-dimensional algebras: A3,1 , A3,2 ,
+Aδ3,3 , where δ ∈ F ∗ /(F ∗ )2 , Aδ3,4 , where δ ∈ F , A3,5 , A3,6 . So over an infinite field
+there is an infinite number of them, wheras over Fq there are q + 6 for q odd, and
+q + 5 for q even.
+Remark 5.1. By inspection it is seen that we have obtained the same classification
+as in [9], Theorem 2.3.6.
+8                                  WILLEM A. DE GRAAF
+
+
+                      6. Nilpotent algebras of dimension 4
+   First we get the algebras that are the direct sum of a 3-dimensional algebra, and
+A1,1 . This way we get the algebras A4,i , 1 ≤ i ≤ 6.
+   Next we consider the 1-dimensional central extensions of the algebras A3,i , 1 ≤
+i ≤ 6. Staightforward calculations show that a θ ∈ Z 2 (A3,i , F ), for i = 3, 4, 5, alwas
+has c ∈ θ⊥ . So those algebras do not yield anything. For each remaining case we
+have a subsection.
+   Finally, A2,2 does not have 2-dimensional central extensions, so we are left with
+determining the 2-dimensional central extensions of A2,1 , which is done in Section
+6.4.
+6.1. 1-dimensional central extensions of A3,1 . Let B = (e1 , e2 , e3 ) be an or-
+                                                                        P
+dered basis of A3,1 . Then H 2 (A3,1 , F ) consists of all θ = 3i,j=1 γi,j ∆i,j , where
+∆ij, = ∆ei ,ej . We let [θ]B denote the 3 × 3-matrix (γi,j ). To ease notation a bit,
+on many occasions we will just identify θ with [θ]B .
+     We have that θ1 , θ2 ∈ H 2 (A3,1 , F ) are conjugate if and only if there is a basis
+   ′
+B of A3,1 and a nonzero λ ∈ F with [θ1 ]B = λ[θ2 ]B ′ . This is equivalent to the
+existence of a nonsingular 3 × 3-matrix M with M [θ1 ]B M T = λ[θ2 ]B .
+     Let θ ∈ H 2 (A3,1 , F ). We distinguish a few cases. Case 1: θ(a, a) = 0 for all
+a ∈ A3,1 . This means that θ is an alternate bilinear form. By [8], Chapter V,
+Theorem   7, there is a basis B of A3,1 such that [θ]B is block diagonal with blocks
+    0 1
+  −1 0 , or 0. Hence θ has a nonzero radical. Therefore the space spanned by θ is
+not useful.
+     Case 2: there are a ∈ A3,1 with θ(a, a) 6= 0. Then there is a basis B = (e1 , e2 , e3 )
+of A3,1 with θ(e1 , e1 ) 6= 0. After dividing, we may assume that θ(e1 , e1 ) = 1. As
+above, let γi,j = θ(ei , ej ). Set e′1 = e1 , e′2 = e2 − γ2,1 e1 , e′3 = e3 − γ3,1 e1 . Then
+θ(e′1 , e′1 ) = 1 and θ(e′2 , e′1 ) = θ(e′3 , e′1 ) = 0. So we may assume that γ2,1 = γ3,1 = 0.
+     Case 2a: γ1,2 = γ1,3 = 0. Let U be the subspace of A3,1 spannned by e2 , e3 .
+Case 2aa: θ(u, u) = 0 for all u ∈ A3,1 . Then γ2,2 = γ3,3 = 0 and γ2,3 = −γ3,2 = α.
+We may assume that α 6= 0, as otherwise θ has nonzero radical. Set e′1 = αe1 ,
+e′2 = αe2 , e′3 = e3 . The matrix of θ with respect to this basis is α2 times
+                                                     1 0 0
+                                             θ1 = 0 0 1 ,
+                                               0 −1 0
+yielding the algebra A4,7 .
+   Case 2ab: there are u ∈ U with θ(u, u) 6= 0. Then we may assume that γ2,2 6= 0.
+By setting e′1 = e1 , e′2 = e2 , e′3 = γ3,2 e2 − γ2,2 e3 we see that we may assume that
+γ3,2 = 0. If γ2,3 = 0 as well then we have the cocycles
+                                     1 0 0
+                             2
+                           θα,β   = 0 α 0 , where α, β 6= 0.
+                                      0 0 β
+
+giving the algebras Aα,β
+                     4,8 .
+                                             −1
+  If γ2,3 6= 0 then we set e′1 = e1 , e′2 = γ2,3 γ2,2 e2 , e′3 = e3 , showing that we may
+suppose that γ2,3 = γ2,2 . After dividing by γ2,2 we get
+                                   α 0 0
+                            3
+                           θα,β = 0 1 1 , where α 6= 0,
+                                        0 0β
+
+which gives the algebras Aα,β
+                          4,9 .
+   We now consider the conjugacy relations between the cocycles we have obtained
+thus far.
+   If the characteristic is not 2, then θ1 is not conjugate to θα,β    2
+                                                                           (as the latter is
+                  3
+symmetric), or θα,β (this is seen by a Gröbner basis computation). However, if the
+characteristic is 2, then by setting e′1 = e1 + e2 , e′2 = e1 + e3 , e′3 = e1 + e2 + e3 it is
+                               2
+seen that θ1 is conjugate to θ1,1 .
+   CLASSIFICATION OF NILPOTENT ASSOCIATIVE ALGEBRAS OF SMALL DIMENSION                       9
+
+          2                                         3                         2
+   Since θα,β is symmetric, it is not conjugate to θγ,δ . However, among the θα,β
+there can be conjugate pairs, as explained by the following lemma. For the termi-
+nology and notation relative to quadratic forms and quaternion algebras we refer
+to [12].
+                                                2          2
+Lemma 6.1. Let α, β, γ, δ ∈ F ∗ . Then θα,β         and θγ,δ  are conjugate if and only
+                            2      2        2     2      2
+if the quadratic forms αx + βy + αβz , γx + δy + γδz 2 are equivalent.         If the
+                                                                                     
+characteristic is not 2 then this holds if and only if the quaternion algebras −α,−β
+                                                                                 F    ,
+       
+  −γ,−δ
+    F     are isomorphic.
+                                                                    1 2
+Proof. We start by showing the first equivalence. Write Xα,β = αβ      θα,β . Suppose
+                                                                     2              2
+that there is a nonsingular 3 × 3-matrix M and λ ∈ F ∗ with M θα,β       M T = λθγ,δ   .
+                                          γδ      2                ∗              1
+By taking determinants it follows that λ αβ = ν for some ν ∈ F . Set N = ν M ,
+                                                         1 2 1 2
+then N Xα,β N T = Xγ,δ , implying that α1 x2 + β1 y 2 + αβ                    1 2
+                                                           z , γ x + 1δ y 2 + γδ z are
+equivalent. Obviously, these two quadratic forms are equivalent to the ones given
+in the lemma.
+   Conversely, if αx2 + βy 2 + αβz 2 , γx2 + δy 2 + γδz 2 are equivalent then there
+is a nonsingular 3 × 3-matrix M with M Xα,β M T = Xγ,δ . But that implies that
+    2
+M θα,β M T = αβ   2
+              γδ θγ,δ .
+   The second equivalence follows from [12], 57:8.                                    
+                   3                    3
+   We have that θα,β   is conjugate to θγ,δ (α, γ 6= 0) if and only if β = δ and there
+                     2          2     α
+are s, t ∈ F with t − st + δs = γ . The necessity of this condition is readily
+established by a Gröbner basis computation. Conversely, let B = (e1 , e2 , e3 ) be a
+basis of A3,1 such that                            
+                                                   α0 0
+                                    [θα,β ]B =     0 1 1   .
+                                                   0 0β
+Suppose that β = δ and let s, t ∈ F be given satisfying the above condition.
+Set e′1 = e1 , e′2 = (t − s)e2 + se3 , e′3 = −sδe2 + te3 . With B ′ = (e′1 , e′2 , e′3 ) we
+have that [θα,β ]B ′ = αγ [θγ,δ ]B . If the characteristic of F is not 2, then by viewing
+t2 − st + δs2 = αγ as an equation in t, and by considering its discriminant, one sees
+that the existence of s, t satisfying this equation, is equivalent to the existence of
+x, y ∈ F with x2 + (4δ − 1)y 2 = 4 α    γ.
+    Case 2b: at least one of γ1,2 , γ1,3 is nonzero. After possibly interchanging e2 , e3
+                                                                   1
+we may assume that γ1,2 6= 0. By setting e′1 = e1 , e′2 = γ1,2         e2 , e′3 = e3 it follows
+that we may assume that γ1,2 = 1. Then by setting e1 = e1 , e2 = e2 , e′3 = e3 −γ1,3 e2
+                                                            ′        ′
+
+we see that we may assume that γ1,3 = 0.
+    Case 2ba: γ2,3 = γ3,2 . If γ2,3 = 0 then set e′1 = e3 , e′2 = e1 , e′3 = e2 , and
+we are back in Case 2a. Furthermore, if γ3,3 6= 0 then we set e′1 = e3 , e′2 =
+e1 + γ3,3 e2 − γ2,3 e3 , e′3 = γ3,3 e2 − γ2,3 e3 , showing that again we are back in Case
+2a. So we may assume that γ2,3 6= 0, γ3,3 = 0. Then we set e′1 = e1 , e′2 = e2 ,
+       1
+e′3 = γ2,3 e3 , showing that we may assume that γ2,3 = 1. We obtain the cocycles
+                                               1 1 0
+                                        θα4 = 0 α 1 ,
+                                                 0 1 0
+
+yielding the algebras Aα
+                       4,10 .    By Gröbner basis computations it is seen that θα4 is
+                   i
+not conjugate to θ , i = 1, 2, 3. If the characteristic of F is not 2, then by setting
+e′1 = e1 , e′2 = e2 − 21 αe3 , e′3 = e3 , we see that θα4 is conjugate to θ04 . If the
+characteristic is 2, then θα4 , θβ4 are conjugate if and only if there is a T ∈ F with
+T 2 + T + α + β = 0. The necessity of this condition is established by a Gröbner
+basis computation. Conversely, if such a T ∈ F exists, then set e′1 = e1 + T e3 ,
+e′2 = T e1 + e2 , e′3 = e3 .
+10                                   WILLEM A. DE GRAAF
+
+                                                                                 1
+    Case 2bb: γ2,3 6= γ3,2 . By setting e′1 = e1 , e′2 = e2 , e′3 = γ2,3 −γ        3,2
+                                                                                       e3 we see
+                                                                                   ′
+that we may assume that γ2,3 − γ3,2 = 1. If γ3,3 6= −1 then we set e1 = e1 + e3 ,
+e′2 = −γ2,3 e1 + e2 , e′3 = −γ3,3 e1 + e3 , and get θ(e′2 , e′1 ) = θ(e′3 , e′1 ) = θ(e′1 , e′2 ) =
+θ(e′1 , e′3 ) = 0, and θ(e′1 , e′1 ) = γ3,3 + 1 6= 0. So here we are back in Case 2a. If
+γ3,3 = −1 then set e′1 = −e1 , e′2 = −e2 − γ2,3 e3 , e′3 = e3 , from which it is seen
+that we may assume that γ2,3 = 0, γ3,2 = 1 as well. If γ2,2 6= 0 then set e′1 = e2 ,
+e′2 = e2 − γ2,2 e1 , e′3 = e1 − e3 . The matrix of θ with respect to this basis is γ2,2
+times                                               
+                                            1 1    0
+                                            0 γ2,2 −1    ,
+                                            0 −1 0
+so that we are back in Case 2ba. If γ2,2 = 0 then we obtain
+                                       1 1 0 
+                                 θ5 = 0 0 0 ,
+                                                0 1 −1
+
+yielding A4,11 . Gröbner basis computations show that θ5 is not conjugate to the
+cocycles seen before.
+
+6.2. 1-dimensional central extensions of A3,2 . We have that H 2 (A3,2 , F ) con-
+sists of θ = α1 (∆a,b + ∆b,a ) + α2 ∆a,c + α3 ∆c,a + α4 ∆c,c . Furthermore the auto-
+morphism group consists of
+                                                   
+                                      a11 0       0
+                               φ = a21 a211 a23  .
+                                      a31 0 a33
+Writing φθ = α′1 (∆a,b + ∆b,a ) + α′2 ∆a,c + α′3 ∆c,a + α′4 ∆c,c we have
+                          α′1 = a311 α1
+                          α′2 = a11 a23 α1 + a11 a33 α2 + a31 a33 α4
+                          α′3 = a11 a23 α1 + a11 a33 α3 + a31 a33 α4
+                          α′4 = a233 α4 .
+
+   We need α1 6= 0 and (α4 6= 0 or α2 6= α3 ) in order to have θ⊥ ∩ C(A3,2 ) = 0.
+So after dividing we may asume α1 = 1. Choose a31 = 0, a11 = 1 and a23 = −α3 .
+Then α′1 = 1, α′3 = 0. So we may assume α3 = 0.
+   First suppose that α4 6= 0. Setting a11 = a33 = α4 , and the other aij equal to
+0, we obtain α′1 = α′4 = α34 , α′3 = 0. After dividing by α34 we see that we may
+assume that α4 = 1 as well. If α2 6= 0 then we set a22 = α22 , a33 = α32 , and the
+other aij equal to 0, leading to α′1 = α′2 = α′4 = α32 . Again, after dividing, we
+conclude that we may assume that α1 = α2 = α4 = 1. So we get two cocycles,
+∆a,b + ∆b,a + ∆a,c + ∆c,c , ∆a,b + ∆b,a + ∆c,c , yielding the algebras A4,12 , A4,13 .
+These are not conjugate, as one is symmetric and the other is not.
+   Second, suppose that α4 = 0. Then α2 6= α3 implies that α2 6= 0. Set a23 = 0,
+a11 = 1, a33 = α12 , showing that θ is conjugate to ∆a,b + ∆b,a + ∆a,c . It is not
+conjugate to the previous ones, as cocycles with α4 6= 0 are not conjugate to cocycles
+with α4 = 0. This leads to the algebra A4,14 .
+
+6.3. 1-dimensional central extensions of A3,6 . Here H 2 (A3,6 , F ) is spanned by
+∆b,b + ∆a,c + ∆c,a . So in this case we get only one algebra, A4,15 .
+
+6.4. 2-dimensional central extensions of A2,1 . Let H = H 2 (A2,1 , F ) which
+consists of all linear maps A2,1 → F . It is straightforward to see that every 2-
+dimensional subspace of H is usable. Therefore the 2-dimensional central extensions
+of A2,1 are parametrized by the 2-dimensional subspaces of H.
+   CLASSIFICATION OF NILPOTENT ASSOCIATIVE ALGEBRAS OF SMALL DIMENSION 11
+
+
+  Let a, b be a fixed basis of A2,1 . Then ∆a,a , ∆a,b , ∆b,a , ∆b,b form a basis of H.
+The 2-dimensional subspaces are identified in the usual way with the points of a
+Grassmannian in P(H ∧ H) (cf., [16], §I.4.1). In H ∧ H we use the basis
+      ∆a,a ∧ ∆a,b , ∆a,a ∧ ∆b,a , ∆a,a ∧ ∆b,b , ∆a,b ∧ ∆b,a , ∆a,b ∧ ∆b,b , ∆b,a ∧ ∆b,b
+(in that order). We write the homogeneous coordinates of a point in P(V ∧ V ),
+with respect to that basis, as [α1 , . . . , α6 ]. By mapping the subspace with basis
+θ1 , θ2 ∈ H to the point θ1 ∧ θ2 ∈ P(H ∧ H), we obtain a bijection from the set of
+2-dimensional subspaces to the variety X of points [α1 , . . . , α6 ] ∈ P(H ∧ H) with
+α1 α6 − α2 α5 + α3 α4 = 0.
+    We have that Aut(A2,1 ) = GL(A2,1 ). Moreover, Aut(A2,1 ) acts on H (see Sec-
+tion 2), and hence on X . Moreover, by Proposition 2.2, the isomorphism classes
+of 2-dimensional central extensions of A2,1 correspond bijectively to the orbits of
+Aut(A2,1 ) on X .
+    As in Section 5 we write an element of Aut(A2,1 ) as φ = ( uv xy ) with uy − vx 6= 0.
+Let α = [α1 , . . . , α6 ] ∈ P(H ∧ H), then φ(α) = [β1 , . . . , β6 ] with
+                  β1 = u2 α1 + uvα3 − uvα4 + v 2 α6
+                  β2 = u2 α2 + uvα3 + uvα4 + v 2 α5
+                  β3 = uxα1 + uxα2 + (uy + vx)α3 + vyα5 + vyα6
+(1)
+                  β4 = −uxα1 + uxα2 + (uy + vx)α4 + vyα5 − vyα6
+                  β5 = x2 α2 + xyα3 + xyα4 + y 2 α5
+                  β6 = x2 α1 + xyα3 − xyα4 + y 2 α6 .
+
+   Let M be a subspace of H with basis θ1 , θ2 . If θi (m, m) = 0 for all m ∈ A2,1 ,
+i = 1, 2, then both θi are equal to a scalar multiple of ∆a,b − ∆b,a , and therefore
+cannot be linearly independent. It follows that we may assume that θ1 (a, a) = 1,
+and after subtracting a scalar multiple of θ1 from θ2 , that θ2 (a, a) = 0. Represent
+the elements of H by their matrices with respect to the basis a, b of A2,1 . Let X
+be the set of 2-dimensional subspaces with basis θ1 = β1 αγ , θ2 = 0ǫ ηδ . We have
+just seen that every 2-dimensional subspace of H has a Aut(A2,1 )-conjugate in X.
+Furthermore, the basis θ1 , θ2 as above, corresponds to the point in P(H ∧ H) with
+coordinates
+(2)                         [δ, ǫ, η, αǫ − βδ, αη − γδ, βη − γǫ].
+
+By X  b we denote the image of X in X . Then X             b is exactly the set of points α =
+                                                                                             b
+[α1 , . . . , α6 ] ∈ X with (α1 , α2 , α3 ) 6= (0, 0, 0). We use (2) to translate a point of X
+                                                                       b
+to an algebra. In this section we only deal with points in X, whereas in Section 3
+we only have algebras.
+
+Lemma 6.2. Set X    b1 = {α ∈ X     b | α1 6= 0}. Then an α ∈ X    b is conjugate to an
+           b1 , or to [0, 1, 0, 0, 0, 0]. Moreover, the latter point is not conjugate to
+element of X
+an element of Xb1 .
+
+Proof. Let α ∈ X,  b and suppose that no Aut(A2,1 )-conjugate of α has first coor-
+dinate nonzero. In particular α1 = 0 and the first coordinate of φ(α) is uv(α3 −
+α4 ) + v 2 α6 . Therefore, α3 = α4 and α6 = 0. It follows that α2 α5 = α23 . Hence
+α2 6= 0 as otherwise α 6∈ X.    b It follows that α = [0, 1, ξ, ξ, ξ 2 , 0]. Choose u = 1,
+v = 0, y = 1, x = −ξ. Then φ(α) = [0, 1, 0, 0, 0, 0]. The conclusion is that if α ∈ X   b
+has the property that none of its conjugates has first coordinate nonzero, then α is
+conjugate to [0, 1, 0, 0, 0, 0]. The last statement is obvious from (1).                
+12                               WILLEM A. DE GRAAF
+
+
+                                                                                b1 .
+   In the remainder of this section we study the orbits with representatives in X
+Since we may divide the homogeneous coordinates of a point in P(V ∧ V ) by a
+nonzero scalar, we may assume that the first coordinate of a point in Xb1 has first
+coordinate equal to 1.
+Lemma 6.3. Set X    b1,0 = {α ∈ X   b1 | α3 = 0}. Let α ∈ X   b1 . Then α is conjugate
+                   b
+to an element of X1,0 unless the characteristic of F is 2 and α1 = α2 , α3 6= 0
+and α4 = 0, in which case α is conjugate to pδ = [1, 1, 1, 0, δ, δ]. A point pδ is not
+conjugate to points of Xb1,0 , and pδ , pǫ are conjugate if and only if there is a T ∈ F
+      2
+with T + T + δ + ǫ = 0.
+Proof. Let α = [α1 = 1, α2 , . . . , α6 ] ∈ Xb1 . Since α ∈ X , α6 = α2 α5 − α3 α4 .
+Suppose α3 6= 0. Write φ(α) = [β1 , . . . , β6 ] as in (1). Then β1 = u2 + uvα3 −
+uvα4 + v 2 (α2 α5 − α3 α4 ) and β3 = ux(1 + α2 ) + (uy + vx)α3 + vy(α5 + α2 α5 − α3 α4 ).
+                                                        1
+If α2 6= −1 then choose v = 0, u = y = 1, x = − 1+α       2
+                                                            α3 , so that β1 = 1, β3 = 0.
+Suppose α2 = −1, α4 6= 0. Then β3 = (uy + vx − vyα4 )α3 . If α5 6= 0 then set
+x = 0, y = u = 1, v = α14 . Then β3 = 0 and β1 = −α5 α−2     4 6= 0. If α5 = 0 then set
+u = 0, v = x = 1, y = α14 . Then β3 = 0, β1 = −α3 α4 which is nonzero. If α2 = −1
+and α4 = 0 then we have to choose u, v, x, y such that uy + vx = 0, uy − vx 6= 0,
+β1 = u2 + uvα3 − v 2 α5 6= 0. If the characteristic is not 2, then this clearly can be
+done. Indeed, set v = 1, x = 21 , u 6= 0 a non-zero of u2 + α3 u − α5 (note that since
+we assume α3 6= 0 such a u always exists even if F is the field of three elements),
+        1
+y = − 2u  . If the characteristic is 2, then if α3 6= 0, α2 = 1, α4 = 0, by choosing
+u = 1, v = 0, y = α13 we obtain β1 = β2 = β3 = 1, β4 = 0.
+   By (1), the polynomial equations equivalent to φpδ = λpǫ amount to
+                           u2 + uv + v 2 δ + uy + vx = 0
+                           x2 + xy + y 2 δ + (uy + vx)ǫ = 0
+                           uy + vx 6= 0.
+We claim that the above equations have a solution over F if and only if there is a
+T ∈ F with T 2 + t + δ + ǫ = 0 Indeed, if we have such a T then we set v = 0, x = T
+and u = y = 1 and obtain a solution. Conversely, the (reduced) Gröbner basis of
+the ideal generated by the above polynomials (where we replace the last inequality
+by the polynomial D(uy + vx) + 1) contains the polynomials
+                          (u + y)2 + v(u + y) + v 2 (δ + ǫ)
+                          v 2 ǫ2 + vyǫ + x2 + xy + y 2 (δ + ǫ).
+   So if a solution exists then those polynomials have to vanish as well. If the
+solution has v 6= 0 then we divide the first polynomial by v 2 and get T = u+y
+                                                                            v . If
+v = 0 then y 6= 0 and from the second polynomial we find T = xy .               
+
+   Let α ∈ X b1,0 ; we may assume that α1 = 1, and hence α6 = α2 α5 . Write
+β = φ(α) as above. If α2 = −1 then β2 = −β1 , so that, after dividing by β1 we also
+have β2 = −1. Therefore an α ∈ X b1,0 with α1 = 1 and α2 = −1 is not conjugate
+    ′   b           ′     ′
+to α ∈ X1,0 with α1 = 1 α2 6= −1.
+                                                               b1,0 with α1 = 1,
+Lemma 6.4. Let the characteristic be different from 2. Let α ∈ X
+α2 = −1. Then α is conjugate to qδ = [1, −1, 0, 0, δ, −δ]. Moreover, qδ , qǫ are
+conjugate if and only if there is a ν ∈ F ∗ with ǫ = ν 2 δ.
+Proof. Again write β = φ(α), as in (1). Then β3 = 0. Furthermore, β4 = −2ux +
+(uy + vx)α4 + 2vyα5 . By taking v = 0, u = y = 1, x = 21 α4 we obtain β4 = 0. So
+α is conjugate to qδ . Write β = φ(qδ ). Then β1 = u2 − δv 2 , β2 = −β1 , β3 = 0,
+   CLASSIFICATION OF NILPOTENT ASSOCIATIVE ALGEBRAS OF SMALL DIMENSION 13
+
+
+β4 = −2ux + 2δvy, β5 = −x2 + δy 2 . Hence pδ is conjugate to pǫ if and only if there
+are u, v, x, y with uy − vx 6= 0, u2 − δv 2 6= 0, ux − δvy = 0, −x2 + δy 2 = (u2 − δv 2 )ǫ.
+A Gröbner basis of the ideal generated by these polynomials contains u2 ǫ − y 2 δ,
+v 2 δǫ − x2 . It follows that if pδ , pǫ are conjugate, then there is a nonzero ν ∈ F with
+ǫ = ν 2 δ. The converse is straightforward, by setting v = x = 0, y = 1, u = ν1 .        
+
+
+Lemma 6.5. Let the base field have characteristic 2. Let α ∈ X     b1,0 with α1 = α2 =
+1. If α4 = 0, then α = qδ = [1, 1, 0, 0, δ, δ]. Moreover, qδ , qǫ are conjugate if and
+                                                                              2    2
+only if there are u, v, x, y ∈ F with uy + vx 6= 0, u2 + v 2 δ 6= 0 and ǫ = xu2 +y   δ
+                                                                                +v 2 δ . If
+α4 6= 0 then α is not conjugate to a qδ but to rδ = [1, 1, 0, 1, δ, δ]. Finally, rδ , rǫ
+are conjugate if and only if there is a T ∈ F with T 2 + T + δ + ǫ = 0.
+
+Proof. The first statement is obvious. The conjugacy condition follows directly
+from the polynomials already written in the proof of the previous lemma.
+   Suppose that α4 6= 0, then in (1) we have β4 = (uy + vx)α4 6= 0. Therefore
+α is not conjugate to a qδ . In (1) we take v = 0, u = 1, y = α14 and obtain
+β4 = 1. So in this case α is conjugate to rδ . By (1), rδ is conjugate to rǫ if
+and only if there are u, v, x, y ∈ F with uy + vx 6= 0, uy + vx = u2 + uv + δv 2 ,
+x2 +xy +δy 2 = (u2 +uv +δv 2 )ǫ. By a Gröbner basis computation it is seen that this
+implies that v 2 (δ+ǫ)+v(u+y)+(u+y)2 = 0, v 2 ǫ2 +vyδ+x2 +xy +y 2δ+y 2 ǫ = 0. As
+in the proof of Lemma 6.3, this implies that there is a T ∈ F with T 2 +T +δ +ǫ = 0.
+Conversely, if such a T exists, then pδ , pǫ are seen to be conjugate by setting v = 0,
+u = y = 1, x = T .                                                                   
+
+Lemma 6.6. Set Yb = {α ∈ X                 b1,0 | α1 = 1, α2 6= −1}. Let α, α′ ∈ Yb be conjugate.
+Then there is a ν ∈ F with α′5 = ν 2 α5 . Conversely α ∈ Yb is conjugate to
+                                   ∗
+
+[1, α2 , 0, να4 , ν 2 α5 , ν 2 α6 ] ∈ Yb .
+
+Proof. Write β = φ(α) as in (1). Then β3 = (1 + α2 )(ux + α5 vy). Furthermore,
+β1 = u2 − uvα4 + v 2 α2 α5 , β5 = x2 α2 + xyα4 + y 2 α5 . Suppose that α is conjugate
+to α′ = [1, α′2 , 0, α′4 , α′5 , α′2 α′5 ]. Then there are u, v, x, y ∈ F with uy − xv 6= 0,
+u2 −uvα4 +v 2 α2 α5 6= 0, ux+α5 vy = 0, x2 α2 +xyα4 +y 2 α5 = (u2 −uvα4 +v 2 α2 α5 )α′5 .
+(Of course, there are further conditions coming from β2 , β4 , but we ignore those.)
+By a Gröbner basis computation it is seen that these equations imply u2 α′5 −y 2 α5 =
+0, v 2 α5 α′5 − x2 = 0. But that implies that there is a nonzero ν ∈ F with α′5 = ν 2 α5 .
+For the converse set v = x = 0, u = 1, y = ν.                                             
+
+  Let Z      b1 be the sets of points of Yb with, respectively, fifth coordinate zero,
+        b0 , Z
+and fifth coordinate nonzero. Then in particular it follows that points from Z  b0 are
+                               b
+not conjugate to points from Z1 .
+
+Lemma 6.7. Let α ∈ Z   b0 . Then α is conjugate to [1, 0, 0, −1, 0, 0] or to [1, δ, 0, 0, 0, 0],
+δ ∈ F , δ 6= 0. These points are pairwise not conjugate.
+
+Proof. Suppose that α4 = 0 as well, and write β = φ(α) as in (1). Then β1 = u2 ,
+β2 = u2 α2 , β3 = (1 + α2 )ux, β4 = ux(−1 + α2 ), β5 = x2 α2 . So if [β1 , . . . , β6 ] lies in
+Yb , then u 6= 0 and x = 0 so that also β4 = 0. It follows that points from Z        b0 with
+fourth coordinate zero are not conjugate to points of Z       b0 with fourth coordinate
+nonzero. Moreover, it follows that [1, δ, 0, 0, 0, 0] and [1, ǫ, 0, 0, 0, 0] are conjugate if
+and only if δ = ǫ. Second, if α4 6= 0 then set x = 0, u = −α4 , v = α2 , y = 1 + α2
+and see that α is conjugate to [1, 0, 0, −1, 0, 0].                                          
+14                               WILLEM A. DE GRAAF
+
+
+             b1 , and set β = φ(α) as before. Then
+     Let α ∈ Z
+
+                  β1 = u2 − uvα4 + v 2 α2 α5
+                  β2 = u2 α2 + uvα4 + v 2 α5
+(3)               β3 = (1 + α2 )(ux + vyα5 )
+                  β4 = ux(−1 + α2 ) + (uy + vx)α4 + vy(1 − α2 )α5
+                  β5 = x2 α2 + xyα4 + y 2 α5
+
+Lemma 6.8. Let α, α′ ∈ Z    b1 be such that α5 = α′5 . Then α, α′ are conjugate if and
+only if there are u, v ∈ F , ǫ = ±1 with u2 + v 2 α5 6= 0, u2 − uvα4 + v 2 α2 α5 6= 0,
+and after setting y = ǫu, x = −ǫvα5 we have α′i = ββ1i , where the βi are as in (3).
+
+Proof. Suppose that α, α′ are conjugate. Write β = φ(α) as in (3) and suppose
+β = α′ . As seen in the proof of Lemma 6.6, uy − vx 6= 0, u2 − uvα4 + v 2 α2 α5 6= 0
+and u2 α5 − y 2 α5 = 0, v 2 α25 − x2 = 0. Hence y = ǫu, x = νvα5 , with ǫ, ν = ±1.
+Also we must have ux + vyα5 = 0. If uv 6= 0 then this yields ν = −ǫ. On the other
+hand, if u = 0 then y = 0 and we can choose ǫ = −ν. Similarly, if v = 0 then x = 0
+and we can choose ν = −ǫ. Finally, uy − vx 6= 0 translates to u2 + v 2 α5 6= 0. The
+other direction is trivial.                                                       
+
+Lemma 6.9. Let α ∈ Zb1 . If α4 6= 0 then α is conjugate to an α′ ∈ Z           b1 with
+α′2 6= 1, unless F has three elements and α5 = −1, in which case α is conjugate to
+[1, 1, 0, −1, −1, −1]. On the other hand, if α2 = 1 and α4 = 0 then the characteristic
+is not 2, α is not conjugate to an α′ ∈ Zb1 with α′2 6= 1, but to sδ = [1, 1, 0, 0, δ, δ].
+We have that sδ is conjugate to sǫ if and only if there is a ν ∈ F ∗ with ǫ = ν 2 δ.
+
+Proof. Suppose that α2 = 1, α4 6= 0. (By hypothesis α2 6= −1, so in particular
+the characteristic is not 2.) By the previous lemma α is conjugate to an α′ ∈ Z   b1
+with α′2 6= 1 if and only if there are u, v ∈ F with −uvα4 6= uvα4 (this follows
+from β1 6= β2 in (3)), 0 6= u2 + v 2 α5 , 0 6= u2 − uvα4 + v 2 α5 . Choose v = 1 and
+u 6= 0 such that u2 6= −α5 , u2 − α4 u + α5 6= 0. If F has more than five elements
+then such u clearly exist. If F has five elements, then it is not possible that two
+nonzero elements of F are solutions of X 2 = −α5 , and two other nonzero elements
+are solutions of X 2 − α4 X + α5 = 0, because α4 6= 0; so also in that case a u as
+above exists. If F has three elements, then the second equation cannot have two
+distinct roots as α4 6= 0 and the first equation has roots only if α5 = −1. So if
+α5 6= −1 then we can find a u as above. If α5 = −1 then as |F | = 3, u = ±v and
+u2 + v 2 α5 = 0. Hence α is not conjugate to a point with second coordinate 6= 1.
+In this case, if α4 = 1 then by (3) with v = x = 0, u = 1, y = −1 we see that α is
+conjugate to [1, 1, 0, −1, −1, −1]. We conclude that, if α4 6= 0 then α is conjugate
+to α′ ∈ Zb1 with α′ 6= 1, unless |F | = 3, in which case there is an extra point.
+                   2
+   If α2 = 1 and α4 = 0, then α = sδ . The conjugacy condition is seen in Lemma
+6.6.                                                                               
+
+                                                                   c define
+         c denote the set of α ∈ Zb1 with α1 = 1, α2 6= 1. For α ∈ W
+     Let W
+                                               α4
+                                    σ(α) =          .
+                                             1 − α2
+
+        c . Then also α3 = 0, α5 6= 0. Let α′ ∈ W
+Let α ∈ W                                           c be such that α′ = α5 . By
+                                                                       5
+Lemma 6.8, α, α are conjugate if and only if there are u, v ∈ F with u2 + α5 v 2 6= 0,
+               ′
+   CLASSIFICATION OF NILPOTENT ASSOCIATIVE ALGEBRAS OF SMALL DIMENSION 15
+
+
+u2 − uvα4 + v 2 α2 α5 6= 0 and
+                               u2 α2 + uvα4 + v 2 α5
+                         α′2 =
+                               u2 − uvα4 + v 2 α2 α5
+(4)
+                                 2uvα5 (1 − α2 ) + (u2 − v 2 α5 )α4
+                         α′4 = ǫ                                    .
+                                      u2 − uvα4 + v 2 α2 α5
+Brute force verification shows that (4) implies
+                                                           (α2 − 1)(u2 + v 2 α5 )
+(5)     σ(α′ )2 + α5 = Ψ2 (σ(α)2 + α5 ) with Ψ =                                      .
+                                                       (α2 − 1)(v 2 α5 − u2 ) − 2uvα4
+
+Lemma 6.10. Suppose that the characteristic of F is not 2. Let α, α′ ∈ W       c.
+                  2
+Suppose that σ(α) = −α5 . Then α is conjugate to [1, 0, 0, 1, −1, 0]. Furthermore,
+α, α′ are conjugate if and only if σ(α′ )2 = −α′5 .
+Proof. Choosing v = x = 0, y = 1 and u = σ(α) we obtain by (3) that β1 = u2 ,
+β2 = u2 α2 , β3 = 0, β4 = uα4 , β5 = α5 . Dividing by u2 (note that σ(α) 6= 0
+by hypothesis), we see that α is conjugate to [1, α2 , 0, 1 − α2 , −1, 0]. Now we
+use the formulas (4) (where instead of α4 we put 1 − α2 , instead of α5 we put
+−1). Setting u = −1, v = α2 , ǫ = 1, we have u2 + α5 v 2 = 1 − α22 6= 0, and
+u2 − uvα4 + v 2 α2 α5 = (1 − α2 )(1 + α2 )2 6= 0, and α′2 = 0, α′4 = 1, showing that α
+is conjugate to [1, 0, 0, 1, −1, 0].
+    Suppose α, α′ are conjugate. By Lemma 6.6, there is a ν ∈ F ∗ such that α5 =
+  2 ′
+ν α5 , and moreover, α′ is conjugate to [1, α′2 , 0, να′4 , α5 , α′6 ]. By (5) this implies
+                                                                                          2
+that ν 2 σ(α′ )2 + α5 = Ψ2 (σ(α)2 + α5 ). The denominator of Ψ is (u(α2 −1)+vα   α2 −1
+                                                                                       4)
+                                                                                            .
+Hence it is zero if and only if u = vσ(α). But then u2 + α5 v 2 = 0. The conclusion
+is that necessarily ν 2 σ(α′ )2 = −α5 , or equivalently, σ(α′ )2 = −α′5 . The converse is
+obvious, as σ(α′ )2 = −α′5 implies that α′ is conjugate to [1, 0, 0, 1, −1, 0] as well. 
+
+Lemma 6.11. Suppose that the characteristic of F is not 2. Let α, α′ ∈ W c be
+                                                            2
+                 ′                              ′
+such that α5 = α5 . Suppose that σ(α) = σ(α ) and σ(α) 6= −α5 . Then α, α′ are
+conjugate if and only if α′2 = α2 , α′4 = α4 or α′2 = α−1    ′       −1
+                                                       2 , α4 = −α4 α2 .
+
+Proof. If α, α′ are conjugate, then there are u, v ∈ F with u2 + α5 v 2 6= 0, u2 −
+uvα4 + v 2 α2 α5 6= 0 and (4). Write σ = σ(α), σ ′ = σ(α′ ). If ǫ = 1 then σ ′ = σ
+amounts to uv(σ 2 + α5 ) = 0 so that uv = 0. If u = 0 then α′2 = α−1            ′
+                                                                          2 , α4 =
+      −1                   ′         ′                                ′
+−α4 α2 . If v = 0 then α2 = α2 , α4 = α4 . If ǫ = −1 then σ = σ is equivalent
+to (α4 u + α5 (1 − α2 )v)(α4 v − (1 − α2 )u) = 0. If the first factor vanishes then
+v = −α−1              ′         ′                                          ′
+        5 σu, and α2 = α2 , α4 = α4 . If the second factor is zero then α2 = α2 ,
+                                                                                  −1
+  ′         −1
+α4 = −α4 α2 .                                                                      
+
+Lemma 6.12. Suppose that the characteristic of F is not 2. Let α, α′ ∈ W      c and
+                                               2            ′ 2
+                   ′        ′                                         ′
+write σ = σ(α), σ = σ(α ). Suppose that σ 6= −α5 , (σ ) 6= −α5 . If α, α′ are
+conjugate, then there are ϕ, ν ∈ F ∗ with (σ ′ )2 + α′5 = ϕ2 (σ 2 + α5 ), α5 = ν 2 α′5 .
+Conversely, suppose that these conditions are satisfied, set ψ = νϕ, let ω1 = ±1 be
+                     2ψ
+such that ψ − ω1 6= 1−α 2
+                          , and set
+                        ψ(1 + α2 ) − ω1 (1 − α2 )
+                 γ2 =                             and γ4 = νσ ′ (1 − γ2 ).
+                        ψ(1 + α2 ) + ω1 (1 − α2 )
+Then α, α′ are conjugate if and only if α′2 = γ2 , να′4 = γ4 , or α′2 = γ2−1 , να′4 =
+−γ4 γ2−1 .
+Proof. Suppose that α, α′ are conjugate. By Lemma 6.6 there is a ν ∈ F ∗ with
+α5 = ν 2 α′5 , and α′ is conjugate to [1, α′2 , 0, να′4 , α5 , α′6 ]. So also α is conjugate to
+16                                    WILLEM A. DE GRAAF
+
+
+this point. By (5) there is a ψ ∈ F ∗ with ν 2 (σ ′ )2 + α5 = ψ 2 (σ 2 + α5 ). Dividing by
+ν 2 we see that (σ ′ )2 + α′5 = ϕ2 (σ 2 + α5 ) with ϕ = ψ/ν.
+    For the converse, define ω1 as in the statement of the lemma. Set τ = νσ ′ . Then
+  2
+τ + α5 = ψ 2 (σ 2 + α5 ).
+    Suppose that ψ = ω1 . Then τ = ±σ. If both are zero, then α′ is conjugate to
+[1, α′2 , 0, 0, α5 , α′6 ]. Furthermore, α = [1, α2 , 0, 0, α5 , α6 ] and γ2 = α2 , γ4 = 0. So
+Lemma 6.11 finishes the proof in this case.
+    If ψ 6= ω1 or both σ, τ are nonzero, then there is an ω2 = ±1 such that
+ω1 ψ(ω2 τ σ − α5 ) 6= −τ 2 − α5 . Set u = ω2 τ + ω1 ψσ, v = ω1 ψ − 1. After some
+manipulation it is seen that
+           u2 − 2uvσ − α5 v 2 = 2ω1 ψ −1 (τ 2 + ω1 ω2 τ ψσ − ω1 α5 ψ + α5 )
+                    u2 + α5 v 2 = 2(τ 2 + ω1 ω2 τ ψσ − ω1 α5 ψ + α5 )
+         u2 − α4 uv + α2 α5 v 2 = 12 ψ −1 (u2 + α5 v 2 )(2ψ − (ψ − ω1 )(1 − α2 ))
+         α2 u2 + α4 uv + α5 v 2 = 12 ψ −1 (u2 + α5 v 2 )(2α2 ψ + (ψ − ω1 )(1 − α2 )).
+In particular we see that u2 + α5 v 2 6= 0 by the choice of ω2 . So these u, v define an
+element φ of Aut(A2,1 ). By the choice of ω1 we see that u2 − α4 uv + α2 α5 v 2 6= 0.
+Write γ = φ(α). Then γ2 , γ4 are given by the right hand sides of (4), and γ1 = 1,
+γ3 = 0, γ5 = α5 . Secondly, γ2 is given as in the statement of the lemma. Thirdly,
+the factor Ψ in (5) is equal to −ω1 ψ. Hence σ(γ)2 + α5 = ψ 2 (σ 2 + α5 ) = τ 2 + α5 ,
+so that σ(γ) = ±τ . By choosing ǫ in (4) we can force σ(γ) = τ . This ensures that
+γ4 = νσ ′ (1 − γ2 ). Furthermore, γ2 6= 1 as otherwise ω1 = 0, so we have γ ∈ W   c . By
+                ′                         ′      ′                              ′
+Lemma 6.6, α is conjugate to δ = [1, α2 , 0, να4 , α5 , δ6 ]. We have σ(δ) = νσ . Since
+α, α′ are conjugate if and only if γ, δ are, Lemma 6.11 finishes the proof.            
+Remark 6.13. If both choices of ω1 = ±1 are possible then it does not matter
+which one is chosen. Indeed, if ω1 = 1 yields γ2 , γ4 , then ω1 = −1 yields γ2−1 ,
+−γ4 γ2−1 .
+                                                                   c and write
+Lemma 6.14. Suppose that the characteristic of F is 2. Let α, α′ ∈ W
+           ′     ′
+σ = σ(α), σ = σ(α ). Define
+                           σuv + α5 v 2
+                  Hα = {                | u, v ∈ F and u2 + α5 v 2 6= 0}.
+                            u2 + α5 v 2
+Then Hα is a subgroup of the additive group of F . Moreover, α, α′ are conjugate
+if and only if there is a ν ∈ F ∗ with α5 = ν 2 α′5 , σ = νσ ′ and a h ∈ Hα such that
+   1      1
+1+α′ = 1+α2 + h.
+     2
+
+Proof. By direct computation it is verified that Hα is a subgroup of F . Suppose
+that α, α′ are conjugate. By Lemma 6.6 there is a ν ∈ F ∗ with α5 = ν 2 α′5 and
+α′ is conjugate to δ = [1, α′2 , 0, να′4 , α5 , δ6 ]. Let α be conjugate to γ where γ2 , γ4
+are the right hand sides of (4), and γ1 = 1, γ3 = 0, γ5 = α5 . Because α, α′ are
+conjugate, u, v can be chosen such that γ = δ. Since the characteristic is 2, the Ψ
+of (5) is 1. Hence, by the same equation, σ(α) = σ(γ) = σ(δ) = νσ ′ .
+   Now suppose that a ν satisfying the given conditions exists. Let δ, γ be as above.
+If α, α′ are conjugate, u, v can be chosen such that γ = δ. But
+             1      u2 + uvα4 + v 2 α2 α5      1        1     σuv + α5 v 2
+                  =                       ·        =        +              .
+           1 + γ2        u2 + α5 v 2        1 + α2   1 + α2    u2 + α5 v 2
+                                                                                           2
+                                                          1       1
+Conversely, if u, v ∈ F exist with u2 + α5 v 2 6= 0 and 1+α ′ = 1+α
+                                                                    2
+                                                                      + σuv+α  5v
+                                                                         u2 +α5 v 2 ,
+                                                                    2
+                                          1
+then u2 + uvα4 + v 2 α2 α5 6= 0 because 1+α ′ 6= 0. So we can define φ with these
+                                                 2
+                          1       1            ′                 γ4
+u, v and γ = φ(α). Then 1+α ′ = 1+γ , so γ2 = α2 . Furthermore, 1+γ
+                                    2                               2
+                                                                      = σ(γ) =
+                                  2
+  CLASSIFICATION OF NILPOTENT ASSOCIATIVE ALGEBRAS OF SMALL DIMENSION 17
+
+                             να′
+σ(α) = νσ ′ = σ(δ) = 1+α4′ . Hence γ4 = να′4 . It is seen that α is conjugate to δ,
+                         2
+and therefore to α′ .                                                            
+
+                      7. The classification over specific fields
+   Here we give complete and irredundant lists of the 4-dimensional nilpotent asso-
+ciative algebras over finite fields and over R. We comment on the classification over
+algebraically closed fields (where we can get an explicit list for example if F = C)
+and over Q (where we cannot obtain a fully explicit list).
+
+7.1. Finite fields of odd characteristic. In this section F is a finite field of odd
+characteristic.
+Lemma 7.1. There are non-squares ξ ∈ F such that ξ − 1 is a square.
+Proof. Let p be the characteristic of F . Suppose that there are i with 1 < i ≤ p − 1
+that are non-squares. Then let ξ be the minimal such i. On the other hand, if there
+are no such i, then −1 = p − 1 is a square. Let η ∈ F be a primitive element. If
+η − 1 is a square then we can take ξ = η. If η − 1 is not a square then η − 1 = η 2k+1
+and η −1 − 1 = −η 2k is a square, so ξ = η −1 does the job.                         
+
+Lemma 7.2. There are non-squares ξ ∈ F such that 1 − ξ is a square, unless
+|F | = 3 where there is no such ξ.
+Proof. Suppose that −1 is a square. Let ξ ∈ F be a non-square such that ξ − 1 is
+a square (previous lemma). Then 1 − ξ = −(ξ − 1) is a square as well.
+   Suppose that −1 is not a square. If 2 is a square then take ξ = −1. So suppose
+that 2 is not a square. Suppose also that the characteristic is not 3. If 3 is not a
+square then we can take ξ = 3 as −2 is a square. So suppose that 3 is a square.
+But then −3 is not a square and 1 − (−3) = 4 is a square.
+   There remains the case where the characteristic is 3 and −1 = 2 is not a square.
+Suppose that F is such that there is no non-square ξ such that 1 − ξ is a square.
+Let f : F → F be the map with f (α) = 1 − α. Let S be the set of squares in F ,
+except 0, 1. Let N be the set of non-squares in F , except −1. Suppose that |F | > 3
+so that S, N are non-empty. Then f maps N to N , and hence also S to S. If ζ ∈ S
+is such that 1 + ζ ∈ S, then we ξ = −ζ is not a square with 1 − ξ a square. So
+under our assumption such ζ do not exist. Define g : F → F , g(α) = 1 + α. Then
+g maps S to N , and hence N to S. Let ζ ∈ N . Then 1 − ζ ∈ N , 1 + ζ ∈ S. But
+then ζ 2 ∈ S and f (ζ 2 ) = (1 − ζ)(1 + ζ) ∈ N , which is a contradiction.        
+
+Proposition 7.3. Let η be a primitive element of F . Let ξ, ζ ∈ F be non-squares
+such that ξ − 1, 1 − ζ are squares. Fix σξ , σζ ∈ F such that σξ2 = ξ − 1, σζ2 = 1 − ζ.
+Let A be a maximal subset of F with 0 ∈ A, ±1 6∈ A, if α ∈ A, α 6= 0 then α−1 6∈ A.
+Then
+  A4,1 , A4,2 , Aδ4,3 (δ = 1, η), Aδ4,4 (δ ∈ F ), A4,5 , A4,6 , A4,7 , A1,1    1,β              1
+                                                                        4,8 , A4,9 (β ∈ F, β 6= 4 ),
+         1        1
+    1,       η,
+  A4,94 , A4,94 , A04,10 , A4,11 , A4,12 , A4,13 , A4,14 , A4,15 , A4,16 , Aδ4,18 (δ = 0, 1, η), A4,20
+                                                                               α,σ (1−α),1
+  Aδ4,21 (δ ∈ F, δ 6= −1), Aδ4,23 (δ = 1, η), A4,24 , Aα,0,1             ξ
+                                                       4,25 (α ∈ A), A4,25                   (α ∈ A),
+   α,σ (1−α),ζ
+  A4,25ζ       (α ∈ A), Aα,0,ξ
+                         4,25 (α ∈ A)
+
+is the list of 4-dimensional nilpotent associative algebras (up to isomorphism) if
+|F | > 3. If |F | = 3 then the list is obtained from the above one by adding A4,22 and
+           α,σ (1−α),ζ
+erasing A4,25ζ          (which is just one algebra in this case).
+18                                     WILLEM A. DE GRAAF
+
+
+Proof. The bulk of the list follows directly from the list in Section 3. We consider
+the cases where there is something to do.
+    Consider the algebra A3,1 with basis a, b, c. Then Aα,β        4,8 is the 1-dimensional
+central extension of A3,1 corresponding to the cocycle θα,β = ∆a,a + α∆b,b + β∆c,c .
+If we replace a, b, c by a′ = δ1 a, b′ = δ2 b, c′ = δ3 c then the coefficients of ∆a,a , ∆b,b ,
+∆c,c are multiplied by δ12 , δ22 , δ32 respectively. Furthermore, multiplying θα,β by a
+nonzero scalar leads to an isomorphic algebra. By these operations we can reduce
+to considering two cocycles: θ1,1 , θ1,η . By [12], 62:1 quadratic forms over F are
+universal, so there exist a31 , a32 ∈ F with a231 + a232 = η. Now set a′ = a32 b + a31 c,
+b′ = −a31 b + a32 c, c′ = ηa. Note that they are linearly independent as a231 + a232 =
+η 6= 0. Then we get that θ1,1 = η∆a′ ,a′ + η∆b′ ,b′ + η 2 ∆c′ ,c′ . We see that after
+                                                                                          1,1
+dividing by η we get θ1,η . Hence of the algebras Aα,β    4,6 there remains only one: A4,6 .
+    As noted in Section 6.1, Aα,β     ∼ γ,δ
+                                 4,9 = A4,9 if and only if β = δ and there are x, y ∈ F
+                                           1
+with x2 + (4β − 1)y 2 = 4 α  γ . If β 6= 4 then this equation has a solution because
+quadratic forms are universal. However, if β = 41 then the algebras are isomorphic
+only if α is a square times γ.
+    Consider the algebras Aα,β,γ                     β
+                              4,25 and set σ = 1−α . These split into two classes: the
+first has γ equal to a fixed square (for example 1), the second has γ equal to a
+fixed non-square (for example ξ or ζ). Each class again splits into two: the first
+has σ 2 + γ equal to a fixed square (for example 1), and the second has σ 2 + γ equal
+to a fixed non-square. This leads to the listed algebras.
+                                                               α,σ (1−α),ζ
+    If |F | = 3 then the algebra A4,22 is added, but A4,25ζ                is erased because
+there are no non-squares ζ ∈ F such that 1 − ζ is a square.                                 
+Corollary 7.4. The number of isomorphism classes of 4-dimensional nilpotent
+associative algebras over F is 5q + 20, where q = |F |.
+7.2. Finite fields of even characteristic. In this section F is a finite field of
+even characteristic.
+Lemma 7.5. Let σ ∈ F and set
+                                                 2
+                                Hσ = { σuv+v
+                                        u2 +v 2 | u, v ∈ F, u 6= v}.
+Then Hσ is an additive subgroup of F . Its index in F is 1 if σ = 0, 1, and it is 2
+otherwise.
+Proof. It is straightforward to see that Hσ = F if σ = 0, 1. So suppose that σ 6= 0, 1.
+Define G = {(u, v) ∈ F × F | u 6= v}. Then G is a group with group operation
+(u1 , v1 )+(u2 , v2 ) = (u1 u2 +v1 v2 , u1 v2 +v1 u2 ). (Indeed, the neutral element is (1, 0),
+the inverse of (u, 0) is (u−1 , 0), the inverse of (u, v) is (u′ , v ′ ) with v ′ = (u2 v −1 +v)−1 ,
+                                                                                               2
+u′ = uv −1 v ′ if v 6= 0.) Furthermore, τ : G → Hσ given by τ (u, v) = σuv+v            u2 +v 2 is a
+surjective group homomorphism. Its kernel is {(u, 0) | u 6= 0} ∪ {(u, σu) | u 6= 0},
+which has 2(q − 1) elements (q = |F |). Now |G| = q 2 − q, so Hσ , being the image
+of τ , has 12 q elements.                                                                         
+Proposition 7.6. Let γ0 lie outside the additive subgroup {t2 + t | t ∈ F } of F .
+For σ ∈ F \ 0, 1, fix ησ outside Hσ . Then
+A4,1 , A4,2 , A14,3 , Aδ4,4 (δ ∈ F ), A4,5 , A4,6 , A1,1    1,β            α
+                                                     4,8 , A4,9 (β ∈ F ), A4,10 (α = 0, γ0 ), A4,11 ,
+
+A4,12 , A4,13 , A4,14 , A4,15 , A4,16 , Aδ4,17 (δ = 0, γ0 )A14,18 , Aδ4,19 (δ = 0, γ0 ), A4,20 ,
+                                                                                   −1
+                                                                         1+η −1 ,σησ  ,1
+Aδ4,21 (δ ∈ F, δ 6= 1), A0,0,1   0,1,1   0,σ,1
+                         4,26 , A4,26 , A4,26 (σ ∈ F \ {0, 1}), A4,26
+                                                                     σ
+                                                                                           (σ ∈ F \ {0, 1}).
+is the list of 4-dimensional nilpotent associative algebras over F (up to isomor-
+phism).
+   CLASSIFICATION OF NILPOTENT ASSOCIATIVE ALGEBRAS OF SMALL DIMENSION 19
+
+
+Proof. We only have to comment on the enumeration of the algebras Aα,β,γ
+                                                                   4,26 . Ob-
+                                                                                    ′   ′
+viously we may assume that γ = 1. Then Aα,β,1                  α ,β ,1
+                                        4,26 is isomorphic to A4,26    if and
+                                               ′
+                            β           β          1     1
+only if σ = σ ′ (where σ = 1+α , σ ′ = 1+α′ ) and 1+α = 1+α′ + h for some h ∈ Hσ
+
+(notation as in Lemma 7.5). By that lemma, for σ = 0, 1 we have only one algebra
+       1
+with 1+α  = 1 and β = σ. For the other values of σ we get two algebras, one with
+  1                                   1
+1+α = 1 and β = σ, and one with 1+α = ησ and β = σ(1 + α).                     
+Corollary 7.7. The number of isomorphism classes of 4-dimensional nilpotent
+associative algebras over F is 5q + 17, where q = |F |.
+7.3. The classification over R.
+Proposition 7.8. Let F = R. Then
+A4,1 , A4,2 , Aδ4,3 (δ = ±1), Aδ4,4 (δ ∈ F ), A4,5 , A4,6 , A4,7 , A1,β            1,β
+                                                                    4,8 (β = ±1), A4,9 (β ∈ F ),
+
+A−1,β            1     0                                                       δ
+ 4,9 (β ∈ F, β ≥ 4 ), A4,10 , A4,11 , A4,12 , A4,13 , A4,14 , A4,15 , A4,16 , A4,18 (δ = 0, ±1),
+
+A4,20 Aδ4,21 (δ ∈ F, δ 6= −1), Aδ4,23 (δ = ±1), A4,24 , Aα,0,γ
+                                                         4,25 (α ∈ (−1, 1), γ = ±1),
+    √
+  α, 2(1−α),−1
+A4,25            (α ∈ (−1, 1)).
+is the list of 4-dimensional nilpotent associative algebras (up to isomorphism) over
+F.
+Proof. For the enumeration of Aα,β 4,8 , use [8], Chaper V, Section 9. As remarked
+in Section 6.1, Aα,β ∼
+                     =   Aγ,δ
+                               if and   only if β = δ and there are x, y ∈ F with
+                 4,9      4,9
+  2           2    α          1
+x + (4β − 1)y = 4 γ . If β < 4 then this equation always has a solution. So in this
+case we have one algebra, A1,β                1
+                                4,9 . If β > 4 , then the equation has a solution if and
+only if α, γ have the same sign. So we obtain two algebras, A1,β           −1,β
+                                                                    4,9 , A4,9 .
+   For the algebras A4,25 we remark that we may assume that γ = ±1 and σ 2 + γ =
+                                                                                ′
+±1. If σ 2 + γ = γ then σ = 0, implying β = 0. We have that Aα,0,γ         ∼ α ,0,γ
+                                                                    4,25 = A4,25 if and
+only if α = α′ , or α = (α′ )−1 . It follows that by restricting α to the interval (−1, 1)
+we obtain the list of non-isomorphic algebras Aα,0,γ                            2
+                                                      4,25 . If γ = −1 and σ + γ = 1
+                                   √
+then we may assume
+                √      that σ = 2. Then again we restrict α to the interval (−1, 1),
+and have β = 2(1 − α).                                                                  
+7.4. Algebraically closed fields. Over algebraically closed fields the enumeration
+of the algebras is straightforward (and we leave it to the reader). We remark that
+if the characteristic is not 2, then the algebras Aα,β,γ                           α,0,1
+                                                      4,25 are enumerated as A4,25 ,
+where α runs through a maximal subset A of F not containing 1, −1 and such that
+for τ ∈ A, we do not have τ −1 ∈ A. If F = C, then for A we can take the unit
+circle with the part of the boundary lying in the upper half plane included.
+    If the characteristic is 2, then the group Hα,β,γ is all of F , and we may assume
+that α = β = 0, γ = 1. So here the class A4,26 reduces to one algebra, A0,0,1
+                                                                            4,26 .
+
+7.5. The classification over Q. Over Q we are not able to obtain a very explicit
+classification. However, we are able to solve the isomorphism problem. In most
+cases it is enough to decide whether a given rational number is a square. Decid-
+ing whether Aα,β    ∼ γ,δ
+                4,8 =A4,8 is,
+                             
+                                 by Lemma 6.1, equivalent to deciding whether the
+                                         
+                      −α,−β        −γ,−δ
+quaternion algebras     Q      ,     Q     are isomorphic. The latter question can be
+decided by computing the sets of places of ramification of the quaternion algebras
+(see [19], Theorem 3.1). Deciding whether Aα,β        ∼ γ,δ
+                                                  4,9 = A4,9 boils down to checking
+whether β = δ and whether the curve x2 + (4β − 1)y 2 = 4 αγ has a point over Q; the
+latter can be done using the methods of [17].
+20                                WILLEM A. DE GRAAF
+
+
+                            8. The isomorphism problem
+   Given a nilpotent associative algebra of dimension 4, it is possible to follow the
+steps in the proof of the classification to obtain the element of the list of Section 3
+to which the given algebra is isomorphic. We illustrate this in an example. Let
+                             A = ha, b, c, d | a2 = c, b2 = di
+(so A is isomorphic to the direct sum of two copies of A2,2 ). Then A is a 2-
+dimensional central extension of A2,1 , so we are in the situation of Section 6.4.
+Using the notation in that section we have θ1 = ( 10 00 ), θ2 = ( 00 01 ). So by (2) A
+corresponds to the point a1 = [0, 0, 1, 0, 0, 0]. We first conjugate this to a point
+with first coordinate nonzero. According to the proof of Lemma 6.2 we can choose
+u = v = y = 1, x = 0 and see that a1 is conjugate to a2 = [1, 1, 1, 0, 0, 0]. If
+the characteristic is 2 then we are done (Lemma 6.3), and conclude that A is
+isomorphic to A04,17 . If the characteristic is not 2 then according to the proof of
+Lemma 6.3 we can choose u = y = 1, v = 0, x = − 12 and get that a2 is conjugate to
+a3 = [1, 1, 0, 0, − 41 , − 41 ]. By Lemma 6.9, a3 is conjugate to [1, 1, 0, 0, −1, −1], which
+corresponds to the algebra A−1       4,23 .
+
+
+                                      References
+ [1] Wieb Bosma, John Cannon, and Catherine Playoust. The Magma algebra system. I. The user
+     language. J. Symbolic Comput., 24(3-4):235–265, 1997. Computational algebra and number
+     theory (London, 1993).
+ [2] David A. Cox, John Little, and Donal O’Shea. Ideals, varieties, and algorithms. Under-
+     graduate Texts in Mathematics. Springer, Cham, fourth edition, 2015. An introduction to
+     computational algebraic geometry and commutative algebra.
+ [3] Bettina Eick and Tobias Moede. ccalgs - version 1.0. a GAP package, 2015.
+     (\protect\vrule width0pt\protect\href{http://www.icm.tu-bs.de/\string~tobmoede/ccalgs/}{http://www.icm.tu-bs.
+ [4] Bettina Eick and Tobias Moede. Nilpotent associative algebras and coclass theory. J. Algebra,
+     434:249–260, 2015.
+ [5] The GAP Group. GAP – Groups, Algorithms, and Programming, Version 4.8.5, 2016.
+ [6] Willem A. de Graaf. Classification of 6-dimensional nilpotent Lie algebras over fields of char-
+     acteristic not 2. J. Algebra, 309(2):640–653, 2007.
+ [7] O. C. Hazlett. On the Classification and Invariantive Characterization of Nilpotent Algebras.
+     Amer. J. Math., 38(2):109–138, 1916.
+ [8] Nathan Jacobson. Lectures in abstract algebra. Springer-Verlag, New York, 1975. Volume II:
+     Linear algebra, Reprint of the 1953 edition [Van Nostrand, Toronto, Ont.], Graduate Texts
+     in Mathematics, No. 31.
+ [9] Robert L. Kruse and David T. Price. Nilpotent rings. Gordon and Breach Science Publishers,
+     New York-London-Paris, 1969.
+[10] Guerino Mazzola. The algebraic and geometric classification of associative algebras of dimen-
+     sion five. Manuscripta Math., 27(1):81–101, 1979.
+[11] Guerino Mazzola. Generic finite schemes and Hochschild cocycles. Comment. Math. Helv.,
+     55(2):267–293, 1980.
+[12] O. Timothy O’Meara. Introduction to quadratic forms. Classics in Mathematics. Springer-
+     Verlag, Berlin, 2000. Reprint of the 1973 edition.
+[13] Benjamin Peirce. Linear Associative Algebra. Amer. J. Math., 4(1-4):97–229, 1881.
+[14] R. S. Pierce. Associative Algebras. Springer-Verlag, New York, Heidelberg, Berlin, 1982.
+[15] Bjorn Poonen. Isomorphism types of commutative algebras of finite rank over an algebraically
+     closed field. In Computational arithmetic geometry, volume 463 of Contemp. Math., pages
+     111–120. Amer. Math. Soc., Providence, RI, 2008.
+[16] Igor R. Shafarevich. Basic Algebraic Geometry 1. Springer-Verlag, Heidelberg, New York,
+     1994.
+[17] Denis Simon. Solving quadratic equations using reduced unimodular quadratic forms. Math.
+     Comp., 74(251):1531–1543, 2005.
+[18] Tor Skjelbred and Terje Sund. Sur la classification des algèbres de Lie nilpotentes. C. R.
+     Acad. Sci. Paris Sér. A-B, 286(5), 1978.
+[19] Marie-France Vignéras. Arithmétique des algèbres de quaternions, volume 800 of Lecture
+     Notes in Mathematics. Springer, Berlin, 1980.
+CLASSIFICATION OF NILPOTENT ASSOCIATIVE ALGEBRAS OF SMALL DIMENSION 21
+
+
+Dipartimento di Matematica, Università di Trento, Italy
+

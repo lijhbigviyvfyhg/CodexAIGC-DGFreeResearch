@@ -1,0 +1,506 @@
+{
+  "schema_version": "1.0",
+  "status": "PASS",
+  "scope": "minimal profile (1,1,r), arbitrary characteristic via integral DG, Laurent-gamma, and restricted A-infinity identities",
+  "convention": "dz=tau+a z+(-1)^(r+1) z c; a and c dualize to ordered algebra characters",
+  "coordinate_convention": "passive z'=gamma z+h gives tau_coord'=gamma tau-delta h; active phi gives tau_target=gamma^-1(tau+delta h)",
+  "ainfinity_convention": "Keller unsuspended cohomological convention: deg(m_n)=2-n, deg(F_n)=1-n; Stasheff sign (-1)^(p+s t); morphism right sign theta=sum_(j=1)^(q-1)(q-j)(i_j-1); F_r=h gives tau' o phi^(tensor r+1)=gamma tau-delta h",
+  "cases": [
+    {
+      "r": 2,
+      "hochschild_degree": 3,
+      "right_z_sign_in_dz": -1,
+      "word_dimensions_A0_to_A_rplus2": [
+        1,
+        2,
+        5,
+        12,
+        29
+      ],
+      "all_candidate_dimension": 22,
+      "minimal_candidate_dimension": 20,
+      "natural_coefficient_slots": 53,
+      "symbolically_nonzero_target_slots": {
+        "d2x": 8,
+        "d2y": 8,
+        "d2z": 24
+      },
+      "symbolically_nonzero_target_slot_total": 40,
+      "literal_d2_matches_coassociativity_group_like_minus_delta": true,
+      "z_translation_matches_minus_hochschild_coboundary": true,
+      "passive_zprime_matches_gamma_tau_minus_delta_h": true,
+      "active_DG_isomorphism_matches_gamma_inverse_tau_plus_delta_h": true,
+      "ainfinity_m_rplus1_degree": -1,
+      "ainfinity_e_degree": -1,
+      "ainfinity_f_r_degree": -1,
+      "ainfinity_degree_allowed_operation_supports_before_minimality": [
+        [
+          1,
+          1,
+          "B"
+        ],
+        [
+          2,
+          0,
+          "B"
+        ],
+        [
+          2,
+          1,
+          "L"
+        ],
+        [
+          3,
+          0,
+          "L"
+        ]
+      ],
+      "ainfinity_degree_allows_m1_L_to_B_before_minimality": true,
+      "ainfinity_minimal_m1_is_zero": true,
+      "ainfinity_degree_allowed_morphism_supports": [
+        [
+          1,
+          0,
+          "B"
+        ],
+        [
+          1,
+          1,
+          "L"
+        ],
+        [
+          2,
+          0,
+          "L"
+        ]
+      ],
+      "ainfinity_stasheff_rplus2_matches_minus_delta_tau": true,
+      "ainfinity_m_rplus1_self_composition_nonzero_terms": 0,
+      "ainfinity_keller_f_r_h_gives_tauprime_phi_tensor_equals_gamma_tau_minus_delta_h": true
+    },
+    {
+      "r": 3,
+      "hochschild_degree": 4,
+      "right_z_sign_in_dz": 1,
+      "word_dimensions_A0_to_A_rplus2": [
+        1,
+        2,
+        4,
+        9,
+        20,
+        44
+      ],
+      "all_candidate_dimension": 28,
+      "minimal_candidate_dimension": 28,
+      "natural_coefficient_slots": 62,
+      "symbolically_nonzero_target_slots": {
+        "d2x": 8,
+        "d2y": 8,
+        "d2z": 40
+      },
+      "symbolically_nonzero_target_slot_total": 56,
+      "literal_d2_matches_coassociativity_group_like_minus_delta": true,
+      "z_translation_matches_minus_hochschild_coboundary": true,
+      "passive_zprime_matches_gamma_tau_minus_delta_h": true,
+      "active_DG_isomorphism_matches_gamma_inverse_tau_plus_delta_h": true,
+      "ainfinity_m_rplus1_degree": -2,
+      "ainfinity_e_degree": -2,
+      "ainfinity_f_r_degree": -2,
+      "ainfinity_degree_allowed_operation_supports_before_minimality": [
+        [
+          2,
+          0,
+          "B"
+        ],
+        [
+          2,
+          1,
+          "L"
+        ],
+        [
+          4,
+          0,
+          "L"
+        ]
+      ],
+      "ainfinity_degree_allows_m1_L_to_B_before_minimality": false,
+      "ainfinity_minimal_m1_is_zero": true,
+      "ainfinity_degree_allowed_morphism_supports": [
+        [
+          1,
+          0,
+          "B"
+        ],
+        [
+          1,
+          1,
+          "L"
+        ],
+        [
+          3,
+          0,
+          "L"
+        ]
+      ],
+      "ainfinity_stasheff_rplus2_matches_minus_delta_tau": true,
+      "ainfinity_m_rplus1_self_composition_nonzero_terms": 0,
+      "ainfinity_keller_f_r_h_gives_tauprime_phi_tensor_equals_gamma_tau_minus_delta_h": true
+    },
+    {
+      "r": 4,
+      "hochschild_degree": 5,
+      "right_z_sign_in_dz": -1,
+      "word_dimensions_A0_to_A_rplus2": [
+        1,
+        2,
+        4,
+        8,
+        17,
+        36,
+        76
+      ],
+      "all_candidate_dimension": 44,
+      "minimal_candidate_dimension": 44,
+      "natural_coefficient_slots": 92,
+      "symbolically_nonzero_target_slots": {
+        "d2x": 8,
+        "d2y": 8,
+        "d2z": 72
+      },
+      "symbolically_nonzero_target_slot_total": 88,
+      "literal_d2_matches_coassociativity_group_like_minus_delta": true,
+      "z_translation_matches_minus_hochschild_coboundary": true,
+      "passive_zprime_matches_gamma_tau_minus_delta_h": true,
+      "active_DG_isomorphism_matches_gamma_inverse_tau_plus_delta_h": true,
+      "ainfinity_m_rplus1_degree": -3,
+      "ainfinity_e_degree": -3,
+      "ainfinity_f_r_degree": -3,
+      "ainfinity_degree_allowed_operation_supports_before_minimality": [
+        [
+          2,
+          0,
+          "B"
+        ],
+        [
+          2,
+          1,
+          "L"
+        ],
+        [
+          5,
+          0,
+          "L"
+        ]
+      ],
+      "ainfinity_degree_allows_m1_L_to_B_before_minimality": false,
+      "ainfinity_minimal_m1_is_zero": true,
+      "ainfinity_degree_allowed_morphism_supports": [
+        [
+          1,
+          0,
+          "B"
+        ],
+        [
+          1,
+          1,
+          "L"
+        ],
+        [
+          4,
+          0,
+          "L"
+        ]
+      ],
+      "ainfinity_stasheff_rplus2_matches_minus_delta_tau": true,
+      "ainfinity_m_rplus1_self_composition_nonzero_terms": 0,
+      "ainfinity_keller_f_r_h_gives_tauprime_phi_tensor_equals_gamma_tau_minus_delta_h": true
+    },
+    {
+      "r": 5,
+      "hochschild_degree": 6,
+      "right_z_sign_in_dz": 1,
+      "word_dimensions_A0_to_A_rplus2": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        33,
+        68,
+        140
+      ],
+      "all_candidate_dimension": 76,
+      "minimal_candidate_dimension": 76,
+      "natural_coefficient_slots": 156,
+      "symbolically_nonzero_target_slots": {
+        "d2x": 8,
+        "d2y": 8,
+        "d2z": 136
+      },
+      "symbolically_nonzero_target_slot_total": 152,
+      "literal_d2_matches_coassociativity_group_like_minus_delta": true,
+      "z_translation_matches_minus_hochschild_coboundary": true,
+      "passive_zprime_matches_gamma_tau_minus_delta_h": true,
+      "active_DG_isomorphism_matches_gamma_inverse_tau_plus_delta_h": true,
+      "ainfinity_m_rplus1_degree": -4,
+      "ainfinity_e_degree": -4,
+      "ainfinity_f_r_degree": -4,
+      "ainfinity_degree_allowed_operation_supports_before_minimality": [
+        [
+          2,
+          0,
+          "B"
+        ],
+        [
+          2,
+          1,
+          "L"
+        ],
+        [
+          6,
+          0,
+          "L"
+        ]
+      ],
+      "ainfinity_degree_allows_m1_L_to_B_before_minimality": false,
+      "ainfinity_minimal_m1_is_zero": true,
+      "ainfinity_degree_allowed_morphism_supports": [
+        [
+          1,
+          0,
+          "B"
+        ],
+        [
+          1,
+          1,
+          "L"
+        ],
+        [
+          5,
+          0,
+          "L"
+        ]
+      ],
+      "ainfinity_stasheff_rplus2_matches_minus_delta_tau": true,
+      "ainfinity_m_rplus1_self_composition_nonzero_terms": 0,
+      "ainfinity_keller_f_r_h_gives_tauprime_phi_tensor_equals_gamma_tau_minus_delta_h": true
+    },
+    {
+      "r": 6,
+      "hochschild_degree": 7,
+      "right_z_sign_in_dz": -1,
+      "word_dimensions_A0_to_A_rplus2": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        65,
+        132,
+        268
+      ],
+      "all_candidate_dimension": 140,
+      "minimal_candidate_dimension": 140,
+      "natural_coefficient_slots": 284,
+      "symbolically_nonzero_target_slots": {
+        "d2x": 8,
+        "d2y": 8,
+        "d2z": 264
+      },
+      "symbolically_nonzero_target_slot_total": 280,
+      "literal_d2_matches_coassociativity_group_like_minus_delta": true,
+      "z_translation_matches_minus_hochschild_coboundary": true,
+      "passive_zprime_matches_gamma_tau_minus_delta_h": true,
+      "active_DG_isomorphism_matches_gamma_inverse_tau_plus_delta_h": true,
+      "ainfinity_m_rplus1_degree": -5,
+      "ainfinity_e_degree": -5,
+      "ainfinity_f_r_degree": -5,
+      "ainfinity_degree_allowed_operation_supports_before_minimality": [
+        [
+          2,
+          0,
+          "B"
+        ],
+        [
+          2,
+          1,
+          "L"
+        ],
+        [
+          7,
+          0,
+          "L"
+        ]
+      ],
+      "ainfinity_degree_allows_m1_L_to_B_before_minimality": false,
+      "ainfinity_minimal_m1_is_zero": true,
+      "ainfinity_degree_allowed_morphism_supports": [
+        [
+          1,
+          0,
+          "B"
+        ],
+        [
+          1,
+          1,
+          "L"
+        ],
+        [
+          6,
+          0,
+          "L"
+        ]
+      ],
+      "ainfinity_stasheff_rplus2_matches_minus_delta_tau": true,
+      "ainfinity_m_rplus1_self_composition_nonzero_terms": 0,
+      "ainfinity_keller_f_r_h_gives_tauprime_phi_tensor_equals_gamma_tau_minus_delta_h": true
+    },
+    {
+      "r": 7,
+      "hochschild_degree": 8,
+      "right_z_sign_in_dz": 1,
+      "word_dimensions_A0_to_A_rplus2": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        129,
+        260,
+        524
+      ],
+      "all_candidate_dimension": 268,
+      "minimal_candidate_dimension": 268,
+      "natural_coefficient_slots": 540,
+      "symbolically_nonzero_target_slots": {
+        "d2x": 8,
+        "d2y": 8,
+        "d2z": 520
+      },
+      "symbolically_nonzero_target_slot_total": 536,
+      "literal_d2_matches_coassociativity_group_like_minus_delta": true,
+      "z_translation_matches_minus_hochschild_coboundary": true,
+      "passive_zprime_matches_gamma_tau_minus_delta_h": true,
+      "active_DG_isomorphism_matches_gamma_inverse_tau_plus_delta_h": true,
+      "ainfinity_m_rplus1_degree": -6,
+      "ainfinity_e_degree": -6,
+      "ainfinity_f_r_degree": -6,
+      "ainfinity_degree_allowed_operation_supports_before_minimality": [
+        [
+          2,
+          0,
+          "B"
+        ],
+        [
+          2,
+          1,
+          "L"
+        ],
+        [
+          8,
+          0,
+          "L"
+        ]
+      ],
+      "ainfinity_degree_allows_m1_L_to_B_before_minimality": false,
+      "ainfinity_minimal_m1_is_zero": true,
+      "ainfinity_degree_allowed_morphism_supports": [
+        [
+          1,
+          0,
+          "B"
+        ],
+        [
+          1,
+          1,
+          "L"
+        ],
+        [
+          7,
+          0,
+          "L"
+        ]
+      ],
+      "ainfinity_stasheff_rplus2_matches_minus_delta_tau": true,
+      "ainfinity_m_rplus1_self_composition_nonzero_terms": 0,
+      "ainfinity_keller_f_r_h_gives_tauprime_phi_tensor_equals_gamma_tau_minus_delta_h": true
+    },
+    {
+      "r": 8,
+      "hochschild_degree": 9,
+      "right_z_sign_in_dz": -1,
+      "word_dimensions_A0_to_A_rplus2": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        257,
+        516,
+        1036
+      ],
+      "all_candidate_dimension": 524,
+      "minimal_candidate_dimension": 524,
+      "natural_coefficient_slots": 1052,
+      "symbolically_nonzero_target_slots": {
+        "d2x": 8,
+        "d2y": 8,
+        "d2z": 1032
+      },
+      "symbolically_nonzero_target_slot_total": 1048,
+      "literal_d2_matches_coassociativity_group_like_minus_delta": true,
+      "z_translation_matches_minus_hochschild_coboundary": true,
+      "passive_zprime_matches_gamma_tau_minus_delta_h": true,
+      "active_DG_isomorphism_matches_gamma_inverse_tau_plus_delta_h": true,
+      "ainfinity_m_rplus1_degree": -7,
+      "ainfinity_e_degree": -7,
+      "ainfinity_f_r_degree": -7,
+      "ainfinity_degree_allowed_operation_supports_before_minimality": [
+        [
+          2,
+          0,
+          "B"
+        ],
+        [
+          2,
+          1,
+          "L"
+        ],
+        [
+          9,
+          0,
+          "L"
+        ]
+      ],
+      "ainfinity_degree_allows_m1_L_to_B_before_minimality": false,
+      "ainfinity_minimal_m1_is_zero": true,
+      "ainfinity_degree_allowed_morphism_supports": [
+        [
+          1,
+          0,
+          "B"
+        ],
+        [
+          1,
+          1,
+          "L"
+        ],
+        [
+          8,
+          0,
+          "L"
+        ]
+      ],
+      "ainfinity_stasheff_rplus2_matches_minus_delta_tau": true,
+      "ainfinity_m_rplus1_self_composition_nonzero_terms": 0,
+      "ainfinity_keller_f_r_h_gives_tauprime_phi_tensor_equals_gamma_tau_minus_delta_h": true
+    }
+  ],
+  "canonical_payload_sha256": "92767d9478413fbed2ae043aed2980b1572c3f4b20e479e89e2bdae99e4ddea3"
+}

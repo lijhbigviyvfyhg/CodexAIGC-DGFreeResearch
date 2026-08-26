@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "implementation": "literal frozenset words; direct full triangular group enumeration",
+  "does_not_import_primary": true,
+  "verification_scope": {
+    "verified_fields": [
+      "round-trip-stable comparison and primary mathematical payload hashes",
+      "complete comparison_payload",
+      "all profiles[*].orbit_records, including atomic signatures and decomposition witnesses",
+      "all cancellation.maps rows and the empty counterexamples list"
+    ],
+    "not_verified_fields": [
+      "manifest file hashes and Markdown rendering/path QA (external artifact QA)",
+      "counterexample isomorphism paths for a nonzero-collision census (vacuous here)"
+    ]
+  },
+  "comparison_payload_sha256": "c32312dcb732fb1525ceb3ddc51d8f8165a506926781aae34f110f3539528f14",
+  "primary_mathematical_payload_sha256": "812ff968789944c15621d43f5bfa33a4ac028300bde95ad0fcf5ced69add62ec",
+  "full_orbit_records_sha256": "047164ef6e58b0e17132bde35e9c5331ee402b11272b8b1630379024500f6e73",
+  "cancellation_map_rows_sha256": "d3948e7bf2ef42ddd148c511d88a5e485449360c46941a8f8ed0c6ea89c3f63d",
+  "verified_nonempty_orbit_records": 7181,
+  "verified_decomposition_witness_rows": 739,
+  "verified_cancellation_map_rows": 910,
+  "totals": {
+    "profiles_including_unit": 84,
+    "nonempty_profiles": 83,
+    "raw_derivations": 1233732,
+    "square_zero_differentials": 87647,
+    "strict_orbits": 7181
+  },
+  "factorization": {
+    "ambiguous_atomic_factorization_orbits": 0,
+    "decomposable_orbits": 494,
+    "atomic_orbits": 6687
+  },
+  "cancellation": {
+    "stabilization_maps": 910,
+    "source_class_evaluations": 1458,
+    "counterexample_count": 0
+  }
+}

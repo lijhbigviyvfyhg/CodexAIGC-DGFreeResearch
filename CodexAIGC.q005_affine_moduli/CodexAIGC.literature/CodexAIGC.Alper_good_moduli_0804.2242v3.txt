@@ -1,0 +1,2284 @@
+                                                     GOOD MODULI SPACES FOR ARTIN STACKS
+
+                                                                               JAROD ALPER
+arXiv:0804.2242v3 [math.AG] 19 Oct 2009
+
+
+
+
+                                                  Abstract. We develop the theory of associating moduli spaces with nice geo-
+                                                  metric properties to arbitrary Artin stacks generalizing Mumford’s geometric
+                                                  invariant theory and tame stacks.
+
+
+                                                                                 Contents
+                                            1. Introduction                                                                       1
+                                            2. Notation                                                                           4
+                                            3. Cohomologically affine morphisms                                                   6
+                                            4. Good moduli spaces                                                                12
+                                            5. Descent of étale morphisms to good moduli spaces                                 19
+                                            6. Uniqueness of good moduli spaces                                                  20
+                                            7. Tame moduli spaces                                                                23
+                                            8. Examples                                                                          26
+                                            9. The topology of stacks admitting good moduli spaces                               28
+                                            10. Characterization of vector bundles                                               30
+                                            11. Stability                                                                        31
+                                            12. Linearly reductive group schemes                                                 35
+                                            13. Geometric Invariant Theory                                                       40
+                                            References                                                                           42
+
+
+
+                                                                             1. Introduction
+                                          1.1. Background. David Mumford developed geometric invariant theory (GIT)
+                                          ([GIT]) as a means to construct moduli spaces. Mumford used GIT to construct
+                                          the moduli space of curves and rigidified abelian varieties. Since its introduction,
+                                          GIT has been used widely in the construction of other moduli spaces. For instance,
+                                          GIT has been used by Seshadri ([Ses82]), Gieseker ([Gie77]), Maruyama ([Mar77]),
+                                          and Simpson ([Sim94]) to construct various moduli spaces of bundles and sheaves
+                                          over a variety as well as by Caporaso in [Cap94] to construct a compactification of
+                                          the universal Picard variety over the moduli space of stable curves. In addition to
+                                          being a main tool in moduli theory, GIT has had numerous applications throughout
+                                          algebraic and symplectic geometry.
+                                             Mumford’s geometric invariant theory attempts to construct moduli spaces (e.g.,
+                                          of curves) by showing that the moduli space is a quotient of a bigger space param-
+                                          eterizing additional information (e.g. a curve together with an embedding into a
+                                          fixed projective space) by a reductive group. In [GIT], Mumford systematically de-
+                                          veloped the theory for constructing quotients of schemes by reductive groups. The
+                                                                                       1
+2                                      ALPER
+
+
+property of reductivity is essential in both the construction of the quotient and the
+geometric properties that the quotient inherits.
+   It might be argued though that the GIT approach to constructing moduli spaces
+is not entirely natural since one must make a choice of the additional information
+to parameterize. Furthermore, a moduli problem may not necessarily be expressed
+as a quotient.
+   Algebraic stacks, introduced by Deligne and Mumford in [DM69] and generalized
+by Artin in [Art74], are now widely regarded as the right geometric incarnation of
+a moduli problem. A useful technique to study stacks has been to associate to it a
+coarse moduli space, which retains much of the geometry of the moduli problem,
+and to study this space to infer geometric properties of the moduli problem. It
+has long been folklore ([FC90]) that algebraic stacks with finite inertia (in partic-
+ular, separated Deligne-Mumford stacks) admit coarse moduli spaces. Keel and
+Mori gave a precise construction of the coarse moduli space in [KM97]. Recently,
+Abramovich, Olsson and Vistoli in [AOV08] have distinguished a subclass of stacks
+with finite inertia, called tame stacks, whose coarse moduli space has additional de-
+sired properties such as its formation commutes with arbitrary base change. Artin
+stacks without finite inertia rarely admit coarse moduli spaces.
+   We develop an intrinsic theory for associating algebraic spaces to arbitrary Artin
+stacks which encapsulates and generalizes geometric invariant theory. If one con-
+siders moduli problems of objects with infinite stabilizers (e.g. vector bundles),
+one must allow a point in the associated space to correspond to potentially multi-
+ple non-isomorphic objects (e.g. S-equivalent vector bundles) violating one of the
+defining properties of a coarse moduli space. However, one might still hope for nice
+geometric and uniqueness properties similar to those enjoyed by GIT quotients.
+1.2. Good moduli spaces and their properties. We define the notion of a good
+moduli space (see Definition 4.1) which was inspired by and generalizes the existing
+notions of a good GIT quotient and tame stack (see [AOV08]). The definition is
+strikingly simple:
+Definition. A quasi-compact morphism φ : X → Y from an Artin stack to an
+algebraic space is a good moduli space if
+(1) The push-forward functor on quasi-coherent sheaves is exact.
+(2) The induced morphism on sheaves OY → φ∗ OX is an isomorphism.
+  A good moduli space φ : X → Y has a large number of desirable geometric
+properties. We summarize the main properties below:
+Main Properties. If φ : X → Y is a good moduli space, then:
+(1) φ is surjective and universally closed (in particular, Y has the quotient topol-
+    ogy).
+(2) Two geometric points x1 and x2 ∈ X (k) are identified in Y if and only if their
+    closures {x1 } and {x2 } in X ×Z k intersect.
+(3) If Y ′ → Y is any morphism of algebraic spaces, then φY ′ : X ×Y Y ′ → Y ′ is a
+    good moduli space.
+(4) If X is locally noetherian, then φ is universal for maps to algebraic spaces.
+(5) If X is finite type over an excellent scheme S, then Y is finite type over S.
+(6) If X is locally noetherian, a vector bundle F on X is the pullback of a vector
+    bundle on Y if and only if for every geometric point x : Spec k → X with closed
+    image, the Gx -representation F ⊗ k is trivial.
+                     GOOD MODULI SPACES FOR ARTIN STACKS                            3
+
+
+1.3. Outline of results in paper. Good moduli spaces appear to be the cor-
+rect notion characterizing morphisms from stacks arising from quotients by lin-
+early reductive groups to the quotient scheme. For instance, if G is a linearly
+reductive group scheme acting linearly on X ⊆ Pn over a field k, then the mor-
+phism from the quotient stack of the semi-stable locucs to the good GIT quotient
+[X ss /G] → X ss //G is a good moduli space.
+   In section 13, it is shown that this theory encapsulates the geometric invariant
+theory of quotients by linearly reductive groups. In fact, most of the results from
+[GIT, Chapters 0-1] carry over to this much more general framework and we argue
+that the proofs, while similar, are cleaner. In particular, in section 11 we introduce
+the notion of stable and semi-stable points with respect to a line bundle which gives
+an answer to [LMB00, Question 19.2.3].
+   With a locally noetherian hypothesis, we prove that good moduli spaces are uni-
+versal for maps to arbitrary algebraic spaces (see Theorem 6.6) and, in particular,
+establish that good moduli spaces are unique. In the classical GIT setting, this
+implies the essential result that good GIT quotients are unique in the category of
+algebraic spaces, an enlarged category where quotients by free finite group actions
+always exist.
+   Our approach has the advantage that it is no more difficult to work over an
+arbitrary base scheme. This offers a different approach to relative geometric in-
+variant theory than provided by Seshadri in [Ses77], which characterizes quotients
+by reductive group schemes. We note that geometric invariant theory is valid for
+non-reduced groups schemes as well as non-affine group schemes.
+   We show that GIT quotients behave well in flat families (see Corollary 13.4).
+We give a quick proof and generalization (see Theorem 12.15) of a result often
+credited to Matsushima stating that a subgroup of a linearly reductive group is
+linearly reductive if and only if the quotient is affine. In section 10, we give a
+characterization of vector bundles on an Artin stack that descend to a good moduli
+space which generalizes a result of Knop, Kraft and Vust. Furthermore, in section
+9, we give conditions for when a closed point of an Artin stack admitting a good
+moduli space is in the closure of a point with lower dimensional stabilizer.
+   Although formulated differently by Hilbert in 1900, the modern interpretation of
+Hilbert’s 14th problem asks when the algebra of invariants AG is finitely generated
+over k for the dual action of a linear algebraic group G on a k-algebra A. The
+question has a negative answer in general (see [Nag59]) but when G is linearly
+reductive over a field, AG is finitely generated. We prove the natural generalization
+to good moduli spaces (see Theorem 4.16(xi)): if X → Y is a good moduli space
+with X finite type over an excellent scheme S, then Y is finite type over S. We
+stress that the proof follows directly from a very mild generalization of a result due
+to Fogarty in [Fog87] concerning the finite generation of certain subrings.
+   Finally, we note here the following trivial but yet interesting consequence of the
+definition of a good moduli space: if π : X → S is an Artin stack over a noetherian
+base S admits a good moduli space φ : X → Y with Y proper over S, then for any
+coherent sheaf F on X , the higher direct image sheaves Ri π∗ F are finite.
+
+1.4. Summary. The main contribution of this paper is the introduction and sys-
+tematic development of the theory of good moduli spaces. Many of the fundamental
+results of Mumford’s geometric invariant theory are generalized. The proofs of the
+main properties of good moduli spaces are quite natural except for the proof that
+4                                      ALPER
+
+
+good moduli spaces are finite type over the base (Theorem 4.16 (xi)) and the proof
+that good moduli spaces are unique in the category of algebraic spaces (Theorem
+6.6).
+   We give a number of examples of moduli stacks in section 8 admitting good
+moduli spaces including the moduli of semi-stable sheaves and alternative com-
+pactifications of Mg . In each of these examples, the existence of the good moduli
+space was already known due to a GIT stability computation, which is often quite
+involved. It would be ideal to have a more direct and intrinsic approach to construct
+the moduli spaces much in the flavor of Keel and Mori’s construction of a coarse
+moduli space. For instance, in constructing moduli interpretations of log canonical
+models of M g , the GIT stability computation seems beyond our current means.
+   One could hope that there is a topological criterion for an Artin stack (eg. a
+weak valuative criterion) together with an algebraic condition (eg. closed points
+should have a linearly reductive stabilizers) which would guarantee existence of
+a good moduli space. Alternatively, one could ask whether the Hilbert-Mumford
+numerical criterion [GIT, Theorem 2.1] can be generalized to this setting to give
+an intrinsic and practical criteria for the existence of good moduli spaces.
+   It is also interesting to develop a characteristic p generalization of the theory
+of good moduli spaces characterizing quotients by reductive group schemes. The
+author is currently considering these questions.
+Acknowledgments. This paper consists of part of my Ph.D. thesis. I am indebted
+to my advisor Ravi Vakil for not only teaching me algebraic geometry but for his
+encouragement to pursue this project. I would also like to thank Max Lieblich
+and Martin Olsson for many inspiring conversations and helpful suggestions. This
+work has benefited greatly from conversations with Johan de Jong, Andrew Kresch,
+David Rydh, Jason Starr and Angelo Vistoli.
+
+                                   2. Notation
+    Throughout this paper, all schemes are assumed quasi-separated. Let S be a
+scheme. Recall that an algebraic space over S is a sheaf of sets X on (Sch/S)Et
+such that
+   (i) ∆X/S : X → X ×S X is representable by schemes and quasi-compact.
+  (ii) There exists an étale, surjective map U → X where U is a scheme.
+An Artin stack over S is a stack X over (Sch/S)Et such that
+   (i) ∆X /S : X → X ×S X is representable, separated and quasi-compact.
+  (ii) There exists a smooth, surjective map X → X where X is an algebraic space.
+    All schemes, algebraic spaces, Artin stacks and their morphisms will be over a
+fixed base scheme S. QCoh(X ) will denote the category of quasi-coherent OX -
+modules for an Artin stack X while Coh(X ) will denote the category of coherent
+OX -modules for a locally noetherian Artin stack X .
+    A morphism f : X → Y of schemes is fppf if f is locally of finite presentation and
+faithfully flat. A morphism f is fpqc (see [Vis05, Section 2.3.2])) if f is faithfully
+flat and every quasi-compact open subset of Y is the image of a quasi-compact open
+subset of X. This notion includes both fppf morphisms as well as faithfully flat
+and quasi-compact morphisms.
+    We will say G → S is an fppf group scheme (resp. an fppf group algebraic space)
+if G → S is a faithfully flat, finitely presented and separated group scheme (resp.
+                     GOOD MODULI SPACES FOR ARTIN STACKS                            5
+
+
+group algebraic space). If G → S is an fppf group algebraic space, then BG = [S/G]
+is an Artin stack. The quasi-compactness and separatedness of G → S guarantee
+that the diagonal of BG → S has the same property.
+2.1. Stabilizers and orbits. Given an Artin stack X a morphism f : T → X
+from a scheme T , we define the stabilizer of f , denoted by Gf or AutX (T ) (f ), as
+the fiber product
+                               Gf            /T
+
+                                                         f,f
+                                         ∆X /S      
+                                 X            / X ×S X .
+
+Proposition 2.2. There is a natural monomorphism of stacks BGf → X ×S T . If
+Gf → T is an fppf group algebraic space, then this is a morphism of Artin stacks.
+Proof. Since the stabilizer of (f, id) : T → X ×S T is Gf , we may assume f : S → X .
+Let BGpre
+       f   → (Sch /S) be the prestack defined as the category with objects (Y → S)
+and morphisms (Y → S) → (Y ′ → S) consisting of the data of morphisms Y → Y ′
+and Y → Gf . Define a morphism of prestacks
+                                 F : BGpre
+                                       f   →X
+                                      g
+by F (g) = f ◦ g ∈ X (Y ) for (Y → S) ∈ Ob BGpre
+                                             f (Y ). It suffices to define the
+                                                                g
+image of morphisms over the identity. If α ∈ AutBGpre f (Y )
+                                                             (Y → S) corresponds to
+                                                         ∼
+a morphism α̃ : Y → Gf , then since AutX (Y ) (f ◦ g) = Gf ×S Y , we can define
+F (α) = (α̃, id) ∈ Gf ×S Y (Y ). Since BGf is the stackification of BGpre
+                                                                      f , F induces
+a natural map I : BGf → X . Since F is a monomorphism, so is I.                  
+
+   If f : T → X is a morphism with T a scheme and X → X is an fppf presentation,
+we define the orbit of f in X, denoted oX (f ), set-theoretically as the image of
+X ×X T → X ×S T . If Gf → T is an fppf group scheme, then the orbit inherits
+the scheme structure given by the cartesian diagram
+                               oX (f )            / X ×S T
+
+
+                                                      
+                                BGf               / X ×S T
+
+2.3. Points and residual gerbes. There is a topological space associated to an
+Artin stack X denoted by |X | which is the set of equivalence classes of field valued
+points endowed with the Zariski topology (see [LMB00, Ch. 5]). Given a point ξ ∈
+|X |, there is a canonical substack Gξ called the residual gerbe and a monomorphism
+Gξ → X . Let ξ be sheaf attached to Gξ (ie. the sheafification of the presheaf of
+isomorphism classes T 7→ [Gξ (T )]) so that Gξ → ξ is an fppf gerbe.
+Proposition 2.4. ([LMB00, Thm. 11.3]) If X is locally noetherian Artin stack
+over S, then any point ξ ∈ |X | is algebraic. That is,
+   (i) ξ ∼
+         = Spec k(ξ), for some field k(ξ) called the residue field of ξ.
+  (ii) Gξ → X is representable and, in particular, Gξ is an Artin stack.
+ (iii) Gξ → Spec k(ξ) is finite type.                                     
+6                                           ALPER
+
+
+   If X is locally noetherian, ξ ∈ |X | is locally closed (ie. it is closed in |U| for some
+open substack U ⊆ X ) if and only if Gξ → X is a locally closed immersion, and
+ξ ∈ |X | is closed if and only if Gξ → X is a closed immersion.
+   If ξ ∈ |X | is algebraic, then for any representative x : Spec k → X of ξ, there is
+a factorization
+(2.1)                 Spec k       / BGx             / Gξ           /X
+
+
+                                                          
+                                   Spec k            / Spec k(ξ)
+
+where the square is cartesian. Furthermore, there exists a representative x :
+Spec k → X with k(ξ) ֒→ k a finite extension.
+  Given an fppf presentation X → X , we define the orbit of ξ ∈ |X | in X, denoted
+by OX (ξ), as the fiber product
+                                     OX (ξ)           /X
+
+
+                                                       
+                                       Gξ             /X
+
+Given a representative x : Spec k → X of ξ, set-theoretically OX (ξ) is the image
+                                               s,t
+of Spec k ×X X → X. Let R = X ×X X ⇒ X be the groupoid representation. If
+x̃ ∈ |X| is a lift of x, then OX (ξ) = s(t−1 (x̃)) set-theoretically.
+    If x : Spec k → X is a geometric point, let ξ : Spec k → X ×S k. Then Gξ = BGx ,
+k(ξ) = k, and oX (x) = OX×S k (x), which is the fiber product
+                                  oX (x)        / X ×S k
+
+
+                                                    
+                                  BGx           / X ×S k
+Definition 2.5. A geometric point x : Spec k → X has a closed orbit if BGx →
+X ×S k is a closed immersion. We will say that an Artin stack X → S has closed
+orbits if every geometric point has a closed orbit.
+Remark 2.6. If p : X → X is an fppf presentation and X is locally noetherian, then
+x : Spec k → X has closed orbit if and only if oX (x) ⊆ X ×S k is closed and X
+has closed orbits if and only if for every geometric point x : Spec k → X, the orbit
+oX (p ◦ x) ⊆ X ×S k is closed.
+
+                     3. Cohomologically affine morphisms
+   In this section, we introduce a notion characterizing affineness for non-representable
+morphisms of Artin stacks in terms of Serre’s cohomological criterion. Cohomolog-
+ically affineness will be an essential property of the morphisms that we would like
+to study from Artin stacks to their good moduli spaces.
+Definition 3.1. A morphism f : X → Y of Artin stacks is cohomologically affine
+if f is quasi-compact and the functor
+                              f∗ : QCoh(X ) −→ QCoh(Y)
+is exact.
+                     GOOD MODULI SPACES FOR ARTIN STACKS                            7
+
+
+Remark 3.2. Recall that we are assuming all morphisms to be quasi-separated. If
+f is quasi-compact, then by [Ols07, Lem. 6.5(i)] f∗ preserves quasi-coherence.
+Proposition 3.3. (Serre’s criterion) A quasi-compact morphism f : X → Y of
+algebraic spaces is affine if and only if it is cohomologically affine.
+Proof. [EGA, II.5.2.1, IV1.7.17-18] handles the case of schemes. In [Knu71, III.2.5],
+Serre’s criterion is proved for separated morphisms of algebraic spaces with X
+locally noetherian. It is straightforward to check that the separated hypothesis
+is not essential in Knutson’s argument. The noetherian hypothesis is removed in
+[Ryd08].                                                                           
+
+Remark 3.4. Clearly, a morphism is cohomologically affine if and only if the higher
+direct images of quasi-coherent sheaves vanish. However, this is not equivalent to
+the vanishing of the higher direct images of quasi-coherent sheaves of ideals. For
+instance, let G be a non-trivial semi-direct product A1 ⋊ Gm over a field k. Since
+G is not linearly reductive (see section 12), BG → Spec k is not cohomologically
+affine. However, one can compute that H i (BG, OBG ) = 0 for i > 0.
+  The following proposition states that it is enough to check cohomologically affine-
+ness on coherent sheaves.
+Proposition 3.5. If X is locally noetherian, then a quasi-compact morphism f :
+X → Y is cohomologically affine if and only if the functor f∗ : Coh(X ) → QCoh(Y)
+is exact.
+Proof. The proof of [AOV08, Prop. 2.5] generalizes using [LMB00, Prop. 15.4]. 
+
+Definition 3.6. An Artin stack X is cohomologically affine if X → Spec Z is
+cohomologically affine.
+Remark 3.7. An Artin stack X is cohomologically affine if and only if X is quasi-
+compact and the global sections functor Γ : QCoh(X ) → Ab is exact. It is also
+equivalent to X → Spec Γ(X , OX ) being cohomologically affine.
+Remark 3.8. By Proposition 3.3, if X is a quasi-compact algebraic space, X is
+cohomologically affine if and only if it is an affine scheme.
+Proposition 3.9.
+  (i) Cohomologically affine morphisms are stable under composition.
+ (ii) Affine morphisms are cohomologically affine.
+(iii) If f : X → Y is cohomologically affine, then fred : Xred → Yred is cohomologi-
+      cally affine. If X is locally noetherian, the converse is true.
+(iv) If f : X → Y is cohomologically affine and S ′ → S is any morphism of
+      schemes, then fS ′ = XS ′ → YS ′ is cohomologically affine.
+Consider a 2-cartesian diagram of Artin stacks:
+                                              f′
+                                    X′             / Y′
+
+                                         g′              g
+                                             f      
+                                    X              /Y
+8                                          ALPER
+
+
+  (v) If g is faithfully flat and f ′ is cohomologically affine, then f is cohomologically
+      affine.
+ (vi) If f is cohomologically affine and g is a quasi-affine morphism, then f ′ is
+      cohomologically affine.
+(vii) If f is cohomologically affine and Y has quasi-affine diagonal over S, then f ′
+      is cohomologically affine. In particular, if Y is a Deligne-Mumford stack, then
+      f cohomologically affine implies f ′ cohomologically affine.
+
+Proof of (i): If f : X → Y, g : Y → Z are cohomologically affine, then g ◦ f is
+quasi-compact and (g ◦ f )∗ = g∗ f∗ is exact as it is the composition of two exact
+functors.
+
+Proof of (v): Since g is flat, by flat base change the functors g ∗ f∗ and f∗′ g ′∗ are
+isomorphic. Since g ′ is flat, g ′∗ is exact so the composition f∗′ g ′∗ is exact. But
+since g is faithfully flat, we have that f∗ is also exact. Since the property of quasi-
+compactness satisfies faithfully flat descent, f is cohomologically affine.
+
+Proof of (ii): Let f : X → Y is an affine morphism. Since the question is
+Zariski-local on Y, we may assume there exists an fppf cover by an affine scheme
+Spec B → Y. By (v), it suffices to show that X ×Y Spec B → Spec B is cohomolog-
+ically affine which is clear since the source is an affine scheme.
+
+Proof of (vi): Suppose first that g : Y ′ → Y is a quasi-compact open immersion.
+We claim that the adjunction morphism of functors (from QCoh(Y ′ ) to QCoh(Y ′ ))
+g ∗ g∗ → id is an isomorphism. For any open immersion i : Y ′ ֒→ Y of schemes and
+a sheaf F of OY ′ -modules, the natural map i∗ i∗ F → F is an isomorphism. Indeed,
+         = F and i−1 OY = OY ′ so that i∗ i∗ F = (i−1 i∗ F ) ⊗i−1 OY OY ′ ∼
+i−1 i∗ F ∼                                                                = F . Let
+p : Y → Y be a flat presentation with Y a scheme and consider the fiber square
+                                             i   /Y
+                                      Y′
+                                        p′             p
+                                            g     
+                                      Y′         /Y
+     Let F be a quasi-coherent sheaf of OY ′ -modules. The morphism g ∗ g∗ F → F is
+an isomorphism if and only if p′∗ g ∗ g∗ F → p′∗ F is an isomorphism. But p′∗ g ∗ g∗ F ∼
+                                                                                       =
+i ∗ p∗ g ∗ F ∼
+             = i∗ i∗ p′∗ F where the last isomorphism follows from flat base change. The
+morphisms are canonical so that the composition i∗ i∗ p′∗ F → p′∗ F corresponds to
+the adjunction morphism which we know is an isomorphism.
+     Let 0 → F1′ → F2′ → F3′ → 0 be an exact sequence of quasi-coherent OX ′ -
+modules. Let F3 = g∗′ F2 /g∗′ F1 so that 0 → g∗′ F1′ → g∗′ F2′ → F3 → 0 is exact. Note
+that g ′∗ F3 ∼ = F3′ since g ′∗ g∗′ → id is an isomorphism. Since f is cohomologically
+affine,
+                           0 −→ f∗ g∗′ F1′ −→ f∗ g∗′ F2′ −→ f∗ F3 −→ 0
+is exact which implies that
+                      0 −→ g∗ f∗′ F1′ −→ g∗ f∗′ F2′ −→ f∗ F3 −→ 0
+is exact. Since g is an open immersion and therefore flat,
+                       0 −→ f∗′ F1′ −→ f∗′ F2′ −→ g ∗ f∗ F3 −→ 0
+                      GOOD MODULI SPACES FOR ARTIN STACKS                              9
+
+
+is exact. But g ∗ f∗ and f∗′ g ′∗ are isomorphic functors so
+
+
+                        0 −→ f∗′ F1′ −→ f∗′ F2′ −→ f∗′ F3′ −→ 0
+
+
+is exact.
+   Suppose now that g is an affine morphism. We will use the easy fact:
+   Sublemma: If g : Y ′ → Y is an affine morphism and F1 , F2 , F3 are quasi-coherent
+OY ′ -Modules, then F1 → F2 → F3 is exact if and only if g∗ F1 → g∗ F2 → g∗ F3 is
+exact.
+   Proof of sublemma: The question is Zariski-local on Y so we may assume Y is
+quasi-compact. Let h : Spec B → Y be an fppf presentation. There is 2-cartesian
+square
+
+
+                                           g′
+                                 Spec A         / Spec B
+
+                                     h′                 h
+                                           g       
+                                   Y′             /Y
+
+
+and
+
+
+         F1 → F2 → F3 exact ⇐⇒ h′∗ F1 → h′∗ F2 → h′∗ F3 exact
+                                  ⇐⇒ g∗′ h′∗ F1 → g∗′ h′∗ F2 → g∗′ h′∗ F3 exact
+                                  ⇐⇒ h∗ g∗ F1 → h∗ g∗ F2 → h∗ g∗ F3 exact
+                                  ⇐⇒ g∗ F1 → g∗ F2 → g∗ F3 exact
+
+
+where we have used the corresponding fact for morphisms of affine schemes, the
+faithful flatness of h and h′ , and flat base change.                       
+
+    Since g is affine, both g and g ′ are cohomologically affine so that the functors
+g∗ , g∗′ , and f∗ are exact. Since f∗ g∗′ = g∗ f∗′ is exact, by the above sublemma f∗′ is
+exact. This establishes (vi).
+
+Proof of (iv): If h : S ′ → S is any morphism, let {Si } be an affine cover of S
+       ′
+and {Sij } an affine cover of h−1 (Si ). Since f is cohomologically affine, by (vi)
+that fSi is cohomologically affine and therefore fSij
+                                                    ′  is cohomologically affine. The
+property of cohomologically affine is Zariski-local so fS ′ is cohomologically affine.
+
+Proof of (vii): The question is Zariski-local on S so we may assume S is affine.
+The question is also Zariski-local on Y and Y ′ so we may assume that they are
+quasi-compact. Let p : Y → Y be a smooth presentation with Y affine. Since ∆Y/S
+is quasi-affine, Y ×Y Y ∼
+                        = Y ×Y×S Y (Y ×S Y ) is quasi-affine and p is a quasi-affine
+morphism. After base changing by p : Y → Y and choosing a smooth presentation
+10                                                       ALPER
+
+
+Z → YY′ with Z an affine scheme, we have the 2-cartesian diagram:
+                                                                 h′′           /Z
+                                                Z
+
+
+                                                                h′
+                                                                                  
+                                                XY′                           / YY′
+                                            |                               ||
+                                          ||                              ||
+                                       |||                               |
+                                     |}                  f′            ~|
+                              X′                              / Y′
+
+                                                                      h      
+                            g′                  XY            g             /Y
+                                          {                                {
+                                        {{                               {{
+                                     {{{                              {{{p
+                                  }{       f                      }{
+                                 X                               /Y
+Since f is cohomologically affine and p is a quasi-affine morphism, by (vi) h is
+cohomologically affine. The morphism Z → Y is affine which implies that h′′
+is cohomologically affine. Since the composition Z → YY′ → Y ′ is smooth and
+surjective, by descent f ′ is cohomologically affine.
+   For the last statement, ∆Y/S : Y → Y ×S Y is separated, quasi-finite and finite
+type so by Zariski’s Main Theorem for algebraic spaces, ∆Y/S is quasi-affine.
+
+Proof of (iii): Since Xred → X is affine, the composition Xred → X → Y is co-
+homologically affine. Using that Yred → Y is a closed immersion, it follows that
+Xred → Yred is cohomologically affine from the standard property P argument (see
+Proposition 3.14). For the converse, it is clear that f is quasi-compact. We may
+suppose that X is noetherian. If I be the sheaf of ideals of nilpotents in OX , there
+exists an N such that I N = 0. We will show that for any quasi-coherent sheaf F ,
+R1 f∗ F = 0. By considering the exact sequence,
+                   0 −→ I n+1 F −→ I n F −→ I n F /I n+1 F −→ 0,
+and the segment of the long exact sequence of cohomology sheaves
+                R1 f∗ I n+1 F −→ R1 f∗ I n F −→ R1 f∗ (I n F /I n+1 F ).
+By induction on n, it suffices to show that R1 f∗ I n F /I n+1 F = 0.
+   If i : Xred ֒→ X and j : Yred ֒→ Y, then for each n, I n F /I n+1 F = i∗ Gn for a
+sheaf Gn on Xred and
+                         Ri f∗ (I n F /I n+1 F ) = Ri (f ◦ i)∗ Gn
+which vanishes if i > 0 since f ◦i ≃ j ◦fred is cohomologically affine. This establishes
+(iii).                                                                                
+
+Remark 3.10. Cohomologically affine morphisms are not stable under arbitrary
+base change. For instance, if A is an abelian variety over an algebraically closed
+field k, then p : Spec k → BA is cohomologically affine but base changing by p gives
+A → Spec k which is not cohomologically affine. This remark was pointed out to
+us by David Rydh.
+Remark 3.11. It is not true that the property of being cohomologically affine can
+be checked on fibers. For instance, A2 r {0} → A2 is not affine but has affine fibers.
+While finite morphisms of stacks are necessarily representable morphisms, proper
+                       GOOD MODULI SPACES FOR ARTIN STACKS                        11
+
+
+and quasi-finite morphisms need not be. For a representable morphism, proper
+and quasi-finite morphisms are finite and thus affine. However, proper and quasi-
+finite non-representable morphisms are not necessarily cohomologically affine. For
+instance, if G → S is a non-linearly reductive finite fppf group scheme (see section
+12), then BG → S is proper and quasi-finite but not cohomologically affine.
+Corollary 3.12. Suppose Y is an Artin stack with quasi-affine diagonal over S. A
+morphism f : X → Y is cohomologically affine if and only if for all affine schemes
+Y and morphisms Y → Y, the fiber product X ×Y Y is a cohomologically affine
+stack.
+Proof. If f is cohomologically affine, then for any morphism Y → Y, X ×Y Y →
+Y is cohomologically affine. If Y is affine, X ×Y Y is a cohomologically affine
+stack. Conversely, we can assume Y is quasi-compact so there exists Y → Y a
+smooth presentation with Y an affine scheme. Then X ×Y Y being cohomologically
+affine implies X ×Y Y → Y is cohomologically affine which by descent implies f is
+cohomologically affine.                                                        
+
+Proposition 3.13. If f : X → Y is a cohomologically affine morphism of Artin
+stacks over S and F ∈ D+ (X ), there is a natural isomorphism R(g ◦ f )∗ F ∼
+                                                                           =
+Rg∗ (f∗ F ), where g : Y → S is the structure morphism.
+Proof. There is a natural isomorphism R(g ◦ f )∗ F ∼
+                                                   = Rg∗ Rf∗ F . Since f∗ is exact,
+Rf∗ F ∼
+      = f∗ F in D+ (Y).                                                          
+
+Proposition 3.14. Let f : X → Y, g : Y → Z be morphisms of Artin stacks
+over S where either g is quasi-affine or Z has quasi-affine diagonal over S. Suppose
+g ◦ f is cohomologically affine and g has affine diagonal. Then f is cohomologically
+affine.
+Proof. This is clear from the 2-cartesian diagram
+                                     (id,f )
+                              X             / X ×Z Y p2       /Y
+                             ww               r    GG            ??
+                          ww              rr r       GG            ??
+                         w              rr             GGG           ??
+                      www            rrr                  G            ??
+                     w
+                   {w ∆           y r                      G#            
+                 Y         / Y ×Z Y                            X         /Z
+and Proposition 3.9.                                                              
+
+3.15. Cohomologically ample and projective. Let X be a quasi-compact Artin
+stack over S and L a line bundle on X .
+Definition 3.16. L is cohomologically ample if there exists a collection of sections
+si ∈ Γ(X , LNi ) for Ni > 0 such that the open substacks Xsi are cohomologically
+affine and cover X .
+Definition 3.17. L is relatively cohomologically ample over S if there exists an
+affine cover {Sj } of S such that L|Xj is cohomologically ample on Xj = X ×S Sj .
+Remark 3.18. Is this equivalent to other notions of ampleness? The analogue of (a’)
+⇔ (c) in [EGA, II.4.5.2] is not true by considering OBG on the classifying stack of
+a linearly reductive group scheme G. The analogue of (a) ⇔ (a’) in [EGA, II.4.5.2]
+12                                         ALPER
+
+
+does not hold since for a cohomologically affine stack X , the open substacks Xf for
+f ∈ Γ(X , OX ) do not form a base for the topology.
+Definition 3.19. A morphism of p : X → S is cohomologically projective if p is
+universally closed and finite type, and there exists an S-cohomologically ample line
+bundle L on X .
+
+                                4. Good moduli spaces
+   We introduce the notion of a good moduli space and then prove its basic prop-
+erties. The reader is encouraged to look ahead at some examples in Section 8.
+   Let φ : X → Y be a morphism where X is an Artin stack and Y is an algebraic
+space.
+Definition 4.1. We say that φ : X → Y is a good moduli space if the following
+properties are satisfied:
+  (i) φ is cohomologically affine.
+                            ∼
+ (ii) The natural map OY → φ∗ OX is an isomorphism.
+Remark 4.2. If X is an Artin stack over S with finite inertia stack IX → X then
+by the Keel-Mori Theorem ([KM97]) and its generalizations ([Con05], [Ryd07]),
+there exists a coarse moduli space φ : X → Y . Abramovich, Olsson and Vistoli in
+[AOV08] define X to be a tame stack if φ is cohomologically affine. Of those Artin
+stacks with finite inertia, only tame stacks admit good moduli spaces.
+Remark 4.3. A morphism p : X → S is cohomologically affine if and only if the
+natural map X → Spec p∗ OX is a good moduli space.
+Remark 4.4. One could also consider the class of arbitrary quasi-compact mor-
+phisms of Artin stacks φ : X → Y satisfying the two conditions in Definition 4.1.
+We call such morphisms good moduli space morphisms. Most of the properties below
+will hold for these more general morphisms. Precisely, if the target has quasi-affine
+diagonal, then the analogues of 4.5, 4.7, 4.9, 4.12, 4.14 and 4.16 (i-iii, v, vii-xi) hold.
+However, one can only expect uniqueness properties in φ after requiring Y to be an
+algebraic space, or more generally after requiring Y to be representable over some
+fixed Artin stack.
+Proposition 4.5. Suppose φ : X → Y is a good moduli space. Then for any
+quasi-coherent sheaf F of OY -Modules, the adjunction morphism F → φ∗ φ∗ F is
+an isomorphism.
+Proof. If g : Y ′ → Y is a flat morphism, then φ′ : X ′ = X ×Y Y ′ → Y ′ is a
+good moduli space. Indeed, Proposition 3.9(vii) implies that φ′ is cohomologically
+affine. Let φ# : OY → φ∗ OX . By flat base change, λ : g ∗ φ∗ OX → φ′∗ OX ′ is an
+isomorphism. Since φ′# : OY ′ → φ′∗ OX ′ is the composition
+                                         g ∗ φ#            λ
+                         OY ′ ∼
+                              = g ∗ OY → g ∗ φ∗ OX → φ′∗ OX ′
+it follows that φ′ is a good moduli space. Let g ′ : X ′ → X . The composition of
+the pullback via g of the adjunction morphism α : F → φ∗ φ∗ F with the canonical
+isomorphisms g ∗ φ∗ ∼= φ′∗ g ′∗ arising from flat base change and g ′∗ φ∗ ∼
+                                                                          = φ′∗ g ∗ ,
+                            ∗
+                            g α
+                                          = φ′∗ g ′∗ φ∗ F ∼
+                      g ∗ F → g ∗ φ∗ φ∗ F ∼               = φ′∗ φ′∗ g ∗ F
+                     GOOD MODULI SPACES FOR ARTIN STACKS                            13
+
+
+corresponds to the adjunction morphism g ∗ F → φ′∗ φ′∗ g ∗ F . Therefore the question
+is étale local in Y so we may assume Y is an affine scheme.
+    Then any quasi-coherent sheaf F on Y has a free resolution G2 → G1 → F → 0.
+Since the adjunction map OY → φ∗ φ∗ OY is an isomorphism and φ∗ preserves
+coproducts, Gi → φ∗ φ∗ Gi is an isomorphism. We have the diagram
+                       G2            / G1                  /F      /0
+
+
+                                                           
+                    φ∗ φ∗ G2      / φ∗ φ∗ G1           / φ∗ φ∗ F   /0
+
+where the bottom row is exact because φ∗ is right exact and φ∗ is exact. Since the
+left two vertical arrows are isomorphisms, F → φ∗ φ∗ F is an isomorphism.       
+
+Remark 4.6. The functor φ∗ is not in general faithful. For example, φ : [A1 /Gm ] →
+Spec k is a good moduli space (see Example 8.2) and if I is the sheaf of ideals
+corresponding to the origin, then φ∗ I = 0.
+    For a quasi-coherent sheaf G of OX -modules, the adjunction morphism φ∗ φ∗ G →
+G is not an isomorphism (unless φ is an isomorphism). Indeed for any quasi-coherent
+sheaf F on Y , φ∗ F restricts to trivial representations for all geometric points of X
+(ie. any geometric point Spec k → X induces a morphism i : BGx → X such that
+i∗ φ∗ F corresponds to a trivial representation). See Section 10 for conditions on G
+implying that the adjunction is an isomorphism.
+Proposition 4.7. Suppose
+                                            g′
+                                    X′           /X
+
+                                       φ′              φ
+                                           g      
+                                    Y′           /Y
+is a cartesian diagram of Artin stacks with Y and Y ′ algebraic spaces. Then
+   (i) If φ : X → Y is a good moduli space, then φ′ : X ′ → Y ′ is a good moduli
+       space.
+  (ii) If g is fpqc and φ′ : X ′ → Y ′ is a good moduli space, then φ : X → Y is a
+       good moduli space.
+Proof. For (ii), Proposition 3.9(v) implies that φ is cohomologically affine. The
+morphism of quasi-coherent OX -modules φ# : OY → φ∗ OX pulls back under the
+fpqc morphism g to an isomorphism so by descent, φ# is an isomorphism.
+   For (i), the property of being a good moduli space is preserved by flat base change
+as seen in proof of Proposition 4.5 and is local in the fppf topology. Therefore,
+we may assume Y = Spec A and Y ′ = Spec A′ are affine. There is a canonical
+identification of A-modules Γ(X , φ∗ A  f′ ) = Γ(X ×A A′ , OX ×A A′ ). By Proposition
+                         ′           ∗ f′
+4.5, the natural map A → Γ(X , φ A ) is an isomorphism of A-modules. It follows
+that X ×A A′ → Spec A′ is a good moduli space.                                      
+
+Remark 4.8. Let S be an affine scheme and X = [Spec A/G] with G a linearly
+reductive group scheme over S (see Section 12). Then φ : X → Spec AG is a good
+moduli space. If g : Spec B → Spec AG . Then (i) implies that [Spec(A⊗AG B)/G] →
+14                                        ALPER
+
+
+Spec B is a good moduli space and in particular B ∼
+                                                  = (A ⊗AG B)G . If S = Spec k,
+this is [GIT, Fact (1) in Section 1.2].
+Lemma 4.9. (Analogue of Nagata’s fundamental lemmas) If φ : X → Y is a
+cohomologically affine morphism, then
+  (i) For any quasi-coherent sheaf of ideals I on X ,
+                                             ∼
+                               φ∗ OX /φ∗ I → φ∗ (OX /I)
+ (ii) For any pair of quasi-coherent sheaves of ideals I1 , I2 on X ,
+                                             ∼
+                              φ∗ I1 + φ∗ I2 → φ∗ (I1 + I2 )
+Proof. Part (i) follows directly from exactness of φ and the exact sequence 0 →
+I → OX → OX /I → 0. For (ii), by applying φ∗ to the exact sequence 0 → I1 →
+I1 + I2 → I2 /I1 ∩ I2 → 0, we have a commutative diagram
+                                     φ∗ I2 QQ
+                                             QQQ
+                                                QQQ
+                                                   QQQ
+                                                       QQQ
+                                                          (
+          0       / φ∗ I1      / φ∗ (I1 + I2 )      / φ∗ I2 /φ∗ (I1 + I2 )    /0
+
+where the row is exact. The result follows.                                              
+
+Remark 4.10. Part (ii) above implies that for any set of quasi-coherent sheaves of
+ideals Iα that
+                            X         ∼
+                                             X 
+                               φ∗ Iα → φ∗       Iα
+                                 α                  α
+The statement certainly holds by induction for finite sums and for the      Pgeneral case
+we may assume that Y is an affine scheme. For any element f ∈ Γ(X , α Iα ), there
+exists α1 , . . . , αn such that f ∈ Γ(X , Iα1 + · · · Iαn ) under the natural inclusion so
+that the statement follows from the finite case.
+Remark 4.11. With the notation of Remark 4.8, (i) translates into the natural
+inclusion AG /(I ∩ AG ) ֒→ (A/I)G being an isomorphism for any invariant ideal
+I ⊆ A. Property (ii) translates into the inclusion of ideals (I1 ∩ AG ) + (I2 ∩ AG ) ֒→
+(I1 + I2 ) ∩ AG being an isomorphism for any pair of invariant ideals I1 , I2 ⊆ A. If
+S = Spec k, this is precisely [Nag64, Lemma 5.1.A, 5.2.A] or [GIT, Facts (2) and
+(3) in Section 1.2].
+Lemma 4.12. Suppose φ : X → Y is a good moduli space and J is a quasi-
+coherent sheaf of ideals in OY defining a closed sub-algebraic space Y ′ ֒→ Y . Let
+I be the quasi-coherent sheaf of ideals in OX defining the closed substack X ′ =
+Y ′ ×Y X ֒→ X . Then the natural map
+                                       J −→ φ∗ I
+is an isomorphism.
+Proof. Since the property of a good moduli space is preserved under arbitrary
+base change, φ′ : X ′ → Y ′ is a good moduli space. By pulling back the exact
+sequence defining J , we have an exact sequence φ∗ J → φ∗ OY → φ∗ OY ′ → 0.
+Since the sequence 0 → I → φ∗ OY → φ∗ OY ′ → 0 is exact, there is a natural map
+                       GOOD MODULI SPACES FOR ARTIN STACKS                         15
+
+
+α : φ∗ J → I. By composing the adjunction morphism J → φ∗ φ∗ J with φ∗ α, we
+have a natural map J → φ∗ I such that the diagram
+                   0        /J                 / OY             / OY ′   /0
+
+
+                                                                
+                   0       / φ∗ I          / φ∗ OX           / φ∗ OX ′   /0
+
+commutes and the bottom row is exact (since φ∗ is exact). Since the two right
+vertical arrows are isomorphism, J → φ∗ I is an isomorphism.               
+
+Remark 4.13. With the notation of 4.8, this states that for all ideals I ⊆ AG , then
+IA ∩ AG = I. This fact is used in [GIT] to prove that if A is noetherian then AG is
+noetherian. We will use this lemma to prove the analogous result for good moduli
+spaces.
+Lemma 4.14. Suppose φ : X → Y is a good moduli space and A is a quasi-coherent
+sheaf of OX -algebras. Then SpecX A → SpecY φ∗ A is a good moduli space. In
+particular, if Z ⊆ X is a closed substack and im Z denotes its scheme-theoretic
+image the morphism Z → im Z is a good moduli space.
+Proof. By considering the commutative diagram
+                                                      i
+                                      Spec A              /X
+
+                                               φ′               φ
+                                              j            
+                                     Spec φ∗ A            /Y
+
+the property P argument of 3.14 implies that φ′ is cohomologically affine. Since
+φ∗ i∗ OSpec A ∼
+              = φ∗ A, it follows that OSpec φ∗ A → φ′∗ OSpec A is an isomorphism so
+       ′
+that φ is a good moduli space. Let I be a quasi-coherent sheaf of ideals in OX
+defining Z. Then Z ∼  = Spec OX /I, φ∗ (OX /I) ∼ = φ∗ OX /φ∗ I and φ∗ I is the kernel
+of OY → φ∗ i∗ OZ .                                                                 
+
+Lemma 4.15. If φ1 : X1 → Y1 and φ2 : X2 → Y2 are good moduli spaces, then
+φ1 × φ2 : X1 ×S X2 → Y1 ×S Y2 is a good moduli space.
+Proof. The cartesian squares
+                                    (id,φ2 )              (φ1 ,id)
+                     X1 ×S X2            / X1 ×S Y2
+                                                  MMM
+                                                          / Y1 ×S Y2
+                                                                   HH
+                      uu                p pp         M               HH
+                   uuu              pppp              MMM              HH
+                 uu               pp                     M MM            HH
+              zuu             xppp                           M&            H$
+           X2            / Y2                                   X1          / Y1
+
+imply that (id, φ2 ) and (φ1 , id) are good moduli space morphisms (ie. cohomolog-
+ically affine morphisms f : X → Y which induce isomorphisms OY → f∗ OX ; see
+Remark 4.4) so the composition φ1 × φ2 is a good moduli space.                  
+Theorem 4.16. If φ : X → Y is a good moduli space, then
+  (i) φ is surjective.
+ (ii) φ is universally closed.
+16                                        ALPER
+
+
+(iii) If Z1 , Z2 are closed substacks of X , then
+                            im Z1 ∩ im Z2 = im(Z1 ∩ Z2 )
+      where the intersections and images are scheme-theoretic.
+ (iv) For an algebraically closed OS -field k, there is an equivalence relation defined
+                                                       6 ∅ in X ×S k which induces a
+      on [X (k)] by x1 ∼ x2 ∈ [X (k)] if {x1 } ∩ {x2 } =
+      bijective map [X (k)]/∼ → Y (k). That is, k-valued points of Y are k-valued
+      points of X up to closure equivalence.
+  (v) φ is universally submersive (that is, φ is surjective and Y , as well as any base
+      change, has the quotient topology).
+ (vi) φ is universal for maps to schemes (that is, for any morphism to a scheme
+      ψ : X → Z, there exists a unique map ξ : Y → Z such that ξ ◦ φ = ψ).
+(vii) φ has geometrically connected fibers.
+(viii) φred : Xred → Yred is a good moduli space. If X is reduced (resp. quasi-
+      compact, connected, irreducible), then Y is also. If X is locally noetherian
+      and normal, then Y is also.
+ (ix) If X → S is flat (resp. faithfully flat), then Y → S is flat (resp. faithfully
+      flat).
+  (x) If X is locally noetherian, then Y is locally noetherian and φ∗ preserves co-
+      herence.
+ (xi) If S is an excellent scheme (see [EGA, IV.7.8]) and X is finite type over S,
+      then Y is finite type over S.
+
+Proof of (i): Let y : Spec k → Y be any point of Y . Since the property of being a
+good moduli space is preserved under arbitrary base change,
+                                     Xy           /X
+
+                                       φy               φ
+                                           y       
+                                   Spec k         /Y
+                                                        ∼
+φy : Xy → Spec k is a good moduli space and k → Γ(Xy , OXy ) is an isomorphism.
+In particular, the stack Xy is non-empty implying φ is surjective.
+
+Proof of (ii): If Z ⊆ X is a closed substack, then Lemma 4.14 implies that Z →
+im Z is a good moduli space. Therefore, part (i) above implies φ(|Z|) ⊆ |Y | is
+closed. Proposition 4.7(ii) implies that φ is universally closed.
+
+Proof of (iii): This is a restatement of Lemma 4.9(ii).
+
+Proof of (iv): We may assume Y and X are quasi-compact. The OS -field k gives
+s : Spec k → S. The induced morphism φs : Xs → Ys is a good moduli space.
+For any geometric point x ∈ Xs (k) and any point y ∈ {x} ⊆ Xs with y ∈ Xs (k)
+closed, property (iii) applied to the closed substacks {x}, {y} ⊆ Xs implies that
+φs ({x}) ∩ {φs (y)} = {φs (y)} and therefore φs (y) ∈ φs ({x}) = {φs (x)}. But φs (x)
+and φs (y) are k-valued points of Ys → Spec k so it follows that φs (x) = φs (y). This
+implies both that ∼ is an equivalence relation and that [X (k)] → Y (k) factors into
+[X (k)]/ ∼ → Y (k) which is surjective. If x1 ≁ x2 ∈ Xs (k), then {x1 } and {x2 } are
+disjoint closed substacks of Xs . By part (iii), φ({x1 }) and φ({x2 }) are disjoint and
+in particular φ(x1 ) 6= φ(x2 ).
+                      GOOD MODULI SPACES FOR ARTIN STACKS                             17
+
+
+Proof of (v): If Z ⊆ |Y | is any subset with φ−1 (Z) ⊆ |X | closed. Then since φ
+is surjective and closed, Z = φ(φ−1 (Z)) is closed. This implies that φ is submer-
+sive and since good moduli spaces are stable under base change, φ is universally
+submersive.
+
+Proof of (vi): We adapt the argument of [GIT, Prop 0.1 and Rmk 0.5]. Suppose
+ψ : X → Z is any morphism where Z is a scheme. Let {Vi } be a covering of Z by
+affine schemes and set Wi = |X | − ψ −1 (Vi ) ⊆ |X |. Since φ is closed, Ui T= Y − φ(Wi )
+is open and φ−1 (U
+                 T i ) ⊆ ψ −1
+                              (Vi ) for all i. Since {φ−1
+                                                          (Vi )} cover |X |,  i Wi = ∅ so
+by Remark 4.10, i φ(Wi ) = ∅. Therefore, {Ui } cover Y and φ−1 (Ui ) ⊆ ψ −1 (Vi ).
+Note that for any χ : Y → Z such that ψ = χ ◦ φ, then χ(Ui ) ⊆ Vi . By property
+(ii) of a good moduli space, we have that Γ(Ui , OY ) = Γ(φ−1 (Ui ), OX ) so there is
+a unique map χi : Ui → Vi such that
+
+                                   φ−1 (Ui )
+                                           GG
+                                             GG ψ
+                                         φ     GG
+                                                  GG
+                                             χi
+                                                    G#
+                                     Ui _ _ _ _/ Vi
+
+commutes. By uniqueness χi = χj on Ui ∩ Uj . This finishes the proof of (vi).
+
+Proof of (vii): For a geometric point Spec k → Y , the base change X ×Y k → Spec k
+is a good moduli space and it separates disjoint closed substacks by (iii). Therefore,
+X ×Y k is connected.
+
+Proof of (viii): The first statement follows from Proposition 3.9(iii). It is easy
+to check that the properties of being reduced, quasi-compact, connected and irre-
+ducible each descend to the good moduli space. For the final statement, part (x)
+implies that Y is locally noetherian. The property of being normal is local in the
+smooth topology so we may assume Y is a scheme. Consider the base change for
+y∈Y
+                                    U           /X
+
+
+                                                     
+                                  Spec OY,y         /Y
+
+Then U is normal and has a unique closed point. If U → U is a smooth presen-
+tation with U an affine scheme, then since U is locally noetherian and normal,
+any connected component is integral so that we may assume U is an integral and
+normal affine scheme. Since R = U ×U U is normal and noetherian, its connected
+components Ri are integral. We have
+                                      p1 ,p2
+                       OY,y ֒→ Γ(U ) ⇒ Γ(R1 ) × · · · × Γ(Rn )
+
+It is clear then that OY,y is an integral domain. If c = a/b is integral over OY,y with
+a, b ∈ OY,y , then as Γ(U ) is integrally closed, c ∈ Γ(U ). We have p1 (bc) − p2 (bc) =
+p1 (b)(p1 (c) − p2 (c)) = 0. As each Ri → U is dominant, p1 (b)|Γ(Ri ) 6= 0. It follows
+that p1 (c) = p2 (c) so c ∈ Γ(OY,y ).
+18                                         ALPER
+
+
+Proof of (ix): Consider
+                                             φ
+                                       X      /Y
+                                            ~~
+                                     p ~~~
+                                         ~ q
+                                     ~~~
+                                   S
+By Proposition 4.5, the natural map Id → φ∗ φ∗ is an isomorphism of functors
+QCoh(Y ) → QCoh(Y ). Therefore, the composition
+                                 ∼
+                             q ∗ → φ∗ φ∗ q ∗ ∼= φ∗ p∗
+is an isomorphism of functors QCoh(S) → QCoh(X ). Since φ∗ and p∗ are exact,
+q ∗ is exact so q is flat. Clearly, if p is surjective, then q is surjective.
+
+Proof of (x): Note that X is quasi-compact if and only if Y is quasi-compact.
+Therefore we may assume Y is quasi-compact so that X is noetherian. The first
+part follows formally from Proposition 4.12. If J• : J1 ⊆ J2 ⊆ · · · is chain of
+quasi-coherent ideals in OY , let Ik be the coherent sheaf of ideals in OX defining
+the closed substack Yk ×Y X , where Yk is the closed sub-algebraic space defined
+by Jk . The chain I• : I1 ⊆ I2 ⊆ · · · terminates and therefore J• terminates since
+φ∗ Ik = Jk . Therefore, Y is noetherian.
+   For the second statement, we may assume that Y is affine and X is irreducible.
+We first handle the case when X is reduced. By noetherian induction, we may
+assume for every coherent sheaf F such that Supp F ( X , φ∗ F is coherent. Let
+F be a coherent sheaf with Supp F = |X |. If Ftors denotes the maximal torsion
+subsheaf of F (see [Lie07, Section 2.2.6]), then Supp Ftors ( X and the exact
+sequence
+                        0 −→ Ftors −→ F −→ F/Ftors −→ 0
+implies φ∗ F is coherent as long as φ∗ (F /Ftors ) is coherent. Since F /Ftors is pure,
+we may reduce to the case where F is pure. Furthermore, we may assume φ∗ F =       6 0.
+Let m 6= 0 ∈ Γ(X , F ). We claim that m : OX → F is injective. If ker(m) 6= 0,
+then Supp(im m) ( |X | is a non-empty, proper closed substack which contradicts
+the purity of F . Therefore, we have an exact sequence
+                                       m
+                           0 −→ OX → F −→ F/OX −→ 0
+so that φ∗ F is coherent if and only if φ∗ (F /OX ) is coherent. Let p : U → X be a
+smooth presentation with U = Spec A affine. Let ηi ∈ U be the points correspond-
+ing to the minimal primes of A. Since Spec k(ηi ) → U is flat, the sequence
+             0 −→ k(ηi ) −→ p∗ F ⊗ k(ηi ) −→ p∗ (F /OX ) ⊗ k(ηi ) −→ 0
+is exact so that dimk(ηi ) p∗ (F /OX ) ⊗ k(ηi ) = dimk(ηi ) p∗ F ⊗ k(ηi ) − 1. By induction
+on these dimensions, φ∗ F is coherent.
+    Finally, if X is not necessarily reduced, let J be the sheaf of ideals in OX defining
+Xred ֒→ X . For some N , J N = 0. Considering the exact sequences
+                   0 −→ J k+1 F −→ J k F −→ J k F /J k+1 F −→ 0
+Since J annihilates J k F /J k+1 F , φ∗ (J k F /J k+1 F ) is coherent. It follows by
+induction that φ∗ F is coherent.
+
+Proof of (xi): Clearly we may suppose S = Spec R with R excellent and Y = Spec A.
+Since φred : Xred → Yred is a good moduli space as well as φ−1red
+                                                                  (Yi ) → Yi for the
+                      GOOD MODULI SPACES FOR ARTIN STACKS                             19
+
+
+irreducible components Yi , using [Fog83, p. 169] we may suppose that Y is integral.
+If A′ is the integral closure of A in the fraction field of A, then since R is excellent,
+Spec A′ → Spec A is finite and A′ is finitely generated over R if and only if A is
+finitely generated over R. Since X ×A A′ → Spec A′ is a good moduli space, we
+may assume A is normal.
+   Fogarty proves in [Fog87] that if X → Y is a surjective R-morphism with X
+irreducible and of finite type over R and Y is normal and noetherian, then Y is finite
+type over S. His argument easily extends to the case where X is not necessarily
+irreducible but the irreducible components dominate Y . If p : X → X is any fppf
+presentation of X , then φ ◦ p is surjective (from (i)) and the irreducible components
+of X dominate Y . Since Y is normal and noetherian (from (x)), Fogarty’s result
+directly implies that Y is finite type over S.                                         
+
+
+          5. Descent of étale morphisms to good moduli spaces
+   One cannot expect that an étale morphism between Artin stacks induces an étale
+morphism of the associated good moduli spaces. However, if the morphism induces
+an isomorphism of stabilizers at a point, then one might expect that étaleness is
+preserved. The following theorem is a generalization of [Lun73, Lemma 1 on p.90]
+and [KM97, Lemma 6.3] (see [Con05, Theorem 4.2] for a more transparent and
+stack-theoretic statement). We will apply this theorem to prove uniqueness of good
+moduli spaces in the next section.
+Theorem 5.1. Consider a commutative diagram
+                                               f
+                                      X                / X′
+
+                                           φ              φ′
+                                               g         
+                                      Y                / Y′
+
+with X , X ′ locally noetherian Artin stacks and φ, φ′ good moduli spaces and f
+representable. Let ξ ∈ |X |. Suppose
+(a) There is a representative x : Spec k → X of ξ with AutX (k) (x) ֒→ AutX ′ (k) (f (x))
+    an isomorphism of group schemes.
+(b) f is étale at ξ.
+(c) ξ and f (ξ) are closed.
+Then g is formally étale at φ(ξ).
+Proof. Since f is étale at ξ, there is a cartesian diagram
+                                Gξ             / X1            / ···
+
+
+                                                 
+                                Gξ′            / X1′           / ···
+
+where the vertical arrows are étale and Xi , Xi′ the nilpotent thickenings of the closed
+immersions Gξ ֒→ X , Gξ′ ֒→ X ′ . Indeed, Gξ′ ×X ′ X is a reduced closed substack of
+X étale over Gξ′ and there is an induced closed immersion Gξ ֒→ Gξ′ ×X ′ X which
+must correspond to the inclusion of the irreducible component of {ξ} ⊆ |Gξ′ ×X ′ X |.
+20                                          ALPER
+
+
+     Let Xi → Yi , Xi′ → Yi′ be the induced good moduli spaces and Y = lim Yi ,
+                                                                                           −→
+Y′ = lim Yi′ . The étale morphism Gξ → Gξ induces a morphism on underlying
+      −→
+sheaves and a diagram
+                               Gξ          / Gξ′
+
+
+                                                           
+                                Spec k(ξ)            / Spec k(ξ ′ )
+
+We claim that the diagram is cartesian and that k(ξ ′ ) ֒→ k(ξ) is a separable field
+extension. Let K be an algebraic closure of k(ξ). The morphism Gξ → Gξ′ ×k(ξ′ ) k(ξ)
+pulls back under the base change Spec K → Spec k(ξ) to the natural map of group
+schemes BGx → BGf (x) , where x : Spec K → X is a representative of ξ, which by
+hypothesis (i) is an isomorphism. This implies that the diagram is cartesian. Since
+Gξ′ → Spec k(ξ ′ ) is fppf, descent implies that Spec k(ξ) → Spec k(ξ ′ ) is étale.
+   If k(ξ) = k(ξ ′ ), then each Xi → Xi′ is an isomorphism which induces an isomor-
+                                                         ∼ b
+                                         bY ′ ,φ′ ◦f (ξ) →
+phism Yi → Yi′ . It is clear then that O                   OY,φ(ξ) .
+       ′
+   If Z0 = Spec k(ξ), there is an étale morphism h0 : Z0′ → Y0′ . There exists unique
+schemes Zi′ and étale morphisms hi : Zi′ → Yi′ such that Zi′ = Zj′ ×Yj′ Yi′ for i < j
+and inducing a formally étale covering Z′ → Y′ with Z′ = lim Zi′ . By base changing
+                                                                              −→
+by Z′ → Y′ , we obtain a formal scheme Z → Y with Z = lim Zi where Zi = Zi′ ×Yi′ Yi
+         F                                            −→
+and Z0 = Spec k(ξ) as well as a cartesian diagram
+               Gξ ×k(ξ) Z0          / X1 ×Y1 Z1              / X2 ×Y2 Z2           / ···
+
+                         h0                     h1                        h2
+                                                                    
+             Gξ′ ×k(ξ′ ) k(ξ)       / X1′ ×Y ′ Z1′          / X1′ ×Y ′ Z2′         / ···
+                                                1                         2
+
+
+where the vertical arrows are étale. Since Gξ ∼= Gξ′ ×k(ξ′ ) k(ξ), the morphism h0 is a
+disjoint union of isomorphisms. Since extensions of étale morphisms over nilpotent
+thickenings are unique, each hi is a disjoint union of isomorphisms. Therefore, the
+induced morphism of good moduli spaces Z → Z′ is adic and formally étale. In the
+cartesian diagram
+                                      Z       / Z′
+
+
+                                                       
+                                       Y             / Y′
+
+the vertical arrows are adic, formally étale coverings. It follows that Y → Y′ is
+both adic and formally étale.                                                  
+
+
+                         6. Uniqueness of good moduli spaces
+  We will prove that good moduli spaces are universal for maps to algebraic spaces
+by reducing to the case of schemes (Theorem 4.16 (vi)).
+Definition 6.1. If φ : X → Y is a good moduli space, an open substack U ⊆ X is
+saturated for φ if φ−1 (φ(U)) = U.
+                       GOOD MODULI SPACES FOR ARTIN STACKS                               21
+
+
+Remark 6.2. If U is saturated for φ, then φ(U) is open and φ|U : U → φ(U) is a
+good moduli space.
+Lemma 6.3. Suppose φ : X → Y is a good moduli space. If ψ : X → Z is a
+morphism where Z is a scheme and V ⊆ Z is an open subscheme, then ψ −1 (V ) is
+saturated for φ.
+Proof. If U = ψ −1 (V ) is not saturated, there exists a ξ ∈ φ−1 (φ(|U |)) r |U | and
+η ∈ |U | with φ(η) = φ(ξ) = y ∈ |Y |. Since Z is a scheme, there exists a morphism
+χ : Y → Z with ψ = χ ◦ φ. It follows that ψ(ξ) = ψ(η) ∈ |V | which contradicts
+ξ∈/ |U |.                                                                           
+
+  The following gives a generalization of [Lun73, Lemma p.89] although in this
+paper, we will only need the special case where g is an isomorphism.
+Proposition 6.4. Suppose X , X ′ are locally noetherian Artin stacks and
+                                                f
+                                      X             / X′
+
+                                            φ          φ′
+                                               g      
+                                       Y            / Y′
+is commutative with φ, φ′ good moduli spaces. Suppose
+(a) f is representable, quasi-finite and separated.
+(b) g is finite
+(c) f maps closed points to closed points.
+Then f is finite.
+Proof. We may assume S and Y ′ are affine schemes. By Zariski’s Main Theorem
+([LMB00, Thm. 16.5]), there exists a factorization
+                                                I
+                                                /Z
+                                      X A
+                                         AA f
+                                           AA
+                                             AA f ′
+                                               A 
+                                                X′
+where I is a open immersion, f ′ is a finite morphism and OZ ֒→ I∗ OX is an
+inclusion. Since X ′ is cohomologically affine and f ′ is finite, Z is cohomologically
+affine and admits a good moduli space ϕ : Z → Z. We have a commutative diagram
+of affine schemes
+                         i                                  i#
+                    Y ?       /Z        Γ(X , OX ) o         Γ(Z, OZ )
+                       ??                       gNNN #              O
+                         ??g                         NNNg
+                           ?? g′                         NNN
+                                                            NN        g′#
+                             ? 
+                               Y′                           Γ(X ′ , OX ′ ).
+Since i# is injective and g is finite, i : Y → Z is a surjective, finite morphism.
+    For any closed point ζ ∈ |Z|, there exists a closed point ξ ∈ |X | with ϕ(ζ) =
+(i ◦ φ)(ξ) and f (ξ) ∈ |X ′ | is closed. Then f ′−1 (f (ξ)) ⊆ |Z| is a closed set consisting
+of finitely many closed points. In particular, I(ξ) is closed but since ϕ separates
+closed points and ϕ(I(ξ)) = ϕ(ζ), it follows that I(ξ) = ζ. Therefore, I(X ) contains
+all closed points. This implies that I is an isomorphism so that f is finite.              
+22                                       ALPER
+
+
+     The following lemma will be useful in verifying condition (iii) above.
+Lemma 6.5. Suppose
+                                            f
+                                   X A      / X′
+                                      AA φ
+                                        AA
+                                          AA φ′
+                                            A 
+                                              Y
+is a commutative diagram with φ, φ′ good moduli spaces and f surjective. Then f
+maps closed points to closed points.
+Proof. If ξ ∈ |X | is closed, the image y ∈ |Y | is closed and after base changing by
+Spec k(y) → Y , we have
+                                          fy
+                                  Xy H         / Xy′
+                                      HH
+                                        HHφy
+                                          HH       φ′y
+                                            HH
+                                              # 
+                                            Spec k(y)
+with φy , φ′y good moduli spaces. Since Xy and Xy′ have unique closed points, fy (ξ)
+is closed in |Xy′ | and therefore f (ξ) is closed in |X ′ |.                      
+
+Theorem 6.6. Suppose X is a locally noetherian Artin stack and φ : X → Y is a
+good moduli space. Then φ is universal for maps to algebraic spaces.
+Proof. Let Z be an algebraic space. We need to show that the natural map
+                              Hom(Y, Z) −→ Hom(X , Z)
+is a bijection of sets. The injectivity argument is functorial by working étale-locally
+on Y .
+   Suppose ψ : X → Z. The question is Zariski-local on Z by the same argument
+in the proof of Theorem 4.16 (vi) so we may assume Z is quasi-compact. There
+exists an étale, quasi-finite surjection g : Z1 → Z with Z1 a scheme. By Zariski’s
+main theorem for arbitrary algebraic spaces ([LMB00, Thm 16.5] and [RG71, Prop.
+5.7.8]), g factors as an open immersion Z1 ֒→ Z   e and finite morphism Zf1 → Z. By
+taking the fiber product by ψ : X → Z, we have
+
+                                               ~? Xe
+                                          j ~ ~
+                                            ~        fe
+                                         ~~~
+                                        ~ f        
+                                     X1          /X
+
+with j an open immersion and fe is finite. By Lemma 4.14 since Xe ∼       = Spec A
+for a coherent sheaf of OX -algebras A, there is a good moduli space φe : Xe → Ye
+with Ye = Spec φ∗ A. The induced map Ye → Y is finite since φ∗ A is coherent
+(Theorem 4.16 (x)). If ψe : Xe → Z,e then ψe−1 (Z1 ) is saturated for φe by Lemma
+6.3 and therefore there is a good moduli space φ1 : X1 → Y1 inducing a morphism
+g : Y1 → Y which factors as the composition of the open immersion Y1 ֒→ Ye and
+the finite morphism Ye → Y . In particular, Y1 → Y is finite type.
+   Write Z2 = Z1 ×Z Z1 so that s, t : Z2 ⇒ Z1 is an étale equivalence relation and
+write Xi = X ×Z Zi and ψi : Xi → Zi . By the above argument, there is a good
+                      GOOD MODULI SPACES FOR ARTIN STACKS                              23
+
+
+moduli space φ2 : X2 → Y2 and induced finite type morphisms s, t : Y2 ⇒ Y1 . Since
+Zi are schemes, there are induced morphisms ξi : Xi → Zi such that ξi = ψi ◦ ξi .
+By uniqueness, χ1 ◦ s = s ◦ χ2 and χ1 ◦ t = t ◦ χ2 . The picture is
+                                             // X        f
+(6.1)                             X2             1
+                                                             /X
+
+                                   φ2               φ1                φ
+                                        s              g            
+                                  Y2         // Y1           /Y
+                                                               
+                                         t
+                                   χ2               χ1           
+                                                                 
+                                         s
+                                  Z2         // Z 1          /Z
+                                         t
+
+Our goal is to show that Y2 ⇒ Y1 is an étale equivalence relation with quotient
+Y . The morphism f : X1 → X is surjective, étale and preserves stabilizer auto-
+morphism groups for all points (in the sense of Theorem 5.1(a)). To show that
+g : Y1 → Y is étale, it suffices to check at closed points. If y1 ∈ |Y1 | is closed, then
+as g is finite type, the image g(y1 ) is closed in some open V ⊆ Y and g is étale at y1
+if and only if g|g−1 (V ) is étale at y1 . We can find a closed point ξ ∈ |φ−1 (V )| over
+g(y1 ) and a closed preimage ξ1 ∈ |(φ′ ◦ g)−1 (V )| over y1 . It follows from Theorem
+5.1 that g is étale at y1 . Similarly, s, t : Y2 ⇒ Y1 are étale.
+    Now consider the induced 2-commutative diagram
+                                      X1 H
+                                           HH
+                                             HHf
+                                         ϕ     HH
+                                                 HH
+                                             h
+                                                   H$
+                                   Y1 ×Y X           /X
+Then ϕ is étale, quasi-compact and separated and, in particular, quasi-finite. Note
+that ϕ is also surjective. Indeed, to check this, we may assume Y = Spec K for an
+algebraically closed field K and since g is etale, we may also assume Y ′ = Spec K
+in which case ϕ is isomorphic to f which we know is surjective. By Lemma 6.5, ϕ
+sends closed points to closed points. By Corollary 6.4, ϕ is a finite étale morphism
+and since ϕ has only one preimage over any closed point in Y ′ ×Y X , ϕ is an
+isomorphism. Similarly s, t : Y2 ⇒ Y1 are étale and the top squares in diagram 6.1
+are cartesian. Furthermore, by universality of good moduli spaces for morphisms
+to schemes, Y2 = Y1 ×Y Y1 so that Y is the quotient of the étale equivalence relation
+Y2 ⇒ Y1 . Therefore there exists a map χ : Y → Z and the two maps χ ◦ φ and ψ
+agree because they agree after étale base change.                                   
+
+
+                              7. Tame moduli spaces
+   The following notion captures the properties of a geometric quotient by a linearly
+reductive group scheme.
+Definition 7.1. We will call φ : X → Y a tame moduli space if
+    (i) φ is a good moduli space.
+   (ii) For all geometric points Spec k → S, the map
+                                       [X (k)] −→ Y (k)
+        is a bijection of sets.
+24                                      ALPER
+
+
+Remark 7.2. [X (k)] denotes the set of isomorphism classes of objects of X (k).
+
+Remark 7.3. This property is stable under arbitrary base change and satisfies fppf
+descent. If X is locally noetherian, then by Theorem 6.6, tame moduli spaces are
+universal for maps to algebraic spaces and therefore φ is both a good moduli space
+and coarse moduli space. The map from a tame Artin stack to its coarse moduli
+space is a tame moduli space.
+
+Proposition 7.4. If φ : X → Y is a tame moduli space, then φ is a universal home-
+omorphism. In particular, φ is universally open and induces a bijection between
+open substacks of X and open sub-algebraic spaces of Y .
+
+Proof. If U ⊂ X is an open substack, let Z be the complement. Since φ is closed,
+φ(Z) is closed sub-algebraic space. Set-theoretically φ(Z) ∩ φ(U) = ∅ because of
+property (ii) of a tame moduli space. Therefore, φ(U) is open.                
+
+
+Proposition 7.5. If φ : X → Y is a tame moduli space and x : Spec k → X is a
+geometric point, then the natural map BGx → X ×Y Spec k is a surjective closed
+immersion.
+
+Proof. The morphism Spec k → X ×S Spec k is finite type so that BGx → X ×S
+Spec k is a locally closed immersion. By considering the cartesian square
+
+                               X ×Y k        / X ×S k
+
+
+                                                 
+                               Spec k        / Y ×S k
+
+it follows since Spec k → Y ×S k is separated that the induced morphism BGx →
+X ×Y k is a locally closed immersion. But it also surjective since [X (k)] → Y (k) is
+bijective.                                                                         
+
+
+Remark 7.6. It is not true that BGx → X ×Y Spec k is an isomorphism. For
+instance over S = Spec k, if I is the ideal sheaf defining BGm → [A1 /Gm ] and
+Xn ֒→ [A1 /Gm ] is defined by I n+1 with n > 0, then Xn → Spec k is a good moduli
+space but the induced map BGm → Xn is not an isomorphism.
+
+Proposition 7.7. (Analogue of [GIT, Proposition 0.6 and Amplification 1.3]) Sup-
+pose φ : X → Y is a good moduli space. Then φ : X → Y is a tame moduli space
+if and only if X has closed orbits. If this holds and if Y is locally separated, then
+Y is separated if and only if the image of ∆X /S : X → X ×S X is closed.
+
+Proof. The only if implication is implied by the previous proposition. Conversely,
+suppose X has closed orbits and suppose φ is not a tame moduli space. Let x1 , x2 ∈
+X (k) be two geometric points mapping to y ∈ Y (k) and s ∈ S(k). Since φs : Xs →
+Ys is a good moduli space and BGx1 , BGx2 ⊆ Xs are closed substacks with the
+property that φs (BGx1 ) = φs (BGx2 ) = {y} ⊆ |Y |, it follows that x1 is isomorphic
+to x2 .
+                      GOOD MODULI SPACES FOR ARTIN STACKS                             25
+
+
+  Since φ : X → Y is a good moduli space, the image of ∆X /S is precisely the
+image of X ×Y X → X ×S X . Since
+                               X ×Y X              / X ×S X
+
+                                                        φ×φ
+                                              ∆
+                                                        
+                                   Y               / Y ×S Y
+
+is cartesian and φ × φ is submersive, ∆(Y ) is closed if and only if (φ × φ)−1 (∆(Y ))
+is closed, which is true if and only if im(∆X /S ) is closed.                       
+
+
+7.8. Gluing good moduli spaces. It is convenient to know when good moduli
+spaces can be glued together. Certainly one cannot always expect to glue good
+moduli spaces (see Example 8.2). Given a cover of an Artin stack by open substacks
+admitting a good moduli space, one would like criteria guaranteeing the existence
+of a global good moduli space.
+Proposition 7.9. Suppose X is an Artin stack (resp. locally noetherian Artin
+stack) over S containing open substacks {Ui }i∈I such that for each i, there exists
+a good S moduli space φi : Ui → Yi with Yi a scheme (resp. algebraic space). Let
+U = i Ui . Then there exists a good moduli space φ : U → Y and open sub-
+algebraic spaces Ỹi ⊆ Y such that Ỹi ∼ = Yi and φ−1 (Ỹi ) = Ui if and only if for each
+i, j ∈ I, Ui ∩ Uj is saturated for φi : Ui → Yi (see Definition 6.1).
+Proof. The only if direction is clear. For the converse, set Uij = Ui ∩ Uj and
+Yij = φi (Uij ) ⊆ Yi . The hypotheses imply that φi |Uij : Uij → Yij is a good moduli
+space. Since good moduli spaces are unique (Theorem 4.16(vi) and Theorem 6.6),
+                                                 ∼
+there are unique isomorphisms ϕij : Yij → Yji such that ϕij ◦ φi |Uij = φj |Uij
+               −1
+and ϕij = ϕji     . Set Uijk = Ui ∩ Uj ∩ Uk so that Yij ∩ Yik = φi (Uijk ). Since the
+intersection of saturated sets remains saturated, φi |Uijk : Uijk → Yij ∩ Yik is a good
+                                                                        ∼
+moduli space and there is a unique isomorphism ϕijk : Yij ∩ Yik → Yji ∩ Yjk such
+that ϕijk ◦ φi |Uijk = φj |Uijk . We have ϕij |Yij ∩Yik = ϕijk . The composition
+                                        ϕikj          ϕkji
+                       α : Yik ∩ Yij → Yki ∩ Yji → Yjk ∩ Yji
+satisfies α ◦ φi |Uijk = φj |Uijk so by uniqueness ϕijk = ϕkji ◦ ϕikj . Therefore, we may
+glue the Yi to form a scheme (resp. algebraic space) Y . The morphisms φi agree
+on the intersection Uij and therefore glue to form a morphism φ : U → Y with the
+desired properties.                                                                    
+
+  There is no issue with gluing tame moduli spaces.
+Proposition 7.10. Suppose X is an Artin stack (resp. locally noetherian Artin
+stack) over S containing open substacks {Ui }i∈I such that for each i, there exists
+     S moduli space φi : Ui → Yi with Yi a scheme (resp. algebraic space). Let
+a tame
+U = i Ui . Then there exists a tame moduli space φ : U → Y and open sub-
+algebraic spaces Ỹi ⊆ Y such that Ỹi ∼
+                                       = Yi and φ−1 (Ỹi ) = Ui .
+Proof. By Proposition 7.4, each φi induces a bijection between open sets of Xi and
+Yi and therefore every open substack of Xi is saturated.                         
+26                                       ALPER
+
+
+                                     8. Examples
+Example 8.1. If X is a tame Artin stack (see [AOV08]) and φ : X → Y is its
+coarse moduli space, then φ is a good moduli space.
+     Let S = Spec k.
+Example 8.2. φ : [A1 /Gm ] → Spec k is a good moduli space. Similarly, φ :
+[A2 /Gm ] → Spec k is a good moduli space. The open substack [A2 r {0}/Gm]
+is isomorphic to P1 . This example illustrates that good moduli spaces may vary
+greatly as one varies the open substack.
+Example 8.3. If G is a linearly reductive group scheme over k (see Section 12)
+acting a scheme X = Spec A, then φ : [X/G] → Spec AG is a good moduli space
+(see Theorem 13.2).
+Example 8.4. φ : [P1 /Gm ] → k is not a good moduli space. Although condition
+(ii) of the definition is satisfied, φ is not cohomologically affine. There are two closed
+points in [P1 /Gm ] which have the same image under φ contradicting property (iii)
+of Theorem 4.16.
+Example 8.5. φ : [P1 /P GL2 ] → Spec k is not a good moduli space. Indeed,
+there is an isomorphism of stacks [P1 /P GL2 ] ∼
+                                               = B(UT2 ) where UT2 ⊂ GL2 is the
+subgroup of upper triangular matrices. Since UT2 is not linearly reductive (see
+Section 12), φ is not cohomologically affine.
+Example 8.6. We recall Mumford’s example ([GIT, Example 0.4]) of a geometric
+quotient that is not universal for maps to algebraic spaces over S = Spec C. The
+example is: SL2 acts naturally on the quasi-affine scheme
+             X = {(L, Q2 )| L is nonzero linear form,
+                            Q is a quadratic form with discriminant 1}
+The action is set-theoretically free (ie. SL2 (k) acts freely on X(k)) but the action
+is not even proper (ie. SL2 ×X → X × X is not proper). If we write X = [X/ SL2 ],
+then X is the non-locally separated affine line which is an algebraic space but not
+a scheme. The morphism
+                                       φ : X → A1
+                              (αx + βy, Q2 ) 7→ Q2 (−β, α)
+is a geometric quotient. Kollár shows in [Kol97, Example 2.18] that φ is not uni-
+versal for maps to arbitrary algebraic spaces. The induced map X → A1 is not a
+good moduli space (as one can check directly that Γ(X , OX ) → Γ(X , OX /I) is not
+surjective where I defines a nilpotent thickening of the origin) but obviously the
+identity morphism X → X is a good moduli space.
+   In the following examples, let S = Spec k with k an algebraically closed field of
+characteristic 0. The characteristic 0 hypothesis is certainly necessarily while the
+algebraically closed assumption can presumably be removed.
+Example 8.7. Moduli of semi-stable sheaves
+Let X be a connected projective scheme over k. Fix an ample line bundle OX (1)
+on X and a polynomial P ∈ Q[z]. For a coherent sheaf E on X of dimension d,
+the reduced Hilbert polynomial p(E, m) = P (E, m)/αd (E) where P is the Hilbert
+                     GOOD MODULI SPACES FOR ARTIN STACKS                            27
+
+
+polynomial of E and αd /d! is the leading term. A coherent sheaf E on X of
+dimension d is called semi-stable (resp. stable) if E is pure and for any proper
+subsheaf F ⊂ E, p(F ) ≤ p(E) (resp. p(F ) < p(E)). A family of semi-stable
+sheaves over T with Hilbert polynomial P is a coherent sheaf E on X ×S T flat over
+T such that for all geometric points t : Spec K → T , Et is semi-stable on Xt with
+Hilbert polynomial P .
+     Let Mss
+           X,P be the stack whose objects over T are families of semi-stable sheaves
+over T with Hilbert polynomial P and a morphism from E1 on X ×S T1 to E2 on
+X ×S T2 is the data of a morphism g : T1 → T2 and an isomorphism φ : E1 →
+(id × g)∗ E2 . Mss                                                s        ss
+                X,P is an Artin stack finite type over k. Let MX,P ⊆ MX,P be the
+open substack consisting of families of stables sheaves. While every pure sheaf of
+dimension d has a unique Harder-Narasimhan filtration where the factors are semi-
+stable, every semi-stable sheaf E has a Jordan-Hölder filtration 0 = E0 ⊂ E1 ⊂
+· · · ⊂ El = E where the factors gri = Ei /Ei−1   L are stable with reduced Hilbert
+polynomial p(E). The graded object gr(E) = i gri (E) does not depend on the
+choice of Jordan-Hölder filtration. Two semi-stable sheaves E1 and E2 with the
+same reduced Hilbert polynomial are called S-equivalent if gr(E1 ) ∼    = gr(E2 ). A
+semi-stable sheaf is polystable if can be written as the direct sum of stable sheaves.
+     The family of semi-stable sheaves on X with Hilbert polynomial P is bounded
+(see [HL97, Theorem 3.3.7]). Therefore, there is an integer m such that for any
+semi-stable sheaf F with Hilbert polynomial P , F (m) is globally generated and
+h0 (F (m)) = P (m). There is surjection OX (−m)P (m) → F which depends on
+a choice of basis of Γ(X, F (m)). There is an open subscheme U of the Quot
+scheme QuotX,P (OX (−m)P (m) ) parameterizing semi-stable sheaves and inducing
+an isomorphism on H 0 which is invariant under the natural action of GLP (m) on
+QuotX,P (OX (−m)P (m) ). One can show that Mss       X,P = [U/ GLP (m) ]. The argu-
+ments given by Gieseker and Maruyama and also later by Simpson (see [HL97, Ch.
+4]) imply that there is a good moduli space φ : Mss           ss           ss
+                                                     X,P → MX,P where MX,P is pro-
+                                                   s                    s
+jective. Moreover, there is an open subscheme MX,P such that φ (MX,P ) = MsX,P
+                                                                   −1
+
+and φ|MsX,P is a tame moduli space. To summarize, we have
+
+                                  MsX,P      / Mss
+                                          
+                                                  X,P
+
+                                                     φ
+                                                
+                                  s              ss
+                                 MX,P         / MX,P
+                                         
+
+We stress that φ is not a coarse moduli space and two k-valued points of MssX,P
+have the same image under φ if and only if the corresponding semi-stable sheaves
+are S-equivalent.
+Example 8.8. Compactification of the universal Picard variety
+Let g ≥ 2. Recall that a semi-stable (resp. stable) curve of genus g over T is a
+proper, flat morphism π : C → T whose geometric fibers are reduced, connected,
+nodal 1-dimensional schemes Ct with arithmetic genus g such that any non-singular
+rational component meets the other components in at least two (resp. three) points.
+For a semi-stable curve C → Spec k, the non-singular rational components meeting
+other components at precisely two points are called exceptional. A quasi-stable
+curve of genus g over T is a semi-stable curve such that in any geometric fiber, no
+two exceptional components meet. A line bundle L of degree d on a semi-stable
+28                                      ALPER
+
+
+curve C → Spec k of genus g is said to be semi-stable (or balanced ) if for every
+exceptional component E of C, degE L = 1, and if for every connected projective
+sub-curve Y of genus gY meeting the complement in kY points, the degree dY of Y
+satisfies:
+                              d
+                       dY −      (gY − 1 + kY /2) ≤ kY /2
+                            g−1
+It is shown in [Mel07] that the stack G d,g parameterizing quasi-stable curves of
+genus g with semi-stable line bundles of degree d is Artin. There is an open substack
+Gd,g ⊆ G d,g consisting of stable curves and the morphism Gd,g → Mg is the universal
+Picard variety. Lucia Caporaso in [Cap94] showed that there exists a good moduli
+space φ : G d,g → P d,g (which is not a coarse moduli space) where P d,g is a projective
+scheme which maps onto M g . Furthermore, there is an open subscheme Pd,g ⊆ P d,g
+such that φ−1 (Pd,g ) = Gd,g and φ|Gd,g is a coarse moduli space.
+Example 8.9. In [Sch91], Schubert introduced an alternative compactification
+of Mg parameterizing pseudo-stable curves. A pseudo-stable curve of genus g is a
+connected, reduced curve with at worst nodes and cusps as singularities where every
+subcurve of genus 1 (resp. 0) meets the rest of the curve at least 2 (resp. 3) points.
+                       ps
+For g ≥ 3,the stack Mg of pseudo-stable curves is a separated, Deligne-Mumford
+                                           ps                  ps
+stack admitting a coarse moduli space M g . For g = 2, Mg is a non-separated
+                                                        ps        ps
+Artin stack and admits a good moduli space φ : Mg → M g which identifies
+all cuspidal curves (cuspidal curves whose normalization are elliptic curves, the
+cuspidal nodal curve whose normalization is P1 , and the bicuspidal curve whose
+normalization is P1 ) to a point (see [Has05], [HL07b]). The bicuspidal curve is
+the unique closed point in the fiber and has as stabilizer the the linearly reductive
+                                             ps
+group Gm ⋊ Z2 . For g ≥ 2, the schemes M g are isomorphic to the log-canonical
+                       L
+models M g (α) = Proj d (Mg , d(KMg + α∆) for 7/10 < α ≤ 9/11, where δ is the
+                                                 ps
+boundary divisor, and the morphism M g → M g contracts ∆1 , the locus of elliptic
+tails (see [HH06]).
+   Hassett and Hyeon show in [HH08] for g ≥ 4 (the g = 3 case is handled in
+[HL07a]) that a flip occurs at the next step in the log minimal model program
+at α = 7/10. Furthermore, they give modular interpretations for M g (7/10) and
+M g (7/10−ǫ) as the good moduli spaces (but not coarse moduli spaces) for the stack
+of Chow semi-stable curves (where curves are allowed as singularities nodes, cusps,
+and tacnodes do not admit elliptic tails) and Hilbert semi-stable curves (which are
+Chow semi-stable curves not admitting elliptic bridges), respectively.
+
+        9. The topology of stacks admitting good moduli spaces
+Proposition 9.1. Let X be a locally noetherian Artin stack and φ : X → Y
+a good moduli space. Given a closed point y ∈ |Y |, there is a unique closed
+point x ∈ |φ−1 (y)|. The dimension of the stabilizer of x is strictly larger than the
+dimension of any other stabilizer in φ−1 (y).
+Proof. The first statement follows directly from the fact that Xy → Spec k(y) is
+a good moduli space and therefore separates closed disjoint substacks. Let r be
+maximal among the dimensions of the stabilizers of points of φ−1 (y). By upper
+semi-continuity ([EGA, IV.13.1.3]), Z = {z ∈ |φ−1 (y)| | dim Gz = r} ⊂ φ−1 (y) is
+a closed substack (given the reduced induced stack structure). Let x ∈ |Z| be a
+                     GOOD MODULI SPACES FOR ARTIN STACKS                            29
+
+
+closed point. If φ−1 (y) r {x} is non-empty, there exists a point x′ closed in the
+complement. Since there is an induced closed immersion Gx ֒→ Gx′ , dim Gx <
+dim Gx′ contradicting dim Gx = dim Gx′ .                                        
+
+   This unique closed point has linearly reductive stabilizer (see Proposition 12.14).
+Conversely, it is natural to ask when a point of an Artin stack X is in the closure
+of another point with lower dimensional stabilizer. This question was motivated
+by discussions with Jason Starr and Ravi Vakil. If X admits a good moduli space,
+then the answer has a satisfactory answer:
+Proposition 9.2. Suppose X is a noetherian Artin stack finite type over S and
+φ : X → Y is a good moduli space. Let d be minimal among the dimensions of
+stabilizers of points of X . Assume that the open substack U = {x ∈ |X | | dim Gx =
+d} is dense (for instance, if X is irreducible). Then any closed point z ∈ |X | is in
+the closure of a point in U.
+Proof. Define
+                         σ : |X | → Z, x 7→ dim Gx
+(9.1)
+                         τ : |X | → Z, x 7→ dimx φ−1 (φ(x))
+    By applying [EGA, IV.13.1.3], σ is upper semi-continuous and since φ : X → Y
+is finite type, τ is also upper semi-continuous. In particular, U is an open substack.
+    Suppose z ∈ |X | r |U| is a closed point not contained in the closure of any point
+in U. In particular z ∈  / U so dim Gz > d. Set y = φ(z). There is an induced closed
+immersion Gz ֒→ φ−1 (y) and a diagram
+                                 
+                              Gz H         / φ−1 (y)   /X
+                                    HH
+                                      HH
+                                        HH                 φ
+                                          HH
+                                              #         
+                                          Spec k(y)    /Y
+
+where both Gz → Spec k(y) and φ−1 (y) → Spec k(y) are good moduli spaces. We
+claim that Gz ֒→ φ−1 (y) is surjective. If not, there would exist a locally closed
+point w ∈ φ−1 (y) distinct from z but containing z in its closure. But since |Gz | is
+a proper closed subset of |Gw |, dim Gw < dim Gz contradicting our assumptions on
+z. Therefore dim Gz = dimz φ−1 (φ(z)).
+   For any x ∈ |X |, we will show that dim Gx ≤ dimx φ−1 φ(x). Let Z = {z ∈
+  −1
+φ φ(x)| dim Gx ≥ dim Gz } which is a closed substack (with the induced reduced
+stack structure) of φ−1 (φ(x)). Let x′ ∈ |Z| be a closed point. The composition of
+the closed immersions Gx′ ֒→ Z ֒→ φ−1 (φ(x)) induces the inequalities dim Gx ≤
+dim Gx′ ≤ dimx φ−1 φ(x).
+   For any point x ∈ |X |,
+                 0 = dim Gx + dim Gx ≤ dimx φ−1 (φ(x)) + dim Gx
+   Set r = dim Gz > d. Let W ⊆ X be the open substack consisting of points
+x ∈ |X | such that dim Gw ≤ r and dimw φ−1 (φ(w)) ≤ −r. Since dimw φ−1 (φ(w)) +
+dim Gw ≥ 0, it follows that for all w ∈ |W|, dim Gw = r and dim φ−1 (φ(w)) = −r
+which contradicts that U ⊆ X is dense.                                        
+30                                         ALPER
+
+
+                  10. Characterization of vector bundles
+   If φ : X → Y is a good moduli space and G is a vector bundle on Y , then φ∗ G is a
+vector bundle on X with the property that the stabilizers act trivially on the fibers.
+It is natural to ask when a vector bundle F on X descends to Y (that is, when
+there exists a vector bundle G on Y such that φ∗ G ∼  = F ). In this section, we prove
+that if X is locally noetherian, there is an equivalence of categories between vector
+bundles on Y and vector bundles on X with the property that at closed points the
+stabilizer acts trivially on the fiber. This result provides a generalization of the
+corresponding statement for good GIT quotients proved by Knop, Kraft and Vust
+in [KKV89] and [Kra89]. We thank Andrew Kresch for pointing out the following
+argument.
+Definition 10.1. A vector bundle F on a locally noetherian Artin stack X has
+trivial stabilizer action at closed points if for all geometric points x : Spec k → X
+with closed image, the representation of Gx on F ⊗ k is trivial.
+Remark 10.2. This is equivalent to requiring that for all closed points ξ ∈ |X |,
+inducing a closed immersion i : Gξ ֒→ X , there is an isomorphism i∗ F ∼
+                                                                       = OGnξ for
+some n.
+Theorem 10.3. If φ : X → Y is a good moduli space with X locally noetherian,
+the pullback functor φ∗ induces an equivalence of categories between vector bundles
+on Y and the full subcategory of vector bundles on X with trivial stabilizer action
+at closed points. The inverse is provided by the push-forward functor φ∗ .
+Proof. We will show that if F is a vector bundle on X with trivial stabilizer action
+at closed points, the adjunction morphism λ : φ∗ φ∗ F → F is an isomorphism and
+φ∗ F is locally free. These statements imply the desired result since the adjunction
+morphism G → φ∗ φ∗ G is an isomorphism for any quasi-coherent OY -module (see
+Proposition 4.5).
+   We may assume that Y = Spec A and F is locally free of rank n. We begin by
+showing that λ is surjective. Let ξ ∈ |X | be a closed point which induces a closed
+immersion i : Gξ ֒→ X defined by a sheaf of ideals I, a closed point y = φ(ξ) ∈ Y ,
+and a commutative diagram
+                                               i
+                                    Gξ                 /X
+
+                                          φ′                 φ
+                                              j         
+                                 Spec k(y)             /Y
+
+It suffices to show that i∗ λ is surjective for any such ξ. First, the adjunction
+morphism α : j ∗ φ∗ F → φ′∗ i∗ F is surjective. Indeed, j∗ α corresponds under the
+natural identifications to φ∗ F /(φ∗ Iφ∗ F ) → φ∗ (F /IF) ∼= φ∗ F /φ∗ (IF) which is
+surjective since φ∗ Iφ∗ F ⊆ φ∗ (IF). Now i∗ λ is the composition
+                                               φ′∗ α             ∼
+                    i∗ φ∗ φ∗ F ∼
+                               = φ′∗ j ∗ φ∗ F ։ φ′∗ φ′∗ i∗ F → i∗ F
+where the last adjunction morphism is an isomorphism precisely because F has
+                        Lat closed points. Therefore, λ is surjective.
+trivial stabilizer action
+   Since Y is affine,
+          L               s∈Γ(X ,F ) → φ∗ F is surjective and it follows that the com-
+                                 ∗
+position     s∈Γ(X ,F ) OX → φ φ∗ F → F is surjective. Let ξ ∈ |X | be a closed
+                     GOOD MODULI SPACES FOR ARTIN STACKS                             31
+
+                                                            n
+point. There exists n sections of Γ(X , F ) inducing β : OX    → F such that
+ξ ∈/ Supp(coker β). Let V = Y r φ(Supp(coker β)) and U = φ−1 (V ). Then
+ξ ∈ U and β|U : OUn → F |U is surjective morphism of vector bundles of the same
+rank and therefore an isomorphism. It follows that φ∗ β|V : OVn → φ∗ F |U and
+λ|U : φ∗ φ∗ F |U → F |U are isomorphisms. This shows both that λ is an isomor-
+phism and that φ∗ F is a vector bundle.                                       
+
+Remark 10.4. The corresponding statement for coherent sheaves is not true. Let
+k be a field with char(k) 6= 2 and let Z2 act on A1 = Spec k[x] by x 7→ −x. Then
+[A1 /Z2 ] 7→ Spec k[x2 ] is a good moduli space. If i : BZ2 ֒→ [A1 /Z2 ] is the closed
+immersion corresponding to the origin, then i∗ OBZ2 does not descend.
+
+                                   11. Stability
+   Artin stacks do not in general admit good moduli spaces just as linearly reduc-
+tive group actions on arbitrary schemes do not necessarily admit good quotients.
+Mumford studied linearized line bundles as a means to parameterize open invariant
+subschemes that do admit quotients. In this section, we study the analogue for
+Artin stacks. Namely, a line bundle on an Artin stack determines a (semi-)stability
+condition. The locus of semi-stable points will admit a good moduli space and
+will contain the stable locus which admits a tame moduli space. In particular, we
+obtain an answer to [LMB00, Question 19.2.3].
+   Let X be an Artin stack with p : X → S quasi-compact and L be a line bundle
+on X .
+Definition 11.1. (Analogue of [GIT, Definition 1.7]) Let x : Spec k → X be a
+geometric point with image s ∈ S.
+(a) x is pre-stable if there exists an open substack U ⊆ X containing x which is
+    cohomologically affine over S and has closed orbits.
+(b) x is semi-stable with respect to L if there is an open U ⊆ S containing s and a
+    section t ∈ Γ(p−1 (U ), Ln ) for some n > 0 such that t(x) 6= 0 and p−1 (U )t → U
+    is cohomologically affine.
+(c) x is stable with respect to L if there is an open U ⊆ S containing s and a
+    section t ∈ Γ(p−1 (U ), Ln ) for some n > 0 such that t(x) 6= 0, p−1 (U )t → U is
+    cohomologically affine, and p−1 (U )t has closed orbits.
+                  s
+We will denote Xpre  , XLss , and XLs as the corresponding open substacks.
+Remark 11.2. If S = Spec A is affine, then x is semi-stable with respect to L if and
+only if there exists a section t ∈ Γ(X , Ln ) for some n > 0 such that t(x) 6= 0 and
+Xt cohomologically affine. See Proposition 11.11 for equivalences of stability.
+                                         L
+Remark 11.3. The Γ(X , OX )-module n≥0 Γ(X , Ln ) is a graded ring and will be
+                                                                          L
+called the projective ring of invariants. More generally, the OS -module n≥0 p∗ Ln
+is a quasi-coherent sheaf of graded rings and is called the projective sheaf of invari-
+ants.
+Proposition 11.4. (Analogue of [GIT, Proposition 1.9]) If X is an Artin stack
+                                                        s
+quasi-compact over S, there is a tame moduli space φ : Xpre → Y , where Y is a
+scheme. Furthermore, if U ⊆ X is an open substack such that U → Z is a tame
+                         s
+moduli space, then U ⊆ Xpre .
+32                                       ALPER
+
+
+Proof. This follows from Propositions 7.7 and 7.10.                                    
+                                    s
+   There is no guarantee that Xpre     is non-empty. Furthermore, the scheme Y
+in the preceding proposition may be very non-separated. For instance, if X =
+[(P1 )4 / PGL2 ], Xpre is the open substack consisting of tuples of points such that
+three are distinct. There is a good moduli space Xpre → Y where Y is the non-
+separated projective line with three double points.
+
+Theorem 11.5. (Analogue of [GIT, Theorem 1.10]) Let p : X → S be quasi-
+compact with X an Artin stack and L be a line bundle on X . Then
+  (i) ThereLis a good moduli space φ : XLss → Y with Y an open subscheme of
+      Proj n≥0 p∗ Ln and there is an open subscheme V ⊆ Y such that φ−1 (V ) =
+      XLs and φ|XLs : XLs → V is a tame moduli space.
+ (ii) If XLss and S are quasi-compact, then there exists an S-ample line bundle M
+      on Y such that φ∗ M ∼ = LN for some N > 0.
+(iii) If S is an excellent quasi-compact scheme and X is finite type over S, then
+      Y → S is quasi-projective.
+
+Proof.LBy the universal property of sheafy proj, there exists a morphism φ : X ss →
+Proj n≥0 p∗ Ln . The set-theoretic image Y is open and by the definition of semi-
+stability, φ : X ss → Y is Zariski-locally
+                                        L a good moduli space. Let V ⊆ Y be the
+union of open sets of the form (Proj n≥0 Γ(p−1 (U ), Ln ))t where U ⊆ S is affine,
+t ∈ Γ(p−1 (U ), Ln ) for some n > 0 such that p−1 (U )t is cohomologically affine
+and has closed orbits. It is clear that φ−1 (V ) = XLs and Proposition 7.7 implies
+φ|XLs : XLs → V is a tame moduli space.
+    The quasi-compactness of XLss and S implies that Y is quasi-compact and there
+exists N > 0, a finite affine cover {Si } of S, and finitely many sections  L    tij ∈
+Γ(p−1 (Si ), LN ) such that Y is the union of open affines of the form (Proj n≥0 Γ(p−1 (Si ), Ln ))tij .
+                                      L
+It follows that M = O(N ) on Proj n≥0 p∗ Ln is an S-ample line bundle and there
+is a canonical isomorphism φ∗ M|Y ∼    = LN |XLss .
+    If in addition S is excellent and X is finite type, then Theorem 4.16(xi) implies
+that Y → S is quasi-projective.                                                      
+
+
+Corollary 11.6. Let X be an Artin stack finite type over S. If X admits a good
+moduli space projective over S then X → S is cohomologically projective. If S is
+excellent, the converse holds.
+
+Proof. Suppose φ : X → Y is a good moduli space with Y projective over S. Let M
+be an ample line bundle on Y . It is easy to see that φ∗ M is cohomologically ample
+and since φ is universally closed, it follows that X is cohomologically projective
+over S. For the converse, there exists an S-cohomologically ample line bundle L
+such that XLss = X and Y → S is quasi-projective. Since Y → S is also universally
+closed, the result follows.                                                      
+
+
+Example 11.7. Over Spec Q, the moduli stack, Mg , of stable genus g curves and
+the moduli stack, Mss
+                    X,P , of semi-stable sheaves on a connected projective scheme
+X with Hilbert polynomial P , are cohomologically projective.
+                      GOOD MODULI SPACES FOR ARTIN STACKS                              33
+
+
+11.8. Equivalences for stability. Suppose X is a locally noetherian Artin stack
+and φ : X → Y is a good moduli space. Recall the upper semi-continuous functions:
+                          σ : |X | → Z, x 7→ dim Gx
+(11.1)
+                          τ : |X | → Z, x 7→ dimx φ−1 (φ(x))
+   If in addition φ : X → Y is a tame moduli space, then for all geometric points
+x, dimx φ−1 (φ(x)) = dim BGx by Proposition 7.5, which implies that
+                                        σ + τ = 0.
+so that σ and τ are locally constant.
+Definition 11.9. x ∈ |X | is regular if σ is constant in a neighborhood of x. Denote
+X reg the open substack consisting of regular points.
+Lemma 11.10. If X is locally noetherian and σ is locally constant in the geometric
+fibers of S, then X has closed orbits. In particular if X = X reg , X has closed orbits.
+Proof. It suffices to consider S = Spec k with k algebraically closed. Suppose
+x : Spec Ω → X is a geometric point such that BGx → X ×k Ω is not a closed
+immersion. Since the dimension of the stabilizers of points of X ×k Ω is also locally
+constant, we may assume Ω = k. The morphism BGx → X is locally closed so
+it factors as BGx → Z → X , an open immersion followed by a closed immersion.
+Let y be a k-valued point in Z with closed orbit. Since Z is irreducible (as BGx
+is irreducible), dim BGy < dim Z but dim BGx = dim Z. It follows that σ is not
+locally constant at y.                                                             
+
+Proposition 11.11. (Analogue of [GIT, Amplification 1.11]) Let X be a noether-
+ian Artin stack which is finite type over an affine scheme S and L a line bundle on
+X . Let x be a geometric point of XLss . Then the following are equivalent:
+   (i) x is a point of XLs .
+  (ii) x is regular and has closed orbit in XLss
+ (iii) x is regular and there is a section t ∈ Γ(X , LN ) for N > 0 with t(x) 6= 0 and
+       such that Xt is cohomologically affine and x has closed orbit in Xt .
+Proof. We begin with showing that (i) implies (ii). Let φ : XLss → Y be a good
+moduli space and V ⊆ Y such that φ−1 (V ) = XLs . Write x : Spec k → X and let
+X = X ×S k, Y = Y ×S k,... Consider
+
+              BGx         / X s × Spec k         / Xs       / X ss
+                              L V                    L         L
+
+
+                                         φ(x)                
+                               Spec k             /V         /Y
+
+First, all points in XLs are regular. By Proposition 7.5, the composition BGx →
+  s                    s
+X L ×V Spec k → X L is a closed immersion.
+    It clear the (ii) implies (iii). Suppose (iii) is true and define the closed substacks
+of Xt by Sr = {x ∈ |Xt | dim Gx ≥ r}. For some r, x ∈ Sr r Sr+1 . If we let
+                                 Z1 = {x}
+                                 Z2 = Sr+1 ∪ Xt r Sr
+34                                              ALPER
+
+
+which are closed substacks of Xt . Since x is regular, they are disjoint. We have
+φ : Xt → Spec Γ(Xt , OX ) is a good moduli space and by Proposition 4.16(iii),
+φ(Z1 ) ∩ φ(Z2 ) = ∅. There exists f ∈ Γ(Xt , OX ) with f (x) 6= 0 and f |Z2 = 0. The
+stabilizers of points in (Xt )f have the same dimension so by Lemma 11.10, (Xt )f
+has closed orbits. Finally, since Xs is quasi-compact, there exists an M such that
+tM · f ∈ Γ(X , LMN ) and (Xt )f = XtM ·f . This implies (i).                      
+
+11.12. Converse statements. The semi-stable locus of a line bundle admits a
+quasi-projective good moduli space. In this section, we show the converse holds
+under suitable hypotheses: given an open substack which admits a quasi-projective
+good moduli space, then the open substack is contained in the semi-stable locus
+of some line bundle. The following theorem provides a generalization of [GIT,
+Converse 1.13]. We note that although Mumford states the result for the stable
+locus, the same proof holds for the semi-stable locus.
+   We thank Angelo Vistoli for pointing out the proof of the following lemma:
+Lemma 11.13. Let X be a noetherian regular Artin stack and U ⊆ X an open
+substack. Then Pic(X ) → Pic(U) is surjective.
+Proof. Let i : U ֒→ X . If L is a line bundle on U, then by [LMB00, Cor. 15.5],
+                                               = L. Since F v v |U ∼
+there exists a coherent sheaf F such that F |U ∼                   = Lv v ∼
+                                                                          = L, we
+may assume that F is reflexive. Since X is noetherian and regular, any reflexive
+rank 1 sheaf is invertible.                                                     
+
+Theorem 11.14. (Analogue of [GIT, Converse 1.13]) Let X be a noetherian regular
+Artin stack with affine diagonal over a quasi-compact scheme S. Then
+  (i) If W ⊆ X is an open substack and ϕ : W → W is a tame moduli space with
+      W quasi-projective over S, then there exists a line bundle L on X such that
+      W ⊆ XLs .
+ (ii) If U ⊆ X is an open substack and ψ : U → U is a good moduli space with
+      U quasi-projective over S, then there exists a line bundle L on X such that
+      U ⊆ XLss and U is saturated for the good moduli space φ : XLss → Y .
+(iii) If W, U, ϕ, ψ are as in (i) and (ii) such that W ⊆ U and W = ψ −1 (W ), then
+      there exists a line bundle L on X such that U ⊆ XLss . In particular, we have
+      a diagram
+                                              Xs
+                                                              / XLss
+                                            =| L                | =
+                                         |||                 |||
+                                        |                   |
+                               .  | |               . ||
+                             W                      /U               φ
+
+
+                                                                   
+                              ϕ                          ψ          /
+                                          {=V                      {=Y
+                                        {{                       {{
+                              . { {{{                 . {{{{
+                            W
+                                                   /U
+     where the four vertical faces are cartesian and the far square is as in Theorem
+     11.5.
+Proof. For (ii), let M be an S-ample line bundle on U . By the lemma, there exists
+a line bundle L on X extending ψ ∗ M. Let D1P , . . . Dk be the components of X r U
+of codimension 1 and write LN = L ⊗ OX (N ( i Di )).
+                     GOOD MODULI SPACES FOR ARTIN STACKS                             35
+
+
+    Set q : U → S and p : X → S. Let S ′ ⊆ S be an affine open and set U ′ = q −1 (U ),
+  ′
+X = p−1 (U ′ ) and U ′ = X ′ ∩ U. We will show that if s0 ∈ Γ(U ′ , M⊗n ) such that
+Us′ 0 is affine, then s = ψ ∗ s0 extends to a section t ∈ Γ(X ′ , L⊗n
+                                                                   N ) for some N such
+that Xt′ = Us′ . We may choose N large enough such that s extends to a section t
+which vanishes on each Di′ = Di ∩ X ′ . We have
+                                Us′ ⊆ Xt′ ⊆ X ′ r ∪i Di′
+If g : X → Xt′ is a smooth presentation with X a scheme, then since X → S
+has affine diagonal, g is an affine morphism. Since Us′ is cohomologically affine,
+U = g −1 (Us′ ) is an affine scheme and therefore all components of X r U have
+codimension 1. Since t vanishes on each codimension 1 component of X ′ r U ′ , it
+follows that Xt′ = Us′ . Therefore, Us′ ⊆ XLssN . We may cover U with finitely many
+such open substacks. Clearly, U ⊆ Y and U = φ−1 (U ).
+   Statements (i) and (iii) follow from similar arguments by realizing that the open
+substacks Us′ have closed orbits by Proposition 7.7.                               
+
+
+                    12. Linearly reductive group schemes
+Definition 12.1. An fppf group scheme G → S is linearly reductive if the mor-
+phism BG → S is cohomologically affine.
+Remark 12.2. Clearly G → S is linearly reductive if and only if BG → S is a good
+moduli space.
+Remark 12.3. If S = Spec k, this is equivalent to usual definition of linearly reduc-
+tive (see Proposition 12.6). If char k = 0, then G → Spec k is linearly reductive if
+and only if G → Spec k is reductive (ie. the radical of G is a torus).
+   Linear reductive finite flat group schemes of finite presentation have been classi-
+fied recently by Abramovich, Olsson and Vistoli in [AOV08]. Over a field, linearly
+reductive algebraic groups have been classified by Nagata in [Nag62]. It is natural
+to ask whether these results can be extended to arbitrary linearly reductive group
+schemes.
+   If G → S is a finite flat group schemes of finite presentation, then G → S is
+linearly reductive if and only if the geometric fibers are linearly reductive ([AOV08,
+Theorem 2.19]). If in addition S is noetherian, linearly reductivity can even be
+checked on the fibers of closed points of S.
+   This result does not generalize to arbitrary fppf group schemes G → S. Indeed,
+if S = Z[ 12 ], let G → A1 be the group scheme with fibers Z/2Z over all points
+except over the origin where the fiber is the trivial. There is a unique non-trivial
+action of G on A2 → A1 . Let X = [A1 /G] and X0 be the fiber over the origin. Then
+Γ(X , OX ) → Γ(X0 , OX0 ) is not surjective (ie. invariants can’t be lifted) implying
+G → A1 is not linearly reductive. Clearly the geometric fibers are linearly reductive.
+One might hope that if G → S has geometrically connected fibers, then linearly
+reductivity can be checked on geometric fibers.
+   If G → S is an fppf group scheme, it is not an open condition on S that the
+fibers are linearly reductive. For example, the only fiber of GLn (Z) → Spec Z which
+is linearly reductive is the generic fiber. If in addition G → S is finite, then by
+Proposition [AOV08, Lemma 2.16 and Theorem 2.19], this is a local property.
+Example 12.4.
+36                                      ALPER
+
+
+(1) GLn , PGLn and SLn are linearly reductive over Q. They are not linearly
+    reductive over Z although GLn and PGLn are reductive group schemes over Z.
+(2) A diagonalizable group scheme is linearly reductive ([SGA3, I.5.3.3]). In par-
+    ticular, any torus (Gm )n → S is linearly reductive and µn → S is linearly
+    reductive where µn = Spec Z[t]/(tn − 1) ×Z S .
+(3) An abelian scheme (ie. smooth, proper group scheme with geometrically con-
+    nected fibers) is linearly reductive.
+Proposition 12.5. (Generalization of [AOV08, Proposition 2.5]) Suppose S is
+noetherian and G → S be an fppf group scheme. The following are equivalent:
+  (i) G → S is linearly reductive.
+ (ii) The functor CohG (S) → Coh(S) defined by F 7→ F G is exact.
+Proof. This is clear from Proposition 3.5.                                            
+
+Proposition 12.6. Let G → Spec k be a finite type and separated group scheme.
+The following are equivalent:
+  (i) G is linearly reductive.
+ (ii) The functor V 7→ V G from G-representations to vector spaces is exact.
+(iii) The functor V 7→ V G from finite dimensional G-representations to vector
+      spaces is exact.
+(iv) Every G-representation is completely reducible.
+ (v) Every finite dimensional G-representation is completely reducible.
+(vi) For every finite dimensional G-representation V and 0 6= v ∈ V G , there exists
+      F ∈ (V ∨ )G such that F (v) 6= 0.
+Proof. The category of quasi-coherent OBG -modules is equivalent to category of
+G-representations so that (ii) is a restatement of the definition of linearly reductive.
+Proposition 12.5 implies that (ii) is equivalent to (iii). For (iii) =⇒ (v), if 0 →
+V1 → V2 → V3 → 0 is an exact sequence of finite dimensional G-representations,
+then by applying the functor HomG (V3 , ·) = HomG (k, V3∨ ⊗ ·) = (V3∨ ⊗ ·)G which is
+exact, we see that the sequence splits. Conversely, it is clear that (v) =⇒ (iii). A
+simple application of Zorn’s lemma implies that (iv) ⇐⇒ (v). We have established
+the equivalences of (i) through (v).
+   For (iii) =⇒ (vi), 0 6= v ∈ V G gives a surjective morphism of G-representations
+v : V ∨ → k, α 7→ α(v). After taking invariants, (V ∨ )G → k is surjective which
+implies there exists F ∈ (V ∨ )G with F (v) 6= 0. Conversely for (vi) =⇒ (iii),
+suppose α : V → W is a surjective morphism of finite dimensional G-representations
+and w ∈ W G . Then α−1 (w) = V ′ → k is surjective morphism of G-representations
+giving 0 6= F ∈ V ′∨ so by (vi) there exists v ′ ∈ V ′G ⊆ V G with F (v ′ ) 6= 0.
+The image of v ′ ∈ W G is a scalar multiple of w so it follows that V G → W G is
+surjective.                                                                           
+
+Remark 12.7. The equivalences of (ii) - (vi) remain true without the assumptions
+that G is finite type and separated over k.
+Proposition 12.8. (Generalization of [AOV08, Proposition 2.6]) Let G → S be
+an fppf group scheme, S ′ → S a morphism of schemes and G′ = G ×S S ′ . Then
+  (i) If G → S is linearly reductive, then G′ → S ′ is linearly reductive.
+                     GOOD MODULI SPACES FOR ARTIN STACKS                           37
+
+
+ (ii) If S ′ → S is faithfully flat and G′ → S ′ is linearly reductive, then G → S is
+      linearly reductive.
+Proof. Since BG′ = BG ×S S ′ , this follows directly from Proposition 3.9.         
+
+Example 12.9. If G → S is a linearly reductive group scheme acting on a scheme
+X affine over S, then p : [X/G] → S is cohomologically affine. Indeed, there is a
+2-cartesian square:
+                                 X          /S
+
+
+                                                  
+                                  [X/G]         / BG
+Since S → BG is fppf and X → S is affine, [X/G] → BG is an affine morphism.
+This implies that the composition [X/G] → BG → S is cohomologically affine.
+Furthermore, from the property P argument of of 3.14, it follows that [X/G] →
+p∗ O[X/G] is a good moduli space.
+   Conversely, if G → S is an affine group scheme acting on an algebraic space X
+and [X/G] → S is cohomologically affine, then X is affine over S. This follows from
+Serre’s criterion (see Proposition 3.3) since X → S is the composition of the affine
+morphism X → [X/G] with the cohomologically affine morphism [X/G] → S.
+Example 12.10. A morphism of Artin stacks f : X → Y is said to have affine
+diagonal if ∆X /Y : X → X ×Y X is an affine morphism. The property of a mor-
+phism having affine diagonal is stable under composition, arbitrary base change
+and satisfies fppf descent. If G → S is an fppf affine group scheme acting on an
+algebraic space X → S with affine diagonal, then [X/G] → S has affine diagonal.
+Indeed, let X = [X/G] and consider
+                                     ψ
+                         G ×S X            / X ×S X p1   /X
+
+
+                                  ∆X /S        
+                             X             / X ×S X
+where the square is 2-cartesian. Since G → S is affine, p1 ◦ ψ is affine. Since X → S
+has affine diagonal, p1 has affine diagonal. It follows from the property P argument
+of 3.14 that ψ is affine so by descent X → S has affine diagonal. In particular,
+BG → S has affine diagonal.
+12.11. Linearly reductivity of stabilizers, subgroups, quotients and ex-
+tensions.
+Proposition 12.12. Suppose X is a locally noetherian Artin stack and ξ ∈ |X |.
+If x : Spec k → X is any representative, then Gx is linearly reductive if and only if
+Gξ is cohomologically affine.
+Proof. This follows from diagram 2.1 and fpqc descent.                             
+
+  The above proposition justifies the following definition.
+Definition 12.13. If X is a locally noetherian Artin stack, a point ξ ∈ |X |
+has a linearly reductive stabilizer if for some (equivalently any) representative
+x : Spec k → X , Gx is linearly reductive.
+38                                      ALPER
+
+
+  The following is an easy but useful fact insuring linearly reductivity of closed
+points.
+
+Proposition 12.14. Let X be a locally noetherian Artin stack and φ : X → Y a
+good moduli space. Any closed point ξ ∈ |X | has a linearly reductive stabilizer. In
+particular, for every y ∈ Y , there is a ξ ∈ |Xy | with linearly reductive stabilizer.
+
+Proof. The point ξ induces a closed immersion Gξ ֒→ X . By Lemma 4.14, the
+morphism from Gξ to its scheme-theoretic image, which is necessarily Spec k(ξ), is
+a good moduli space. Therefore ξ has linearly reductive stabilizer.             
+
+
+
+Matsushima’s Theorem. We can now give a short proof of an analogue of a
+result sometimes referred to as Matsushima’s theorem (see [MFK94, Appendix 1D]
+and [Mat60]): If H is a subgroup of a reductive group scheme G, then H is reductive
+if and only if G/H is affine. In [Mat60], Matsushima proved the statement over
+the complex numbers using algebraic topology. The algebro-geometric proof in the
+characteristic zero case is due Bialynicki-Birula in [BB63] and a characteristic p
+generalization was provided by Haboush in [Hab78] and Richardson in [Ric77].
+
+Theorem 12.15.      Suppose G → S is a linearly reductive group scheme and
+H ⊆ G is an fppf subgroup scheme. Then
+  (i) If G/H → S is affine, then H → S is linearly reductive.
+ (ii) Suppose G → S is affine. If H → S is linearly reductive, then G/H → S is
+      affine.
+Suppose X is a locally noetherian Artin stack and ξ ∈ |X |. Then
+(iii) If X → S is cohomologically affine and Gξ → X is affine, then ξ has a linearly
+      reductive stabilizer.
+(iv) If X → S has affine diagonal and ξ has a linearly reductive stabilizer, then
+      Gξ → X is affine.
+In particular, if X = [X/G] where G → S is an affine, linear reductive group
+scheme and X → S is affine, then ξ has a linearly reductive stabilizer if and only if
+OX (ξ) → X is affine.
+
+Proof. For (i) and (ii), the quotient stack [G/H] is an algebraic space which we will
+denote by G/H. Since the square
+
+                                  G/H           /S
+
+
+                                                  
+                                   BH           / BG
+
+is 2-cartesian, BH → BG is affine if and only if G/H → S is affine. By considering
+the composition BH → BG → S, it is clear that if G/H → S is affine, then H
+is linearly reductive. For the converse, since BG → S has affine diagonal, the
+property P argument of 3.14 implies that G/H → S is cohomologically affine and
+therefore affine by Serre’s criterion (see Proposition 3.3).
+                      GOOD MODULI SPACES FOR ARTIN STACKS                            39
+
+
+  For (iii) and (iv), consider the commutative square
+
+                                     Gξ           /X
+
+
+                                                   
+                                  Spec k(ξ)       /S
+
+For (iii), the composition Gξ → X → S is cohomologically affine. Since Spec k(ξ) →
+S has affine diagonal, Gξ → Spec k(ξ) is cohomologically affine so ξ has linearly re-
+ductive stabilizer. For (iv), since ξ has linearly reductive stabilizer, the composition
+Gξ → Spec k(ξ) → S is cohomologically affine. Because X → S has affine diagonal,
+Gξ → X is cohomologically affine and therefore affine by Serre’s criterion.            
+
+   More generally, we can consider the relationship between the orbits and stabi-
+lizers of T -valued points.
+
+Proposition 12.16. Let X → S be an Artin stack and f : T → X be such that
+Gf is an fppf group scheme over T . Then
+  (i) If X → S is cohomologically affine and the natural map BGf → X ×S T is
+      affine, then Gf → T is linearly reductive.
+ (ii) If X → S has affine diagonal and Gf → T is linearly reductive, then the
+      natural map BGf → X ×S T is affine.
+In particular, if X = [X/G] where G → S is linear reductive, X → S is affine, and
+f : T → X has fppf stabilizer Gf → T , then Gf → T is linearly reductive if and
+only if oX (f ) ֒→ X ×S T is affine.
+
+Proof. Consider the composition BGf → X ×S T → T . The first part is clear
+and the second part follows from the property P argument of 3.14 and Serre’s
+criterion.                                                                
+
+   Matsushima’s theorem characterizes subgroup schemes of a linearly reductive
+group that are linearly reductive. The following generalization of [AOV08, Propo-
+sition 2.7] shows that quotients and extensions of linearly reductive groups schemes
+are also linearly reductive.
+
+Proposition 12.17. Consider an exact sequence of fppf group schemes
+
+                            1 −→ G′ −→ G −→ G′′ −→ 1
+
+  (i) If G → S is linearly reductive, then G′′ → S is linearly reductive.
+ (ii) If G′ → S and G′′ → S are linearly reductive, then G → S is linearly reductive.
+
+Proof. We first note that for any morphism of fppf group schemes G′ → G induces a
+morphism i : BG′ → BG with i∗ exact. Indeed p : S → BG′ and i ◦ p are faithfully
+flat and i∗ is exact since p∗ ◦ i∗ is exact. There is an induced commutative diagram
+
+                             BG′F
+                                    i   / BG j / BG′′
+                                 FF                    x
+                                   FF        πG xx
+                                                     xx
+                                πG′ FF
+                                      F           x π  ′′
+                                         F"  {xxx G
+                                           S
+40                                           ALPER
+
+
+and a 2-cartesian diagram
+                                                 i   / BG′
+                                    BG′
+                                           πG′           j
+                                                p      
+                                      S              / BG′′
+The natural adjunction morphism id → j∗ j ∗ is an isomorphism. Indeed it suffices
+to check that p∗ → p∗ j∗ j ∗ is an isomorphism and there are canonical isomorphisms
+          = πG′ ∗ i∗ j ∗ ∼
+p∗ j∗ j ∗ ∼                       ∗ ∗
+                         = πG′ ∗ πG ′p
+                                                                             ∗ ∗
+                                       such that the composition p∗ → πG′ ∗ πG ′p   corre-
+                                   ∗                                             ∗
+sponds the composition of p and the adjunction isomorphism id → πG′ ∗ πG           ′.
+
+    To prove (i), we have isomorphisms of functors
+                                     ∼
+                              πG′′ ∗ → πG′′ ∗ j∗ j ∗ ∼
+                                                     = πG ∗ j ∗
+with πG ∗ and j ∗ exact functors.
+   To prove (ii), j is cohomologically affine since p is faithfully flat and G′ → S is
+linearly reductive. As πG = πG′′ ◦ j is the composition of cohomologically affine
+morphisms, G → S is linearly reductive.                                             
+
+
+                        13. Geometric Invariant Theory
+   The theory of good moduli space encapsulates the geometric invariant theory of
+linearly reductive group actions. We rephrase some of the results from Section 4-12
+in the special case when X is quotient stack by a linearly reductive group scheme.
+
+13.1. Affine Case. Let G → S be a linearly reductive group scheme acting an a
+scheme p : X → S with p affine.
+Theorem 13.2. (Analogue of [GIT, Theorem 1.1]) The morphism
+                             φ : [X/G] −→ Spec p∗ O[X/G]
+is a good moduli space.
+Proof. This is immediate from Example 12.9.                                             
+
+Remark 13.3. If S = Spec k, X = Spec A and G is a smooth affine linearly reductive
+group scheme, this is [GIT, Theorem 1.1] and
+                                     X −→ Spec AG
+is the GIT good quotient.
+Corollary 13.4. GIT quotients behave well in flat families. With the hypotheses
+of Theorem 13.2, for any field valued point s : Spec k → S, the induced morphism
+φs : [Xs /Gs ] → Ys is a good moduli space with Ys ∼
+                                                   = Spec Γ(Xs , OXs )Gs . If X → S
+is flat, then Y → S is flat.
+Proof. If X → S is flat, then X = [X/G] → S is flat and by Theorem 4.16(ix),
+Y → S is flat. The second statement follows since good moduli spaces are stable
+under arbitrary base change and Xs ∼
+                                   = [Xs /Gs ].                              
+                      GOOD MODULI SPACES FOR ARTIN STACKS                             41
+
+
+13.5. General case. Let G → S be a linearly reductive group scheme acting an
+a scheme p : X → S with p quasi-compact. Suppose L is a G-linearization on X.
+Let X = [X/G], g : X → X and L the corresponding line bundle on X . Define
+XLss = g −1 (XLss ) and XLs = g −1 (XLs ). If S = Spec k, then this agrees with the
+definition of (semi-)stability in [GIT, Definition 1.7].
+Theorem 13.6. (Analogue of [GIT, Theorem 1.10])
+  (i) There isLa good moduli space φ : XLss → Y with Y an open subscheme
+      of Proj n≥0 (p∗ Ln )G and there is an open subscheme V ⊆ Y such that
+      φ−1 (V ) = XLs and φ|XLs : XLs → V is a tame moduli space.
+ (ii) If XLss and S are quasi-compact over S (for example, if |X| is a noetherian
+      topological space), then there exists an S-ample line bundle M on Y such
+      that φ∗ M ∼= LN for some N .
+(iii) If S is an excellent quasi-compact scheme and X is finite type over S, then
+      Y → S is quasi-projective. If X → S is projective and L is relatively ample,
+      then Y → S is projective.
+Proof. This is a direct translation of Theorem 11.5. For the final statement, the
+extra hypotheses imply that for every section s ∈ Γ(X ss , Ln ) overLan affine in S, the
+locus Xs is cohomologically affine which implies that Y = Proj n≥0 (p∗ Ln )G . 
+
+Remark 13.7. If S = Spec k and G is a smooth affine linearly reductive group
+scheme, this is [GIT, Theorem 1.10] and
+                                         M
+                        XLss −→ Y ⊆ Proj   Γ(X, Ln )G
+                                              n≥0
+
+is the GIT good quotient.
+42                                       ALPER
+
+
+                                     References
+[AOV08] Dan Abramovich, Martin Olsson, and Angelo Vistoli, Tame stacks in positive charac-
+        teristic, Ann. Inst. Fourier (Grenoble) 58 (2008), no. 4, 1057–1091.
+[Art74] M. Artin, Versal deformations and algebraic stacks, Invent. Math. 27 (1974), 165–189.
+[BB63]  A. Bialynicki-Birula, On homogeneous affine spaces of linear algebraic groups, Amer.
+        J. Math. 85 (1963), 577–582.
+[Cap94] Lucia Caporaso, A compactification of the universal Picard variety over the moduli
+        space of stable curves, J. Amer. Math. Soc. 7 (1994), no. 3, 589–660.
+[Con05] Brian Conrad, Keel-mori theorem via stacks, http://www.math.lsa.umich.edu/~ bdconrad/papers/coarsespace.pdf
+        (2005).
+[DM69] P. Deligne and D. Mumford, The irreducibility of the space of curves of given genus,
+        Inst. Hautes Études Sci. Publ. Math. (1969), no. 36, 75–109.
+[EGA]   A. Grothendieck, Éléments de géométrie algébrique, Inst. Hautes Études Sci. Publ.
+        Math. (1961-1967), no. 4,8,111,17,20,24,28,32.
+[FC90]  Gerd Faltings and Ching-Li Chai, Degeneration of abelian varieties, Ergebnisse der
+        Mathematik und ihrer Grenzgebiete (3) [Results in Mathematics and Related Areas
+        (3)], vol. 22, Springer-Verlag, Berlin, 1990, With an appendix by David Mumford.
+[Fog83] John Fogarty, Geometric quotients are algebraic schemes, Adv. in Math. 48 (1983),
+        no. 2, 166–171.
+[Fog87]         , Finite generation of certain subrings, Proc. Amer. Math. Soc. 99 (1987), no. 1,
+        201–204.
+[Gie77] D. Gieseker, On the moduli of vector bundles on an algebraic surface, Ann. of Math.
+        (2) 106 (1977), no. 1, 45–60.
+[GIT]   David Mumford, Geometric invariant theory, Ergebnisse der Mathematik und ihrer
+        Grenzgebiete, Neue Folge, Band 34, Springer-Verlag, Berlin, 1965.
+[Hab78] W. J. Haboush, Homogeneous vector bundles and reductive subgroups of reductive al-
+        gebraic groups, Amer. J. Math. 100 (1978), no. 6, 1123–1137.
+[Has05] Brendan Hassett, Classical and minimal models of the moduli space of curves of
+        genus two, Geometric methods in algebra and number theory, Progr. Math., vol. 235,
+        Birkhäuser Boston, Boston, MA, 2005, pp. 169–192.
+[HH06] Brendan Hassett and Donghoon Hyeon, Log canonical models for the moduli space of
+        curves: First divisorial contraction, math.AG/0607477 (2006).
+[HH08]          , Log minimal model program for the moduli space of stable curves: The first
+        flip, math.AG/0806.3444 (2008).
+[HL97]  Daniel Huybrechts and Manfred Lehn, The geometry of moduli spaces of sheaves, As-
+        pects of Mathematics, E31, Friedr. Vieweg & Sohn, Braunschweig, 1997.
+[HL07a] Donghoon Hyeon and Yongnam Lee, Log minimal model program for the moduli space
+        of stable curves of genus three, math.AG/0703093 (2007).
+[HL07b] Donghoon Hyeon and Yongnam Lee, Stability of tri-canonical curves of genus two,
+        Math. Ann. 337 (2007), no. 2, 479–488.
+[KKV89] Friedrich Knop, Hanspeter Kraft, and Thierry Vust, The Picard group of a G-variety,
+        Algebraische Transformationsgruppen und Invariantentheorie, DMV Sem., vol. 13,
+        Birkhäuser, Basel, 1989, pp. 77–87.
+[KM97] Seán Keel and Shigefumi Mori, Quotients by groupoids, Ann. of Math. (2) 145 (1997),
+        no. 1, 193–213.
+[Knu71] Donald Knutson, Algebraic spaces, Springer-Verlag, Berlin, 1971, Lecture Notes in
+        Mathematics, Vol. 203.
+[Kol97] János Kollár, Quotient spaces modulo algebraic groups, Ann. of Math. (2) 145 (1997),
+        no. 1, 33–79.
+[Kra89] Hanspeter Kraft, G-vector bundles and the linearization problem, Group actions and
+        invariant theory (Montreal, PQ, 1988), CMS Conf. Proc., vol. 10, Amer. Math. Soc.,
+        Providence, RI, 1989, pp. 111–123.
+[Lie07] Max Lieblich, Moduli of twisted sheaves, Duke Math. J. 138 (2007), no. 1, 23–118.
+[LMB00] Gérard Laumon and Laurent Moret-Bailly, Champs algébriques, Ergebnisse der Math-
+        ematik und ihrer Grenzgebiete. 3. Folge. A Series of Modern Surveys in Mathematics
+        [Results in Mathematics and Related Areas. 3rd Series. A Series of Modern Surveys in
+        Mathematics], vol. 39, Springer-Verlag, Berlin, 2000.
+                        GOOD MODULI SPACES FOR ARTIN STACKS                                    43
+
+
+[Lun73] Domingo Luna, Slices étales, Sur les groupes algébriques, Soc. Math. France, Paris,
+        1973, pp. 81–105. Bull. Soc. Math. France, Paris, Mémoire 33.
+[Mar77] Masaki Maruyama, Moduli of stable sheaves. I, J. Math. Kyoto Univ. 17 (1977), no. 1,
+        91–126. MR MR0450271 (56 #8567)
+[Mat60] Yozô Matsushima, Espaces homogènes de Stein des groupes de Lie complexes, Nagoya
+        Math. J 16 (1960), 205–218.
+[Mel07] Margarida Melo, Compactified picard stacks over Mg , math.AG/0710.3008 (2007).
+[MFK94] D. Mumford, J. Fogarty, and F. Kirwan, Geometric invariant theory, third ed., Ergeb-
+        nisse der Mathematik und ihrer Grenzgebiete (2) [Results in Mathematics and Related
+        Areas (2)], vol. 34, Springer-Verlag, Berlin, 1994.
+[Nag59] Masayoshi Nagata, On the 14-th problem of Hilbert, Amer. J. Math. 81 (1959), 766–772.
+[Nag62]         , Complete reducibility of rational representations of a matric group., J. Math.
+        Kyoto Univ. 1 (1961/1962), 87–99.
+[Nag64]         , Invariants of a group in an affine ring, J. Math. Kyoto Univ. 3 (1963/1964),
+        369–377.
+[Ols07] Martin Olsson, Sheaves on Artin stacks, J. Reine Angew. Math. 603 (2007), 55–112.
+[RG71] Michel Raynaud and Laurent Gruson, Critères de platitude et de projectivité. Tech-
+        niques de “platification” d’un module, Invent. Math. 13 (1971), 1–89.
+[Ric77] R. W. Richardson, Affine coset spaces of reductive algebraic groups, Bull. London Math.
+        Soc. 9 (1977), no. 1, 38–41.
+[Ryd07] David Rydh, Existence of quotients by finite groups and coarse moduli spaces,
+        math.AG/0708.3333 (2007).
+[Ryd08]         , Noetherian approximation of algebraic spaces and stacks, in preparation (2008).
+[Sch91] David Schubert, A new compactification of the moduli space of curves, Compositio
+        Math. 78 (1991), no. 3, 297–313.
+[Ses77] C. S. Seshadri, Geometric reductivity over arbitrary base, Advances in Math. 26 (1977),
+        no. 3, 225–274.
+[Ses82]         , Fibrés vectoriels sur les courbes algébriques, Astérisque, vol. 96, Société
+        Mathématique de France, Paris, 1982, Notes written by J.-M. Drezet from a course
+        at the École Normale Supérieure, June 1980.
+[SGA3] Schémas en groupes, Séminaire de Géométrie Algébrique du Bois Marie 1962/64 (SGA
+        3). Dirigé par M. Demazure et A. Grothendieck. Lecture Notes in Mathematics, Vol.
+        151,152,153, Springer-Verlag, Berlin, 1962/1964.
+[Sim94] Carlos T. Simpson, Moduli of representations of the fundamental group of a smooth
+        projective variety. I, Inst. Hautes Études Sci. Publ. Math. (1994), no. 79, 47–129.
+[Vis05] Angelo Vistoli, Grothendieck topologies, fibered categories and descent theory, Funda-
+        mental algebraic geometry, Math. Surveys Monogr., vol. 123, Amer. Math. Soc., Provi-
+        dence, RI, 2005, pp. 1–104.
+
+  (Alper) Department of Mathematics, Columbia University, 2990 Broadway, New York,
+NY 10027, U.S.A.
+  E-mail address: jarod@math.columbia.edu
+

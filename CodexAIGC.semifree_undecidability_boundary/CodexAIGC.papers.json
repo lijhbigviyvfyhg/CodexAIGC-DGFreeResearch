@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "primary_key": "title",
+  "papers": [
+    {
+      "title": "Undecidability problems for semifree DG algebras",
+      "status": "already_read",
+      "authors": ["Ciprian Manolescu", "Nick Rozenblyum"],
+      "arxiv_id": "2605.08122v1",
+      "year_or_version_date": "2026-04-28",
+      "subject_area": ["math.RA", "math.GT", "math.LO", "math.SG"],
+      "source_url": "https://arxiv.org/abs/2605.08122",
+      "local_path": "D:\\CS rival\\CodexAIGC.DGFreeResearch\\CodexAIGC.semifree_undecidability_boundary\\CodexAIGC.papers\\CodexAIGC.2605.08122v1.pdf",
+      "download_attempts": 1,
+      "found_from": "exact arXiv ID and current undecidability search",
+      "cited_by_read_papers": [],
+      "related": "Theorem 1 proves stable tame, quasi-isomorphism and derived Morita undecidable for general semifree noncommutative DGAs. Both reductions visibly use degree-zero generators; Section 3 uses a boundary equal to 1 and Section 4 uses d(z)=x-1."
+    },
+    {
+      "title": "Undecidability of the quasi-isomorphism problem for semi-free dg algebras via the cobar construction",
+      "status": "already_read",
+      "authors": ["Manuel Rivera"],
+      "arxiv_id": "2607.09667v3",
+      "year_or_version_date": "2026-08-07",
+      "subject_area": ["math.RA", "math.AT"],
+      "source_url": "https://arxiv.org/abs/2607.09667",
+      "local_path": "D:\\CS rival\\CodexAIGC.DGFreeResearch\\CodexAIGC.semifree_undecidability_boundary\\CodexAIGC.papers\\CodexAIGC.2607.09667v3.pdf",
+      "download_attempts": 1,
+      "found_from": "citation and current arXiv search",
+      "cited_by_read_papers": ["Undecidability problems for semifree DG algebras"],
+      "related": "Gives a cobar/group proof of quasi-isomorphism and derived Morita undecidability. Remark (5) explicitly leaves the connected A_0=R, nonnegative homological semifree case open; after reindexing this is a nonpositive cochain direction, not the project's positive cochain class. The displayed k(P)=relations-generators comparison requires the harmless preliminary padding by trivial relators when k(P)<0."
+    },
+    {
+      "title": "Nontriviality results for the characteristic algebra of a DGA",
+      "status": "already_read",
+      "authors": ["Georgios Dimitroglou Rizell"],
+      "arxiv_id": "1512.03570v1",
+      "year_or_version_date": "2015-12-11",
+      "subject_area": ["math.RA", "math.SG"],
+      "source_url": "https://arxiv.org/abs/1512.03570",
+      "local_path": "D:\\CS rival\\CodexAIGC.DGFreeResearch\\CodexAIGC.semifree_undecidability_boundary\\CodexAIGC.papers\\CodexAIGC.1512.03570v1.pdf",
+      "download_attempts": 1,
+      "found_from": "reference [6] of Manolescu-Rozenblyum",
+      "cited_by_read_papers": ["Undecidability problems for semifree DG algebras"],
+      "related": "Corollary 2.2 classifies acyclic semifree DGAs up to stable tame equivalence by parity counts; Example 2.4 and Proposition 2.5 distinguish stable-tame from strict DGA isomorphism. Theorem 1.1 embeds homology into the characteristic algebra under an action filtration."
+    },
+    {
+      "title": "Cubical rigidification, the cobar construction, and the based loop space",
+      "status": "already_downloaded",
+      "authors": ["Manuel Rivera", "Mahmoud Zeinalian"],
+      "arxiv_id": "1612.04801v5",
+      "year_or_version_date": "2018-12-22",
+      "subject_area": ["math.AT", "math.CT", "math.QA"],
+      "source_url": "https://arxiv.org/abs/1612.04801",
+      "local_path": "D:\\CS rival\\CodexAIGC.DGFreeResearch\\CodexAIGC.semifree_undecidability_boundary\\CodexAIGC.papers\\CodexAIGC.1612.04801v5.pdf",
+      "download_attempts": 1,
+      "found_from": "Theorem 1 reference [5] of Rivera 2607.09667",
+      "cited_by_read_papers": ["Undecidability of the quasi-isomorphism problem for semi-free dg algebras via the cobar construction"],
+      "related": "The verified arXiv abstract states that the cobar construction on a suitable chain coalgebra of any pointed connected space is weakly equivalent as a DGA to chains on its Moore based loop space. Full-text reading is queued."
+    },
+    {
+      "title": "Adams' cobar construction revisited",
+      "status": "already_downloaded",
+      "authors": ["Manuel Rivera"],
+      "arxiv_id": "1910.08455v4",
+      "year_or_version_date": "2022-06-12",
+      "subject_area": ["math.AT", "math.CT", "math.QA"],
+      "source_url": "https://arxiv.org/abs/1910.08455",
+      "local_path": "D:\\CS rival\\CodexAIGC.DGFreeResearch\\CodexAIGC.semifree_undecidability_boundary\\CodexAIGC.papers\\CodexAIGC.1910.08455v4.pdf",
+      "download_attempts": 1,
+      "found_from": "semantic neighbor and shorter proof of Rivera-Zeinalian",
+      "cited_by_read_papers": ["Undecidability of the quasi-isomorphism problem for semi-free dg algebras via the cobar construction"],
+      "related": "The verified arXiv abstract advertises a short proof of the non-simply-connected Adams cobar comparison. Full-text reading is queued."
+    },
+    {
+      "title": "Diophantine equations, Hilbert series, and undecidable spaces",
+      "status": "download_failed",
+      "authors": ["David J. Anick"],
+      "arxiv_id": null,
+      "year_or_version_date": "1985",
+      "subject_area": ["rational homotopy theory", "graded algebras", "computability"],
+      "source_url": "https://annals.math.princeton.edu/1985/122-1/p04",
+      "local_path": null,
+      "download_attempts": "1 author-upload request; HTTP 403 from ResearchGate",
+      "found_from": "Remark (5) reference [1] of Rivera 2607.09667 and official Annals metadata",
+      "cited_by_read_papers": ["Undecidability of the quasi-isomorphism problem for semi-free dg algebras via the cobar construction"],
+      "related": "The official Annals metadata verifies title, author, venue, pages, and DOI but explicitly provides no abstract. A secondary database excerpt reports undecidability for rational homotopy types of loop spaces of finite simply-connected CW complexes, while Rivera 2607.09667 cites Anick only as a related result. The full paper must be read before treating that theorem statement as primary-source verified or claiming a connected semifree associative-DGA consequence."
+    }
+  ],
+  "survey_counts": {
+    "found": 6,
+    "downloaded": 5,
+    "read": 3,
+    "download_failed": 1,
+    "queued_unread": 2
+  },
+  "stop_condition": "exhaustion of the currently discovered direct citation chain; neither 200 downloads nor 20 reads was reached"
+}

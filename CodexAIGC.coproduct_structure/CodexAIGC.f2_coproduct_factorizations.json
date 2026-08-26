@@ -1,0 +1,600 @@
+{
+  "conventions": {
+    "field": "F2",
+    "differential_degree": 1,
+    "isomorphism": "degree-preserving unital DG-algebra isomorphism",
+    "coproduct": "free product over F2, embedded as block differential",
+    "factorization_equivalence": "multiset of DG-isomorphism classes"
+  },
+  "source": {
+    "engine": "D:\\CS rival\\CodexAIGC.DGFreeResearch\\CodexAIGC.enumeration\\CodexAIGC.enumerate_f2_112.py",
+    "engine_sha256": "6fd36685806cae077feda8a0e9a86486dbbdaee5da95bc6cc457b2fd633fd096",
+    "frozen_orbits": "D:\\CS rival\\CodexAIGC.DGFreeResearch\\CodexAIGC.enumeration\\CodexAIGC.f2_112_orbits.json",
+    "frozen_orbits_sha256": "2bf123c4fa5e29e2daacc63bbca6fa929ca28efe7a1de3b7f21b8c80100adbdd"
+  },
+  "proper_profiles": {
+    "(1)": {
+      "raw_square_zero": 2,
+      "orbits": 2
+    },
+    "(2)": {
+      "raw_square_zero": 1,
+      "orbits": 1
+    },
+    "(1,1)": {
+      "raw_square_zero": 28,
+      "orbits": 8,
+      "decomposable_orbits": 3
+    },
+    "(1,2)": {
+      "raw_square_zero": 10,
+      "orbits": 7,
+      "decomposable_orbits": 2
+    }
+  },
+  "target_profile": {
+    "profile": "(1,1,2)",
+    "raw_square_zero": 1096,
+    "orbits": 80,
+    "block_witnesses": 22,
+    "decomposable_orbits": 18,
+    "indecomposable_orbits": 62,
+    "ambiguous_atomic_factorizations": 0
+  },
+  "factor12_representatives": [
+    {
+      "state": 0,
+      "dx": "0",
+      "dy": "0",
+      "dz": "0",
+      "atomic_signatures": [
+        [
+          "P1[du=0]",
+          "P2[dz=0]"
+        ]
+      ]
+    },
+    {
+      "state": 256,
+      "dx": "0",
+      "dy": "yy",
+      "dz": "0",
+      "atomic_signatures": [
+        [
+          "P1[du=u^2]",
+          "P2[dz=0]"
+        ]
+      ]
+    },
+    {
+      "state": 512,
+      "dx": "0",
+      "dy": "z",
+      "dz": "0",
+      "atomic_signatures": [
+        [
+          "P12-atom[2]"
+        ]
+      ]
+    },
+    {
+      "state": 262144,
+      "dx": "0",
+      "dy": "0",
+      "dz": "yyy",
+      "atomic_signatures": [
+        [
+          "P12-atom[3]"
+        ]
+      ]
+    },
+    {
+      "state": 524544,
+      "dx": "0",
+      "dy": "yy",
+      "dz": "yz",
+      "atomic_signatures": [
+        [
+          "P12-atom[4]"
+        ]
+      ]
+    },
+    {
+      "state": 2097408,
+      "dx": "0",
+      "dy": "yy",
+      "dz": "zy",
+      "atomic_signatures": [
+        [
+          "P12-atom[5]"
+        ]
+      ]
+    },
+    {
+      "state": 2621696,
+      "dx": "0",
+      "dy": "yy",
+      "dz": "yz + zy",
+      "atomic_signatures": [
+        [
+          "P12-atom[6]"
+        ]
+      ]
+    }
+  ],
+  "factor11_representatives": [
+    {
+      "state": 0,
+      "dx": "0",
+      "dy": "0",
+      "dz": "0",
+      "atomic_signatures": [
+        [
+          "P1[du=0]",
+          "P1[du=0]"
+        ]
+      ]
+    },
+    {
+      "state": 1,
+      "dx": "xx",
+      "dy": "0",
+      "dz": "0",
+      "atomic_signatures": [
+        [
+          "P1[du=0]",
+          "P1[du=u^2]"
+        ]
+      ]
+    },
+    {
+      "state": 8,
+      "dx": "yy",
+      "dy": "0",
+      "dz": "0",
+      "atomic_signatures": [
+        [
+          "P11-atom[2]"
+        ]
+      ]
+    },
+    {
+      "state": 65,
+      "dx": "xx",
+      "dy": "xy",
+      "dz": "0",
+      "atomic_signatures": [
+        [
+          "P11-atom[3]"
+        ]
+      ]
+    },
+    {
+      "state": 129,
+      "dx": "xx",
+      "dy": "yx",
+      "dz": "0",
+      "atomic_signatures": [
+        [
+          "P11-atom[4]"
+        ]
+      ]
+    },
+    {
+      "state": 193,
+      "dx": "xx",
+      "dy": "xy + yx",
+      "dz": "0",
+      "atomic_signatures": [
+        [
+          "P11-atom[5]"
+        ]
+      ]
+    },
+    {
+      "state": 238,
+      "dx": "xy + yx + yy",
+      "dy": "xx + xy + yx",
+      "dz": "0",
+      "atomic_signatures": [
+        [
+          "P11-atom[6]"
+        ]
+      ]
+    },
+    {
+      "state": 257,
+      "dx": "xx",
+      "dy": "yy",
+      "dz": "0",
+      "atomic_signatures": [
+        [
+          "P1[du=u^2]",
+          "P1[du=u^2]"
+        ]
+      ]
+    }
+  ],
+  "decomposable_target_orbits": [
+    {
+      "state": 0,
+      "dx": "0",
+      "dy": "0",
+      "dz": "0",
+      "atomic_signatures": [
+        [
+          "P1[du=0]",
+          "P1[du=0]",
+          "P2[dz=0]"
+        ]
+      ],
+      "witnesses": [
+        {
+          "split": "(1)+(1,2)",
+          "rank1_type": 0,
+          "factor12_state": 0,
+          "block_state": 0
+        },
+        {
+          "split": "(1,1)+(2)",
+          "factor11_state": 0,
+          "block_state": 0
+        }
+      ]
+    },
+    {
+      "state": 1,
+      "dx": "xx",
+      "dy": "0",
+      "dz": "0",
+      "atomic_signatures": [
+        [
+          "P1[du=0]",
+          "P1[du=u^2]",
+          "P2[dz=0]"
+        ]
+      ],
+      "witnesses": [
+        {
+          "split": "(1)+(1,2)",
+          "rank1_type": 0,
+          "factor12_state": 256,
+          "block_state": 256
+        },
+        {
+          "split": "(1)+(1,2)",
+          "rank1_type": 1,
+          "factor12_state": 0,
+          "block_state": 1
+        },
+        {
+          "split": "(1,1)+(2)",
+          "factor11_state": 1,
+          "block_state": 1
+        }
+      ]
+    },
+    {
+      "state": 8,
+      "dx": "yy",
+      "dy": "0",
+      "dz": "0",
+      "atomic_signatures": [
+        [
+          "P11-atom[2]",
+          "P2[dz=0]"
+        ]
+      ],
+      "witnesses": [
+        {
+          "split": "(1,1)+(2)",
+          "factor11_state": 8,
+          "block_state": 8
+        }
+      ]
+    },
+    {
+      "state": 16,
+      "dx": "z",
+      "dy": "0",
+      "dz": "0",
+      "atomic_signatures": [
+        [
+          "P12-atom[2]",
+          "P1[du=0]"
+        ]
+      ],
+      "witnesses": [
+        {
+          "split": "(1)+(1,2)",
+          "rank1_type": 0,
+          "factor12_state": 512,
+          "block_state": 512
+        }
+      ]
+    },
+    {
+      "state": 65,
+      "dx": "xx",
+      "dy": "xy",
+      "dz": "0",
+      "atomic_signatures": [
+        [
+          "P11-atom[3]",
+          "P2[dz=0]"
+        ]
+      ],
+      "witnesses": [
+        {
+          "split": "(1,1)+(2)",
+          "factor11_state": 65,
+          "block_state": 65
+        }
+      ]
+    },
+    {
+      "state": 129,
+      "dx": "xx",
+      "dy": "yx",
+      "dz": "0",
+      "atomic_signatures": [
+        [
+          "P11-atom[4]",
+          "P2[dz=0]"
+        ]
+      ],
+      "witnesses": [
+        {
+          "split": "(1,1)+(2)",
+          "factor11_state": 129,
+          "block_state": 129
+        }
+      ]
+    },
+    {
+      "state": 193,
+      "dx": "xx",
+      "dy": "xy + yx",
+      "dz": "0",
+      "atomic_signatures": [
+        [
+          "P11-atom[5]",
+          "P2[dz=0]"
+        ]
+      ],
+      "witnesses": [
+        {
+          "split": "(1,1)+(2)",
+          "factor11_state": 193,
+          "block_state": 193
+        }
+      ]
+    },
+    {
+      "state": 238,
+      "dx": "xy + yx + yy",
+      "dy": "xx + xy + yx",
+      "dz": "0",
+      "atomic_signatures": [
+        [
+          "P11-atom[6]",
+          "P2[dz=0]"
+        ]
+      ],
+      "witnesses": [
+        {
+          "split": "(1,1)+(2)",
+          "factor11_state": 238,
+          "block_state": 238
+        }
+      ]
+    },
+    {
+      "state": 257,
+      "dx": "xx",
+      "dy": "yy",
+      "dz": "0",
+      "atomic_signatures": [
+        [
+          "P1[du=u^2]",
+          "P1[du=u^2]",
+          "P2[dz=0]"
+        ]
+      ],
+      "witnesses": [
+        {
+          "split": "(1)+(1,2)",
+          "rank1_type": 1,
+          "factor12_state": 256,
+          "block_state": 257
+        },
+        {
+          "split": "(1,1)+(2)",
+          "factor11_state": 257,
+          "block_state": 257
+        }
+      ]
+    },
+    {
+      "state": 272,
+      "dx": "z",
+      "dy": "yy",
+      "dz": "0",
+      "atomic_signatures": [
+        [
+          "P12-atom[2]",
+          "P1[du=u^2]"
+        ]
+      ],
+      "witnesses": [
+        {
+          "split": "(1)+(1,2)",
+          "rank1_type": 1,
+          "factor12_state": 512,
+          "block_state": 513
+        }
+      ]
+    },
+    {
+      "state": 1024,
+      "dx": "0",
+      "dy": "0",
+      "dz": "xxx",
+      "atomic_signatures": [
+        [
+          "P12-atom[3]",
+          "P1[du=0]"
+        ]
+      ],
+      "witnesses": [
+        {
+          "split": "(1)+(1,2)",
+          "rank1_type": 0,
+          "factor12_state": 262144,
+          "block_state": 262144
+        }
+      ]
+    },
+    {
+      "state": 1280,
+      "dx": "0",
+      "dy": "yy",
+      "dz": "xxx",
+      "atomic_signatures": [
+        [
+          "P12-atom[3]",
+          "P1[du=u^2]"
+        ]
+      ],
+      "witnesses": [
+        {
+          "split": "(1)+(1,2)",
+          "rank1_type": 1,
+          "factor12_state": 262144,
+          "block_state": 262145
+        }
+      ]
+    },
+    {
+      "state": 16385,
+      "dx": "xx",
+      "dy": "0",
+      "dz": "xz",
+      "atomic_signatures": [
+        [
+          "P12-atom[4]",
+          "P1[du=0]"
+        ]
+      ],
+      "witnesses": [
+        {
+          "split": "(1)+(1,2)",
+          "rank1_type": 0,
+          "factor12_state": 524544,
+          "block_state": 524544
+        }
+      ]
+    },
+    {
+      "state": 16641,
+      "dx": "xx",
+      "dy": "yy",
+      "dz": "xz",
+      "atomic_signatures": [
+        [
+          "P12-atom[4]",
+          "P1[du=u^2]"
+        ]
+      ],
+      "witnesses": [
+        {
+          "split": "(1)+(1,2)",
+          "rank1_type": 1,
+          "factor12_state": 524544,
+          "block_state": 524545
+        }
+      ]
+    },
+    {
+      "state": 1048577,
+      "dx": "xx",
+      "dy": "0",
+      "dz": "zx",
+      "atomic_signatures": [
+        [
+          "P12-atom[5]",
+          "P1[du=0]"
+        ]
+      ],
+      "witnesses": [
+        {
+          "split": "(1)+(1,2)",
+          "rank1_type": 0,
+          "factor12_state": 2097408,
+          "block_state": 2097408
+        }
+      ]
+    },
+    {
+      "state": 1048833,
+      "dx": "xx",
+      "dy": "yy",
+      "dz": "zx",
+      "atomic_signatures": [
+        [
+          "P12-atom[5]",
+          "P1[du=u^2]"
+        ]
+      ],
+      "witnesses": [
+        {
+          "split": "(1)+(1,2)",
+          "rank1_type": 1,
+          "factor12_state": 2097408,
+          "block_state": 2097409
+        }
+      ]
+    },
+    {
+      "state": 1064961,
+      "dx": "xx",
+      "dy": "0",
+      "dz": "xz + zx",
+      "atomic_signatures": [
+        [
+          "P12-atom[6]",
+          "P1[du=0]"
+        ]
+      ],
+      "witnesses": [
+        {
+          "split": "(1)+(1,2)",
+          "rank1_type": 0,
+          "factor12_state": 2621696,
+          "block_state": 2621696
+        }
+      ]
+    },
+    {
+      "state": 1065217,
+      "dx": "xx",
+      "dy": "yy",
+      "dz": "xz + zx",
+      "atomic_signatures": [
+        [
+          "P12-atom[6]",
+          "P1[du=u^2]"
+        ]
+      ],
+      "witnesses": [
+        {
+          "split": "(1)+(1,2)",
+          "rank1_type": 1,
+          "factor12_state": 2621696,
+          "block_state": 2621697
+        }
+      ]
+    }
+  ],
+  "ambiguous_target_orbits": {}
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "package": "CodexAIGC.prop62_audit",
+  "created_at": "2026-08-26T00:00:00+08:00",
+  "scope": "Strict small-n audit of Proposition 6.2 in arXiv:1805.02001v1",
+  "authoritative_result": {
+    "importance": 5,
+    "relevance": 5,
+    "confidence": 5,
+    "statement": "Under Proposition 6.2's hypotheses, A is Gorenstein for n=0 or n=1 and non-Gorenstein for n>=2; its Koszul and homologically smooth conclusions remain valid. Moreover T_k(x), |x|=1, d=0 is 0-Calabi-Yau under the standard DG A^e convention, so Remark 6.3 is false in rank one."
+  },
+  "files": [
+    {
+      "path": "CodexAIGC.prop62_audit.zh-CN.md",
+      "role": "Chinese mathematical audit and corrected theorem",
+      "sha256": "EA64B9F0B5FE749D323FC8D60610863046B868B5C128F3C98DF3A792AAB453F7"
+    },
+    {
+      "path": "CodexAIGC.remark63_rank_one_cy.zh-CN.md",
+      "role": "Direct rank-one A^e duality, sign, characteristic, shift, and twist audit",
+      "sha256": "15F46728F2D46E7342ECA7F5A22952982C2464E99331E85EA203A9717A5D538E"
+    },
+    {
+      "path": "CodexAIGC.source_evidence.md",
+      "role": "Original-text locations, dependency uses, and visual check",
+      "sha256": "741F72FDAE90E98CFDAA689C9DA118BB724983AC2B3625F726BAA4F2B4B13933"
+    },
+    {
+      "path": "CodexAIGC.sources.json",
+      "role": "Primary-source and local-corpus record",
+      "sha256": "A78030C9CA1BD09E75E9A88A55FBAD5C4742F29F8355078CEF6702B6A5081A00"
+    },
+    {
+      "path": "CodexAIGC.verify_prop62_boundary.py",
+      "role": "Exact finite-degree matrix regression checker",
+      "sha256": "A7853942ACF2A99C687553FD233D988748383BEE40EDD89529D865CDEE15F80E"
+    },
+    {
+      "path": "CodexAIGC.verification.json",
+      "role": "Frozen verification summary",
+      "sha256": "14506A87EA420C9C414512D146A848468952CE32CAA932E1EE4CE0144A808205"
+    },
+    {
+      "path": "CodexAIGC.verify_rank_one_cy.py",
+      "role": "PBW matrix and right A^e-linearity checker over Q and F_2",
+      "sha256": "B433EE9F29871BFFD81BD4702C0A6EF52D7438D853988D32535D00B8C5FA3085"
+    },
+    {
+      "path": "CodexAIGC.rank_one_cy_verification.json",
+      "role": "Frozen rank-one Calabi-Yau verification summary",
+      "sha256": "C15CAF599B0BACFC11CF25C69FA76F21BD3BAA590499CD43F809C45F7F1955B1"
+    }
+  ],
+  "validation_commands": [
+    "python -m py_compile CodexAIGC.verify_prop62_boundary.py",
+    "python CodexAIGC.verify_prop62_boundary.py --max-n 4 --max-degree 5",
+    "python -m py_compile CodexAIGC.verify_rank_one_cy.py",
+    "python CodexAIGC.verify_rank_one_cy.py --max-degree 8"
+  ],
+  "main_project_files_modified": false,
+  "papers_json_modified": false,
+  "new_papers_added": 0
+}

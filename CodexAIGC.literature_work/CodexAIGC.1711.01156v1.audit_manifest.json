@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0",
+  "audit_id": "CodexAIGC.1711.01156v1.session-003",
+  "created_at": "2026-08-26T03:10:00+08:00",
+  "scope_root": "D:/CS rival/CodexAIGC.DGFreeResearch/CodexAIGC.literature_work",
+  "target": {
+    "title": "DG polynomial algebras and their homological properties",
+    "arxiv_id": "1711.01156v1",
+    "official_url": "https://arxiv.org/abs/1711.01156v1",
+    "pdf": {
+      "path": "CodexAIGC.papers/CodexAIGC.1711.01156v1.pdf",
+      "bytes": 253208,
+      "pages": 20,
+      "sha256": "252CFEE6CDF2DBC35E48F89D649837F50D3C6C138EE95B25D3549A87C317F32F"
+    },
+    "layout": {
+      "path": "CodexAIGC.1711.01156v1.layout.txt",
+      "bytes": 88692,
+      "sha256": "15EA5FE912D031EB374BF4694D8CDEFFBECBD8EE1625E1A8C79B62DBABB64295"
+    }
+  },
+  "coverage": {
+    "text_pages_read": 20,
+    "text_pages_total": 20,
+    "text_coverage_percent": 100,
+    "formula_dense_pages": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+    "formula_dense_pages_visually_verified": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+    "visual_formula_coverage_percent": 100,
+    "render_dpi": 130,
+    "page_summary_paragraphs": 20
+  },
+  "verdicts": {
+    "theorem_3_1": "verified",
+    "theorem_4_1": "verified",
+    "corollary_4_2": "verified",
+    "corollary_4_3": "verified",
+    "proposition_5_1": "false_as_polynomial_for_n_ge_3; corrected_to_second_veronese",
+    "theorem_5_2": "formality_verified; smoothness_false_for_nontrivial_n_ge_3; all_gorenstein_false_for_even_n_ge_4",
+    "theorem_6_2": "conditional_statement_not_refuted; invalidly_applied_in_corollary_6_3",
+    "corollary_6_3": "false_for_n_ge_3",
+    "theorem_6_4": "conditional_statement_not_refuted; rank_one_and_parity_mechanism_checked",
+    "corollary_6_5": "rank_one_independently_verified"
+  },
+  "artifacts": [
+    {
+      "path": "CodexAIGC.1711.01156v1.targeted_reading.zh-CN.md",
+      "bytes": 2740,
+      "sha256": "E174FA092CC8060721BDA5D21FDA6A8A265028FA297A9A65FED53802AE6F91F9",
+      "role": "historical targeted-reading record with full-audit status update"
+    },
+    {
+      "path": "CodexAIGC.1711.01156v1.page_by_page.zh-CN.md",
+      "bytes": 13761,
+      "sha256": "2E1EE521441F4AB3342EECDEAA3477DD711F79884D51CB1C533D744190719A5B",
+      "role": "20 physical-page Chinese audit"
+    },
+    {
+      "path": "CodexAIGC.1711.01156v1.theorem_dependency.zh-CN.md",
+      "bytes": 5624,
+      "sha256": "856B31438BA96B5188C847DCA79D9F33AFCAD3D0A8EE1875CAFDF7F2FA0C3A03",
+      "role": "theorem dependency graph and validity matrix"
+    },
+    {
+      "path": "CodexAIGC.1711.01156v1.relation_to_1805.02001.zh-CN.md",
+      "bytes": 4367,
+      "sha256": "A1A1C4E9BD5A63B79FB4F04F06AAA3E453C3C0E7304CD2C228F2AF0BF58220FE",
+      "role": "exact citation and logical relation audit"
+    },
+    {
+      "path": "CodexAIGC.session-003.1711.01156v1.summary.zh-CN.md",
+      "bytes": 6336,
+      "sha256": "92D2124A43E541CC28D74D0BBA8961F0E8A786F394C1901B78273439331225E5",
+      "role": "session summary"
+    },
+    {
+      "path": "CodexAIGC.papers.json",
+      "bytes": 22061,
+      "sha256": "430B8774079BA044465CCA1118EDAF98AF81BF4D06FA78194B5185C1E461CAA5",
+      "role": "literature database after audit"
+    },
+    {
+      "path": "CodexAIGC.search_log.md",
+      "bytes": 10740,
+      "sha256": "42EEFECBDF8A1EA528C43F800C585B8D689CFBCA4C5C2EDC54A013AB67A713A8",
+      "role": "source-verification and search log after audit"
+    }
+  ],
+  "reference_scan": {
+    "maximum_allowed_additions": 5,
+    "additions": 1,
+    "added_record": {
+      "title": "Calabi-Yau algebras",
+      "authors": ["Victor Ginzburg"],
+      "arxiv_id": "math/0612139v3",
+      "official_url": "https://arxiv.org/abs/math/0612139v3",
+      "status": "already_downloaded",
+      "full_text_read": false,
+      "pdf_path": "CodexAIGC.papers/CodexAIGC.math.0612139v3.pdf",
+      "pdf_bytes": 1024879,
+      "pdf_sha256": "EF22F5B752597AB08A4073B65B56DA459C601842EA98AD1A217369C9CD5C5BFF"
+    }
+  },
+  "validation": {
+    "papers_json_parse": "passed",
+    "paper_database_records": 15,
+    "page_heading_count": 20,
+    "writes_outside_scope_root": false,
+    "root_readme_modified": false,
+    "ledger_modified": false,
+    "sqlite_modified": false,
+    "main_session_modified": false
+  },
+  "self_hash_note": "This manifest intentionally omits its own hash; report the post-write SHA-256 externally to avoid recursion."
+}

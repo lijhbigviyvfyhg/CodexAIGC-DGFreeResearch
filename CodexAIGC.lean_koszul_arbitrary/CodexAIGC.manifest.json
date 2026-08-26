@@ -1,0 +1,52 @@
+{
+  "package": "CodexAIGC.lean_koszul_arbitrary",
+  "frozen_at": "2026-08-26T09:02:11.057+08:00",
+  "toolchain": "leanprover/lean4:v4.31.0",
+  "mathlib": false,
+  "files": [
+    {
+      "name": "CodexAIGC.KoszulSparseDerivation.lean",
+      "bytes": 34613,
+      "sha256": "315216a9cf408658e513869a899b1b9716fd91265f9734b2ca95dc9089afe971"
+    },
+    {
+      "name": "CodexAIGC.KoszulSparseDerivationAudit.lean",
+      "bytes": 2025,
+      "sha256": "27a0d665ee9e690066fa65ef78a978d1a343499b558025c468e1e81acba89694"
+    },
+    {
+      "name": "CodexAIGC.README.md",
+      "bytes": 4024,
+      "sha256": "06a1460f2a959b10a40fe04186b72565da597d1c0f4c36f11bf73a5986f2c6ee"
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "compiled_sources": 2,
+    "two_stage_quoted_import": "PASS",
+    "sorry": 0,
+    "admit": 0,
+    "custom_axiom_declarations": 0,
+    "unsafe_declarations": 0,
+    "print_axioms": {
+      "dWord_append": ["propext", "Quot.sound"],
+      "coeff_dPoly_mulPoly": ["propext", "Quot.sound"],
+      "coeff_d2Word_append": ["propext", "Quot.sound"],
+      "d2Poly_zero_of_squareZeroOnGenerators": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  },
+  "theorem_surface": [
+    "dWord_append",
+    "coeff_dPoly_mulPoly",
+    "dWord_homogeneous",
+    "coeff_d2Word_append",
+    "d2Word_zero_of_squareZeroOnGenerators",
+    "d2Poly_zero_of_squareZeroOnGenerators"
+  ],
+  "hypotheses": "Arbitrary Letter with Bool parity (or natParity from Nat degrees), arbitrary self-contained CoeffRing R, decidable equality on Letter for coefficient semantics, odd-homogeneous generator map, and generatorwise square-zero.",
+  "boundary": "Finite sparse free-word model only. No quotient type or tensor-algebra universal property, DG category, infinite series, Mathlib ring hierarchy integration, integer-degree bridge beyond supplied parity, or 80-orbit classification. Standard Lean logical dependencies are recorded exactly; there are no project-defined axiom declarations."
+}

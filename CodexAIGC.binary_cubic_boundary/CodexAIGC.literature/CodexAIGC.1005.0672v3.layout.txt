@@ -1,0 +1,2731 @@
+                                              On the Davenport-Heilbronn theorems and second order terms
+                                                               Manjul Bhargava, Arul Shankar, and Jacob Tsimerman
+                                                                                    November 26, 2024
+arXiv:1005.0672v3 [math.NT] 20 Jun 2012
+
+
+
+
+                                          1    Introduction
+                                          The classical theorems of Davenport and Heilbronn [17] provide asymptotic formulae for the number of
+                                          cubic ﬁelds having bounded discriminant and for the total number of 3-torsion elements in the class groups
+                                          of quadratic ﬁelds having bounded discriminant. Speciﬁcally, the theorems state:
+                                          Theorem 1 (Davenport–Heilbronn) Let N3 (ξ, η) denote the number of cubic fields K, up to isomor-
+                                          phism, that satisfy ξ < Disc(K) < η. Then
+                                                                                                 1
+                                                                              N3 (0, X) =            X   + o(X);
+                                                                                              12ζ(3)
+                                                                                                                                                   (1)
+                                                                                                 1
+                                                                            N3 (−X, 0) =             X   + o(X).
+                                                                                               4ζ(3)
+                                          Theorem 2 (Davenport–Heilbronn) Let D denote the discriminant of a quadratic field and let Cl3 (D)
+                                          denote the 3-torsion subgroup of the ideal class group Cl(D) of D. Then
+                                                                           X                     4     X
+                                                                                 #Cl3 (D) =        ·       1 + o(X);
+                                                                                                 3
+                                                                         0<D<X                       0<D<X
+                                                                          X                            X                                  (2)
+                                                                                 #Cl3 (D) = 2 ·            1 + o(X).
+                                                                       −X<D<0                      −X<D<0
+
+                                          The Davenport–Heilbronn theorems, and the methods underlying their proofs, have seen applications in
+                                          numerous works (see, e.g., [3], [4], [6], [11], [19], [20], [32], [33]).
+                                                   Subsequent to their 1971 paper, extensive computations were undertaken by a number of authors
+                                          (see, e.g., Llorente–Quer [24] and Fung–Williams [21]) in an attempt to numerically verify the Davenport–
+                                          Heilbronn theorems. However, computations up to discriminants even as large as 107 were found to agree
+                                          quite poorly with these theorems. This in turn led to questions about the magnitude of the error term in
+                                          these theorems, and the problem of determining precise second order terms.
+                                                   In a related work, Belabas [3] developed a very fast method for enumerating cubic ﬁelds—indeed,
+                                          in essentially linear time with the discriminant—allowing him to make tables of cubic ﬁelds up to absolute
+                                          discriminant 1011 . These computations still seemed to agree rather poorly with the ﬁrst Davenport–Heilbronn
+                                          theorem, and led Belabas to guess only the existence of error terms smaller than O(X/(log X)a ) for any a.
+                                          However, Belabas
+                                                       √       [2] later obtained the ﬁrst subexponential error terms for these theorems of the form
+                                          O(X exp(− log X log log X)).
+                                                   In 2000, Roberts [26] conducted a remarkable study of these latter computations in conjunction with
+                                          certain theoretical considerations, which led him to conjecture a precise second main term for Theorem 1.
+                                          This conjectural second main term took the form of a certain explicit constant times X 5/6 . Further compu-
+                                          tations carried out in the last few years have revealed Roberts’ conjecture to agree extremely well with the
+                                          data. Meanwhile, on the theoretical side, power-saving error terms for Theorems 1 and 2 were obtained by
+                                          Belabas, the ﬁrst author, and Pomerance [1], who showed error terms of O(X 7/8+ǫ ).
+                                                   The purpose of the current article is to prove the above conjecture of Roberts. More precisely, we
+                                          prove the following theorem.
+
+                                                                                               1
+
+
+===== PDF PAGE BREAK =====
+
+Theorem 3 Let N3 (ξ, η) denote the number of cubic fields K, up to isomorphism, that satisfy ξ < Disc(K) <
+η. Then
+                                  1              4ζ(1/3)
+              N3 (0, X) =             X +                     X 5/6 + Oǫ (X 5/6−1/48+ǫ );
+                               12ζ(3)        5Γ(2/3)3 ζ(5/3)
+                                               √                                                       (3)
+                                  1              3 · 4ζ(1/3)    5/6            5/6−1/48+ǫ
+             N3 (−X, 0) =             X +                     X       + O ǫ (X            ).
+                                4ζ(3)        5Γ(2/3)3 ζ(5/3)
+         Davenport and Heilbronn also proved a reﬁned version of Theorem 1, where they give the asymp-
+totics for the number of cubic ﬁelds K having bounded discriminant satisfying any speciﬁed set of splitting
+conditions at ﬁnitely many primes. Roberts also conjectures a precise second main term for the number
+of such ﬁelds K having discriminant bounded by X (see [26, Section 5]). We also prove Roberts’ reﬁned
+conjecture in Section 9.
+         By essentially identical methods, we also prove the analogue of Roberts’ conjecture for the second
+Davenport–Heilbronn theorem, i.e., a precise second order term in Theorem 2. Speciﬁcally, we prove:
+Theorem 4 Let D denote the discriminant of a quadratic field and let Cl3 (D) denote the 3-torsion subgroup
+of the ideal class group Cl(D) of D. Then
+     X                         X                                         
+                           4                 8ζ(1/3) Y          p1/3 + 1
+           #Cl3 (D) =        ·       1 +                    1 −             X 5/6 + Oǫ (X 5/6−1/48+ǫ );
+                           3                5Γ(2/3)3 p          p(p + 1)
+  0<D<X                        0<D<X
+                                               √                          
+   X                            X               3 · 8ζ(1/3) Y     p1/3 + 1
+          #Cl3 (D)   =    2·           1   +                   1−            X 5/6   +    Oǫ (X 5/6−1/48+ǫ ).
+                                                5Γ(2/3)3    p
+                                                                  p(p + 1)
+ −X<D<0                        −X<D<0
+                                                                                                           (4)
+        In the process, we present a simpler approach to proving the original Davenport–Heilbronn theorems,
+and also a simpler approach to establishing the theorem of Davenport [15] on the density of discriminants of
+binary cubic forms. The second main term of the latter theorem of Davenport (who obtained only a second
+term of O(X 15/16 )) was ﬁrst discovered by Shintani [30] using Sato and Shintani’s theory of zeta functions
+for prehomogeneous vector spaces [28]. In this article, we also give an elementary derivation of this second
+main term of Shintani. More precisely, we prove:
+Theorem 5 (Davenport–Shintani) Let N (ξ, η) denote the number of GL2 (Z)-equivalence classes of
+irreducible integer-coefficient binary cubic forms f satisfying ξ < Disc(f ) < η. Then
+                                               √
+                                    π2          3ζ(2/3)Γ(1/3)(2π)1/3 5/6
+                    N (0, X) =         X +                           X       + Oǫ (X 3/4+ǫ );
+                                    72               30Γ(2/3)
+                                                                                               (5)
+                                    π2           ζ(2/3)Γ(1/3)(2π)1/3 5/6              3/4+ǫ
+                   N (−X, 0) =         X +                           X       + Oǫ (X        ).
+                                    24                10Γ(2/3)
+         In order to prove Theorems 3 and 4, we need (in particular) to apply a new, stronger version of
+Theorem 5 where we count equivalence classes of binary cubic forms satisfying any ﬁnite or other suitable set
+of congruence conditions. Such a theorem was obtained by Davenport–Heilbronn but their method does not
+yield second main terms. Meanwhile, Shintani’s zeta function method does not immediately apply to cubic
+forms satisfying given congruence conditions. We prove this congruence version of Theorem 5 in Section 6.
+         In fact, we use this more general version of Theorem 5 to prove a generalization of Theorems 3 and 4
+that also allows us to count cubic orders satisfying certain speciﬁed sets of local conditions. To state this
+more general theorem, we ﬁrst restate Theorem 5 as:
+Theorem 6 Let M3 (ξ, η) denote the number of isomorphism classes of orders R in cubic fields that satisfy
+ξ < Disc(R) < η. Then
+                                        √
+                              π2          3ζ(2/3)Γ(1/3)(2π)1/3 5/6
+                 M3 (0, X) =      X +                          X      + Oǫ (X 3/4+ǫ );
+                               72               30Γ(2/3)
+                                                                                                      (6)
+                              π2           ζ(2/3)Γ(1/3)(2π)1/3 5/6             3/4+ǫ
+                M3 (−X, 0) =      X +                          X      + Oǫ (X        ).
+                               24                10Γ(2/3)
+
+
+                                                       2
+
+
+===== PDF PAGE BREAK =====
+
+         The proof of Theorem 6 is relatively straightforward, given Theorem 5 and the “Delone–Faddeev
+bijection” between isomorphism classes of cubic orders and GL2 (Z)-equivalence classes of irreducible binary
+cubic forms (which we describe in more detail in Section 2).
+         The generalization of Theorems 3 and 4 (which will also then include Theorem 6) that we will
+prove allows one to count cubic orders of bounded discriminant satisfying any desired ﬁnite (or, in many
+natural cases, inﬁnite) sets of local conditions. To state the theorem, for each prime p let Σp be any set of
+isomorphism classes of orders in étale cubic algebras over Qp ; also, let Σ∞ denote any set of isomorphism
+classes of étale cubic algebras over R (i.e., Σ∞ ⊆ {R3 , R ⊕ C}). We say that the collection (Σp ) ∪ Σ∞ is
+acceptable if, for all suﬃciently large primes p, the set Σp contains all maximal cubic orders over Zp that
+are not totally ramiﬁed. We say that the collection (Σp ) ∪ Σ∞ is strongly acceptable if, for all suﬃciently
+large primes p, the set Σp consists of the set of all cubic orders over Zp , the set of all maximal cubic orders
+over Zp , or the set of all maximal cubic orders over Zp that are not totally ramiﬁed.
+         We wish to asymptotically count the total number of cubic orders R of absolute discriminant less
+than X that agree with such local speciﬁcations, i.e., R ⊗ Zp ∈ Σp for all p and R ⊗ R ∈ Σ∞ . This asymptotic
+count—with the ﬁrst two main terms—is contained in the following theorem:
+Theorem 7 Let (Σp ) ∪ Σ∞ be a strongly acceptable collection of local specifications, and let Σ denote the
+set of all isomorphism classes of orders R in cubic fields for which R ⊗ Zp ∈ Σp for all p and R ⊗ R ∈ Σ∞ .
+For a free Zp -module M , define M Prim ⊂ M by M Prim := M \{p · M }. Let N3 (Σ; X) denote the number of
+cubic orders R ∈ Σ that satisfy |Disc(R)| < X. Then
+               1 X         1      Y p − 1 X             1          1   
+ N3 (Σ; X) =                        ·          ·                 ·          ·X
+                 2      |Aut(R)|      p
+                                           p           Discp (R) |Aut(R)|
+                   R∈Σ∞                            R∈Σp
+                                                                       Z
+                   1  X        Y                X     1        1                           
+            +            c2 (R) ·   (1 − p−1/3 ) ·            ·                     i(x)2/3 dx · X 5/6
+                  ζ(2)            p
+                                                     Discp (R) |Aut(R)| (R/Zp )Prim
+                        R∈Σ∞                              R∈Σp
+
+            +    Oǫ (X 5/6−1/48+ǫ ),
+                                                                                                          (7)
+where Discp (R) denotes the discriminant of R over Zp as a power of p, i(x) denotes the index of Zp [x] in R,
+dx assigns measure 1 to (R/Zp )Prim , and
+                                  √
+                                     3ζ(2/3)Γ(1/3)(2π)1/3
+                                  
+                                  
+                                                              if R ∼
+                                                                    = R⊕R⊕R
+                                            30Γ(2/3)
+                         c2 (R) =
+                                  
+                                       ζ(2/3)Γ(1/3)(2π)1/3
+                                  
+                                                              if R ∼
+                                                                    = R ⊕ C.
+                                              10Γ(2/3)
+         Note that the case where Σp consists of the maximal cubic orders over Zp for all p yields Theorem 3,
+and also yields a corresponding interpretation of the asymptotic constants in Theorem 3 as a product of local
+Euler factors. Indeed, these Euler factors correspond to local weighted counts of the possible cubic algebras
+that can arise over Qp and over Q∞ = R. Theorem 4 is deduced by letting Σp consist of all maximal cubic
+orders over Zp that are not totally ramiﬁed at p, and then applying class ﬁeld theory (see §8.1 and §8.5).
+         Meanwhile, the case where Σp consists of all orders in étale cubic algebras over Qp yields Theorem 6,
+and again also yields the analogous interpretation of the constants in Theorem 6. Theorem 7 thus simulta-
+neously generalizes Theorems 3, 4, 5, and 6 in a natural way, and moreover, it yields a natural interpretation
+                           2     2
+                                       1
+of the various constants π72 , π24 , 12ζ(3)     1
+                                            , 4ζ(3) , 4/3, 2, etc. that appear in the asymptotics of these theorems.
+         If we are only interested in the ﬁrst main term, then we have the following stronger result:
+Theorem 8 Let (Σp ) ∪ Σ∞ be an acceptable collection of local specifications, and let Σ denote the set of
+all isomorphism classes of orders R in cubic fields for which R ⊗ Qp ∈ Σp for all p and R ⊗ R ∈ Σ∞ . Let
+N3 (Σ; X) denote the number of cubic orders R ∈ Σ that satisfy |Disc(R)| < X. Then
+                        1 X          1     Y p − 1 X            1         1     
+          N3 (Σ; X) =                        ·           ·               ·           · X + o(X).      (8)
+                          2       |Aut(R)|      p
+                                                      p        Discp (R) |Aut(R)|
+                               R∈Σ∞                              R∈Σp
+
+
+
+                                                          3
+
+
+===== PDF PAGE BREAK =====
+
+The case where, for all p, the set Σp consists of all maximal cubic rings is Theorem 1, while the case where
+it consists of all maximal cubic rings that are not totally ramiﬁed at p yields Theorem 2.
+          Our proofs of Theorems 1–8 and particularly Theorem 7, though perhaps similar in spirit to the
+original arguments of Davenport and Heilbronn, involve a number of new ideas and reﬁnements both on
+the algebraic and the analytic side. First, we begin in Sections 2 and 3 by giving a much shorter and
+more elementary derivation of the “Davenport–Heilbronn correspondence” between maximal cubic orders
+and appropriate sets of binary cubic forms.
+          Second, we obtain the main term of the asymptotics of Theorem 5 in Section 5 by counting points not
+in a single fundamental domain, but on average in a continuum of fundamental domains, using a technique
+of [7]. This leads, in particular, to a uniform treatment of the cases of positive and negative discriminants.
+It also leads directly to stronger error terms; most notably, we obtain immediately an error term of O(X 5/6 )
+for the number of GL2 (Z)-equivalence classes of integral binary cubic forms of discriminant less than X,
+improving on Davenport’s original O(X 15/16 ). The O(X 5/6 ) term is seen to come from the “cusps” or
+“tentacles” of the fundamental regions.
+          Third, to more eﬃciently count points in the cusps of these fundamental regions, we introduce a
+“slicing and smoothing” technique in Section 6, which then allows us to keep track of precise second order
+terms and thus also prove the second main term of Theorem 5. The technique works equally well when
+counting points satisfying any ﬁnite set of congruence conditions (see Theorem 27).
+          Fourth, our use of the Delone–Faddeev correspondence (c.f. Section 2) allows us to give an elementary
+treatment of the analogue of Theorem 3 for orders, rather than just ﬁelds, as in Theorem 6 and the cases of
+Theorem 7 where only ﬁnitely many local conditions are involved. We prove the main terms of Theorems 1–8
+in Section 8, using a simpliﬁed computation of p-adic densities that is carried out in Section 4.
+          Finally—in order to treat the second term in cases where inﬁnitely many local conditions are
+involved—we introduce a sieving method that allows one to preserve the second main terms even when
+certain natural inﬁnite sets of congruence conditions are applied. This is accomplished in Section 9, using a
+computation of “second order p-adic densities” that is carried out in Section 7.
+Remark 1. We note that an alternative proof of Theorems 3 and 4 has recently been obtained by Taniguchi
+and Thorne [31], using quite diﬀerent methods. Although our proof here is more elementary, the work of
+Taniguchi–Thorne connects with the theory of Shintani zeta functions, and may thus have further interesting
+consequences in that realm. In fact, it seems clear that the methods here in conjunction with those of [31]
+should together yield even stronger results, e.g., better error terms, than either method alone! We hope to
+pursue this in future work.
+Remark 2. Readers interested mainly in our new simpler proofs of the main terms of the Davenport–
+Heilbronn theorems may safely skip Sections 6, 7 and 9, which constitute about a half of this paper. On the
+other hand, those interested in the new results on second main terms may wish to concentrate primarily on
+these sections.
+
+
+2    The Delone–Faddeev correspondence
+A cubic ring is any commutative ring with unit that is free of rank 3 as a Z-module. We begin with a
+theorem of Delone–Faddeev [18] (as reﬁned by Gan–Gross–Savin [22]) parametrizing cubic rings by GL2 (Z)-
+equivalence classes of integral binary cubic forms. Throughout this paper, we always use the “twisted” action
+of GL2 (Z) on binary cubic forms, i.e., an element γ ∈ GL2 (Z) acts on a binary cubic form f (x, y) by
+                                                         1
+                                       (γf )(x, y) =          f ((x, y)γ).                                 (9)
+                                                       det(γ)
+Theorem 9 ([18],[22]) There is a natural bijection between the set of GL2 (Z)-equivalence classes of integral
+binary cubic forms and the set of isomorphism classes of cubic rings.
+
+Proof: Given a cubic ring R, let h1, ω, θi be a Z-basis for R. Translating ω and θ by the appropriate elements
+of Z, we may assume that ωθ ∈ Z. In the terminology of [18], a basis satisfying the latter condition is called
+
+                                                        4
+
+
+===== PDF PAGE BREAK =====
+
+normal. If h1, ω, θi is a normal basis, then there exist constants a, b, c, d, ℓ, m, n ∈ Z such that
+
+                                              ωθ   =    n
+                                              ω2   =    m − bω + aθ                                         (10)
+                                              θ2   =    ℓ − dω + cθ.
+
+To the cubic ring R, we associate the binary cubic form f (x, y) = ax3 + bx2 y + cxy 2 + dy 3 .
+        In more coordinate-free terms, the form f (x, y) represents the cubic map R/Z → ∧2 (R/Z) ∼
+                                                                                                 = Z
+given by r 7→ r ∧ r2 . To see this, set r = xω + yθ; then
+
+                      r ∧ r2 = (xω + yθ) ∧ [x2 (bω − aθ) + y 2 (dω − cθ)] = f (x, y)(ω ∧ θ)
+
+as elements of ∧2 (R/Z). In particular, changing the Z-basis hω, θi of R/Z by an element γ ∈ GL2 (Z), and
+then renormalizing the basis in R, transforms the corresponding binary cubic form f (x, y) by that same
+element of GL2 (Z).
+        Conversely, given a binary cubic form f (x, y) = ax3 + bx2 y + cxy 2 + dy 3 , form a potential cubic
+ring having multiplication laws (10). The values of ℓ, m, n are subject to the associative law relations
+(ωθ)θ = ω(θ2 ) and (ω 2 )θ = ω(ωθ), which when multiplied out using (10), yield a system of equations which
+possesses a unique solution for n, m, ℓ, namely
+
+                                                   n    =    −ad
+                                                   m    =    −ac                                            (11)
+                                                    ℓ   =    −bd.
+
+If follows that any binary cubic form f (x, y) = ax3 + bx2 y + cxy 2 + dy 3 , via the recipe (10) and (11), leads
+to a unique cubic ring R = R(f ). This is the desired conclusion. ✷
+
+         The map f 7→ R(f ) has many desirable properties. First, it is discriminant-preserving. More
+precisely, if R is a cubic ring, then we may deﬁne the trace Tr(α) ∈ Z of an element α ∈ R as the trace of
+the Z-linear mapping ×α : R → R. The discriminant Disc(R) of a cubic ring R is then the determinant of
+the bilinear pairing Tr(αβ)α,β∈R on R. It turns out that this discriminant coincides with the discriminant
+of the corresponding binary cubic form:
+
+Proposition 10 The discriminant of an integral binary cubic form f is equal to the discriminant of the
+corresponding cubic ring R(f ).
+
+Proof: An explicit calculation using (10) and (11) easily veriﬁes Proposition 10. The proposition can also be
+deduced more conceptually as follows. We observe that the discriminant of R(f ) must be an SL2 (Z)-invariant
+polynomial in a, b, c, d of degree 4. It is well-known (see, e.g., [23]) that a binary cubic form f possesses, up
+to scaling, only one SL2 (Z)-invariant polynomial of degree 4, namely the discriminant Disc(f ). We conclude
+that Disc(R(f )) = c · Disc(f ) for some constant c. To determine c, let f (x, y) = xy(x − y). Then by (10), we
+have R(f ) ∼= Z3 (with the identiﬁcation ω 7→ (−1, 0, 0) and θ 7→ (0, −1, 0)). Since Disc(xy(x − y)) = 1 with
+the usual normalization of the discriminant, and Disc(R(f )) = Disc(Z3 ) = 1, we conclude that c = 1. ✷
+
+Explicitly, the discriminant of the binary cubic form f (and thus of the corresponding cubic ring R(f )) is
+given by
+                       Disc(R(f )) = Disc(f ) = b2 c2 − 4ac3 − 4b3 d − 27a2 d2 + 18abcd.              (12)
+         Next, we may determine whether R(f ) is an integral domain simply by checking the reducibil-
+ity/irreducibility of f over Q:
+
+Proposition 11 For an integral binary cubic form f , the cubic ring R(f ) is an integral domain if and only
+if f is irreducible as a polynomial over Q.
+
+
+
+
+                                                         5
+
+
+===== PDF PAGE BREAK =====
+
+Proof: If f (x, y) = ax3 + bx2 y + cxy 2 + dy 3 is reducible, then it has a linear factor, which (by a change of
+variable in GL2 (Z)) we may assume is y; i.e., a = 0. In this case, (10) and (11) show that ωθ = 0, so R(f )
+has zero divisors.
+         Conversely, if a cubic ring R has zero divisors, then there exists some element ω ∈ R such that h1, ωi
+spans a quadratic subring of R. Such an ω can be constructed as follows. Let α and β be two nonzero
+elements of R with αβ = 0, and let α3 + c1 α2 + c2 α + c3 = 0 be the characteristic equation of the Z-linear
+mapping ×α : R → R. Multiplying both sides by β, we see that c3 = 0, so that α(α2 + c1 α + c2 ) = 0. If
+α2 + c1 α + c2 = 0, then we may let ω = α. Otherwise, note that (α2 + c1 α + c2 )2 = c2 (α2 + c1 α + c2 ), so
+in that case we may set ω = α2 + c1 α + c2 , and ω 2 = c2 ω. Either way, we see that h1, ωi spans a quadratic
+subring of R.
+         Scaling ω by an integer if necessary, we may assume that ω is a primitive vector in the lattice R ∼
+                                                                                                           = Z3 ,
+and then extend h1, ωi to a basis h1, ω, θi of R. Normalizing this basis if needed, we then see in (10) that we
+must have a = 0, implying that the associated binary cubic form is reducible. We conclude that, under the
+Delone–Faddeev correspondence, integral domains correspond to irreducible binary cubic forms. ✷
+
+         Other important properties of the cubic ring R(f ) can also be read oﬀ easily from the binary cubic
+form f . For example, we have
+
+Proposition 12 For an integral binary cubic form f , the group of ring automorphisms of R(f ) is naturally
+isomorphic to the stabilizer of f in GL2 (Z).
+
+Proof: This follows directly from the proof of Theorem 9: any automorphism of R(f ) results in a GL2 (Z)-
+transformation on the chosen normal basis ω, θ of R/Z (which is then automatically still normal), thus giving
+an element of the stabilizer of the binary cubic form f in GL2 (Z); the converse is similarly trivial. ✷
+
+         Finally, we note that the correspondence of Theorem 9, and the analogues of Propositions 10–12,
+also hold for cubic algebras and binary cubic forms over other base rings such as C, R, Q, Qp , Zp , and Fp .
+Indeed, let T denote any one of these rings. Then a cubic ring over T can be deﬁned analogously as any ring
+with unit that is free of rank 3 as a T -module. Similarly, a binary cubic form over T is any binary cubic form
+with coeﬃcients in T . Again, GL2 (T ) acts on the space of binary cubic forms over T via (9). With these
+deﬁnitions, Theorem 9 and Propositions 10–12 all hold when “GL2 (Z)” is replaced by “GL2 (T )”, “integral
+binary cubic form” is replaced by “binary cubic form over T ”, and “cubic ring” is replaced by “cubic ring
+over T ”; the proofs are identical. This observation will also be very useful to us in later sections.
+
+
+3     The Davenport–Heilbronn correspondence
+A cubic ring is said to be maximal if it is not a subring of any other cubic ring. The ﬁrst part of the Davenport–
+Heilbronn theorem [17] describes a bijection (known as the “Davenport–Heilbronn correspondence”) between
+maximal cubic rings and certain special classes of binary cubic forms. In this section, we give a simple
+derivation of this bijection.
+         By the work of the previous section, in order to obtain the Davenport–Heilbronn correspondence we
+must simply determine which binary cubic forms f yield maximal rings R(f ) in the bijection given by (10)
+and (11). Now a cubic ring R is maximal if and only if the cubic Zp -algebra Rp = R ⊗ Zp is maximal for
+every p (this is because R is a maximal ring if and only if it is isomorphic to a product of rings of integers in
+number ﬁelds). The condition on R that R ⊗ Zp be a maximal cubic algebra over Zp is called “maximality
+at p”. The following lemma illustrates the ways in which a ring R can fail to be maximal at p:
+Lemma 13 Suppose R is not maximal at p. Then there is a Z-basis h1, ω, θi of R such that at least one of
+the following is true:
+    • Z + Z · (ω/p) + Z · θ forms a ring
+    • Z + Z · (ω/p) + Z · (θ/p) forms a ring.
+
+
+
+                                                        6
+
+
+===== PDF PAGE BREAK =====
+
+Proof: Let R′ ⊃ R be any ring strictly containing R such that the index of R in R′ is a multiple of p, and
+let R1 = R′ ∩ (R ⊗Z Z[ 1p ]). Then the ring R1 also strictly contains R, and the index of R in R1 is a power
+of p. By the theory of elementary divisors, there exist nonnegative integers i ≥ j and a basis h1, ω, θi of R
+such that
+                                        R1 = Z + Z(ω/pi ) + Z(θ/pj ).                                    (13)
+If i = 1, we are done. Hence we assume i > 1.
+         We normalize the basis h1, ω, θi if necessary; this does not aﬀect the truth of equation (13). Now
+suppose the multiplicative structure of R is given by (10) and (11). That the right side of (13) is a ring
+translates into the following congruence conditions on a, b, c, d:1
+
+                 a ≡ 0 (mod p2i−j ), b ≡ 0 (mod pi ), c ≡ 0 (mod pj ), d ≡ 0 (mod p2j−i ).                        (14)
+
+If j = 0, then replacing (i, j) by (i − 1, j) maintains the truth of the above congruences, and R1 as deﬁned
+by (13) remains a ring. If j > 0, then we may replace (i, j) instead by (i − 1, j − 1). Thus in a ﬁnite sequence
+of such moves, we arrive at i = 1, as desired. ✷
+
+        The lemma implies that a cubic ring R(f ) can fail to be maximal at p in two ways: either (i) f is a
+multiple of p, or (ii) there is some GL2 (Z)-transformation of f (x, y) = ax3 + bx2 y + cxy 2 + dy 3 such that a
+is a multiple of p2 and b is a multiple of p.
+        Let Up be the set of all binary cubic forms f not satisfying either of the latter two conditions. Then
+we have proven
+
+Theorem 14 (Davenport–Heilbronn [17]) The cubic ring R(f ) is maximal at p if and only if f ∈ Up . The
+cubic ring R(f ) is maximal if and only if f ∈ Up for all p.
+
+Note that our deﬁnition of Up is somewhat simpler than that used by Davenport–Heilbronn (but is easily
+seen to be equivalent).
+         The discussion above can also be used to deduce a number of other consequences. For example, we
+may use it to determine the number of index p subrings of a given cubic ring R(f ) as well as the number of
+cubic rings containing a given cubic ring R(f ) with index p:
+
+Proposition 15 For an integral binary cubic form f , the number of index p subrings of R(f ) is equal to
+ωp (f ), the number of zeroes in P1 (Fp ) of f modulo p.
+
+Proposition 16 For an integral binary cubic form f , the number of cubic rings in R(f ) ⊗ Q containing
+R(f ) with index p is equal to the number of double zeroes α ∈ P1 (Fp ) of f modulo p such that f (α′ ) ≡ 0
+(mod p2 ) for all α′ ≡ α mod p.
+
+Proof: If R ⊂ R′ with [R′ : R] = p, then we may write R = Z + pR′ + Zθ, where θ is a well-deﬁned element
+of (R′ /Z)/p(R′ /Z). Extending θ to a Z-basis 1, ω, θ of R′ , and renormalizing if necessary, we see that 1, ω, θ
+is a Z-basis for R′ and 1, pω, θ is a Z-basis for R. Regardless of these choices, note that θ is well-deﬁned in
+(R′ /Z)/p(R′ /Z), while pω is well-deﬁned in (R/Z)/p(R/Z).
+          Now if f ′ (x, y) = a′ x3 +b′ x2 y+c′ xy 2 +d′ y 3 is the binary cubic form corresponding to the normal basis
+1, ω, θ of the ring R′ , then by (10) we see that R = Z + pR′ + Zθ is also a ring if and only if d′ ≡ 0 (mod p),
+i.e., the image of θ in R′ /Z is a root of f ′ (mod p), when f ′ is viewed as a cubic map R′ /Z → ∧2 (R′ /Z) ∼     =Z
+given by r 7→ r ∧ r2 . In that case, f (x, y) = a′ p2 x3 + b′ px2 y + c′ xy 2 + (d′ /p)y 3 is the binary cubic form
+corresponding to the basis 1, pω, θ of R, and this gives the desired bijection between roots of f ′ (mod p) and
+subrings of R′ of index p, as stated in Proposition 15.
+          Similarly, if f (x, y) = ax3 + bx2 y + cxy 2 + dy 3 is the binary cubic form corresponding to the normal
+basis 1, pω, θ of the ring R, then by (10) we see that the Z-module R′ spanned by 1, ω, θ is also a ring if
+and only if a ≡ 0 (mod p2 ) and b ≡ 0 (mod p), i.e., the image of pω in R/Z is a double root of f (mod p)
+and f takes a value at pω that is a multiple of p2 , when f is viewed as a cubic map R/Z → ∧2 (R/Z) ∼              =Z
+  1 We follow here the convention that, for e ≤ 0, we have a ≡ 0 (mod pe ) for any integer a.
+
+
+
+
+                                                              7
+
+
+===== PDF PAGE BREAK =====
+
+given by r 7→ r ∧ r2 . In that case, f ′ (x, y) = (a/p2 )x3 + (b/p)x2 y + cxy 2 + dpy 3 is the binary cubic form
+corresponding to the basis 1, ω, θ of R′ , and this gives the desired bijection between roots α of f (mod p)
+such that f (α) ≡ 0 (mod p2 ), and rings R′ containing R with index p, as stated in Proposition 16. ✷
+
+
+
+4     Local behavior and p-adic densities
+In this section, we consider elements f in the spaces of binary cubic forms over the integers Z, the p-adic
+ring Zp , and the residue ﬁeld Z/pZ. We denote these spaces by VZ , VZp , and VFp respectively. The results
+in this section are also contained in [17]; however, we give here slightly simpler and more direct proofs.
+         Aside from the degenerate case f ≡ 0 (mod p), any form f ∈ VZ (resp. VZp , VFp ) determines exactly
+three points in P1F̄p , obtained by taking the roots of f reduced modulo p. For such a form f , deﬁne the
+symbol (f, p) by setting
+                                              (f, p) = (f1e1 f2e2 · · · ),
+where the fi ’s indicate the degrees of the ﬁelds of deﬁnition over Fp of the roots of f , and the ei ’s indicate
+the respective multiplicities of these roots. There are thus ﬁve possible values of the symbol (f, p), namely,
+(111), (12), (3), (12 1), and (13 ). Furthermore, it is clear that if two binary cubic forms f1 , f2 over Z (resp.
+Zp , Fp ) are equivalent under a transformation in GL2 (Z) (resp. GL2 (Zp ), GL2 (Fp )), then (f1 , p) = (f2 , p).
+By Tp (111), Tp (12), etc., let us denote the set of f such that (f, p) = (111), (f, p) = (12), etc.
+          By the deﬁnition of R(f ), the ring structure of the quotient ring R(f )/(p) depends only on the
+GL2 (Fp )-orbit of f modulo p; hence the symbol (f, p) indicates something about the structure of the ring
+R(f ) when reduced modulo p. In fact, writing down the multiplication laws at one point of each of the ﬁve
+aforementioned GL2 (Fp )-orbits demonstrates that
+
+                 (f, p) = (f1e1 f2e2 · · · ) ⇐⇒ R(f )/(p) ∼
+                                                          = Fpf1 [t1 ]/(te11 ) ⊕ Fpf2 [t2 ]/(te22 ) ⊕ · · · .
+
+In particular, it follows that for f ∈ Up , the symbol (f, p) conveys precisely the splitting behavior of R(f ) at
+p. For example, if (f, p) = (13 ) for f ∈ Up , then this means the maximal cubic ring R(f ) is totally ramiﬁed
+at p.
+         Now, for any set S in VZ (resp. VZp , VFp ) that is deﬁnable by congruence conditions, let us denote by
+µ(S) = µp (S) the p-adic density of the p-adic closure of S in VZp , where we normalize the additive measure
+µ on VZp = Z4p so that µ(VZp ) = 1 (i.e., we have taken the product of the usual additive measures on Zp ).
+The following lemma determines the p-adic densities of the sets Tp (·).
+
+Lemma 17 We have
+                                                          1        2              4
+                                      µ(Tp (111)) =       6 (p − 1) p (p + 1) / p
+                                                          1        2              4
+                                       µ(Tp (12)) =       2 (p − 1) p (p + 1) / p
+                                                          1        2              4
+                                         µ(Tp (3)) =      3 (p − 1) p (p + 1) / p
+                                      µ(Tp (12 1)) =                             4
+                                                             (p − 1) p (p + 1) / p
+                                                3
+                                       µ(Tp (1 ))     =      (p − 1) (p + 1) / p4 .
+
+Proof: Since the criteria for membership of f in a Tp (·) depend only on the residue class of f modulo p, it
+suﬃces to consider the situation over Fp . We examine ﬁrst µ(Tp (111)). The number of unordered triples of
+distinct points in P1Fp is 16 (p + 1)p(p − 1). Furthermore, given such a triple of points, there is a unique binary
+cubic form, up to scaling, having this triple of points     as its roots. Since the total number of binary cubic
+forms over Fp is p4 , it follows that µ(Tp (111)) = 61 (p + 1)p(p − 1) (p − 1)/ p4 , as given by the lemma.
+         Similarly, the number of unordered triples of points, one member of which is in P1Fp while the other
+                                                                                                          
+two are Fp -conjugate in P1F 2 , is given by 12 (p+1)(p2 −p). We thus have µ(Tp (12)) = 21 (p + 1)(p2 − p) (p − 1)/ p4 .
+                            p
+
+Also, the number of unordered Fp -conjugate triples of distinct points in P1F 3 is (p3 − p)/3, and hence
+                                                                           p
+
+µ(Tp (3)) = 13 (p3 − p) (p − 1)/ p4 .
+
+
+                                                              8
+
+
+===== PDF PAGE BREAK =====
+
+        Meanwhile, the number of pairs (x, y) of distinct points in P1Fp is given by (p + 1)p, so that the
+number of binary cubic forms over Fp having a double root at some       point x and a single root at another
+point y is [(p + 1)p](p − 1). Thus µ(Tp (12 1)) = (p + 1)p](p − 1) / p4 . Finally, the number of binary cubic
+forms over Fp having a triple root in P1Fp is (p + 1)(p − 1), yielding µ(Tp (13 )) = (p + 1)(p − 1)/p4 as desired.
+✷
+
+         We next wish to determine the p-adic densities of the sets Up . Let Up (·) denote the subset of elements
+f ∈ Tp (·) such that R(f ) is maximal at p. If f is an element of Tp (111), Tp (12), or Tp (3), then R(f ) is
+clearly maximal at p, as its discriminant is coprime to p. Thus Up (111) = Tp (111), Up (12) = Tp (12), and
+Up (3) = Tp (3). If a binary cubic form f is in Tp (12 1) or Tp (13 ), then it can clearly be brought into the form
+f (x, y) = ax3 + bx2 y + cxy 2 + dy 3 with a ≡ b ≡ 0 (mod p), namely, by sending the unique multiple root of
+f in P1Fp to the point (1, 0) via a transformation in GL2 (Z). Of all f ∈ Tp (12 1) or Tp (13 ) that have been
+rendered in such a form, a proportion of 1/p actually satisfy the congruence a ≡ 0 (mod p2 ) of condition (ii).
+Thus a proportion of (p − 1)/p of forms in Tp (12 1) and in Tp (13 ) correspond to cubic rings maximal at p.
+We have proven:
+
+Lemma 18 We have
+                                                      1        2              4
+                                    µ(Up (111)) =     6 (p − 1) p (p + 1) / p
+                                                      1        2              4
+                                     µ(Up (12)) =     2 (p − 1) p (p + 1) / p
+                                                      1        2              4
+                                      µ(Up (3)) =     3 (p − 1) p (p + 1) / p
+                                    µ(Up (12 1)) =             2
+                                                        (p − 1) (p + 1) / p4
+
+                                            3
+                                     µ(Up (1 )) =       (p − 1)2 (p + 1) / p5 .
+
+          Following [17] let Vp denote the set of elements f ∈ Up such that (f, p) 6= (13 ). Then it is clear from
+the above arguments that the elements of Vp correspond to orders in étale cubic algebras over Q that are
+maximal at p and in which p does not totally ramify. The set Vp plays an important role in understanding
+the 3-torsion in the class groups of cubic ﬁelds (see Section 8).
+          Using the fact that Up is simply the union of the Up (σ)’s, while Vp is the union of the Up (σ)’s where
+σ 6= (13 ), we obtain from Lemma 18:
+
+Lemma 19 We have
+                                        µ(Up ) = (p3 − 1)(p2 − 1) / p5
+                                        µ(Vp ) = (p2 − 1)2 / p4 .
+
+
+5    The number of binary cubic forms of bounded discriminant
+Let VR denote the vector space of binary cubic forms over R. Then the action of GL2 (R) on VR has
+                                               (0)
+two nondegenerate orbits, namely the orbit VR consisting of elements having positive discriminant, and
+  (1)
+VR consisting of those having negative discriminant. In this section we wish to understand the number
+      (i)                                      (i)            (i)
+N (VZ ; X) of irreducible GL2 (Z)-orbits on VZ := VZ ∩ VR having absolute discriminant less than X
+(i = 0, 1), where we say that a GL2 (Z)-orbit on VZ is irreducible if it consists of binary cubic forms that
+are irreducible over Q. In particular, we prove the following strengthening of Davenport’s theorem on the
+number of GL2 (Z)-equivalence classes of irreducible binary cubic forms having bounded discriminant:
+
+                     (0)        π2                       (1)      π2
+Theorem 20 N (VZ ; X) =            · X + O(X 5/6 ) ; N (VZ ; X) =    · X + O(X 5/6 ) .
+                                72                                24
+In [15] and [16], Davenport had obtained the main terms of the above theorem with an error bound of
+O(X 15/16 ).
+
+
+
+
+                                                        9
+
+
+===== PDF PAGE BREAK =====
+
+5.1    Reduction theory
+Deﬁne the usual subgroups K1 , A+ , N , and Λ of GL2 (R) as follows:
+                             K1    =     {orthogonal transformations in GL2 (R)};
+                                                                         −1    
+                                                                          t
+                             A+    =     {a(t) : t ∈ R+ }, where a(t) =       t
+                                                                                  ;
+                                                                              
+                                                                          1
+                              N    =     {n(u) : u ∈ R}, where n(u) = u 1 ;
+                                                   
+                                             λ
+                              Λ    =     {       λ
+                                                      } where λ > 0.
+
+        It is well-known (see [25, Theorem 6.46]) that the natural product map K1 × A+ × N → GL2 (R)
+is an analytic diﬀeomorphism. In fact, for any g ∈ GL2 (R), there exist unique k ∈ K1 , a = a(t) ∈ A+ ,
+n = n(u) ∈ N , and λ ∈ Λ such that g = k a n λ; this is the Iwasawa decomposition of GL2 (R).
+        Let F denote Gauss’s usual fundamental domain for GL2 (Z)\GL2 (R) in GL2 (R). Then F may be
+expressed in the form F = {nakλ : n ∈ N ′ (a), a ∈ A′ , k ∈ K, λ ∈ Λ}, where
+                                        −1                                             
+    ′           1                      ′        t                √
+                                                                 4
+                                                                    √             λ
+  N (a) =               : n ∈ ν(a) , A =                   : t ≥ 3/ 2 , Λ =                : λ > 0 , (15)
+               n 1                                     t                              λ
+and K is as usual the (compact) real special orthogonal group SO2 (R); here ν(a) is the union of either one
+or two subintervals of [− 21 , 12 ] depending only on the value of a ∈ A′ . Furthermore, if a is such that t ≥ 1,
+then ν(a) = [− 21 , 12 ]. (See, e.g., [29, Ch. 7, Th. 1].)
+                                                                                                           (i)
+         For i ∈ {0, 1}, let ni denote the cardinality of the stabilizer in GL2 (R) of any element v ∈ VR (by
+                                                                             3
+the correspondence of Theorems 9 and 12 over R, we have n1 = AutR (R ) = 6 and n2 = AutR (R ⊕ C) = 2).
+                         (i)                                                                                   (i)
+Then for any v ∈ VR , F v will be the union of ni fundamental domains for the action of GL2 (Z) on VR .
+Since this union is not necessarily disjoint, F v is best viewed as a multiset, where the multiplicity of a point
+x in F v is given by the cardinality of the set {g ∈ F | gv = x}. Evidently, this multiplicity is a number
+between 1 and ni .
+         Even though the multiset F v is the union of ni fundamental domains for the action of GL2 (Z) on
+  (i)
+VR , not all elements in GL2 (Z)\VZ will be represented in F v exactly ni times. In general, the number of
+times the GL2 (Z)-equivalence class of an element x ∈ VZ will occur in the multiset F v is given by ni /m(x),
+where m(x) denotes the size of the stabilizer of x in GL2 (Z). Now the stabilizer in GL2 (Z) of an irreducible
+element x ∈ VZ is the group of ring automorphisms of the order corresponding to x under the Delone–Faddeev
+                                                                                                          (i)
+correspondence (see Section 2), and is thus either trivial or C3 . We conclude that, for any v ∈ VR , the
+                    (i)
+product ni · N (VZ ; X) is exactly equal to the number of irreducible integer points in F v having absolute
+discriminant less than X, with the slight caveat that the (relatively rare—see Lemma 22) C3 -points are to
+be counted with weight 1/3
+         Now the number of such integer points can be diﬃcult to count in a single such fundamental domain.
+The main technical obstacle is that the fundamental region F v is not bounded, but rather has a cusp going
+oﬀ to inﬁnity which in fact contains inﬁnitely many integer points, including many irreducible points. We
+simplify the counting of such points by “thickening” the cusp; more precisely, we compute the number of
+points in the fundamental region F v by averaging over lots of such fundamental domains, i.e., by averaging
+over points v lying in a certain compact subset B of VR .
+
+5.2    Estimates on reducibility
+We ﬁrst consider the reducible elements in the multiset
+                                       RX (v) := {w ∈ F v : |Disc(w)| < X},
+where v is any vector in a ﬁxed compact subset B of VR . Note that if a binary cubic form ax3 +bx2 y+cxy 2 +dy 3
+satisﬁes a = 0, then it is reducible over Q, since y is a factor. The following lemma, proved in [15, Lem. 3] and
+[16, Lem. 2], shows that for binary cubic forms in RX (v), reducibility with a 6= 0 does not occur very often.
+
+                                                        10
+
+
+===== PDF PAGE BREAK =====
+
+Lemma 21 Let v ∈ B be any point of nonzero discriminant, where B is any fixed compact subset of VR
+containing only elements having discriminant greater than 1. Then the number of integral binary cubic forms
+ax3 + bx2 y + cxy 2 + dy 3 ∈ RX (v) that are reducible with a 6= 0 is O(X 3/4+ǫ ), where the implied constant
+depends only on B.
+
+Proof: For an element f (x, y) = ax3 + bx2 y + cxy 2 + dy 3 ∈ RX (v), we have f ∈ N ′ A′ KΛv where 0 < λ <
+X 1/4 , since Disc(λ · v) = λ4 Disc(v). It follows that a = O(λ/t3 ) = O(X 1/4 ), ab = O(λ2 /t4 ) = O(X 1/2 ), ac =
+O(λ2 /t2 ) = O(X 1/2 ), ad = O(λ2 ) = O(X 1/2 ), abc = O(λ3 /t3 ) = O(X 3/4 ), and abd = O(λ3 /t) = O(X 3/4 ).
+In particular, the latter estimates clearly imply that the total number of forms f ∈ RX (v) with a 6= 0 and
+d = 0 is O(X 3/4+ǫ ).
+          Let us now assume a 6= 0 and d 6= 0. Then the above estimates show that the total number of
+possibilities for the triple (a, b, d) is O(X 3/4+ǫ ). Suppose the values a, b, d (d 6= 0) are now ﬁxed, and
+consider the possible number of values of c such that the resulting form f (x, y) is reducible. For f (x, y) to
+be reducible, it must have some linear factor rx + sy, where r, s ∈ Z are relatively prime. Then r must be
+a factor of a, while s must be a factor of d; they are thus both determined up to O(X ǫ ) possibilities. Once
+r and s are determined, computing f (−s, r) and setting it equal to zero then uniquely determines c (if it is
+an integer at all) in terms of a, b, d, r, s. Thus the total number of reducible forms f ∈ RX (v) with a 6= 0 is
+O(X 3/4+ǫ ), as desired. ✷
+
+         We shall need the following lemma, which also follows from [15, Lemma 2], bounding the number of
+integral points in RX (v) that have stabilizer C3 in GL2 (Z), when v has positive discriminant. No integral
+binary cubic form having negative discriminant has stabilizer C3 in GL2 (Z).
+Lemma 22 Let v ∈ VR be any point of positive discriminant. Then the number of points in VZ ∩ RX (v)
+having stabilizer C3 in GL2 (Z) is O(X 3/4+ǫ ), where the implied constant is independent of v.
+Proof: The number of integral points in RX (v) having stabilizer C3 in GL2 (Z) is equal to the number
+of isomorphism classes of cubic rings having automorphism group C3 and discriminant less than X. This
+number is thus independent of v, and so it suﬃces to prove the lemma for any single v.
+         We choose v to be the binary cubic form x3 − 3xy 2 . The reason for this choice is as follows. Every
+binary cubic form f (x, y) = ax3 + bx2 y + cxy 2 + dy 3 has a naturally associated binary quadratic form,
+namely, the “Hessian covariant” Hf (x, y) = (b2 − 3ac)x2 + (bc − 9ad)xy + (c2 − 3bd)y 2 . It is easy to see that
+if a binary cubic form f is acted upon by an element γ ∈ SL2 (Z), then Hf is also acted upon by the same
+transformation. Now Hv (x, y) = 9(x2 + y 2 ), and so F Hv consists of the usual reduced (positive-deﬁnite)
+binary quadratic forms A1 x2 + A2 xy + A3 y 2 , where |A2 | ≤ A1 ≤ A3 . Thus F v consists of binary cubic forms
+satisfying |bc − 9ad| ≤ b2 − 3ac ≤ c2 − 3bd.
+         Now if a binary cubic form f in F v has a nontrivial stabilizing element γ of order 3 in SL2 (Z), then
+γ will also stabilize its Hessian Hf . But the only reduced binary quadratic form, up to multiplication by
+scalars, having a nontrivial stabilizing element of order 3 is x2 + xy + y 2 . Therefore, any such C3 -type binary
+cubic form f (x, y) = ax3 + bx2 y + cxy 2 + dy 3 in F v must satisfy
+
+                                        b2 − 3ac = bc − 9ad = c2 − 3bd.
+
+From this we see that, if a, b, d are ﬁxed, then there is at most one solution for c. As in the proof of Lemma 21,
+the total number of possibilities for the triple (a, b, d) in F v is O(X 3/4+ǫ ), and the lemma follows. ✷
+
+In fact, by reﬁning the proof of Lemma 22, it can be shown√that the number of C3 -points in RX (v) of
+discriminant less than X is asymptotic to cX 1/2 , where c = π 3/18; see [10].
+         Thus, as far as Theorem 20 is concerned, the C3 -points in VZ are negligible in number and are
+absorbed in the error term.
+
+5.3    Averaging
+Let dv denote the usual Euclidean measure on VR (normalized so that VZ has co-volume 1) and let dg =
+t−2 dn d× t dk d× λ be the Haar measure of GL2 (R) obtained from its Iwasawa decomposition (see the beginning
+
+                                                        11
+
+
+===== PDF PAGE BREAK =====
+
+of Section 5.1), where dk is normalized to have measure 1 on SO2 (R). We start with a proposition implying
+that |Disc(v)|−1 dv is a GL2 (R)-invariant measure on VR .
+                                                    (i)                                      (i)
+Proposition 23 For i = 0 or 1, let f ∈ C0 (VR ) and let vi be any element of VR . Then
+      Z                              Z                                       Z
+                                   1                                      ni
+                 f (g · vi ) dg =                  f (v) |Disc(v)|−1 dv =             f (v) |Disc(v)|−1 dv.
+       g∈GL2 (R)                  2π  v∈GL2 (R)·vi                        2π  v∈VR
+                                                                                  (i)
+
+
+
+The ﬁrst equality in Proposition 23 is simply a Jacobian calculation for the change of variable for the map
+which sends g ∈ GL2 (R) to v = g · vi in VR , where the coordinates for g are (k, t, n, λ), while for v they are
+the usual Euclidean coordinates (a, b, c, d) with dv = da db dc dd. The second follows from the fact that the
+                                                         (i)
+multiset GL2 (R) · vi is an ni -fold cover of the set VR .
+         For a constant C ≥ 1, let B = B(C) = {w = (a, b, c, d) ∈ VR : 3a2 +b2 +c2 +3d2 ≤ C, |Disc(w)| ≥ 1};
+then one easily checks that B is K-invariant. Let VZirr denote the subset of irreducible points of VZ . It then
+follows from the discussion in Section 5.1 that
+                                   R                         irr                          −1
+                                          (i) #{x ∈ F v ∩ V
+                        (i)         v∈B∩VR                   Z : |Disc(x)| < X} |Disc(v)|    dv
+                  N (VZ ; X) =                         R                                        ,           (16)
+                                                                           −1
+                                                   ni · v∈B∩V (i) |Disc(v)| dv
+                                                                         R
+
+
+where points x ∈ F v ∩ VZirr whose stabilizer in GL2 (Z) is C3 are counted with multiplicity 1/3. The
+denominator of the latter expression is, by construction, a ﬁnite absolute constant greater than zero. We
+have chosen the measure |Disc(v)|−1 dv because it is a GL2 (R)-invariant measure.
+                                                                    (i)
+        More generally, for any GL2 (Z)-invariant subset S ⊂ VZ , let N (S; X) denote the number of irre-
+ducible GL2 (Z)-orbits on S having discriminant less than X. Let S irr denote the subset of irreducible points
+of S. Then N (S; X) can be expressed as
+                              R                         irr
+                                v∈B∩VR
+                                      (i) #{x ∈ F v ∩ S     : |Disc(x)| < X} |Disc(v)|−1 dv
+                   N (S; X) =                     R                                         ,             (17)
+                                              ni · v∈B∩V (i) |Disc(v)|−1 dv
+                                                                     R
+
+
+where, as before, points x ∈ F v ∩ S irr whose stabilizer in GL2 (Z) is C3 are counted with multiplicity 1/3.
+We shall use this as a deﬁnition of N (S; X) for any S ⊂ VZ , even if S is not GL2 (Z)-invariant. Note that
+for disjoint S1 , S2 ⊂ VZ , we have N (S1 ∪ S2 ; X) = N (S1 ; X) + N (S2 ; X).
+                       (i)                                                                 (i)
+           Fix vi ∈ VR and maximal subsets H (i) ⊂ GL2 (R) such that H (i) · vi = B ∩ VR . Thus, the multiset
+                                          (i)
+H (i) · vi is an ni -fold cover of B ∩ VR . The numerator of the right hand side of Equation (17) is equal to
+        X       Z                                                          Z
+                                                                2π X
+                              #{g ∈ F : x = gv}|Disc(v)|−1 dv =                     #{g ∈ F : x = ghvi }dh, (18)
+           irr    v∈B∩VR
+                          (i)                                   ni   irr    h∈H (i)
+     x∈S                                                                        x∈S
+  |Disc(x)|<X                                                                |Disc(x)|<X
+
+
+where the equality in (18) follows from Proposition 23. The right hand side of (18) is equal to
+              Z                                      Z
+    2π X                       (i)                2π
+                     #{h ∈ H : x = ghvi }dg =             #{x ∈ S irr ∩ gH (i) vi : |Disc(x)| < X} dg.             (19)
+    ni    irr   g∈F                               n i g∈F
+        x∈S
+     |Disc(x)|<X
+
+Therefore, we have
+                            Z
+                1                                    (i)
+     N (S; X) =                 #{x ∈ S irr ∩ gB ∩ VR : |Disc(x)| < X} dg                                          (20)
+                Mi          g∈F
+                            Z
+                       1                                                   (i)
+                                        #{x ∈ S irr ∩ n t            λkB ∩ VR : |Disc(x)| < X}t−2 dn d× t d× λ dk. (21)
+                                                           −1
+                   =                                            t
+                       Mi   g∈N ′ (a)A′ ΛK
+
+
+
+
+                                                            12
+
+
+===== PDF PAGE BREAK =====
+
+where                                            Z
+                                           ni
+                                     Mi =      ·             |Disc(v)|−1 dv.                    (22)
+                                           2π v∈B∩VR(i)
+                                −1
+                                                  (i)                                       R
+Let us write B(n, t, λ, X) = n t t λB ∩ {v ∈ VR : |Disc(v)| < X}. As KB = B and K dk = 1, we have
+                                   Z
+                                1
+                   N (S; X) =                    #{x ∈ S irr ∩ B(n, t, λ, X)}t−2 dn d× t d× λ . (23)
+                               Mi g∈N ′ (a)A′ Λ
+
+         To estimate the number of lattice points in B(n, t, λ, X), we have the following elementary propo-
+sition from the geometry-of-numbers. The form we state is essentially due to Davenport [14]. To state the
+proposition, we require the following simple deﬁnitions. A multiset R ⊂ Rn is said to be measurable if Rk
+is measurable for all k, where Rk denotes the set of those points in R having a ﬁxed multiplicity
+                                                                                             P     k. Given
+a measurable multiset R ⊂ Rn , we deﬁne its volume in the natural way, that is, Vol(R) = k k · Vol(Rk ),
+where Vol(Rk ) denotes the usual Euclidean volume of Rk .
+Proposition 24 Let R be a bounded, semi-algebraic multiset in Rn having maximum multiplicity m, and
+which is defined by at most k polynomial inequalities each having degree at most ℓ. Let R′ denote the image
+of R under any (upper or lower) triangular, unipotent transformation of Rn . Then the number of integer
+lattice points (counted with multiplicity) contained in the region R′ is
+                                           Vol(R) + O(max{Vol(R̄), 1}),
+where Vol(R̄) denotes the greatest d-dimensional volume of any projection of R onto a coordinate subspace
+obtained by equating n − d coordinates to zero, where d takes all values from 1 to n − 1. The implied constant
+in the second summand depends only on n, m, k, and ℓ.
+Although Davenport states the above lemma only for compact semi-algebraic sets R ⊂ Rn , his proof adapts
+without essential change to the more general case of a bounded semi-algebraic multiset R ⊂ Rn , with the
+same estimate applying also to any image R′ of R under a unipotent triangular transformation.
+        We now have the following lemma on the number of lattice points in B(n, t, λ, X) with a 6= 0:
+Lemma 25 The number of lattice points (a, b, c, d) in B(n, t, λ, X) with a 6= 0 is
+                    (
+                                              0                       if Cλ
+                                                                         t3 < 1;
+
+                               Vol(B(n, t, λ, X)) + O(max{C 3 t3 λ3 , 1}) otherwise.
+
+Proof: From our description of B, it follows that the x3 -coeﬃcient of any binary cubic form in B is
+bounded by C. Thus, if Cλ/t3 < 1, then a = 0 is the only possibility for an integral binary cubic form
+ax3 +
+    √     y + cy 2 + dy 3 √
+       bx2√               in B(n,                3
+                              √ t, λ, X). If Cλ/t ≥ 1, then λ and t are positive numbers bounded from below
+     4       3            4
+by ( 3/ 2) /C and 3/ 2 respectively. In this case, one sees that the projection of B(n, t, λ, X) onto
+a = 0 has volume O(C 3 t3 λ3 ), while all other projections are also bounded by a constant times this. The
+lemma now follows from Proposition 24. ✷
+
+         In (23), observe that the integrand will be nonzero only if t3 ≤ Cλ and λ ≤ X 1/4 , since B consists
+only of points having discriminant at least 1. Thus we may write, up to an error of O(X 3/4+ǫ ) due to
+Lemma 21, that
+                     Z X 1/4         Z C 1/3 λ1/3Z
+      (i)         1
+  N (VR ; X) =                                          (Vol(B(n, t, λ, X)) + O(max{C 3 t3 λ3 , 1}))t−2 dn d× t d× λ.
+                 Mi λ=( √ 4   √         √ √
+                            3/ 2)3 /C t= 4 3/ 2 N ′ (t)
+                                                                                                                   (24)
+The integral of the ﬁrst summand is
+       Z                                            Z X 1/4          Z ∞        Z
+   1                                   −1         1
+                 Vol(RX (v))|Disc(v)| dv −                                             Vol(B(n, t, λ, X)t−2 dnd× td× λ.
+ 2πMi v∈B∩VR(i)                                  Mi λ=( √ 4
+                                                              √
+                                                            3/ 2)3 /C C 1/3 λ1/3 N ′ (t)
+                                                                                                                   (25)
+
+                                                          13
+
+
+===== PDF PAGE BREAK =====
+
+                                                                          (i)
+Since Vol(RX (v)) does not depend on the choice of v ∈ VR (by Proposition 23), the ﬁrst term of (25) is sim-
+ply Vol(RX (v))/ni ; meanwhile, the integral of the second term is easily evaluated to be O(C 10/3 X 5/6 /Mi (C)),
+since Vol(B(n, t, λ, X)) ≪ C 4 λ4 . On the other hand, since C 3 t3 λ3 ≫ 1 one immediately computes the inte-
+                                                                                                      (i)
+gral of the second summand in (24) to be O(C 10/3 X 5/6 /Mi (C)). We thus obtain, for any v ∈ VR , that
+
+                                (i)         1
+                           N (VZ ; X) =        · Vol(RX (v)) + O(C 10/3 X 5/6 /Mi (C)).                                   (26)
+                                            ni
+                                                                                                                    (i)
+        To prove Theorem 20, it remains to compute the fundamental volume Vol(RX (v)) for v ∈ VR .
+
+5.4    Computation of the fundamental volume
+Let GL±1
+       2 (R) denote the subgroup of elements in GL2 (R) having determinant ±1. It is known [25] (or readily
+computed using Gauss’s explicit fundamental domain for SL2 (Z)\SL2 (R) ) that Vol(GL±1           ±1
+                                                                                       2 (Z)\GL2 (R)) =
+ζ(2)/π, where this volume is computed with respect to the measure dh obtained from the Iwasawa decom-
+position of GL±1
+              2 (R). Then we obtain using Proposition 23 that
+
+                                       Z X 1/4               Z
+             1                    2π              4 ×                                     2π X ζ(2)    π2
+                · Vol(RX (vi )) =                λ d λ                             dh =     ·  ·    =      X,
+             ni                   ni    0                        GL2 (Z)\GL±1
+                                                                           2 (R)
+                                                                                          ni 4   π    12ni
+
+This proves Theorem 20, and thus the main term of Theorem 5. Together with the Delone-Faddeev corre-
+spondence, this also proves the main term of Theorem 6.
+
+5.5    Congruence conditions
+                                                                   (i)
+We may prove a version of Theorem 20 for a set in VZ                     deﬁned by a ﬁnite number of congruence conditions.
+                                                 (i)
+Theorem 26 Suppose S is a subset of VZ defined by finitely many congruence conditions modulo prime
+powers. Then we have
+                                           (i)
+                                   N (S ∩ VZ ; X)     π2 Y
+                              lim                 =          µp (S),                           (27)
+                             X→∞         X           12ni p
+
+where µp (S) denotes the p-adic density of S in VZ , and ni = 6 or 2 for i = 0 or 1, respectively.
+                                                       (i)
+         To obtain Theorem 26, suppose S ⊂ VZ is deﬁned by congruence conditions modulo some integer m.
+                                                  (i)
+Then S may be viewed as the intersection of VZ with the union U of (say) k translates L1 , . . . , Lk of the
+lattice m · VZ . For each such lattice translate Lj , we may use formula (23) and the discussion following
+                                      (i)
+that formula to compute N (Lj ∩ VZ ; X), where each d-dimensional volume is scaled by a factor of 1/md
+to reﬂect the fact that our new lattice has been scaled by a factor of m. With these scalings, the volumes
+of the d-dimensional projections of B(n, t, λ, X), for d = 3, 2, and 1 are seen to be at most O(m−3 C 3 t3 λ3 ),
+O(m−2 C 2 t4 λ2 ), and O(m−1 Ct3 λ), respectively. Let a ≥ 1 be the smallest nonzero ﬁrst coordinate of any
+point in Lj . Then, analogous to Lemma 25, the number of lattice points in B(n, t, λ, X) ∩ Lj with ﬁrst
+coordinate nonzero is
+                   
+                   
+                                                 0                               if Cλ
+                                                                                     t3 < a;
+                                               3 3 3                                                    (28)
+                     Vol(B(n, t, λ, X))       C t λ      C 2 t4 λ2   Ct3 λ
+                                         + O          +            +       + 1   otherwise.
+                            m4                   m3         m2         m
+
+Carrying out the integral for N (Lj ; X) as in (24), we obtain, up to an error of O(X 3/4+ǫ ) corresponding to
+the reducible points in Lemma 21, that
+                                                   10/3 5/6                                       
+              (i)       Vol(RX (v))           1      C     X      C 8/3 X 2/3   C 4/3 X 1/3
+    N (Lj ∩ VZ ; X) =                +O                         + 2/3 2 +                   + log X    .  (29)
+                            m4             Mi (C)      a1/3 m3      a m           a1/3 m
+
+                                                                   14
+
+
+===== PDF PAGE BREAK =====
+
+Assuming m = O(X 1/6 ), this gives (up to the O(X 3/4+ǫ ) reducible points of Lemma 21):
+
+                                N (Lj ; X) = m−4 Vol(RX (v)) + O(m−3 X 5/6 ),                                   (30)
+
+where the implied constant is again independent of m. Summing over j, we thus obtain
+
+                          N (S; X) = km−4 Vol(RX (v)) + O(km−3 X 5/6 ) + O(X 3/4 ).                  (31)
+                                Q
+Finally, the identities km−4 = p µp (S) and Vol(RX (v)) = π 2 /(12ni ) · X yield (27).
+         Note that (29)–(31) also give some information on the rate of convergence of (27) for various S,
+which will indeed be of use when studying second order terms.
+
+
+6     Slicing and second order terms
+                                     (i)         (i)                       (0)                (1)
+In Section 5, we proved that N (VZ ; X) = c1 X + O(X 5/6 ), where c1 = π 2 /72 and c1 = π 2 /24. Let
+ (0)  √            (1)                  ζ(2/3)Γ(1/3)(2π)1/3
+c2 = 3r/30 and c2 = r/10 where r =                          . In this section, we prove that
+                                              Γ(2/3)
+                                           (i)     (i)         (i)
+                                  N (VZ ; X) = c1 X + c2 X 5/6 + O(X 3/4 ),
+
+thereby proving Theorems 5 and 6.
+
+6.1    Proofs of Theorems 5 and 6
+                                                         (i)                                              (i)
+In Equation (20) of the previous section (with S = VZ ), we obtained a formula for the number N (VZ ; X)
+in terms of an integral over a chosen fundamental domain F for the left action of GL2 (Z) on GL2 (R).
+Evaluating this integral required us to evaluate the number of integral points in B(n, t, λ, X) for various
+n, t, λ, X. Using Proposition 24, we concluded that the number of integral points in B(n, t, λ, X) is equal
+to the volume of B(n, t, λ, X) with an error of O(t3 λ3 ).
+          In this section, we count points in dyadic ranges of the discriminant. Let B(n, t, λ, X/2, X) be the
+subset of B(n, t, λ, X) that contains points having discriminant greater than X/2 in absolute value. We again
+estimate the number of integer points in B(n, t, λ, X/2, X) to be equal to its volume, again with an error of
+O(t3 λ3 ). To obtain a more precise count for the number of lattice points in B(n, t, λ, X/2, X) when t is large,
+we slice the set B(n, t, λ, X/2, X) by the coeﬃcient of x3 . More precisely, for a ∈ Z, let Ba (n, t, λ, X/2, X)
+denote the set of binary cubic forms in B(n, t, λ, X/2, X) whose x3 -coeﬃcient is equal to a. Then we have:
+                                                        X
+                    #{x ∈ VZirr ∩ B(n, t, λ, X/2, X)} =    #{x ∈ VZirr ∩ Ba (n, t, λ, X/2, X)}.              (32)
+                                                         a∈Z
+                                                         a6=0
+
+We then again use Proposition 24 to estimate the right hand side of (32). We shall slice the set B(n, t, λ, X/2, X)
+when t is “large”. We separate the large t from the small as follows.
+        Let Ψ be a smooth function on R≥0 such that Ψ(x) = 1 for x ≤ 2 and Ψ(x) = 0 for x ≥ 3. Let
+                                         (i)                                                        (i),irr
+Ψ0 denote the function 1 − Ψ. Let N (VZ ; X/2, X) denote the number of GL2 (Z)-orbits on VZ                 having
+discriminant between X/2 and X in absolute value . Then for any κ > 0, we have just as in (23) that
+                                 Z                   
+        (i)                   1                   tκ            (i),irr
+    N (VZ ; X/2, X) =                        Ψ          #{x ∈ VZ        ∩ B(n, t, λ, X/2, X)}t−2dn d× t d× λ
+                             Mi N ′ (a)A′ Λ      λ1/3
+                                 Z                   
+                              1                   tκ            (i),irr
+                         +                 Ψ0           #{x ∈ VZ        ∩ B(n, t, λ, X/2, X)}t−2dn d× t d× λ .
+                             Mi N ′ (a)A′ Λ      λ1/3
+                                                                                                              (33)
+Note that the ﬁrst summand of the right hand side of (33) is non-zero only when t < 3λ1/3 /κ, while the
+second summand is non-zero only when t > 2λ1/3 /κ. We will choose κ later to minimize our error term. For
+now, we merely insist lim κ = ∞ and κ < X 3/4 .
+                       X→∞
+
+
+                                                         15
+
+
+===== PDF PAGE BREAK =====
+
+         Let D0 be a constant that bounds the discriminant of every point in B. Since the absolute value of
+the discriminant of every point in B is bounded below by 1 andabove by D0 , we see that B(n, t, λ, X/2, X)
+is empty unless ( DX0 )1/4 < λ < X 1/4 . Also, note that Ψ λtκ     1/3  vanishes whenever λ < 27t3 κ3 . Thus, by
+Proposition 24, we see that the ﬁrst summand of the right hand side of (33) is
+      Z X 1/4    Z 3λ1/3 /κ Z                
+    1                                     tκ
+                                     Ψ          (Vol(B(n, t, λ, X/2, X)) + O(max{t3 λ3 , 1}))t−2 dn d× t d× λ. (34)
+   Mi λ=( DX )1/4 t= √ 4   √
+                         3/ 2 N ′ (t)    λ1/3
+            0
+
+
+The integral of the error term in (34) is easily seen to be
+                                 Z X 1/4 Z λ1/3 /κ                 !      5/6 
+                                                      3    ×    ×         X
+                             O                √   √  λ  t d  t d  λ  = O         .
+                                   X 1/4
+                                  (D  )    t= 4 3/ 2                       κ
+                                                0
+
+
+Therefore, the ﬁrst summand of the right hand side of (33) is equal to
+       Z X 1/4    Z ∞       Z                                                                  5/6 
+    1                                     tκ     4            4       4     −2     ×    ×        X
+                                     Ψ          λ  Vol(B(X/(2λ  ), X/λ  ))t    dn d  t d  λ + O         ,          (35)
+   Mi λ=( DX )1/4 t= √4
+                          √
+                        3/ 2 N ′ (t)     λ1/3                                                     κ
+                0
+
+
+where B(d1 , d2 ) denotes the set of all points in B with discriminant between d1 and d2 .
+       To evaluate the second summand on the right hand side of (33), we break up the integrand into a
+sum over points with ﬁxed x3 -coeﬃcient. Indeed, we see that it is equal to
+                               Z               
+                        1 X                 tκ            (i),irr
+                                     Ψ0     1/3
+                                                  #{x ∈ VZ        ∩ Ba (n, t, λ, X/2, X)}dg.      (36)
+                       Mi                  λ
+                           a∈Z g∈F
+                                  a6=0
+
+Since B is K-invariant, the number of points in Ba (n, t, λ, X/2, X) is equal to the number of points in
+B−a (n, t, λ, X/2, X). Note that the integrand vanishes for a > O(κ3 ) where the implied constant depends
+only on B. We again use Proposition 24 to see that (36) is equal to
+    O(κ3 ) Z X 1/4  Z ∞       Z                 
+ 2 X                                         tκ
+                                       Ψ0          (Vol(Ba (n, t, λ, X/2, X)) + O(max{λ2 t4 , 1}))t−2 dnd× td× λ.
+ Mi a=1 λ=( DX )1/4 t= √4   √
+                          3/ 2 N ′ (t)      λ1/3
+                  0
+                                                                                                             (37)
+Again, we can estimate the integral of the error in (37) to be on the order of
+                O(κ3 ) Z X 1/4           Z λ1/3 /a1/3                            O(κ3 )                      
+                X                                                                X
+                                                         2 4 −2 ×    ×     2/3
+                                            √ √         λ t t   d td λ=X                  O(a−2/3 ) = O κX 2/3 .   (38)
+                a=1
+                           X 1/4
+                       λ=( D )            t= 4 3/ 2                              a=1
+                             0
+
+
+We assume from now on that κ ≤ 13 X 1/12 . For suﬃciently large values of X, it follows that if Ψ0 (tκ/λ1/3 )
+                            1/3
+is nonzero, then t > 2λκ > 1 since λ > ( DX0 )1/4 . Thus, the integral over N ′ in (37) always goes between
+−1/2 and 1/2. The integral of the main term in (37) is now computed to be
+                       ∞ Z   1/4     Z            
+                    2 X X                      tκ
+                                         Ψ0          (Vol(Ba (0, t, λ, X/2, X))t−2d× td× λ
+                   Mi a=1 λ=( DX )1/4 t>0     λ1/3
+                                0
+
+                                                                                                      (39)
+                      X∞ Z X 1/4     Z
+                    2                          tκ
+               =                         Ψ0          λ3 t3 Vol(B at3 (X/(2λ4 ), X/λ4 ))t−2 d× td× λ,
+                   Mi a=1 λ=( DX )1/4 t>0     λ1/3                λ
+                                            0
+
+
+where Ba (d1 , d2 ) denotes the set of forms in B having x3 -coordinate equal to a and discriminant between d1
+and d2 in absolute value. We change variables to compute the right hand side of (39); let u = t3 a/λ so that
+d× u = 3d× t. The main term in (37) is therefore equal to
+                     ∞ Z    1/4     Z         1/3  10/3 1/3
+                2 X X                          u κ λ        u
+                                          Ψ0      1/3      1/3
+                                                                Vol(Bu (X/(2λ4 ), X/λ4 ))d× ud× λ.        (40)
+               3Mi a=1 λ=( DX )1/4 u>0          a        a
+                                    0
+
+
+
+
+                                                                    16
+
+
+===== PDF PAGE BREAK =====
+
+To compute the expression above, we ﬁrst sum over a. Let Φ(z) be equal to Ψ0 (u1/3 /z 1/3 ). For a function
+F deﬁned on the positive reals, let Fe(s) denote the Mellin transforms of F . Since the ﬁrst derivative Ψ′0
+is smooth and Schwartz class, the Mellin transform Ψ     f′ (s) is holomorphic, entire, and rapidly decaying on
+                                                          0
+any vertical line σ + it as |t| → ∞. Moreover, by standard properties of the Mellin transform, we have the
+         f′ (s + 1) = sΨ
+equality Ψ              f0 (s). Thus the functions Ψ             e
+                                                    f0 (s) and Φ(s)   are entire except for a possible simple pole
+           0
+at 0 and rapidly decreasing on vertical lines. Moreover, the residue at 0 of Ψ   f0 (s) is equal to
+                                                    Z ∞
+                                           f′ (1) =
+                                           Ψ             Ψ′0 (y)dy = 1.
+                                             0
+                                                                                  0
+
+Therefore,
+                 ∞
+                 X                   1/3                       Z
+                            1        u κ                                                  e
+                        a− 3 Ψ 0            =                                 ζ (s + 1/3) Φ(s)κ 3s
+                                                                                                   ds
+                 a=1
+                                      a1/3                           Re s=2
+                                                                     Z
+                                                                                           f0 (−3s)(κ3 u)s ds                       (41)
+                                                         =       3             ζ (s + 1/3) Ψ
+                                                                      Re s=2
+
+                                                         =                  f0 (−2)(κ3 u)2/3 + OM (min{(κ3 u)−M , 1})
+                                                                 ζ (1/3) + 3Ψ
+for any integer M , where we obtain the last equality by moving the line of integration to Re s = −M and
+computing the residues at s = 0 and s = 23 . Therefore, (40) is equal to
+             Z X 1/4        Z         h                          i
+      2                                          f0 (−2)(κ3 u)2/3 λ10/3 u1/3 Vol(Bu (X/(2λ4 ), X/λ4 ))d× ud× λ,
+                                       ζ(1/3) + 3Ψ                                                                                  (42)
+     3Mi          X 1/4
+              λ=( D )           u>0
+                   0
+
+with an error of
+                       Z X 1/4         Z                                                                                    !
+                                                             3       −1        10/3 1/3                 4       4   ×   ×
+               O                                 min{(κ u)                , 1}λ        u   Vol(Bu (X/(2λ ), X/λ ))d ud λ,       .   (43)
+                            X 1/4
+                        λ=( D )            u>0
+                                0
+
+
+We shall eventually choose κ to be equal to 13 X 1/12 . Therefore, (43) can be bounded above by
+                              Z X 1/4     Z κ−3                    !       5/6 
+                                                  10/3 1/3 ×    ×           X
+                         O                      λ      u d ud λ = O               .                                                 (44)
+                               λ=( DX 1/4
+                                      )    u=0                                κ
+                                                     0
+
+
+We now evaluate the integral of the two summands in the integrand of (42) separately. Evaluating the
+integral of the second summand, we obtain
+                          Z X 1/4      Z
+                        2                   f0 (−2)κ2 λ10/3 uVol(Bu (X/(2λ4 ), X/λ4 ))d× ud× λ
+                                            Ψ
+                        Mi λ=( DX )1/4 u>0
+                                 0
+                          Z X 1/4
+                        1              f0 (−2)κ2 λ10/3 Vol(B(X/(2λ4 ), X/λ4 ))d× λ,
+                   =                   Ψ
+                        Mi λ=( DX )1/4
+                                                 0
+
+which is simply equal to
+                     Z X 1/4   Z ∞           
+                  1                       tκ     10   2
+                                    Ψ0          λ 3 + 3 Vol(B(X/(2λ4 ), X/λ4 ))t−2 d× td× λ.                                        (45)
+                 Mi λ=( DX )1/4 t=0      λ1/3
+                                       0
+
+
+Adding (45) to the main term of (35) gives us the following.
+          Z X 1/4    Z ∞       Z                               
+        1                                      tκ              tκ
+                                          Ψ           + Ψ 0           λ4 Vol(B(X/(2λ4 ), X/λ4 ))t−2 dnd× td× λ
+       Mi λ=( DX )1/4 t= √
+                         4   √
+                                  ′
+                           3/ 2 N (t)         λ1/3            λ1/3
+                 0
+          Z X 1/4    Z ∞       Z
+        1
+   =                                    (Vol(B(n, t, λ, X/2, X)))t−2 dnd× td× λ,
+       Mi λ=( DX )1/4 t= √
+                         4   √
+                           3/ 2 N ′ (t)
+                        0
+
+
+
+
+                                                                                      17
+
+
+===== PDF PAGE BREAK =====
+
+                                                                                  (i)
+which can be evaluated, as in Section 5, to be equal to c1 X/2.
+        Now the integral of the ﬁrst summand in (42) is
+                                 Z X 1/4          Z
+                           2
+                                                         ζ(1/3)λ10/3 u1/3 Vol(Bu (X/(2λ4 ), X/λ4 ))d× ud× λ.                                (46)
+                          3Mi            X 1/4
+                                     λ=( D )      u>0
+                                         0
+
+
+Let a(v), b(v), c(v), and d(v) denote the four coordinates of points v ∈ B. Then (46) is equal to
+                                                        Z X 1/4        Z
+                                        1                                                                      dv ×
+                                           ζ(1/3)                                             λ10/3 a(v)1/3        d λ
+                                       3Mi                   X 1/4
+                                                         λ=( D )         B(X/(2λ4 ),X/λ4 )                    a(v)
+                                                                 0
+                                                        Z X 1/4        Z
+                                        1
+                                 =         ζ(1/3)                                             λ10/3 a(v)−2/3 dvd× λ.
+                                       3Mi                   X 1/4
+                                                         λ=( D )         B(X/(2λ4 ),X/λ4 )
+                                                                 0
+
+
+Carrying out the integral over λ, we see that (46) is equal to
+                                                       Z
+                            1
+                               ζ(1/3)(1 − 2−5/6 )X 5/6    |Disc(v)|−5/6 a(v)−2/3 dv.                                                        (47)
+                          10Mi                          B
+
+Recalling the deﬁnition of Mi in (22), we then see that (46) is equal to
+                                                        R            −5/6
+                            2π               −5/6    5/6 B |Disc(v)|      a(v)−2/3 dv
+                                ζ(1/3)(1 − 2      )X         R                        .
+                           10ni                                            −1 dv
+                                                              B |Disc(v)|
+
+         We now evaluate the ratio                       R
+                                                          B
+                                                                |Disc(v)|−5/6 a(v)−2/3 dv
+                                                                  R                       .                                                 (48)
+                                                                               −1 dv
+                                                                   B |Disc(v)|
+                                                                                                               (i)
+The ratio in (48) is independent of the K-invariant set B. Thus, for any f ∈ VR , (48) is equal to
+                   Z                                            Z                                           1/6 Z 2π
+             1/6             −2/3                        1/6                       −2/3        |Disc(f )|
+|Disc(f )|             a(γ·f )       dγ = |Disc(f )|                 f ((1, 0)·γ)         dγ =                         f (cos(θ), sin(θ))−2/3 dθ.
+                   K                                             K                                2π             0
+
+                                                          (i)
+We now choose convenient points f ∈ VR for i = 0, 1. For i = 1 we choose f (x, y) = x3 + xy 2 which has
+discriminant −4. Then
+                   1/6 Z 2π                                 Z                       Z
+        |Disc(f )|                                      21/3 2π                 24/3 π/2
+                            f (cos(θ), sin(θ))−2/3 dθ =         cos(θ)−2/3 dθ =          cos(θ)−2/3 dθ.
+           2π           0                                2π  0                   π   0
+
+The substitution y = cos(θ) yields
+                                             Z π/2                                 Z 1
+                                      24/3                                 24/3
+                                                      cos(θ)−2/3 dθ =                    y −2/3 (1 − y 2 )−1/2 dy.
+                                       π      0                             π        0
+
+                                 2
+The substitution z = y then gives
+                  Z                               Z
+             24/3 1 −2/3                      21/3 1 −5/6                  21/3 Γ(1/6)Γ(1/2)
+                     y    (1 − y 2 )−1/2 dy =       z     (1 − z)−1/2 dz =                   ,
+              π 0                              π 0                              πΓ(2/3)
+
+where the ﬁnal equality follows from evaluating the beta function B( 12 , 16 ). Using the standard identities
+
+                                                  Γ(1/6) = 25/3 3−1/2 π 3/2 /Γ(2/3)2,
+                                                  Γ(2/3) = 3−1/2 2π/Γ(1/3),                                                                 (49)
+                                                                            −2/3
+                                                  ζ(1/3) = (2π)                     Γ(2/3)ζ(2/3),
+
+                                                                           18
+
+
+===== PDF PAGE BREAK =====
+
+                                                                       (1)
+we ﬁnally see that (47) is equal to (1 − 2−5/6 )c2 X 5/6 .
+                                                                                (0)
+         Similarly, for i = 0 we choose the form f (x, y) = x3 − 3xy 2 ∈ VR . Using the identity cos(3θ) =
+                                                                                          (0)
+cos3 (θ) − 3 cos(θ) sin2 (θ) we see, exactly as above, that (47) is equal to (1 − 2−5/6 )c2 X 5/6 . Therefore,
+                           (i)                  (i)                   (i)
+                       N (VZ ; X/2, X) = c1 X/2 + c2 (1 − 2−5/6 )X 5/6 + O(X 2/3 κ) + O(X 5/6 /κ),
+
+and choosing κ to be equal to 13 X 1/12 proves Theorems 5 and 6.
+
+6.2    Congruence conditions
+             (i)
+Let S ⊂ VZ be a GL2 (Z)-invariant set. We deﬁne N (S; X/2, X) to be the number of irreducible GL2 (Z)-
+orbits on S having discriminant between X/2 and X in absolute value. Identically as in (33), we then have
+                                Z                   
+                              1                  tκ
+      N (S; X/2, X) =                       Ψ          #{x ∈ S irr ∩ B(n, t, λ, X/2, X)}t−2dn d× t d× λ
+                             Mi N ′ (a)A′ Λ     λ1/3
+                                Z                    
+                              1                   tκ
+                          +                 Ψ0          #{x ∈ S irr ∩ B(n, t, λ, X/2, X)}t−2dn d× t d× λ .
+                             Mi N ′ (a)A′ Λ      λ1/3
+
+                                                                                                      (i)
+We use this as a deﬁnition of N (S; X/2, X) even when the set S ⊂ VZ is not GL2 (Z)-invariant.
+        Suppose L ⊂ VZ is any sublattice of index T in VZ that is deﬁned by congruence conditions modulo m,
+                                                            (i)                           (i)
+so that mVZ ⊂ L. In what follows, we compute N (L ∩ VZ ; X/2, X) and N (L ∩ VZ ; X), for i = 0, 1. The
+                                               (i)                    (i)
+computation is very similar to that of N (VZ ; X/2, X) and N (VZ ; X), and we highlight the diﬀerences
+that occur.
+        We have
+                                 Z                   
+         (i)                  1                   tκ                (i),irr
+N (L ∩ VZ ; X/2, X) =                       Ψ           #{x ∈ L ∩ VZ        ∩ B(n, t, λ, X/2, X)}t−2dn d× t d× λ
+                             Mi N ′ (a)A′ Λ     λ1/3
+                                 Z                    
+                              1                    tκ                (i),irr
+                         +                  Ψ0           #{x ∈ L ∩ VZ        ∩ B(n, t, λ, X/2, X)}t−2dn d× t d× λ .
+                             Mi N ′ (a)A′ Λ       λ1/3
+                                                                                                              (50)
+Analogously to equation (28), we see that the ﬁrst summand of the right hand side of (50) is equal to
+                       Z X 1/4       Z ∞            Z                           
+               1                                                           tκ
+                                          √ √                     Ψ                  λ4 Vol(B(X/(2λ4 ), X/λ4 ))t−2 dnd× td× λ
+             T Mi           X 1/4
+                        λ=( D )         t= 4 3/ 2       N ′ (t)           λ1/3
+                             0
+
+                   4   Z X 1/4       Z ∞            Z                                    3 3                    
+              m                                                            tκ              t λ    t4 λ2   t3 λ
+         +                                 √ √                    Ψ                  ·O         +       +      + 1   t−2 dnd× td× λ .
+             T Mi            X 1/4
+                         λ=( D )        t= 4 3/ 2       N ′ (t)           λ1/3              m3     m2      m
+                             0
+
+
+We evaluate the second term above to be
+                                                                   
+                                  mX 5/6   m2 X 2/3   m2 X 1/3   m4
+                              O          +          +          +      .                                                                 (51)
+                                    Tκ      T κ2        Tκ       T
+
+As in (36), we see that the second summand of the right hand side of (50) is equal to
+                             Z           
+                       1 X            tκ                  (i)
+                                Ψ0    1/3
+                                            #{x ∈ Lirr ∩ VZ ∩ Ba (n, t, λ, X/2, X)}dg.                                                  (52)
+                      Mi             λ
+                          a∈Z F
+                                 a6=0
+
+
+         We write T = T1 T2 , where the x3 -coeﬃcient of every element in L is a multiple of T1 and the index
+of La in Va is equal to T2 ; here La (resp. Va ) denotes the set of all forms in L (resp. VZ ) whose x3 -coeﬃcient
+
+
+                                                                                 19
+
+
+===== PDF PAGE BREAK =====
+
+is equal to a. As in (36)–(40), we estimate (52) to be
+                           ∞      Z X 1/4           Z                          
+                  2 X                                                  u1/3 κ       λ10/3 u1/3
+                                                              Ψ0                               Vol(Bu (X/(2λ4 ), X/λ4 ))d× ud× λ
+                3T2 Mi a=1             X 1/4
+                                   λ=( D )              u>0             a1/3          a1/3
+                                            0
+                          T1 |a
+                O(κ3 ) Z X 1/4
+                 X                          Z λ1/3 /a1/3                  2 4          
+                                                                m3        λ t    λt2
+            +                                                      ·O          +     + 1 t−2 d× t d× λ.
+                 a=1
+                              X 1/4
+                          λ=( D )               t=λ1/3 /κ       T2         m2    m
+                                  0
+                 T1 |a
+
+The error term is easily integrated to give
+                                                                    
+                                       mκX 2/3   m2 X 1/4 κ m3 X 1/4
+                                   O           +           +           .                                                                     (53)
+                                          T         T          T
+
+Analogously to the computations in (41) and (42), we have
+   X∞            1/3              Z
+          1      u κ           −1/3                   e      −1/3 3s
+       a− 3 Ψ 0     1/3
+                         =   T 1            ζ(s + 1/3)Φ(s)(T 1   κ) ds
+   a=1
+                  a                  Re s=2
+    T1 |a
+                                                            Z
+                                                  −1/3                            f0 (−3s)((T −1/3 κ)3 u)s ds
+                                       =        3T1                     ζ(s + 1/3)Ψ          1
+                                                              Re s=2
+
+                                                  −1/3               f0 (−2)T −1 (κ3 u)2/3 + OM (T          −1/3
+                                       = T1                ζ(1/3) + 3Ψ       1                     1               min{(T1−1 κ3 u)−M , 1})
+                                                                                                                −1/3
+for any integer M . Identically as in (44), the error coming from the term OM (T1     min{(T1−1 κ3 u)−M , 1})
+                5/6
+is equal to O(X /(κT2 )). The total error is thus
+                                                                                          
+                   mκX 2/3     m2 X 1/4 κ m3 X 1/4      mX 5/6    m2 X 2/3   m2 X 1/3   m4
+               O            +             +           +         +          +          +      .
+                      T            T            T         Tκ        T κ2       Tκ       T
+
+        We will only be interested in the range where m ≤ X 1/4 . In this range, we optimize the above by
+taking κ = X 1/12 to get an error of
+                                                                          
+                                mX 3/4   m2 X 1/2   m3 X 1/4         mX 3/4
+                           O           +          +            =O              .
+                                   T         T         T                T
+We thus have the following theorem:
+Theorem 27 Let L ⊂ VZ be a sublattice of index T in VZ , containing mVZ . Write T = T1 T2 , where the
+x3 -coefficient of each element in L is a multiple of T1 and the corresponding index of La in Va is equal to T2 .
+Assume further that m4 ≤ X. Then
+                                                                 (i)
+                                                                c1 X                c2            m
+                                                                                                   (i)    
+                                      (i)
+                         N (L ∩ VZ ; X/2, X) =                       + (1 − 2−5/6 ) 1/3 X 5/6 + O    X 3/4 .                                 (54)
+                                                                 T 2               T T2            T
+                                                                                               1
+
+Summing over dyadic ranges of the discriminant, we also then obtain
+                                                                       (i)
+                                                                       c1     c2
+                                                                                         (i)m      
+                                                     (i)
+                                      N (L ∩ VZ ; X) =                    X + 1/3 X 5/6 + O    X 3/4 .                                       (55)
+                                                                        T    T T2            T
+                                                                                     1
+
+
+Remark 3. Note that our proof shows that the analogue of Theorem 27 also holds for translates of the lattice
+                                        (i)
+                                       c2
+L, although the constant               1/3        would get replaced with something rather more complicated. However, the
+                                      T1    T2
+error term would remain the same.
+
+                                                                                    20
+
+
+===== PDF PAGE BREAK =====
+
+7     p-adic densities for the second term
+Let p be a ﬁxed prime and σ be the splitting type (f, p) at p of an integral binary cubic form f . The methods
+of the previous section allow us to count the asymptotic number of GL2 (Z)-orbits on Up (σ) having bounded
+discriminant.
+         More precisely, let us deﬁne µ1 (σ, p), µ2 (σ, p), µ1 (p), and µ2 (p) so that
+                                   (i)                             (i)                      (i)
+                  N (Up (σ) ∩ VZ ; X) = µ1 (σ, p)c1 X + µ2 (σ, p)c2 X 5/6 + Oǫ (X 3/4+ǫ ),
+                                                             (i)                      (i)
+                             N (Up ; X) = µ1 (p)c1 X + µ2 (p)c2 X 5/6 + Oǫ (X 3/4+ǫ ).
+We similarly deﬁne µ′1 (p) and µ′2 (p) so that
+                                                       (i)                      (i)
+                          N (Vp ; X) =         µ′1 (p)c1 X + µ′2 (p)c2 X 5/6 + Oǫ (X 3/4+ǫ ).
+The values of µ1 (σ, p), µ1 (p) and µ′1 (p) were computed in Section 4 to be equal to µ(Up (σ)), µ(Up ), and
+µ(Vp ), respectively. In this section we compute the values of µ2 (σ, p), µ2 (p) and µ′2 (p) for all splitting types
+σ and all primes p. We will require these results to prove Theorems 3 and 4.
+          From the results of Section 4, we see that Up (111) = Tp (111), Up (12) = Tp (12), and Up (3) = Tp (3).
+For σ = (111), (12), (3), we write Tp (σ) as a union of lattices in the following way. For α, β, γ ∈ P1F , let
+                                                                                                               p
+Tp (α, β, γ) be the set of all elements f ∈ VZ such that the reduction of f modulo p has roots α, β, and γ
+in P1F . Then
+     p
+                                                [
+                        Tp (111) =                         (Tp (α, β, γ) \ p · VZ ),
+                                         α, β, γ ∈ P1Fp
+                                                           [
+                         Tp (12) =                                                   (Tp (α, β1 , β2 ) \ p · VZ ),
+                                       α ∈ P1Fp , β1 , β2 ∈ P1Fp2 \P1Fp
+                                                  [
+                          Tp (3)     =                          (Tp (γ1 , γ2 , γ3 ) \ p · VZ ),
+                                         γ1 , γ2 , γ3 ∈ P1Fp3 \P1Fp
+
+where α, β, γ are distinct points in P1Fp , while β1 , β2 are Fp -conjugate points in P1 (Fp2 ) and γ1 , γ2 , γ3 are
+Fp -conjugate points in P1 (Fp3 ).
+         Similarly, the set Tp (12 1) (resp. Tp (13 )) can be written as the union over pairs of distinct points
+         1
+α, β ∈ PFp (resp. points α ∈ P1Fp ) of the sets Tp (α, α, β) (resp. Tp (α, α, α)) which consist of elements f ∈ VZ
+whose reduction modulo p has a double root at α and a single root at β (resp. a triple root at α). Furthermore,
+the results of Section 4 imply that elements f in Tp (α, α, β) or Tp (α, α, α) correspond to rings that are non-
+maximal at p if and only if f (α̃) is a multiple of p2 , where α̃ is any element in Z whose reduction modulo p
+is equal to α.
+         We can now compute the values of µ2 (σ, p) from Theorem 27. Let σ = (111). We apply Theorem 27
+to the lattices Tp (α, β, γ) and p · VZ . For the lattice Tp ([1 : 0], β, γ) we have T1 = p and T2 = p2 in the
+notation of Theorem 27. Therefore
+                                                              (i)              (i)
+                                                             c1     c2
+                          N (Tp ([1 : 0], β, γ); X) =           X + 7/3 X 5/6 + Oǫ (X 3/4+ǫ ).
+                                                             p3    p
+For the lattice Tp (α, β, γ), where none of α, β, and γ are equal to [1 : 0] ∈ P1Fp , we have T1 = 1 and T2 = p3 .
+Therefore
+                                                     (i)      (i)
+                                                   c        c
+                              N (Tp (α, β, γ); X) = 13 X + 23 X 5/6 + Oǫ (X 3/4+ǫ ).
+                                                    p        p
+Finally for the lattice p · VZ we have T1 = p and T2 = p3 . Therefore,
+                                                     (i)                 (i)
+                                                    c1       c2
+                               N (p · VZ ; X) =        4
+                                                         X + 10/3 X 5/6 + Oǫ (X 3/4+ǫ ).
+                                                     p      p
+
+                                                                    21
+
+
+===== PDF PAGE BREAK =====
+
+                                              
+There are p2 lattices Tp ([1 : 0], β, γ) and p3 lattices Tp (α, β, γ) where none of α, β, and γ are equal to [1 : 0].
+Thus we have                                                        
+                                            p      −7/3    −10/3       p
+                          µ2 ((111), p) =       (p      −p       )+      (p−3 − p−10/3 ).
+                                            2                          3
+         Consider now the splitting type σ = (12). Following the above notation, we have (T1 , T2 ) = (p, p2 )
+for the lattice Tp ([1 : 0], β1 , β2 ) and (T1 , T2 ) = (1, p3 ) for Tp (α, β1 , β2 ) when α 6= [1 : 0]. Since we have
+(p2 − p)/2 choices for the Fp -conjugate points β1 and β2 , we have
+
+                                             p2 − p  −3                               
+                            µ2 ((12), p) =           p(p − p−10/3 ) + (p−7/3 − p−10/3 ) .
+                                                2
+        For Fp -conjugate points γ1 , γ2 , γ3 ∈ P1 (Fp3 ), the lattice Tp (γ1 , γ2 , γ3 ) has (T1 , T2 ) = (1, p3 ). Since
+there are (p3 − p)/3 such triples (γ1 , γ2 , γ3 ), we see that
+
+                                                         p3 − p −3
+                                         µ2 ((3), p) =         (p − p−10/3 ).
+                                                            3
+          When σ = (12 1), the situation is slightly more complicated. The lattice Tp (α, α, β) has (T1 , T2 ) =
+    2
+(p, p ) when α or β equals [1 : 0], and has (T1 , T2 ) = (1, p3 ) otherwise. To account for the fact that an element
+f in Tp (α, α, β) corresponds to a ring that is maximal at p if and only if f (α̃) (where α̃ is an integer whose
+reduction modulo p is α) is not a multiple of p2 , we must multiply the density of each lattice Tp (α, α, β) by
+1 − p−1/3 if α = [1 : 0] and by 1 − p−1 if α 6= [1 : 0]. Therefore,
+                                                                                                      
+    µ2 ((12 1), p) = p(p−7/3 − p−10/3 )(1 − p−1/3 ) + p(p−7/3 − p−10/3 ) + p(p − 1)(p−3 − p−10/3 ) (1 − p−1 ).
+
+           Finally, let σ equal (13 ). The lattice Tp (α, α, α) has (T1 , T2 ) = (p, p2 ) when α = [1 : 0] and
+(T1 , T2 ) = (1, p3 ) otherwise. Therefore, as before,
+
+                     µ2 ((13 ), p) = (p−7/3 − p−10/3 )(1 − p−1/3 ) + p(p−3 − p−10/3 )(1 − p−1 ).
+
+         We list the values of µ1 (σ, p) and µ2 (σ, p) in Table 1.
+
+             σ               µ1 (σ, p)                                   µ2 (σ, p)
+                                                                                                  
+          (111)     1        2
+                    6 (p − 1) p (p + 1) / p
+                                            4
+                                                       p−3 p3 (1 − p−1/3 ) + p(p−1)2   (p − 1)p−1/3
+                                                          2                        2
+                                                                                                      
+           (12)     1        2
+                    2 (p − 1) p (p + 1) / p
+                                            4
+                                                      p−3 p p 2−p (1 − p−1/3 ) + p 2−p (p − 1)p−1/3
+                                                                     3                   
+            (3)     1        2
+                    3 (p − 1) p (p + 1) / p
+                                            4
+                                                                p−3 p 3−p (1 − p−1/3 )
+                                                                                                       
+           (12 1)     (p − 1)2 (p + 1) / p4        p−3 p(p − 1) 1 − p−1 + p(p − 1)(1 − p−1/3 )p−1/3
+                                                                                                         
+           (13 )      (p − 1)2 (p + 1) / p5       p−3 p(1 − p−1/3 ) 1 − p−1 + (p − 1)(1 − p−1/3 )p−1/3
+
+                               Table 1: Values of p-adic densities for splitting types
+
+        Adding up the values of the µ1 (σ, p) and the µ2 (σ, p), both over all σ and over all σ 6= (13 ), we
+obtain the following lemma.
+Lemma 28 We have:
+                                                                              2
+                                1       1                                        1
+                 µ1 (p) =    1− 2   1− 3 ,                       µ′1 (p)   =  1− 2    ,
+                               p       p                                        p
+                                                                                                             (56)
+                                1        1                                       1         p1/3 + 1
+                 µ2 (p) =    1− 2   1 − 5/3 ,                    µ′2 (p)   =  1− 2      1−            .
+                               p       p                                        p          p(p + 1)
+
+
+                                                            22
+
+
+===== PDF PAGE BREAK =====
+
+8     Proofs of the main terms of Theorems 1–8
+In this section, we use the results of Sections 1–5 to complete the proofs of the main terms of Theorems 1–8.
+          We have already proven the main term (indeed even the second main term) of Theorems 5 and 6,
+which give counts for the number of isomorphism classes of integral binary cubic forms and cubic orders,
+respectively, having bounded discriminant. In fact, Theorem 26 gives the main term for the count of integral
+binary cubic forms satisfying any speciﬁed ﬁnite set of congruence conditions.
+          We recall from Section 3, however, that the set of elements in VZ corresponding to maximal orders
+is deﬁned by inﬁnitely many congruence conditions. Similarly, we show in Section 8.1 that the count in
+Theorem 2 of 3-torsion elements in class groups of quadratic ﬁelds is equal to the count of integer binary
+cubic forms in another set that too is deﬁned by inﬁnitely many congruence conditions. To prove that (27)
+still holds for such sets, we require a uniform estimate on the error term when only ﬁnitely many factors are
+taken in (27). This uniformity estimate is proven in Section 8.2.
+          In Sections 8.3, 8.4, and 8.5, we then carry out a sieve, using this uniformity estimate, to prove
+Theorems 1, 8, and 2 which imply the ﬁrst main terms of Theorems 3, 7, and 4, respectively.
+
+8.1    Cubic fields with no totally ramified primes
+To prove Theorem 2, we consider those cubic ﬁelds in which no prime is totally ramiﬁed. The signiﬁcance of
+being “nowhere totally ramiﬁed” is as follows. Given an S3 -cubic ﬁeld K3 , let K6 denote its Galois closure.
+Let K2 denote the quadratic ﬁeld contained in K6 (the “quadratic resolvent ﬁeld”). Then one checks that
+the Galois cubic extension K6 /K2 is unramiﬁed precisely when the cubic ﬁeld K3 is nowhere totally ramiﬁed.
+Conversely, if K2 is a quadratic ﬁeld, and K6 is any unramiﬁed cubic extension of K2 , then as an extension
+of the base ﬁeld Q, the ﬁeld K6 is Galois with Galois group S3 , and any cubic subﬁeld K3 of K6 is then
+nowhere totally ramiﬁed.
+
+8.2    A uniformity estimate
+As in Section 4, let us denote by Vp the set of all f ∈ VZ corresponding to cubic rings R that are maximal
+at p and in which p is not totally ramiﬁed. Furthermore, let Zp = VZ − Vp (thus Zp consists of those binary
+cubic forms whose discriminants are not fundamental). In order to apply a simple sieve to obtain Theorems
+1, 2, and 8, we require the following proposition:
+
+Proposition 29 N (Zp ; X) = O(X/p2 ), where the implied constant is independent of p.
+
+Proof: The set Zp may be naturally partitioned into two subsets: Wp , the set of forms f ∈ VZ corresponding
+to cubic rings not maximal at p; and Yp , the set of forms f ∈ VZ corresponding to cubic rings that are maximal
+at p but also totally ramiﬁed at p.
+         We ﬁrst treat Wp . Recall that the content ct(R) of a cubic ring R is deﬁned as the maximal integer
+n such that R = Z + nR′ for some cubic ring R′ . It follows from (10) that the content of R is simply the
+content (i.e., the greatest common divisor of the coeﬃcients) of the corresponding binary cubic form f . We
+say R is primitive if ct(R) = 1, and R is primitive at p if ct(R) is not a multiple of p. The following lemma
+follows immediately from Proposition 15.
+
+Lemma 30 Suppose R is a cubic ring that is primitive at p. Then the number of subrings of index p in R
+is at most 3.
+
+        To prove the proposition, suppose R is a cubic ring of absolute discriminant less than X that is not
+maximal at p. By Lemma 13, the cubic ring R has a Z-basis h1, ω, θi such that either (i) R′ = Z+Z·(ω/p)+Z·θ
+forms a cubic ring, or (ii) R′′ = Z + Z · (ω/p) + Z · (θ/p) forms a cubic ring.
+        Assume we are in case (i), i.e., R′ is a ring. If R′ is primitive at p, then we have that Disc(R′ ) =
+Disc(R)/p2 < X/p2 ; thus the total number of possible rings R′ that can arise is O(X/p2 ) by Theorem 6.
+By Lemma 30, the number of R that can correspond to such R′ is at most three times that, which is also
+O(X/p2 ). On the other hand, if R′ is not primitive at p, then let S be the ring such that R′ = Z + pS.
+
+                                                      23
+
+
+===== PDF PAGE BREAK =====
+
+Then Disc(S) = Disc(R)/p6 < X/p6 , so the number of possibilities for S is O(X/p6 ), which is thus the
+number of possibilities for R′ (since R′ = Z + pS). The number of possibilities for R is then p + 1 (the
+number of index p submodules of a free Z-module of rank 2) times the number of possibilities for R′ ,
+yielding O((p + 1)X/p6 ) possibilites. We conclude that in case (i), the number of possibilities for R is
+O(X/p2 ) + O((p + 1)X/p6 ) = O(X/p2 ).
+         Assume we are now in case (ii), i.e., R′′ is a ring. Then R = Z+pR′′ where Disc(R′′ ) = Disc(R)/p4 <
+     4
+X/p . The number of possible R′′ in this case is O(X/p4 ) by Theorem 6, and so the number of possible
+cubic rings R = Z + pR′′ arising from case (ii) is O(X/p4 ). Thus the total number N (Wp ; X) of cubic rings
+R that are not maximal at p and have absolute discriminant less than X is O(X/p2 ) + O(X/p4 ) = O(X/p2 ),
+as desired.
+         Finally, that N (Yp ; X) = O(X/p2 ) follows easily from class ﬁeld theory. A nice, short exposition of
+this may be found in, e.g., [13, p. 15]. ✷
+
+
+8.3    Density of discriminants of cubic fields (Proof of Theorem 1)
+We may now prove Theorem 1. Let U = ∩p Up . Then U is the set of v ∈ VZ corresponding to maximal cubic
+rings R. By Lemma 19, the p-adic density of Up is given by µ(Up ) = (1 − p−2 )(1 − p−3 ). Suppose Y is any
+positive integer. It follows from (27) that
+                                                  (i)
+                            N (∩p<Y Up ∩ VZ ; X)    π2 Y
+                           lim                   =       [(1 − p−2 )(1 − p−3 )].
+                        X→∞          X             12ni
+                                                                 p<Y
+
+Letting Y tend to ∞, we obtain immediately that
+                                          (i)
+                          N (U ∩ VZ ; X)    π2 Y                              1
+                     lim sup             ≤        [(1 − p−2 )(1 − p−3 )] =          .
+                      X→∞       X          12ni p                          2ni ζ(3)
+
+                                          (i)
+To obtain a lower bound for N (U ∩ VZ ; X), we note that
+                                         \             [
+                                            Up ⊂ (U ∪    Wp ).
+                                                p<Y            p≥Y
+
+Hence by Proposition 29,
+                                    (i)
+                        N (U ∩ VZ ; X)    π2 Y                             X
+                     lim               ≥       [(1 − p−2 )(1 − p−3 )] − O(   p−2 ).
+                    X→∞       X          12ni
+                                                        p<Y                       p≥Y
+
+Letting Y tend to inﬁnity completes the proof.
+         We note that the same arguments also apply when counting cubic ﬁelds with speciﬁed local behavior
+at ﬁnitely many primes.
+
+8.4    A simultaneous generalization (Proof of Theorem 8)
+We now prove Theorem 8, which gives the density of discriminants of cubic orders or ﬁelds satisfying any
+ﬁnite number (or in many natural cases, an inﬁnite number) of local conditions. To this end, for each prime p
+let Σp be a set of isomorphism classes of nondegenerate cubic rings over Zp . (By nondegenerate, we mean
+having nonzero discriminant over Zp , so that it can arise as R ⊗ Zp for some cubic order R over Z.) We
+denote the collection (Σp ) of these local speciﬁcations over all primes p by Σ. We say that the collection
+Σ = (Σp ) is acceptable if, for all suﬃciently large p, the set Σp contains at least the maximal cubic rings over
+Zp that are not totally ramiﬁed at p.
+         For a cubic order R over Z, we write “R ∈ Σ” (or say that “R is a Σ-order”) if R ⊗ Zp ∈ Σp for all p.
+We wish to determine the number of Σ-orders R of bounded discriminant, for any acceptable collection Σ of
+local speciﬁcations.
+
+                                                          24
+
+
+===== PDF PAGE BREAK =====
+
+       To this end, ﬁx an acceptable Σ = (Σp ) of local speciﬁcations, and also ﬁx any i ∈ {0, 1}. Let
+                                                   (i)
+S = S(Σ, i) denote the set of all irreducible f ∈ VZ such that the corresponding cubic ring R(f ) ∈ Σ.
+Then the number of Σ-orders with discriminant at most X is given by N (S; X). We prove the following
+asymptotics for N (S; X).
+
+                             N (S(Σ, i); X)    1 Y p − 1 X     1        1     
+Theorem 31 We have lim                      =            ·           ·          .
+                         X→∞      X           2ni p   p     Discp (R) |Aut(R)|
+                                                                     R∈Σp
+
+
+         Although S = S(Σ, i) might again be deﬁned by inﬁnitely many congruence conditions, the estimate
+provided in Proposition 29 (and the fact that Σ is acceptable) shows that equation (27) continues to hold
+for the set S; the argument is identical to that in the proof of Theorem 1.
+         We now evaluate µp (S) in terms of the cubic rings lying in Σp .
+
+Lemma 32 We have
+                                                  #GL2 (Fp ) X     1        1
+                             µp (S(Σ, i)) =           4
+                                                            ·           ·         .
+                                                    p          Discp (R) |Aut(R)|
+                                                            R∈Σp
+
+Proof: The proof of Theorem 9, with Zp in place of Z, shows that for any cubic Zp -algebra R there is a
+unique element v ∈ VZp up to GL2 (Zp )-equivalence satisfying RZp (v) = R. Moreover, the automorphism
+group of such a cubic Zp -algebra R is simply the size of the stabilizer in GL2 (Zp ) of the corresponding
+element v ∈ VZp (cf. Prop. 12).                                                           R
+         We normalize the Haar measure dg on the p-adic group GL2 (Zp ) so that g∈GL2 (Zp ) dg = #GL2 (Fp ).
+Since |Disc(x)|−1
+               p · dx is a GL2 (Qp )-invariant measure on VZp , we must have for any cubic Zp -algebra R =
+R(v0 ) that
+              Z                 Z
+                                                                                |Disc(R)|p · #GL2 (Fp )
+                       dx = c ·                        |Disc(gv0 )|p · dg = c ·                         ,
+                x∈VZ
+                     p           g∈GL2 (Zp )/Stab(v0 )                               #AutZp (R)
+               R(x)=R
+
+
+for some constant c. A Jacobian calculation using an indeterminate v0 satisfying Disc(v0 ) 6= 0 shows that
+c = p−4 , independent of v0 . The lemma follows. ✷
+
+        Finally, we observe that #GL2 (Fp ) = (p2 − 1)(p2 − p), and so
+
+                π2 Y                  π 2 Y   1  p − 1  X     1        1
+                      µp (S(Σ, i)) =        1− 2           ·           ·         ,
+               12ni p                12ni p   p       p       Discp (R) |Aut(R)|
+                                                                      R∈Σp
+
+
+proving Theorem 31. Noting that n1 = AutR (R3 ) and n2 = AutR (R ⊕ C) then yields Theorem 8.
+Remark 4. Lemma 32, together with the identities µp (VZp ) = 1 and µp (Up ) = (p3 − 1)(p2 − 1)/p5 of
+Lemma 19, give the interesting formulae
+                               X                    1        1         1 −1     1 −1
+                                                         ·         = 1−         1− 2                   (57)
+                                                Discp (R) |Aut(R)|      p         p
+                    R nondeg. cubic ring / Zp
+
+and                           X                       1        1         1  1
+                                                           ·         = 1+ + 2 .                        (58)
+                                                  Discp (K) |Aut(K)|     p p
+                  K etale cubic extension of Qp
+
+(Note that (57) is an inﬁnite sum!) What is remarkable about these formulae is that their statements are
+independent of p. Such “mass formulae” for local ﬁelds and orders in fact hold in far more generality (in
+particular, for degrees other than 3); see [27], [8], and [9].
+
+
+
+
+                                                           25
+
+
+===== PDF PAGE BREAK =====
+
+8.5    The mean size of the 3-torsion subgroups of class groups of quadratic fields
+In this section we prove Davenport and Heilbronn’s theorem on the average size of the 3-torsion subgroups of
+class groups of quadratic ﬁelds. This is accomplished using class ﬁeld theory, as in Davenport and Heilbronn’s
+original arguments. This will prove Theorem 2.
+         Let V = ∩p Vp be the set of all v ∈ VZ corresponding to maximal cubic rings that are nowhere totally
+ramiﬁed (as in Section 4). Then by Lemma 19, we have µ(Vp ) = (1 − p−2 )2 . By the same argument as in
+the proof of the main term of Theorem 3,
+                                                   (i)
+                                   N (V ∩ VZ ; X)    π2 Y                  3
+                                lim               =      [(1 − p−2 )2 ] =        .
+                               X→∞       X          12ni                  ni π 2
+         Now given a nowhere totally ramiﬁed cubic ﬁeld K3 , we have observed earlier that in the Galois
+closure K6 is contained a quadratic ﬁeld K2 and K6 /K2 is unramiﬁed. In addition, the discriminant of K2
+is equal to the discriminant of K3 . Furthermore, by class ﬁeld theory the number of triplets of cubic ﬁelds
+K3 corresponding to a given K2 in this way equals (h∗3 (K2 ) − 1)/2, where h∗3 (K2 ) denotes the number of
+3-torsion elements in the class group of K2 . Therefore,
+                                      X                                                  (0)
+                                                 (h∗3 (K2 ) − 1)/2 = N (V ∩ VZ ; X),
+                                0<Disc(K2 )<X
+                                                                                                                        (59)
+                                      X                                             (1)
+                                            (h∗3 (K2 ) − 1)/2           =   N (V ∩ VZ ; X).
+                               −X<Disc(K2 )<0
+
+Since it is known that                              P
+                                                         0<Disc(K2 )<X 1          3
+                                             lim                            =        ,
+                                           X→∞                X                   π2
+                                                                                                                        (60)
+                                                   P
+                                                         −X<Disc(K2 )<0 1         3
+                                           lim                              =        ,
+                                           X→∞                X                   π2
+we conclude
+                P                  ∗                                            (0)
+                    0<Disc(K2 )<X h3 (K2 )                 N (V ∩ VZ ; X)                             2 · 3/6π 2   4
+          lim       P                          = 1 + 2 lim P                                   = 1+              = ,
+         X→∞            0<Disc(K2 )<X 1               X→∞   0<Disc(K2 )<X 1                              3/π 2     3
+
+                P                ∗                                              (1)
+                 −X<Disc(K2 )<0 h3 (K2 )                    N (V ∩ VZ ; X)                            2 · 3/2π 2
+         lim        P                          = 1 + 2 lim P                                   = 1+              = 2.
+        X→∞             −X<Disc(K2 )<0 1                     X→∞       −X<Disc(K2 )<0 1                  3/π 2
+
+
+9     A refined sieve, and proofs of Theorems 3, 4, and 7
+As we have seen, an integral binary cubic form corresponds to a maximal ring if and only if its coeﬃcients
+satisfy certain congruence conditions modulo p2 for each prime p. To prove Theorem 3 using Theorem 27, we
+require a suitable sieve as follows. Recall that for each prime p, we deﬁned Wp to be the set of binary cubic
+forms corresponding to cubic rings that are non-maximal at p, and Zp to be the set of binary cubic forms
+corresponding to cubic rings that are non-maximal at p, or are maximal at p but in which p is totally ramiﬁed.
+For a squarefree integer n, deﬁne Wn = ∩p|n Wp and Zn = ∩p|n Zp . Then the number of isomorphism classes
+of maximal cubic orders having absolute discriminant in the dyadic range X/2 to X is equal to
+                                      (i)
+                                                     X                  (i)
+                             N (U ∩ VZ ; X/2, X) =       µ(n)N (Wn ∩ VZ ; X/2, X)                         (61)
+                                                              n∈N
+
+
+
+
+                                                                  26
+
+
+===== PDF PAGE BREAK =====
+
+and the number of isomorphism classes of nowhere totally ramiﬁed maximal cubic orders in the range X/2
+to X is equal to                               X
+                                 (i)                             (i)
+                        N (V ∩ VZ ; X/2, X) =      µ(n)N (Zn ∩ VZ ; X/2, X).                       (62)
+                                                          n∈N
+
+         We focus our discussion on the ﬁrst sieve, the second sieve being treated in an analogous manner. In
+order to prove Theorem 3, we need to estimate the individual terms on the right hand side of (61) accurately.
+The diﬃculty lies in the fact that the sets Wn are deﬁned by congruence conditions modulo n2 . We are
+then not able to directly apply Theorem 27, due to the fact that the Wn is the union of a large number of
+lattices modulo n2 . In Section 9.1, we show how to transform this count to one over fewer lattices deﬁned
+by congruence conditions modulo n, thus enabling us to use Theorem 27 more eﬀectively.
+         We then split (61) into three ranges for n and use a diﬀerent method on each range. We use
+the splitting of the discriminant range into dyadic ranges so that we may choose the three ranges for n
+depending on the dyadic range of the discriminant. When n is small, we use Theorem 27 together with an
+identity proven in Section 9.1 to evaluate N (Wn ; X/2, X) with two main terms and a smaller error term.
+Meanwhile, when n gets very large we apply the uniformity estimates from [1, Lemma 2.7] to bound the
+size of |N (Wn ; X/2, X)|. Lastly, when n is around X 1/6 it turns out that Theorem 27 and [1, Lemma 2.7]
+do not suﬃce, and so we require a diﬀerent argument. We use again the correspondence of Section 9.1 to
+reduce the problem to one of determining the main term for the weighted count of binary cubic forms having
+bounded discriminant, where each binary cubic form is weighted by the number of its roots in P1 (Z/nZ).
+To accomplish this count, we us an equidistribution argument, carried out in Section 9.4. We then complete
+the proof of Theorem 3 in Section 9.5.
+         In Section 9.6, we prove Theorem 4 in a very similar manner to the proof of Theorem 3. Finally,
+in Section 9.7, we prove Theorem 7 by expressing the second terms that arise in the count of isomorphism
+classes of cubic rings of bounded discriminant satisfying speciﬁed local conditions in terms of local masses
+of cubic rings.
+
+9.1    Two useful identities
+For α ∈ P1 (Z/pZ), deﬁne Vp,α to be the set of all integer binary cubic forms f ∈ VZ such that f (mod p)
+                       2
+has a root at α, and Vp,α the set of all integer binary cubic forms f ∈ VZ such that f (mod p) has at least a
+                                                   2                                                         2
+double root at α. Note that although Vp,α and Vp,α    are not GL2 (Z)-invariant, the unions ∪α Vp,α and ∪α Vp,α
+are each GL2 (Z)-invariant.
+        Our sieve makes use of the following proposition which contains two essential identities:
+
+Proposition 33 We have
+                   X                                      X
+   N (Wp ; X) =                    N (Vp,α ; X/p2 ) −                N (Vp,α ; X/p4 ) + N (VZ ; X/p4 ) ;                     (63)
+                      α∈P1 (Fp )                        α∈P1 (Fp )
+
+
+                        X                                                         X
+      N (Zp ; X) =                 N (Vp,α ; X/p2 ) + N (Tp (13 ); X) −                        2
+                                                                                          N (Vp,α ; X/p2 ) + N (VZ ; X/p4 ) . (64)
+                      α∈P1 (Fp )                                             α∈P1 (Fp )
+
+
+Proof: To prove (63), we count isomorphism classes of pairs (R, R′ ) of cubic rings such that R ⊂ R′ with
+[R′ : R] = p and Disc(R) < X. We count these in two ways, namely, by R and by R′ .
+          First, in order to count pairs (R, R′ ) by R, recall from Proposition 16 that, for any integral binary
+cubic form f ∈ Wp \ p · VZ , the ring R = R(f ) is contained in a unique ring R′ ⊂ R ⊗ Q such that [R′ : R] = p.
+Meanwhile, if f = pg ∈ p · VZ , then R sits inside ωp (g) rings R′ ⊂ R ⊗ Q with [R′ : R] = p, where we use
+ωp (g) to denote the number of roots in P1 (Z/pZ) of g (mod p). It follows that the total number of pairs
+(R, R′ ) is                                                     X
+                               N (Wp ; X) − N (VZ ; X/p4) +          N (Vp,α ; X/p4 ).                      (65)
+                                                                     α∈P1 (Fp )
+
+
+
+
+                                                              27
+
+
+===== PDF PAGE BREAK =====
+
+The third term on the right hand side of the above expression counts those pairs (R = R(f ), R′ ) that
+correspond to integer binary cubic forms f = pg ∈ pVZ .
+        We now count the number of pairs (R, R′ ) by R′ . Recall by Proposition 15 that for any binary
+cubic form f , the cubic ring R′ = R(f ) has precisely ωp (f ) subrings R of index p. Therefore, since R′ is
+constrained by Disc(R′ ) = Disc(R)/p2 < X/p2 , we see then that the total number of pairs (R, R′ ) is given
+by                                          X
+                                                  N (Vp,α ; X/p2 ).                                    (66)
+                                               α∈P1 (Fp )
+
+Equating (65) and (66) yields the identity (63).
+        To prove (64), we begin by deriving a formula for N (Wp ∩ Tp (13 ); X). To this end, we count now
+isomorphism classes of pairs (R, R′ ) of cubic rings such that R ⊂ R′ with [R′ : R] = p and Disc(R) < X,
+where furthermore R has splitting type (12 1) at p. We again count these in two ways, namely, by R and
+by R′ .
+        First, we note that if R has splitting type (12 1) at p, and R = R(f ), then R′ ⊂ R ⊗ Q is uniquely
+determined and is primitive at p; moreover, if we write R′ = R(f ′ ), then f ′ (mod p) has a distinguished
+simple root in P1 (Fp ). Conversely, if R′ = R(f ), where f (mod p) has a simple root in P1 (Fp ), then any
+subring R of index p will have splitting type (12 1) at p. It follows that the number of desired pairs (R, R′ ) is
+                                               X                           X
+                 N (Wp ∩ Tp (12 1); X) =              N (Vp,α ; X/p2 ) −             2
+                                                                                N (Vp,α ; X/p2 )            (67)
+                                               α∈P1 (Fp )                         α∈P1 (Fp )
+
+
+where we have counted such pairs (R, R′ ) by R on the left and by R′ on the right. Noting that
+
+                 N (Wp ; X) = N (Wp ∩ Tp (12 1); X) + N (Wp ∩ Tp (13 ); X) + N (pVZ ; X) ,                       (68)
+
+together with (63) and (67), yields the following identity:
+                                           X                                      X
+                 N (Wp ∩ Tp (13 ); X) =               2
+                                                 N (Vp,α ; X/p2 ) −                         N (Vp,α ; X/p4 ) .   (69)
+                                            α∈P1 (F   p)                     α∈P1 (F   p)
+
+
+Since we know that
+
+                        N (Zp ; X) = N (Wp ; X) + N (Tp (13 ); X) − N (Wp ∩ Tp (13 ); X),
+
+we obtain (64). ✷
+
+        For any squarefree n ∈ N and α ∈ P1 (Z/nZ), let Vn,α denote the set of all integral binary cubic
+                                                                           2
+forms f ∈ VZ such that the reduction of f (mod n) has a root at α, and Vn,α   the set of all integral binary
+cubic forms f ∈ VZ such that the reduction of f (mod p) has at least a double root at the reduction of α
+(mod p) for all primes p dividing n.
+        Then the above analysis generalizes in a straightforward way to squarefree integers n to give
+                               X                                X                           
+                                                       X                                 Xk 2
+          N (Wn ; X) =               µ(ℓ)N Vkℓ,α ; 2 4 4 =                µ(ℓ)N Vkℓ,α ; 4 ;             (70)
+                                                     k ℓ m                                n
+                             k,ℓ,m∈Z≥0                                      k,ℓ∈Z≥0
+                               kℓm=n                                          kℓ|n
+                            α∈P1 (Z/kℓZ)                                  α∈P1 (Z/kℓZ)
+
+
+                                X                                                            
+                                                                2                    X
+           N (Zn ; X) =                    µ(ℓ)N       Vk,α ∩ Vℓ,α ∩ Tq (13 );                    .              (71)
+                                                                                 k 2 ℓ 2 m4
+                            k,ℓ,m,q∈Z≥0
+                              kℓmq=n
+                            α∈P1 (Z/kℓZ)
+
+
+
+
+                                                             28
+
+
+===== PDF PAGE BREAK =====
+
+9.2      Back to the sieve
+                                          (i)                    (i)
+Let us deﬁne the error functions En (X) and En (X/2, X) for squarefree n by
+                                                                         
+                (i)                   (i)            (i)          (i)
+               En (X) = N (Wn ∩ VZ ; X) − γ1 (n)c1 X + γ2 (n)c2 X 5/6 ,
+                                                                                                                      (72)
+           (i)                        (i)            γ1 (n) (i)                   (i)
+         En (X/2, X) = N (Wn ∩ VZ ; X/2, X) −              c1 X + 1 − 2−5/6 γ2 (n)c2 X 5/6 ,
+                                                       2
+
+        (n) and γ2 (n) are deﬁned
+where γ1Q                       Q by the conditions γ1 (p) + µ1 (p) = γ2 (p) + µ2 (p) = 1 for n = p prime, and
+γ1 (n) = p|n γ1 (p) and γ2 (n) = p|n γ2 (p) for general squarefree n. Returning to Equation (61), we write
+
+               (i)
+                                  X                          (i)
+      N (U ∩ VZ ; X/2, X) =             µ(n)N (Wn ∩ VZ ; X/2, X)
+                                  n∈N
+                                  X                                                     X
+                                                   γ1 (n) (i)                   (i)
+                              =         µ(n)             c1 X + 1 − 2−5/6 γ2 (n)c2 X 5/6 +  µ(n)En(i) (X/2, X)
+                                                     2
+                                  n∈N                                                                         n∈N
+                                    (i)
+                                   c1 X                                     (i)
+                                                                            c2 X 5/6        X
+                              =                 + 1 − 2−5/6                             +         µ(n)En(i) (X/2, X).
+                                  2ζ(2)ζ(3)                                ζ(2)ζ(5/3)
+                                                                                            n∈N
+
+Thus to prove Theorem 3, it is suﬃcient prove the estimate
+                                  X
+                                     |En(i) (X/2, X)| = Oǫ (X 5/6−1/48+ǫ ).                                             (73)
+                                          n∈N
+
+         Fix small numbers δ1 , δ2 > 0 to be determined later. We break up (73) into the three diﬀerent
+ranges
+
+                           0 ≤ n ≤ X 1/6 − δ1 , X 1/6 − δ1 ≤ n ≤ X 1/6 + δ2 , and X 1/6 + δ2 ≤ n
+               P         (i)
+and estimate         n |En (X/2, X)| for n in each range separately.
+
+
+9.3      The small and large ranges
+Suppose n is a ﬁxed positive integer. Let k, ℓ be positive integers such that kℓ | n and let α ∈ P1 (Z/kℓZ).
+                                              (i)         (i)
+Then, by Theorem 27, there exist constants c1 (α) and c2 (α) such that
+                                                                                                  !
+                     2                                                 2 5/6           1/3 3/4+ǫ 3/2
+              (i) Xk     Xk 2      (i)  Xk 2                  (i)    Xk               T    X     k
+ N Vkℓ,α ∩ VZ ;        ,        = c1 (α) 4 + 1 − 2−5/6 c2 (α)                 + Oǫ      1
+                                                                                                        (74)
+                  2n4 n4                2n                           n4                      n3
+
+where, in the notation of Theorem 27, T1 = T1 (k, ℓ, α) is an integer dividing kℓ which depends only on the
+lattice Vkℓ,α . Now, if a lattice Vkℓ,α satisﬁes T1 (k, ℓ, α) = d, then by the deﬁnition of T1 , the image of α in
+P1 (Z/dZ) must be 0. Hence, the number of choices for α is O((kℓ/d)1+ǫ ). Since the total number of (k, ℓ)
+such that kℓ divides n is O(nǫ ), we conclude that the number of lattices Vkℓ,α satisfying T1 (k, ℓ, α) = d is
+bounded by O(n1+ǫ /d). Therefore, from (70), (72), and (74), we see that
+                                                                     
+                                                X n1+ǫ d1/3 X 3/4+ǫ            3/4 + ǫ 
+                           (i)                                                X
+                        |En (X/2, X)| = Oǫ                               = Oǫ             .
+                                                            dn3/2               n1/2 − ǫ
+                                                           d|n
+
+Summing over n, we conclude that
+                                                1/6 − δ1
+                                           X
+                                           X
+                                                    |En(i) (X/2, X)| = Oǫ (X 5/6 − δ1 /2 + ǫ ).                         (75)
+                                           n=0
+
+
+                                                                           29
+
+
+===== PDF PAGE BREAK =====
+
+         From the deﬁnitions of γ1 and γ2 , and from (56), we have the estimates
+
+                                   γ1 (n) = Oǫ (n−2+ǫ ) and γ2 (n) = Oǫ (n−5/3 + ǫ ).                     (76)
+
+Let q(n) denote the number of prime divisors of n. The next lemma follows from [1, Lemmas 2.7 and 3.3]:
+Lemma 34 For a square-free integer n, we have
+
+                                                N (Zn ; X) = O(3q(n) X/n2 ).
+
+Thus we also have the estimate
+                                                N (Wn ; X) = Oǫ (X/n2−ǫ ).
+We deduce that
+
+                               |En(i) (X/2, X)| = Oǫ (X/n2−ǫ ) + Oǫ (X 5/6 /n5/3−ǫ ),
+and summing up over n we obtain
+                     X
+                           |En(i) (X/2, X)| = Oǫ (X 5/6 − δ2 + ǫ ) + Oǫ (X 13/18 − 2δ2 /3 + ǫ ).          (77)
+                      n≥X 1/6+δ2
+
+                                                               (i)
+         In the next section, we estimate the sum of |En (X/2, X)| over the range X 1/6 − δ1 ≤ n ≤ X 1/6 + δ2 .
+
+9.4     An equidistribution argument
+We now concentrate on the middle range X 1/6 − δ1 ≤ n ≤ X 1/6 + δ2 . Let us write
+                                        (i)
+                                                   X         (i)
+                             N (Wn ∩ VZ ; X) =        µ(m)Skℓ (Xk 2 /n4 ),                                (78)
+                                                            kℓ|n
+
+where                                                   X                        (i)
+                                      Sn(i) (X) =                 N (Vn,α ∩ VZ , X).
+                                                    α∈P1 (Z/nZ)
+
+                                          (i)
+         In this section, we estimate Sn (X), and then use (72) and (78) to obtain a corresponding estimate
+     (i)
+on En (X/2, X). Given a form f, let wn (f ) denote as before the number of roots in P1 (Z/nZ) of f (mod n).
+                     (i)
+Then the number Sn (X) counts the number of GL2 (Z)-equivalence classes of irreducible binary cubic forms
+    (i)
+in VZ , weighted by wn (f ), having discriminant bounded by X. Thus
+                                                              X
+                                           Sn(i) (X) =                      wn (f ).                      (79)
+                                                         f ∈GL2 (Z)\VZirr
+                                                          |Disc(f )|≤X
+
+
+          We now consider wn (f ) as a function on VZ/nZ and bound its Fourier transform pointwise. This in
+turn will allow us to count the number of binary cubic forms f , weighted by wn (f ), in small boxes (boxes
+with each side length at least n3/4+ǫ ). We then can count this weighted number of binary cubic forms in
+                                                                                       (i)
+fundamental domains using the ideas of Section 5, yielding the desired estimate for Sn (X), and therefore
+      (i)
+for |En (X/2, X)|.
+          Deﬁne V\                                                             ×
+                  Z /nVZ to be the space of additive characters χ : VZ /nVZ → C . Then we deﬁne the Fourier
+                \
+transform gb : VZ /nVZ → C of a function g : VZ /nVZ → C via
+                                                       X
+                                        gb(χ) := n−4          g(v)χ(v).
+                                                           v∈VZ /nVZ
+
+
+
+
+                                                             30
+
+
+===== PDF PAGE BREAK =====
+
+Fourier inversion then states that                            X
+                                              g(v) =                 ĝ(χ)χ̄(v).
+                                                        χ∈V\
+                                                           Z /nVZ
+
+        We focus now on computing w    cn (χ). Assume ﬁrst that n = p is prime. We start with the trivial
+character which maps all of VZ /pVZ to 1, which we denote by Id. Then
+                                                   X
+                                  cp (Id) = p−4
+                                  w                     wp (v) = 1 + p−1 .
+                                                        v∈VZ /pVZ
+
+Now for any χ 6= Id, we compute
+                                                   X
+                          cp (χ) =
+                          w                p−4                χ(v)wp (v)
+                                                 v∈VZ /pVZ
+                                                   X                            X                        (80)
+                                     =     p−4                wp (v) + p−4                 wp (v)χ(v).
+                                                 v : χ(v)=1                  v : χ(v)6=1
+
+                    3
+Since χ(v) = 1 for p values of v and wp (v) ≤ 3 for v 6= 0, we have the estimate
+                               X
+                                    wp (v) ≤ 3(p3 − 1) + (p + 1) = 3p3 + p − 2.                          (81)
+                             v : χ(v)=1
+
+Because wp (λv) = wp (v) for any λ ∈ F×
+                                      p , we see that if χ(v) 6= 1 then
+                                        X
+                                            wp (λv)χ(λv) = −wp (v),
+                                            λ∈F×
+                                               p
+
+
+implying                         X                                              X
+                                            wp (v)χ(v) = −(p − 1)−1                        wp (v).       (82)
+                              v : χ(v)6=1                                    v : χ(v)6=1
+
+Combining (81) with (82), we see that (80) implies that
+                                                       cp (χ) ≪ p−1
+                                                       w                                                 (83)
+uniformly for χ 6= 0.
+                                                                                                Q
+        Now let n be a general squarefree integer. Then V\         ∼       \
+                                                           Z /nVZ = ⊕p|n VZ /pVZ and wn (f ) =    p|n wp (f ).
+                                    Q
+                           cn (χ) = p|n w
+From this we conclude that w              cp (χp ), where χp is the p-part of χ. Using this and (83) implies
+that                                                   Y
+                                           cn (χ) ≪
+                                           w               p−1                                          (84)
+                                                                  p|n
+                                                                 χp 6=Id
+
+and also                                               Y
+                                          cn (Id) =
+                                          w             (1 + p−1 ) = σ(n)/n,                             (85)
+                                                       p|n
+                P
+where σ(n) = d|n d denotes as usual the sum-of-divisors function.
+          We now run through the argument in Section 5, counting integer binary cubic forms f weighted by
+wn (f ). Identically as in (23), we have the following identity.
+                                          Z
+                                        1
+                            Sn(i) (X) =                 S (i) (m, t, λ, X)t−2 dm d× t d× λ ,         (86)
+                                        Mi g∈N ′ (t)A′ Λ n
+where                                                                X
+                                         Sn(i) (m, t, λ, X) :=                 wn (x).
+                                                                x∈B(m,t,λ,X)
+                     (i)
+        To estimate Sn (m, t, λ, X), we tile the set B(m, t, λ, X) with boxes and count weighted integer
+cubic forms inside each box. We have the following two lemmas.
+
+                                                                31
+
+
+===== PDF PAGE BREAK =====
+
+Lemma 35 Suppose R is a region in R4 having volume C1 and surface area C2 . Let N be a positive integer.
+Then there exists a set R′ ⊂ R having volume equal to C1 + O(N · C2 ) such that R′ can be tiled with
+4-dimensional boxes with all sides having length N .
+Proof: We ﬁrst tile R4 with boxes having side length equal to N . Then we place R inside R4 and take R′
+to be the union of those boxes which lie entirely inside R. The region R \ R′ is within distance N of the
+boundary of R. It is thus clear that the volume of R′ is equal to C1 + O(N · C2 ). ✷
+
+          We now use equation (83) to establish the following quantitative equidistribution statement for
+wn (f ) inside boxes having small sidelengths relative to n.
+Lemma 36 Let B ⊂ VR be a box with sides parallel to the coordinate axes on VR formed by the coefficients
+of the cubic form (a, b, c, d) such that each side has length N ≤ n. Then
+                                              X                   σ(n)
+                                                      wn (v) =         Vol(B) + Oǫ (n3+ǫ ).
+                                                                   n
+                                             v∈B∩VZ
+
+Proof: Since each side length of B has side length at most n, we can consider the set of lattice points in B
+as a subset Bn of VZ /nVZ . We then use Fourier inversion to write
+                       X              X     X
+                             wn (v) =              cn (χ)χ̄(v)
+                                                   w                                                    (87)
+                           v∈B∩VZ              v∈Bn χ∈V\
+                                                       Z /nVZ
+                                                                     X                  X
+                                             = N 4w
+                                                  cn (Id) +                    cn (χ)
+                                                                               w               χ(−v) + O(N 3 ).                         (88)
+                                                                  χ∈V\                  v∈Bn
+                                                                      Z /nVZ
+                                                                    χ6=Id
+
+        There is a v0 ∈ VZ /nVZ such that Bn = {(a1 , a2 , a3 , a4 ) + v0 | 0 ≤ a1 , a2 , a3 , a4 ≤ N − 1}. For each
+                                                                            Q4
+                    P χi , for 1 ≤ i ≤ 4, such that χ(a1 , a2 , a3 , a4 ) = i=1 χi (ai ). Then, up to an error of
+χ, there are characters
+     3
+O(N ), we see that v∈Bn wn (v) is equal to
+
+                           X                 X                                    X                          4 N
+                                                                                                             Y X −1
+                                                                    σ(n)
+      N 4w
+         cn (Id) +                  cn (χ)
+                                    w               χ(−v) = N 4          +                  cn (χ)χ(−v0 )
+                                                                                            w                            χi (−ai ).     (89)
+                                                                     n                                       i=1 ai =0
+                      χ∈V\                   v∈Bn                              χ∈V\
+                          Z /nVZ                                                   Z /nVZ
+                        χ6=Id                                                    χ6=Id
+                                                                                                                    Y
+                                                                    cn (χ)| ≪
+We estimate the sum over each χ 6= Id separately. By (84), we know |w                                                        p−1 . Now, for a
+                                                                                                                    p|n
+                                                                                                                   χp 6=Id
+character ψ of Z/nZ, we deﬁne AN (ψ) by
+                                                              
+                                                       N
+                                                       X −1   N                            ψ = Id
+                                          AN (ψ) :=     ψ(a) = 1 − ψ(N )
+                                                                                           ψ 6= Id
+                                                    a=0         1 − ψ(1)
+                                                                                X                      n
+                                                                                                       X
+                                 Q4                                                                      n
+and then deﬁne AN (χ) :=               i=1 AN (χi ). This implies that                  |AN (ψ)| ≪                ≪ n log n.
+                                                                                                             k
+                                                                               ψ∈\
+                                                                                 Z/nZ                  k=1
+
+        We now estimate the right hand side of (89) as follows:
+
+                             X                        4 N
+                                                      Y X −1                                         X                           
+             4 σ(n)                                                                 σ(n)
+         N            +                cn (χ)χ(−v)
+                                       w                          χi (−ai ) = N 4        +O                             cn (χ)|
+                                                                                                                 |AN (χ)w
+               n                                      i=1 ai =0
+                                                                                     n
+                          χ∈V\Z /nVZ                                                               χ∈V\Z /nVZ
+                            χ6=Id                                                                    χ6=Id
+                                                                                    σ(n)
+                                                                           = N4          + Oǫ (n3+ǫ ),
+                                                                                     n
+
+
+
+                                                                     32
+
+
+===== PDF PAGE BREAK =====
+
+where the last bound follows from
+                          X                      X                           X
+                                       cn (χ)| ≤
+                                |AN (χ)w           d−1                                 |AN (χ)|
+                                                                              χ
+                          χ∈V\Z /nVZ
+                                                            d|n
+                                                                        χp 6=Id ∀p|d
+                            χ6=Id                           1<d
+                                                                        χp =Id ∀p∤d
+                                                            X                X                 4          
+                                                        ≤         d−1                |AN (ψ)|        − N4
+                                                            d|n               [
+                                                                            ψ∈Z/dZ
+                                                            1<d
+                                                            X                                
+                                                        ≤         d−1 (N + O(d log d))4 − N 4
+                                                            d|n
+                                                            1<d
+                                                            X
+                                                        ≤         Oǫ (max(d, N )3+ǫ )
+                                                            d|n
+                                                            1<d
+
+                                                        ≤ Oǫ (n3+ǫ ).
+This completes the proof of the lemma. ✷
+                               (i)
+          We now estimate Sn (m, t, λ, X) for |m| < 1/2. First, tile B(m, t, λ, X)′ ⊂ B(m, t, λ, X) with boxes
+using Lemma 35. Note that the region B(m, t, λ, X) is obtained by acting on the region B(1, 1, 1, λX4 ) by
+m · t · λ ∈ GL2 (R). So the surface area of B(m, t, λ, X) is O(λ3 t3 ). We thus have
+                                                                      3+ǫ 4 
+                     (i)              σ(n)                              n λ
+                    Sn (m, t, λ, X) =      Vol(B(m, t, λ, X)) + Oǫ              + O(λ3 t3 N ),            (90)
+                                       n                                 N4
+where the ﬁrst error term comes from Lemma 36 and the second comes from Lemma 35. We optimize by
+picking N = λ1/5 t−3/5 n3/5 . Using (90), as in Section 5, we evaluate the right hand side of (86) to obtain
+                                                   σ(n) (i)
+                                     Sn(i) (X) =       c X + Oǫ (n3+ǫ + X 5/6 n1/2 ).                                (91)
+                                                    n 1
+Using (70), (72), (76), and (91) we ﬁnally arrive at the bound
+                                                                X            X 5/6 k 5/3 
+                            |En(i) (X)| ≤ γ2 (n)X 5/6 + Oǫ (nǫ )      (kℓ)3 +              .
+                                                                 k,ℓ∈Z
+                                                                               n17/6
+                                                                            kℓ|n
+
+Therefore, we have
+                                                                   X 5/6   
+                                            |En(i) (X)| = Oǫ (nǫ ) 7/6 + n3
+                                                                    n
+implying
+                               X 1/6+δ
+                                 X2                                                      
+                                          |En(i) (X)| = Oǫ X 29/36+δ1 /6+ǫ + X 2/3+4δ2 +ǫ .                          (92)
+                             n=X 1/6−δ1
+This also implies the estimate
+                            X 1/6+δ
+                              X2                                                           
+                                       |En(i) (X/2, X)| = Oǫ X 29/36+δ1 /6+ǫ + X 2/3+4δ2 +ǫ .                        (93)
+                          n=X 1/6−δ1
+
+
+9.5      Putting it together
+We combine (75), (77) and (93) to obtain
+   X
+      |En(i) (X/2, X)| ≪ǫ X 5/6 − δ1 /2 + ǫ + X 5/6−δ2 +ǫ + X 13/18−2δ2 /3+ǫ + X 29/36 + δ1 /6 + ǫ + X 2/3 + 4δ2 + ǫ .
+   n∈Z
+
+
+                                                              33
+
+
+===== PDF PAGE BREAK =====
+
+                            1           1
+We optimize by picking δ1 = 24 and δ2 = 30 to get
+                                          X
+                                                |En(i) (X/2, X)| ≪ǫ X 5/6 − 1/48 + ǫ ,
+                                          n∈Z
+
+which proves Theorem 3.
+         Finally, note that the values of µ1 (σ, p) and µ2 (σ, p) that we list in Table 1 are the same as the values
+of Cp,αp and Kp,αp , respectively, in [26, Equation (5.1)]. We thus also obtain Roberts’ reﬁned conjecture
+(see [26, Section 5]); the proof is identical to the proof of Theorem 3.
+
+9.6     Proof of Theorem 4
+The proof of Theorem 4 is very similar to that of Theorem 3. This time, we deﬁne the error function
+ (i)
+Fn (X/2, X) for squarefree n by
+                                                    ′                                    
+           (i)                       (i)            γ1 (n) (i)       −5/6
+                                                                           ′     (i) 5/6
+         Fn (X/2, X) = N (Zn ∩ VZ ; X/2, X) −             c X+ 1 − 2       γ2 (n)c2 X       ,  (94)
+                                                       2 1
+
+         (n) and γ2′ (n) are deﬁned
+where γ1′Q                        Q by the conditions γ1′ (p) + µ′1 (p) = γ2′ (p) + µ′2 (p) = 1 for n = p prime, and
+ ′             ′           ′            ′
+γ1 (n) = p|n γ1 (p) and γ2 (n) = p|n γ2 (p) for general squarefree n. We can write
+
+               (i)
+                                 X                      (i)
+      N (V ∩ VZ ; X/2, X) =            µ(n)N (Zn ∩ VZ ; X/2, X)
+                                 n∈N
+                                 X             ′                                     X
+                                               γ1 (n) (i)                    (i)
+                             =         µ(n)          c1 X + 1 − 2−5/6 γ2′ (n)c2 X 5/6 +  µ(n)Fn(i) (X/2, X)
+                                                  2
+                                 n∈N                                                                   n∈N
+                                   (i)
+                                  c1 X                               (i)
+                                                                     c2 X 5/6        X
+                             =                 + 1 − 2−5/6                       +         µ(n)Fn(i) (X/2, X).
+                                 2ζ(2)ζ(3)                          ζ(2)ζ(5/3)
+                                                                                     n∈N
+
+
+         Thus, to prove Theorem 4, it is suﬃcient prove the estimate
+                                  X
+                                       |Fn(i) (X/2, X)| = Oǫ (X 5/6−1/48+ǫ ).                                    (95)
+                                         n∈N
+
+Let δ1 , δ2 > 0 be as in the previous subsection. Again, we break up (95) into the three diﬀerent ranges
+
+                          0 ≤ n ≤ X 1/6 − δ1 , X 1/6 − δ1 ≤ n ≤ X 1/6 + δ2 , and X 1/6 + δ2 ≤ n
+               X
+and estimate         |Fn(i) (X/2, X)| for n in each range separately.
+                 n
+                                                          (i)
+        In Equation (71), we write N (Zn ∩ VZ ; X/2, X) as a sum over positive integers k, ℓ, m, q with
+kℓmq = n. Let k, ℓ ∈ Z>0 such that kℓ|n. Then, for α ∈ P1 (Z/kℓZ), we may write Vk,α ∩ Vℓ,α     2
+                                                                                                   ∩ Tq (13 ) as
+a union of O(q 2 ) translates of lattices, each of which has index kℓ2 q 4 in VZ and is deﬁned via congruence
+conditions modulo kℓq. The remark following Theorem 27 implies that for each of these lattice-translates L
+                       (i)          (i)
+there exist constants c1 (L) and c2 (L) such that
+                                                                                    5/6       3/4 3/2 1/2 
+        Xk 2 ℓ2 q 4 Xk 2 ℓ2 q 4      (i)   Xk 2 ℓ2 q 4           
+                                                             −5/6 (i)      Xk 2 ℓ2 q 4            X k ℓ
+ N L;              ,              = c1 (L)             + 1−2      c2 (L)                    + Oǫ                 .
+          2n4         n4                     2n4                             n4                       n3
+                                                                                                              (96)
+Since there are Oǫ (nǫ kℓq 2 ) such lattices, we see that
+                                                                      !         3/4 
+                                                      X       X 3/4
+                                                                                   X
+                             (i)                          ǫ
+                         |Fn (X/2, X)| = Oǫ              n 1/2 3/2 3     = Oǫ               .
+                                                            k ℓ m q              n1/2−ǫ
+                                                      n=kn1
+
+
+                                                                    34
+
+
+===== PDF PAGE BREAK =====
+
+Summing over n = kn1 in the small range, we conclude that
+                                              1 − δ1
+                                            X
+                                            X 6
+
+                                                       |Fn(i) (X/2, X)| = Oǫ (X 5/6 − δ1 /2 + ǫ ).                                                      (97)
+                                            n=1
+                                                                                        P        (i)
+         As in Section 9.3, we may use Lemma 34 to estimate                                  n |Fn (X/2, X)| over n lying in the large
+range:                     X
+                                     |Fn(i) (X/2, X)| = Oǫ (X 5/6 − δ2 + ǫ ) + Oǫ (X 13/18−2δ2 /3+ǫ ).                                                  (98)
+                             1
+                         n≥X 6 +δ2
+
+         We now consider the middle range. Fix k, ℓ, q, m such that kℓqm = n. For β ∈ P1 (Z/ℓZ), we may
+        2
+write Vℓ,β ∩ Tp (13 ) as a union of O(p2 ℓ2 ) translates of pℓVZ . Let L be one of them. Identically to Section 9.4,
+using equation (91) we have:
+             X                                                                                                                          56 !
+                           (i)                        X                   (i)                           3+ǫ        1/2           X
+                        N VZ ∩ Vk,α ∩ L;                            = c (L)X + Oǫ                   k         +k                                   ,
+                                                    2
+                                                   k ℓ 2 m4                                                                   2 6
+                                                                                                                             k ℓ m4 p 4
+          α∈P1 (Z/kZ)
+
+where c(L) is some explicit constant. It follows, just as in Section 9.4, that
+                               X 1/6+δ
+                                 X2                                                     δ1
+                                              |Fn(i) (X/2, X)| ≪ǫ X 29/36+ 6 +ǫ + X 2/3+4δ2 +ǫ .                                                        (99)
+                              n=X 1/6−δ1
+
+         Finally, note that
+                                                   X                            3            1
+                                                                1         =        · X + O(X 2 );
+                                                                                π2
+                                             0<Disc(K2 )<X
+
+                                                   X                            3            1
+                                                                                                                                                       (100)
+                                                                  1       =        · X + O(X 2 ).
+                                                                                π2
+                                            −X<Disc(K2 )<0
+
+
+Theorem 4 may now be deduced from Equations (97), (98), and (99) (together with (59) and (100)) just as
+Theorem 3 was deduced in Section 9.5 from Equations (75), (77), and (93).
+
+9.7      Another simultaneous generalization
+In this subsection, we prove Theorem 7.
+
+Proof of Theorem 7: Let p be a ﬁxed ﬁnite prime. If R ∈ Σp is a cubic ring over Zp , then we deﬁne
+V (R) ⊂ VZ to be the set of all integer binary cubic forms f such that the corresponding cubic ring C satisﬁes
+C ⊗ Zp ∼
+       = R. As in Section 7, we deﬁne µ1 (R, p) and µ2 (R, p) to be such that
+                                      (i)                           (i)                       (i)
+                    N (V (R) ∩ VZ ; X) = µ1 (R, p)c1 X + µ2 (R, p)c2 X 5/6 + Oǫ (X 3/4+ǫ ).
+
+Using the same techniques as in the proofs of Theorems 3 and 4, we have
+                                   X          1       Y X              
+                    N (Σ; X) = 12                      ·         µ1 (R, p) · ζ(2) · X
+                                           |AutR (R)|    p
+                                                  R∈Σ∞                                 R∈Σp
+                                               X                Y X          
+                                      +                   c2 (R) ·     µ2 (R, p) · X 5/6                                                               (101)
+                                                  R∈Σ∞                    p     R∈Σp
+
+
+                                      +       Oǫ (X 5/6−1/48+ǫ ).
+
+         We now prove the following lemma:
+
+                                                                          35
+
+
+===== PDF PAGE BREAK =====
+
+Lemma 37 With notation as above, we have
+                                                                               Z                         
+                                                           1        1
+                 µ2 (R, p) = (1 − p−2 )(1 − p−1/3 )             ·                               i(x)2/3 dx .
+                                                       Discp (R) |Aut(R)|         (R/Zp )Prim
+
+Proof: Fix a form f ∈ VZp corresponding to R. Let m be a positive integer such that pm is larger than
+Discp (R), so that in particular Disc(f ) 6≡ 0 (mod pm ). Let F = {f1 , f2 , . . . , fr } be the GL2 (Z/pm Z)-orbit of
+the reduction of f (mod pm ). By the slicing techniques of Section 6, as used in the proof of Theorem 27, we
+have
+                                                       X r  X
+                                                                 a−s
+                                                           i=1 a≡a(fi )
+                                     µ2 (R, p) = p−3m ·         X                      ,
+                                                                       a−s     s=1/3
+                                                                a6=0
+                           3
+where a(fi ) denotes the x -coeﬃcient of fi and the congruences are taken modulo pm . Since F is GL2 (Z/pm Z)-
+invariant, every value of a(fi ) with the same p-adic valuation occurs equally often in F . Therefore, we have
+                                                   1−m           −2/3
+                                                  
+                                                    p    |a(fi )|p
+                                              Xr                     if a(fi ) 6≡ 0 (mod pm )
+                                    −1/3 −3m              p−1
+                 µ2 (R, p) = (1 − p     )p                                                               (102)
+                                                   p−m/3
+                                              i=1 
+                                                  
+                                                                                           m
+                                                                       if a(fi ) ≡ 0 (mod p ).
+                                                     1 − p−1/3
+         The group GL2 (Zp ) acts on f in the natural way. Normalizing the Haar measure so as to give
+GL2 (Zp ) measure 1, we may rewrite (102) as
+                                                              Z
+                                    (1 − p−2 )(1 − p−1/3 )
+                        µ2 (R, p) =                         ·            |a(g · f )|p−2/3 dg.
+                                     |AutGL2 (Z/pm Z) (f )|    GL2 (Zp )
+
+The above equality holds since we are in the ﬁrst case of (102) when m is suﬃciently large, and
+                                          |GL2 (Z/pm Z)|         p4m (1 − p−2 )(1 − p−1 )
+                           r = #F =                            =                          .
+                                        |AutGL2 (Z/pm Z) (f )|     |AutGL2 (Z/pm Z) (f )|
+
+Now, by computing the measure of GL2 (Zp ) · f using two diﬀerent methods, we obtain
+                                |AutGL2 (Z/pm Z) (f )| = |AutGL2 (Zp ) (f )| · Discp (f ).
+The ﬁrst method is by splitting GL2 (Zp ) · f into pm · VZp cosets. The number of such cosets is exactly
+|GL2 (Z/pm Z)| · |AutGL2 (Z/pm Z) (f )|−1 . The second method is by integrating over the group, and using that
+the left invariant measure on VZp is |Disc(v)|−1 dv and the map g → g · f is a |AutGL2 (Zp ) (f )|-to-1 cover.
+         We thus have
+                                                                       Z
+                                        (1 − p−2 )(1 − p−1/3 )
+                       µ2 (R, p) =                                   ·          |a(g · f )|p−2/3 dg.
+                                     Discp (f ) · |AutGL2 (Zp ) (f )| GL2 (Zp )
+
+Note that a(g · f ) = f (v0 · g) where v0 = (1, 0) ∈ Zp × Zp . Therefore, we have
+                                 Z                             Z
+                                         |a(g · f )|p−2/3 dg =      |f (v)|p−2/3 dv,
+                                 GL2 (Zp )                        (Z2p )Prim
+
+where dv is normalized to have measure 1 on (Z2p )Prim .
+        From the correspondence in Section 2, we see that the set (Z2p )Prim corresponds to (R/Zp )Prim and
+that for v ∈ (Z2p )Prim corresponding to x ∈ R, the value of f (v) is equal to the index of Z[x] in R. The
+lemma follows. ✷
+
+         Theorem 7 now follows from Theorem 31 and the above lemma. ✷
+
+                                                           36
+
+
+===== PDF PAGE BREAK =====
+
+Acknowledgments
+We thank Mohammad Bardestani, Karim Belabas, Andrew Granville, Piper Harris, Carl Pomerance, Peter
+Sarnak, Christopher Skinner, Frank Thorne, Ila Varma, Melanie Wood, and the anonymous referees for
+helpful comments on earlier versions of this manuscript. We are also grateful to Boris Alexeev and Sucharit
+Sarkar for helping us compute the precise values of the second main terms.
+
+
+References
+ [1] K. Belabas, M. Bhargava, and C. Pomerance, Error terms for the Davenport-Heilbronn theorems, Duke
+     Math. J. 153 (2010), 173-210.
+ [2] K. Belabas, On the mean 3-rank of quadratic ﬁelds, Compositio Math. 118 (1999), no. 1, 1–9. Corri-
+     gendum: “On the mean 3-rank of quadratic ﬁelds,” Compositio Math. 140 (2004), p. 1221.
+ [3] K. Belabas, A fast algorithm to compute cubic ﬁelds, Math. Comp. 66 (1997), no. 219, 1213–1237.
+ [4] K. Belabas, E. Fouvry, Sur le 3-rang des corps quadratiques de discriminant premier ou presque premier,
+     Duke Math. J. 98 (1999), no. 2, 217–268.
+ [5] M. Bhargava, Higher composition laws I: A new view on Gauss composition, and quadratic generaliza-
+     tions, Annals of Math. 159 (2004), no. 1, 217–250.
+ [6] M. Bhargava, The density of discriminants of quartic rings and ﬁelds, Annals of Math. 162 (2005),
+     1031–1063.
+ [7] M. Bhargava, The density of discriminants of quintic rings and ﬁelds, Annals of Math. 172 (2010),1559–
+     1591.
+ [8] M. Bhargava, Mass formulae for extensions of local ﬁelds, and conjectures on the density of number
+     ﬁeld discriminants, Internat. Math. Res. Not., IMRN 2007, no. 17, Art. ID rnm052, 20 pp.
+ [9] M. Bhargava and S. Stich, On mass formulae for algebras over Fp and over Zp , in preparation.
+[10] M. Bhargava and A. Shnidman, On the number of cubic orders of bounded discriminant having auto-
+     morphic group C3 , and related problems, preprint.
+[11] M. Bhargava and M. M. Wood, The density of discriminants of S3 -sextic number ﬁelds, Proc. Amer.
+     Math. Soc. 136 (2008), no. 5, 1581–1587.
+[12] H. Cohen, Constructing and counting number ﬁelds, Proceedings of the International Congress of Math-
+     ematicians, Vol. II (Beijing, 2002), 129–138, Higher Ed. Press, Beijing, 2002.
+[13] B. Datskovsky and D. J. Wright, Density of discriminants of cubic extensions, J. Reine Angew. Math.
+     386 (1988), 116–138.
+[14] H. Davenport, On a principle of Lipschitz, J. London Math. Soc. 26 (1951), 179–183. Corrigendum:
+     “On a principle of Lipschitz”, J. London Math. Soc. 39 (1964), 580.
+[15] H. Davenport, On the class-number of binary cubic forms I, J. London Math. Soc. 26 (1951), 183–192.
+     Corrigendum, ibidem, 27 (1952), 512.
+[16] H. Davenport, On the class-number of binary cubic forms II, J. London Math. Soc. 26 (1951), 192–198.
+[17] H. Davenport and H. Heilbronn, On the density of discriminants of cubic ﬁelds II, Proc. Roy. Soc.
+     London Ser. A 322 (1971), no. 1551, 405–420.
+[18] B. N. Delone and D. K. Faddeev, The theory of irrationalities of the third degree, AMS Translations of
+     Mathematical Monographs 10, 1964.
+
+                                                    37
+
+
+===== PDF PAGE BREAK =====
+
+[19] W. Duke and E. Kowalski, A problem of Linnik for elliptic curves and mean-value estimates for auto-
+     morphic representations (with an appendix by Dinakar Ramakrishnan), Invent. Math. 139 (2000), no.
+     1, 1–39.
+[20] E. Fouvry and N. Katz, A general stratiﬁcation theorem for exponential sums, and applications, J.
+     Reine Angew. Math. 540 (2001), 115–166.
+[21] G. W. Fung and H. C. Williams, On the computation of a table of complex cubic ﬁelds with discriminant
+     D > −106 , Math. Comp. 55 (1990), no. 191, 313–325.
+[22] W.-T. Gan, B. H. Gross, and G. Savin, Fourier coeﬃcients of modular forms on G2 , Duke Math. J. 115
+     (2002), 105–169.
+[23] D. Hilbert, Theory of Algebraic Invariants (translated by R. Laubenbacher), Cambridge University
+     Press, 1993.
+[24] P. Llorente and J. Quer, On totally real cubic ﬁelds with discriminant D < 107 , Math. Comp. 50 (1988),
+     no. 182, 581–594.
+[25] A. W. Knapp, Lie groups beyond an introduction, Second ed., Progress in Mathematics, 140, Birkhäuser,
+     Boston, 2002.
+[26] D. P. Roberts, Density of cubic ﬁeld discriminants, Math. Comp. 70 (2001), no. 236, 1699–1705 (elec-
+     tronic).
+[27] J-P. Serre, Une “formule de masse” pour les extensions totalement ramiﬁées de degré donné d’un corps
+     local, C. R. Acad. Sci. Paris Sér. A-B 286 (1978), no. 22, A1031–A1036.
+[28] M. Sato and T. Shintani, On zeta functions associated with prehomogeneous vector spaces, Annals of
+     Math. (2) 100 (1974), 131–170.
+[29] J-P. Serre, A course in arithmetic. Translated from the French. Graduate Texts in Mathematics, No. 7.
+     Springer-Verlag, New York-Heidelberg, 1973.
+[30] T. Shintani, On Dirichlet series whose coeﬃcients are class-numbers of integral binary cubic forms, J.
+     Math. Soc. Japan 24 (1972), 132–188.
+[31] T. Taniguchi and F. Thorne, Secondary terms in counting functions for cubic ﬁelds, preprint.
+[32] V. Vatsal, Rank-one twists of a certain elliptic curve, Math. Ann. 311 (1998), 791–794.
+[33] S. Wong, Elliptic curves and class number divisibility, Internat. Math. Res. Notices 1999, no. 12, 661–
+     672.
+[34] M. Wood, Moduli spaces for rings and ideals, Ph.D. Thesis, Princeton University, June 2009.
+
+
+
+
+                                                    38
+
+
+===== PDF PAGE BREAK =====
+

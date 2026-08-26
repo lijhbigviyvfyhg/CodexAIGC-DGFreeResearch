@@ -1,0 +1,2159 @@
+                                          ISOMORPHISM PROBLEM AND HOMOLOGICAL PROPERTIES
+                                                        OF DG FREE ALGEBRAS
+
+                                                           X.-F. MAO, J.-F. XIE, Y.-N. YANG, AND ALMIRE. ABLA
+arXiv:1805.02001v1 [math.RA] 5 May 2018
+
+
+
+
+                                                   Abstract. A differential graded (DG for short) free algebra A is a connected
+                                                   cochain DG algebra such that its underlying graded algebra is
+                                                            A# = khx1 , x2 , · · · , xn i, with |xi | = 1, ∀i ∈ {1, 2, · · · , n}.
+                                                   We prove that the differential structures on DG free algebras are in one to one
+                                                   correspondence with the set of crisscross ordered n-tuples of n × n matrixes.
+                                                   We also give a criterion to judge whether two DG free algebras are isomorphic.
+                                                       As an application, we consider the case of n = 2. Based on the isomorphism
+                                                   classification, we compute the cohomology graded algebras of non-trivial DG
+                                                   free algebras with 2 generators, and show that all those non-trivial DG free
+                                                   algebras are Koszul and Calabi-Yau.
+
+
+                                                                                  1. introduction
+                                             Throughout this paper, k is an algebraically closed field of characteristic 0.
+                                          The construction of some interesting DG algebras is important in DG homological
+                                          algebra. One always depends on the computations of some specific examples to
+                                          deduce general rules on DG algebras. Recall that a cochain DG algebra is a Z-
+                                          graded k-algebra A together with a degree one k-linear map ∂A from A to itself
+                                          such that ∂A ◦ ∂A = 0 and
+                                                                       ∂A (ab) = ∂A (a)b + (−1)|a| a∂A (b),
+                                          for all graded elements a, b ∈ A. By definition, the graded algebra structure and
+                                          the differential structure are two essential factors of a DG algebra. If one regard
+                                          a DG algebra A as a living thing, then the underlying graded algebra A# and
+                                          the differential ∂A are its body and soul, respectively. An efficient way to create
+                                          meaningful DG algebras is to select some well known regular graded algebras as
+                                          bodies, and then inject reasonable differential structures into it. In the literature,
+                                          there has been some attempt for this. Especially, we have the following list:
+                                                    Reference the chosen underlying graded algebra
+                                                    [Mao]          Artin-Schelter regular algebra of global dimension 2
+                                                    [MHLX]         graded down-up algebra
+                                                    [MGYC] polynomial algebra
+                                          In this paper, we choose free graded associative algebras as the underlying graded
+                                          algebras. We say that a cochain DG algebra A is a DG free algebra if A# is the
+                                          free algebra khx1 , x2 , · · · , xn i with each |xi | = 1. A cochain DG algebra A is called
+                                          non-trivial if ∂A 6= 0, and A is said to be connected if its underlying graded algebra
+                                          A# is a connected graded algebra. Obviously, any DG free algebra is a connected
+                                          cochain DG algebra. In order to study DG free algebras systematically, we describe
+                                          all possible differential structures on DG free algebras by the following theorem (see
+                                          Theorem 2.3).
+
+                                            2010 Mathematics Subject Classification. Primary 16E45, 16E65, 16W20,16W50.
+                                            Key words and phrases. free algebra, DG algebra, isomorphism problem, Calabi-Yau, Koszul,
+                                          homologically smooth.
+                                                                                              1
+2                  X.-F. MAO, J.-F. XIE, Y.-N. YANG, AND ALMIRE. ABLA
+
+
+Theorem A. Let (A, ∂A ) be a connected cochain DG algebra such that A# is a
+free graded algebra khx1 , x2 , · · · , xn i with |xi | = 1, for any i ∈ {1, 2, · · · , n}. Then
+there exist a crisscross ordered n-tuple (M 1 , M 2 , · · · , M n ) of n × n matrixes such
+that ∂A is defined by
+                                                                  
+                                                               x1
+                                                              x2 
+                       ∂A (xi ) = (x1 , x2 , · · · , xn )M i  .  .
+                                                                  
+                                                              .. 
+                                                                 xn
+Conversely, given a crisscross ordered n-tuple (M 1 , M 2 , · · · , M n ) of n × n matrixes,
+we can define a differential ∂ on khx1 , x2 , · · · , xn i by
+                                                      
+                                                    x1
+                                                   x2 
+              ∂(xi ) = (x1 , x2 , · · · , xn )M i  .  , ∀i ∈ {1, 2, · · · , n}
+                                                      
+                                                     .
+                                                   . 
+                                                    xn
+such that (khx1 , x2 , · · · , xn i, ∂) is a cochain DG algebra.
+   One sees the definition of crisscross ordered n-tuple (M 1 , M 2 , · · · , M n ) of n × n
+matrixes in Definition 2.1. Theorem A indicates that DG free algebras have plenty
+of differential structures. To study DG free algebras systematically, we should
+consider the isomorphism problem first. This paper gives a criterion by the following
+theorem (see Theorem 3.1).
+Theorem B. Let A and B be two DG free algebras such that
+                  A# = khx1 , x2 , · · · , xn i,   B # = khy1 , y2 , · · · , yn i,
+with each |xi | = |yi | = 1. Assume that ∂A and ∂B are defined by crisscross ordered
+n-tuples (M 1 , · · · , M n ) and (N 1 , · · · , N n ), respectively. Then A ∼
+                                                                             = B if and only if
+there exists A = (aij )n×n ∈ GLn (k) such that
+                                                      T 1 
+                                               N1             A M A
+                                           N2   AT M 2 A 
+                         (aij En )n2 ×n2  .  =                 ..    .
+                                                                     
+                                           ..                   .    
+                                                                T    n
+                                               Nn             A M A
+   In general, the properties of a DG algebra are determined by the joint effects
+of its underlying graded algebra structure and differential structure. However, it is
+feasible, at least in some special cases, to judge some properties of a DG algebra A
+from A# . For example, it is shown in [Mao] that a connected cochain DG algebra
+B is Gorenstein if its underlying graded algebra B # is an Artin-Schelter regular
+algebra of global dimension 2. In [MHLX], all non-trivial Noetherian DG down-up
+algebras are proved Calabi-Yau. Recently, DG polynomial algebras with degree
+one generators are systematically studied in [MGYC]. It is proved that any non-
+trivial DG polynomial algebra is Calabi-Yau and a trivial DG polynomial algebra
+is Calabi-Yau if and only if it is generated by odd number of generators. In this
+paper, we attempt to figure out homological properties of DG free algebras. We
+show that any trivial DG free algebra is not Gorenstein but homologically smooth
+(see Proposition 6.2). When it comes to non-trivial cases, things become more
+complicated since it seems not feasible to classify all the isomorphism classes of
+DG free algebras when n ≥ 3. As a consolation, we completely solve the case of
+n = 2. We classify the isomorphism classes of DG free algebras with 2 degree one
+generators (see Proposition 4.1, Proposition 4.2 and Proposition 4.4). And we reach
+the following interesting conclusion (see Theorem 6.6).
+ ISOMORPHISM PROBLEM AND HOMOLOGICAL PROPERTIES OF DG FREE ALGEBRAS 3
+
+
+Theorem C. Let A be a DG free algebra with 2 degree one generators. Then A
+is a Koszul Calabi-Yau DG algebra if and only if ∂A 6= 0.
+
+                2. differential structures on dg free algebras
+   In this section, we will study the differential structures on DG free algebras. For
+this, we introduce the definition of crisscross ordered n-tuple of n × n matrixes first.
+Definition 2.1. Let (M 1 , M 2 , · · · , M n ) be an ordered n-tuple of n × n matrixes
+with each
+                                                   i 
+                                                    r1
+                                                   r2i 
+               M i = (ci1 , ci2 , · · · , cin ) =  .  , i = 1, 2, · · · , n.
+                                                       
+                                                   .. 
+                                                      rni
+We say that (M 1 , M 2 , · · · , M n ) is crisscross if
+                  Xn
+                     [ckj rki − cik rjk ] = (0)n×n , ∀i, j ∈ {1, 2, · · · , n}.
+                      k=1
+
+   In the rest of this section, we will reveal the close relations between crisscross
+ordered n-tuples of n×n matrixes and the differential structure of DG free algebras.
+The following lemma will be used in subsequent computations.
+Lemma 2.2. Let N 1 , N 2 , · · · , N n be n × n matrixes such that
+                                                                        
+                                                                      x1
+                                                                     x2 
+         (x1 , x2 , · · · , xn )[N 1 x1 + N 2 x2 + · · · + N n xn ]  .  = 0
+                                                                        
+                                                                     .. 
+                                                                            xn
+in khx1 , x2 , · · · , xn i. Then each N i = (0)n×n , ∀i ∈ {1, 2, · · · , n}.
+Proof. Let N i = (aijk )n×n , i = 1, 2, · · · , n. By the assumption, we have
+                                                                    
+                                                                  x1
+                                                                 x2 
+  0 =(x1 , x2 , · · · , xn )[N 1 x1 + N 2 x2 + · · · + N n xn ]  . 
+                                                                    
+                                                                 .. 
+                                                                      xn
+                                n                   n                      n
+                                                                                          
+                                    ai11 xi               ai1k xi                ai1n xi
+                                P                   P                      P
+                               i=1           ···                   ···                   
+                                                    i=1                    i=1
+                                      ..       ..         ..         ..          ..
+                                                                                              
+                                                                                              x1
+                                                                                         
+                               n .             .          .          .           .
+                                                                                         
+                                                         n                     n            x2 
+                                                                                          
+                               P i
+                                                            aijk xi · · ·         aijn xi 
+                                                        P                      P
+                               i=1 aj1 xi
+     =(x1 , x2 , · · · , xn )                ···                                              . 
+                                                                                                 
+                                                                                            .. 
+                                                       i=1                    i=1
+                                                                                          
+                                     ..        ..            ..         ..         ..
+                              
+                                                                                              xn
+                                                                                         
+                               n .             .             .          .          .
+                                                                                         
+                                                         n                     n
+                                                                                          
+                               P i                     P i                   P i         
+                                    an1 xi    ···           ank xi · · ·          ann xi
+                                i=1                    i=1                    i=1
+                                                                                        
+                                                                                     x1
+       X n X n               Xn X n                       Xn X  n                x2 
+     =(         aij1 xj xi ,         aij2 xj xi , · · · ,          aijn xj xi )  . 
+                                                                                        
+                                                                                     .. 
+        j=1 i=1              j=1 i=1                      j=1 i=1
+                                                                                    xn
+         n X n X n
+                     aijk xj xi xk in khx1 , x2 , · · · , xn i.
+       X
+     =
+        k=1 j=1 i=1
+4                  X.-F. MAO, J.-F. XIE, Y.-N. YANG, AND ALMIRE. ABLA
+
+
+This implies that aijk = 0, ∀i, j, k ∈ {1, 2, · · · , n}. So N i = (0)n×n , i = 1, 2, · · · , n.
+                                                                                              
+
+
+
+Theorem 2.3. Let (A, ∂A ) be a connected cochain DG algebra such that A# is a
+free graded algebra khx1 , x2 , · · · , xn i with |xi | = 1, for any i ∈ {1, 2, · · · , n}. Then
+there exist a crisscross ordered n-tuple (M 1 , M 2 , · · · , M n ) of n × n matrixes such
+that ∂A is defined by
+
+                                                                   
+                                                                 x1
+                                                                x2 
+                         ∂A (xi ) = (x1 , x2 , · · · , xn )M i  .  .
+                                                                   
+                                                                .. 
+                                                                  xn
+
+
+Conversely, given a crisscross ordered n-tuple (M 1 , M 2 , · · · , M n ) of n×n matrixes,
+we can define a differential ∂ on khx1 , x2 , · · · , xn i by
+
+                                                        
+                                                      x1
+                                                     x2 
+                ∂(xi ) = (x1 , x2 , · · · , xn )M i  .  , ∀i ∈ {1, 2, · · · , n}
+                                                        
+                                                     .. 
+                                                     xn
+
+
+such that (khx1 , x2 , · · · , xn i, ∂) is a cochain DG algebra.
+
+Proof. Since the differential ∂A of A is a k-linear map of degree 1, we may let
+
+                                                                   
+                                                                 x1
+                                                                x2 
+                         ∂A (xi ) = (x1 , x2 , · · · , xn )M i  .  ,
+                                                                   
+                                                                .. 
+                                                                  xn
+
+
+where
+
+
+                                                      r1i
+                                                         
+                                                     r2i 
+                 M i = (ci1 , ci2 , · · · , cin ) =  .  , ∀i ∈ {1, 2, · · · , n}.
+                                                         
+                                                     .. 
+                                                   rni
+
+
+Since (A, ∂A ) is a cochain DG algebra, ∂A satisfies the Leibniz rule and
+
+
+(1)                         ∂A ◦ ∂A (xi ) = 0, ∀i ∈ {1, 2, · · · , n}.
+ ISOMORPHISM PROBLEM AND HOMOLOGICAL PROPERTIES OF DG FREE ALGEBRAS 5
+
+
+Hence
+                                                               
+                                                               
+                                                            x1
+                                                           x2 
+       0 = ∂A ◦ ∂A (xi ) = ∂A [(x1 , x2 , · · · , xn )M i  . ]
+                                                              
+                                                           .. 
+                                                                   xn
+                                                                                         
+                                                x1                                 ∂A (x1 )
+                                               x2                               ∂A (x2 ) 
+  = (∂A (x1 ), ∂A (x2 ), · · · , ∂A (xn ))M i  .  − (x1 , x2 , · · · , xn )M i     ..
+                                                                                         
+                                                 .
+                                               .                                    .
+                                                                                            
+                                                                                            
+                                             xn                           ∂A (xn )
+                                                                          
+                                  x1          x1                  x1         x1
+                                 x2        x2                x2      x2 
+  = (x1 , x2 , · · · , xn )[M 1  .  , M 2  .  , · · · , M n  . ]M i  . 
+                                                                          
+                                 ..        ..                ..      .. 
+                                    xn               xn                          xn             xn
+                                                               1
+                                                                          
+                                     (x1 , x2 , · · · , xn )M          x1
+                                  (x1 , x2 , · · · , xn )M 2   x2 
+    − (x1 , x2 , · · · , xn )M i                  ..               .. 
+                                                                        
+                                                   .              . 
+                                     (x1 , x2 , · · · , xn )M n        xn
+                                                                       i        
+                                                                        r1      x1
+                            Xn         n
+                                       X                   Xn          r2i   x2 
+                                 1          2                   n
+  = (x1 , x2 , · · · , xn )(   cj xj ,     cj xj , · · · ,    cj xj )  .   . 
+                                                                                
+                          j=1         j=1                j=1
+                                                                       ..   .. 
+                                                                          rni         xn
+                                                         Pn         
+                                                              x r1
+                                                         j=1 j j           
+                                                         n             x1
+                                                         P        2
+                                                              xj rj   x2 
+                                                                     
+                                                        
+    − (x1 , x2 , · · · , xn )(ci1 , ci2 , · · · , cin )  j=1          .. 
+                                                                           
+                                                             .
+                                                              .
+                                                                      . 
+                                                         n .
+                                                                    
+                                                                        xn
+                                                              xj rjn
+                                                         P          
+                                                   j=1
+                                                                    
+                                                                    
+                                                                 x1
+                               n
+                             n X
+                             X                  n
+                                              n X
+                                              X                 x2 
+  = (x1 , x2 , · · · , xn )[     ckj xj rki −     cik xj rjk ]  . 
+                                                                   
+                                                                .. 
+                          k=1 j=1               k=1 j=1
+                                                                        xn
+                                                                  
+                                                                x1
+                            n
+                          n X
+                          X                                    x2 
+  = (x1 , x2 , · · · , xn )[         (ckj rki − cik rjk )xj ]  .  , ∀i ∈ {1, 2, · · · , n}.
+                                                                   
+                                                                .. 
+                             j=1 k=1
+                                                                xn
+
+By Lemma 2.2, we have
+
+                      n
+                      X
+                          (ckj rki − cik rjk ) = (0)n×n , ∀i, j ∈ {1, 2, · · · , n}.
+                      k=1
+
+
+So (M 1 , M 2 , · · · , M n ) is a crisscross ordered n-tuple of n × n matrixes.
+6                   X.-F. MAO, J.-F. XIE, Y.-N. YANG, AND ALMIRE. ABLA
+
+
+   Conversely, if (M 1 , M 2 , · · · , M n ) is a crisscross ordered n-tuple of n×n matrixes
+with each
+                                                               i 
+                                                                r1
+                                                               r2i 
+                           M i = (ci1 , ci2 , · · · , cin ) =  .  ,
+                                                                   
+                                                               .. 
+                                                                 rni
+then we have
+                     n
+                     X
+                         (ckj rki − cik rjk ) = (0)n×n , ∀i, j ∈ {1, 2, · · · , n}.
+                     k=1
+
+We can define a differential ∂ on khx1 , x2 , · · · , xn i by
+                                                       
+                                                    x1
+                                                   x2 
+              ∂(xi ) = (x1 , x2 , · · · , xn )M i  .  , i = 1, 2, · · · , n,
+                                                       
+                                                   .. 
+                                                         xn
+
+such that (khx1 , x2 , · · · , xn i, ∂) is a cochain DG algebra, since one can check as
+above that
+                              ∂ ◦ ∂(xi ) = 0, ∀i ∈ {1, 2, · · · , n},
+if ∂ satisfies the Leibniz rule.
+                                                                                                 
+
+Remark 2.4. Theorem 2.3 indicates that there is a one to one in correspondence
+between
+                {A|A is a DG free algebra with A# = khx1 , x2 , · · · , xn i}
+and the set
+
+    {(M 1 , · · · , M n )|(M 1 , · · · , M n ) is a crisscross ordered n-tuple, M i ∈ Mn (k)}.
+
+
+                3. Isomorphism problems for DG free algebras
+   Remark 2.4 implies that DG free algebras have abundant differential structures.
+For future systematically studies, one should consider the isomorphism problem of
+DG free algebras first, since two isomorphic DG free algebras have same homological
+properties. A successful classification work on the isomorphism classes of DG free
+algebras will efficiently simplify our research. We have the following theorem.
+
+Theorem 3.1. Let A and B be two DG free algebras such that
+                   A# = khx1 , x2 , · · · , xn i,     B # = khy1 , y2 , · · · , yn i,
+
+with each |xi | = |yi | = 1. By Theorem 2.3, ∂A and ∂B are defined by crisscrossed
+n × n matrixes M 1 , M 2 , · · · , M n and N 1 , N 2 , · · · , N n respectively. Then A ∼
+                                                                                        = B if
+and only if there exists A = (aij )n×n ∈ GLn (k) such that
+                                                T 1 
+                                          N1                 A M A
+                                        N2   AT M 2 A 
+                       (aij En )n2 ×n2  .  =                        .
+                                                                    
+                                                                 ..
+                                        ..                     .    
+                                              Nn              AT M n A
+ ISOMORPHISM PROBLEM AND HOMOLOGICAL PROPERTIES OF DG FREE ALGEBRAS 7
+
+
+Proof. If the DG algebras A ∼= B, then there exists an isomorphism f : A → B of
+DG algebras. Since f 1 : A1 → B 1 is a k-linear isomorphism, we may let
+                                                  
+                               f (x1 )            y1
+                             f (x2 )         y2 
+                                  ..    = A  .. 
+                                                  
+                            
+                                  .             . 
+                              f (xn )             yn
+
+for some A = (aij )n×n ∈ GLn (k). Since f is a chain map, we have f ◦ ∂A = ∂B ◦ f .
+For any i ∈ {1, 2, · · · , n}, we have
+                                                        Xn
+(Eq1)                                ∂B ◦ f (xi ) = ∂B (   aij yj )
+                                                                j=1
+                                                                        
+                                                                 y1
+                             n
+                             X                                  y2 
+                           =   aij [(y1 , y2 , · · · , yn )N j  . ]
+                                                                   
+                               j=1
+                                                                .. 
+                                                                             yn
+                               n
+                               X               n
+                                             n X
+                                             X
+                           =         aij [             njst ys yt ]
+                               j=1           s=1 t=1
+                                 n X
+                               n X
+                               X   n
+                           =                      aij njst ys yt
+                               j=1 s=1 t=1
+                               Xn X n X n
+                           =                      aij njst ys yt
+                               s=1 t=1 j=1
+
+and
+                                                                                  
+                                                                           x1
+                                                                          x2 
+(Eq2)                       f ◦ ∂A (xi ) = f [(x1 , x2 , · · · , xn )M i  . ]
+                                                                             
+                                                                          .. 
+                                                                                         xn
+                                                             n
+                                                           n X
+                                                           X
+                                                    = f[                mikl xk xl ]
+                                                           k=1 l=1
+                                                          n
+                                                        n X
+                                                        X
+                                                    =                 mikl f (xk )f (xl )
+                                                        k=1 l=1
+                                                    n
+                                                  n X
+                                                  X               Xn          Xn
+                                              =             mikl (   aks ys )(   alt yt )
+                                                  k=1 l=1   s=1                        t=1
+                                                  Xn X n X  n
+                                                          n X
+                                              =                          mikl aks alt ys yt
+                                                  s=1 t=1 k=1 l=1
+                                                    n X
+                                                  n X
+                                                  X     n
+                                                      n X
+                                              =                          aks mikl alt ys yt .
+                                                  s=1 t=1 k=1 l=1
+
+So ∂B ◦ f (xi ) = f ◦ ∂A (xi ) implies that
+                n
+                X                    n
+                                   n X
+                                   X
+                      aij njst =               aks mikl alt , ∀i, s, t ∈ {1, 2, · · · , n}.
+                j=1                k=1 l=1
+8                   X.-F. MAO, J.-F. XIE, Y.-N. YANG, AND ALMIRE. ABLA
+
+                 n
+                       aij N j = AT M i A, for any i = 1, 2, · · · , n. Therefore,
+                 P
+Then we have
+                 j=1
+                                               T 1 
+                                           N1      A M A
+                                          N2   AT M 2 A 
+                         (aij En )n2 ×n2  .  =    ..    .
+                                                        
+                                          ..       .    
+                                               Nn           AT M n A
+    Conversely, if there exists A = (aij )n×n ∈ GLn (k) such that
+                                             T 1 
+                                        N1          A M A
+                                       N2   AT M 2 A 
+                      (aij En )n2 ×n2  .  =          ..    ,
+                                                           
+                                       ..             .    
+                                               Nn           AT M n A
+                      = B. Define a k-linear map f : A1 → B 1 by
+we should show that A ∼
+                                              
+                            f (x1 )           y1
+                          f (x2 )         y2 
+                               ..     =  A  ..  .
+                                              
+                                   
+                               .            . 
+                                     f (xn )              yn
+Obviously, f is invertible since A ∈ GLn (k). Extend f to a morphism of graded
+algebras between A# and B # . We still denote it by f . For any i ∈ {1, 2, · · · , n},
+we still have (Eq1) and (Eq2). Since
+                                      1   T 1 
+                                       N        A M A
+                                      N 2   AT M 2 A 
+                     (aij En )n2 ×n2  .  =       ..    ,
+                                                       
+                                      ..          .    
+                                               Nn           AT M n A
+we have f ◦ ∂A (xi ) = ∂B ◦ f (xi ), for any i ∈ {1, 2, · · · , n}. So f is an isomorphism
+of DG algebras.                                                                          
+
+Corollary 3.2. Let A and B be two DG free algebras such that
+                   A# = khx1 , x2 , · · · , xn i,   B # = khy1 , y2 , · · · , yn i,
+with each |xi | = |yi | = 1. If A ∼
+                                  = B and ∂A and ∂B are defined respectively by
+two crisscross ordered n-tuples (M 1 , M 2 , · · · , M n ) and (N 1 , N 2 , · · · , N n ) of n × n
+matrixes, then
+             M1
+                        1 
+                            N
+           M2           N2 
+    (1) r  .  = r  . ;
+                             
+           ..           .. 
+             Mn             Nn
+     (2) N 1 , N 2 , · · · , N n are symmetric matrixes whenever M 1 , M 2 , · · · , M n are
+         symmetric matrixes.
+Proof. (1) By Theorem 3.1, there exists A = (aij )n×n ∈ GLn (k) such that
+                                          T 1 
+                                     N1           A M A
+                                    N2   AT M 2 A 
+(2)                (aij En )n2 ×n2  .  =          ..
+                                                       
+                                    ..  
+                                                          
+                                                      .   
+                                               Nn            AT M n A
+ ISOMORPHISM PROBLEM AND HOMOLOGICAL PROPERTIES OF DG FREE ALGEBRAS 9
+
+
+since A ∼
+        = B. We have
+           T 1  
+                           AT                                        M1
+                                                                       
+             A M A                           0n×n    ···    0n×n
+           AT M 2 A   0n×n                 AT     ···    0n×n      2 
+                                                                  M 
+                                                                   
+                ..    =  ..                  ..             ..   ..  A.
+                     
+                                                    ..
+                .     .                      .       .      .  . 
+               AT M n A             0n×n     0n×n    ···     AT        Mn
+
+Since A ∈ GLn (k) and
+                           AT
+                                                      
+                                   0n×n    ···    0n×n
+                         0n×n      AT     ···    0n×n 
+                         ..         ..             ..  ∈ GLn2 (k),
+                                                      
+                                           ..
+                         .           .       .      . 
+                            0n×n   0n×n    ···      AT
+we have
+                                 AT M 1 A         M1
+                                                  
+                                AT M 2 A       M2 
+                              r    ..     = r  ..  .
+                                                  
+                                    .           . 
+                                   AT M n A                 Mn
+On the other hand, let A−1 = (bij )n×n , then
+
+                             (bij En )n2 ×n2 (aij En )n2 ×n2 = En2 ,
+
+which implies that (aij En )n2 ×n2 ∈ GLn2 (k) and hence
+                                          T 1 
+                                N1            A M A
+                              N2          AT M 2 A 
+                           r .  = r           ..
+                                                    
+                              .. 
+                                                       
+                                                 .    
+                                    Nn              AT M n A
+
+                       M1
+                              1 
+                                 N
+                      M2      N2 
+by (2). Therefore, r  .  = r  .  .
+                                 
+                      ..      .. 
+                            Mn              Nn
+   (2)By (2), we have
+                                                 T 1 
+                           N1                       A M A
+                          N2                     AT M 2 A 
+                          ..  = (bij En )n2 ×n2     ..
+                                                          
+                                                             
+                          .                          .    
+                             Nn                       AT M n A
+                                      Pn               
+                                           b1j AT M j A
+                                      j=1              
+                                      n                
+                                      P          T j
+                                           b2j A M A 
+                                                        
+                                     
+                                    =                  .
+                                      j=1              
+                                     
+                                              .
+                                               ..
+                                                        
+                                                        
+                                      n                
+                                           bnj AT M j A
+                                      P                
+                                           j=1
+
+               n
+Hence, N i =         bij AT M j A and N i is a symmetric matrix when M 1 , M 2 , · · · , M n
+               P
+               j=1
+are symmetric matrixes, i = 1, 2, · · · , n.                                              
+10                 X.-F. MAO, J.-F. XIE, Y.-N. YANG, AND ALMIRE. ABLA
+
+
+Corollary 3.3. Let A be the DG free algebra such that A# = khx1 , x2 , · · · , xn i
+with |xi | = 1, i = 1, 2, · · · , n. Assume that ∂A is determined by a crisscross ordered
+n-tuple (M 1 , M 2 , · · · , M n ) of n × n matrixes. Then
+
+
+                                                       M1
+                                                             T 1      
+                                                               A M A
+                                                      M 2   AT M 2 A 
+Autdg (A) = {A = (aij )n×n ∈ GLn (k)|(aij En )n2 ×n2  .  =     ..    }.
+                                                                     
+                                                      ..        .    
+                                                                              Mn                  AT M n A
+
+
+
+
+     4. isomorphism classes of dg free algebras with two generators
+    By Remark 2.4, the set of crisscross ordered 2-tuples of 2 × 2 matrixes are in
+one to one correspondence with the set of DG free algebras with two degree one
+generators. Hence we should describe all crisscross ordered 2-tuples of 2×2 matrixes
+first in order to figure out the isomorphism classes of DG free algebras with two
+generators. For this, let M 1 and M 2 be two 2 × 2 matrixes such that
+
+                                                     r11               m111   m112
+                                                                                  
+                          1
+                      M       = (c11 , c12 ) =                 =                         ,
+                                                     r21               m121   m122
+                                                      2
+                                                                       m211   m212
+                                                                                  
+                                                     r1
+                      M 2 = (c21 , c22 ) =                     =                         .
+                                                     r22               m221   m222
+
+
+By Definition 2.1, (M1 , M2 ) is a crisscross ordered 2-tuple of 2 × 2 matrixes if and
+only if
+
+                       
+                           2 1       1 2
+                       c1 r2 − c2 r1 = (0)2×2
+                                                                                (1)
+                         c12 r11 − c11 r21 + c22 r21 − c12 r22 = (0)2×2          (2)
+                        1 2
+                         c1 r1 − c21 r11 + c21 r22 − c22 r12 = (0)2×2
+                       
+                                                                                 (3),
+
+
+if and only if
+
+                  2 1
+                 
+                  m11 m21 − m112 m211 = 0                                               (1.1)
+                   m211 m122 − m112 m212 = 0                                             (1.2)
+                 
+                 
+                 
+                 
+                 
+                   m221 m121 − m122 m211 = 0                                             (1.3)
+                 
+                 
+                 
+                 
+                 
+                   m221 m122 − m122 m212 = 0                                             (1.4)
+                 
+                 
+                 
+                 
+                   m112 m111 − m111 m121 + m212 m121 − m112 m221 = 0
+                 
+                                                                                         (2.1)
+                 
+                 
+                 
+                 
+                 (m1 )2 − m1 m1 + m2 m1 − m1 m2 = 0
+                 
+                                                                                         (2.2)
+                      12        11 22       12 22       12 22
+(3)                  1    1       1 2       1   2       1    2
+                 
+                 
+                  m    m
+                     22 11   − (m 21 ) +  m   m
+                                            21 22  −  m 22 m21 = 0                       (2.3)
+                 m122 m112 − m121 m122 = 0                                              (2.4)
+                 
+                 
+                 
+                 
+                   m211 m221 − m212 m211 = 0                                             (3.1)
+                 
+                 
+                 
+                 
+                   m111 m212 − m211 m112 + m211 m222 − (m212 )2 = 0
+                 
+                                                                                         (3.2)
+                 
+                 
+                 
+                 
+                   m1 m2 − m221 m111 + (m221 )2 − m222 m211 = 0
+                 
+                                                                                        (3.3)
+                  121 211
+                 
+                 
+                 
+                   m21 m12 − m221 m112 + m221 m222 − m222 m212 = 0                       (3.4),
+ ISOMORPHISM PROBLEM AND HOMOLOGICAL PROPERTIES OF DG FREE ALGEBRAS11
+
+
+where equations (i.1), (i.2), (i.3), (i.4) are equivalent to the equation (i), i = 1, 2, 3.
+When m211 = m122 = 0, the equations (3) are equivalent to
+
+
+
+
+                             1   2        2   1
+                    
+                    0 = m12 m12 = m21 m21
+                    
+                       1      1     2
+                      m12 (m11 − m21 ) − m121 (m111 − m212 ) = 0
+                    
+                    
+                    
+                    
+                    
+                        1     1      2
+                    m12 (m12 − m22 ) = 0
+                    
+                    
+                    
+(4)                     1     2      1
+                      m21 (m22 − m21 ) = 0
+                      m212 (m111 − m212 ) = 0
+                    
+                    
+                    
+                    
+                    
+                      m2 (m1 − m221 ) = 0
+                    
+                    
+                     221 111
+                    
+                    
+                    
+                      m12 (m21 − m222 ) − m221 (m112 − m222 ) = 0.
+
+
+
+
+By computations, we have the following classification when m122 = m211 = 0.
+               1        2
+    ( for m22 = m11 = 0
+ Cases                               M1           M2           Parameters
+        1          1
+                                                       
+      m12 = 0, m21 = 0                 µ 0           0 µ
+ 1.                                                            µ ∈ k× , λ ∈ k
+        2          2
+      m12 6= 0, m21 6= 0               0   0         µ  λ
+    (
+      m112 = 0, m121 = 0,
+                                                       
+                                       ν 0           0 0
+ 2.                                                            ν ∈ k×
+      m212 = 0, m221 6= 0              0 0           ν 0
+    (
+      m112 = 0, m121 = 0,
+                                                       
+                                       ν 0           0 ν
+ 3.                                                            ν ∈ k×
+      m212 6= 0, m221 = 0              0 0           0 0
+    (
+      m112 = 0, m121 = 0
+                                                       
+                                       λ 0           0 0
+ 4.                                                            λ, µ ∈ k
+      m212 = 0, m221 = 0               0 0           0 µ
+    (
+      m112 = 0, m221 = 0
+                                                       
+                                       ν 0           0 ν
+ 5.                                                            µ ∈ k× , ν ∈ k
+      m121 6= 0                        µ 0           0 µ
+    (
+      m112 = 0, m221 = 0
+                                                       
+                                       ν 0           0 ν
+ 6.                                                            µ ∈ k, ν ∈ k×
+      m212 6= 0                        µ 0           0 µ
+    (
+      m212 = 0, m221 = 0
+                                                       
+                                       λ µ           0 0
+ 7.                                                            λ, µ ∈ k×
+      m111 6= 0, m112 6= 0             µ 0           0 µ
+    (
+      m212 = 0, m221 = 0
+                                                       
+                                       0 µ           0 0
+ 8.                                                            µ ∈ k×
+      m111 = 0, m112 6= 0, m121 = 0    0 0           0 µ
+    (
+      m212 = 0, m221 = 0
+                                                       
+                                       0 ν           0 0
+ 9.                                                            ν ∈ k×
+      m111 = 0, m112 6= 0, m121 6= 0   ν 0           0 ν
+     (
+       m212 = 0, m221 = 0
+                                                       
+                                       0 0           0 0
+ 10.                                                           µ ∈ k×
+       m111 = 0, m112 = 0, m121 6= 0   µ 0           0 µ
+     (
+       m212 = 0, m121 = 0
+                                                       
+                                       ν µ           0 0
+ 11.                                                           µ ∈ k× , ν ∈ k
+       m112 6= 0                       0 0           ν µ
+     (
+       m212 = 0, m121 = 0
+                                                       
+                                       ν µ           0 0
+ 12.                                                           µ ∈ k, ν ∈ k×
+       m221 6= 0                       0 0           ν µ
+12                X.-F. MAO, J.-F. XIE, Y.-N. YANG, AND ALMIRE. ABLA
+
+
+  When (m122 , m211 ) 6= (0, 0), we have the following classification by computations.
+ Cases
+     (               M1                         M2                  Parameters
+        2
+                                                        
+      m11 6= 0,          ν + λ(µ − ω) µ            λν ν
+ 13.                                     µ                          µ, ν, λ ∈ k× , ω ∈ k
+        1
+      m22 6= 0                  µ        λ          ν ω
+     
+         2
+     m11 = 0,
+                     µ(µ−ω)                          
+                                   µ               0 0
+         1
+ 14. m22 6= 0,              λ                                       λ ∈ k× , µ, ω ∈ k
+      2
+                           µ      λ               0 ω
+       m =0
+      12
+         2
+       m
+      11 = 0,
+                                                      
+                         ω 0                       0 ω
+         1
+ 15. m22 6= 0,                                                      λ ∈ k× , µ, ω ∈ k
+      1
+                        0 λ                       ω µ
+       m =0
+      12
+         2
+     m11 6= 0,
+                                             
+                                                   λ      µ
+                                                                
+                         ω 0
+         1
+ 16. m22 = 0,                                                       λ ∈ k× , µ, ω ∈ k
+      1
+                        0 0                       µ µ(µ−ω)
+                                                          λ
+       m =0
+      12
+         2
+     m11 6= 0,
+                                                     
+                         µ ω                       λ 0
+ 17. m122 = 0,                                                      λ ∈ k× , µ, ω ∈ k
+      2
+                        ω 0                       0 ω
+       m12 = 0
+Now, lets come back to our concerned isomorphism problem. Let A and B be two
+DG free algebras such that
+                          A# = khx1 , x2 i,    B # = khy1 , y2 i,
+with each |xi | = |yi | = 1. Assume that ∂A and ∂B are defined by crisscross ordered
+2-tuples (M 1 , M 2 ) and (N 1 , N 2 ) of 2 × 2 matrixes, respectively. Let
+                         i
+                           m11 mi12
+                                                    i
+                                                    n11 ni12
+                                                              
+                Mi =                       , N i
+                                                 =               , i = 1, 2.
+                           mi21 mi22                ni21 ni22
+By Theorem 3.1, A ∼    = B if and only if there exists A = (aij )2×2 ∈ GL2 (k) such that
+                                        1   T 1 
+                                          N          A M A
+(5)                      (aij E2 )4×4             =               ,
+                                          N2         AT M 2 A
+i.e.,
+     
+     
+       a11 n111 + a12 n211 = a211 m111 + a11 a21 m121 + a11 a21 m112 + a221 m122
+     
+               1           2               1                1                1          1
+     a11 n12 + a12 n12 = a11 a12 m11 + a12 a21 m21 + a11 a22 m12 + a21 a22 m22
+     
+     
+     
+               1           2               1                1                1
+     a11 n21 + a12 n21 = a12 a11 m11 + a11 a22 m21 + a12 a21 m12 + a21 a22 m122
+     
+     
+     
+     
+      a n 1 + a n 2 = a 2 m1 + a a m1 + a a m1 + a 2 m1
+     
+          11 22       12 22       12 11        12 22 21         12 22 12         22 22
+               1           2      2     2                2                2      2   2
+     
+     
+       a 21 n 11 + a 22 n 11 = a 11 m  11 + a 11 a 21 m 21 + a 11 a 21 m 12 + a 21 m22
+               1           2               2                2                2
+        a21 n12 + a22 n12 = a11 a12 m11 + a12 a21 m21 + a11 a22 m12 + a21 a22 m222
+     
+     
+     
+     
+     
+        a21 n121 + a22 n221 = a11 a12 m211 + a11 a22 m221 + a12 a21 m212 + a21 a22 m222
+     
+     
+     
+     
+        a21 n122 + a22 n222 = a212 m211 + a12 a22 m221 + a12 a22 m212 + a222 m222 .
+     
+     
+
+If A ∼
+     = B, thenby Corollary        3.2, we have
+             N1               M1
+                          
+   (1)r             =r                ;
+             N2               M2
+   (2)N 1 , N 2 are symmetric matrixes whenever M 1 , M 2 are symmetric matrixes.
+Proposition 4.1. Assume that A is a DG free algebra such that
+                            A# = khx1 , x2 i, |x1 | = |x2 | = 1
+and ∂A is defined by a crisscross ordered 2-tuple (M 1 , M 2 ) of 2 × 2 matrixes. If
+M 1 and M 2 are not both symmetric matrixes, then A is isomorphic to either of the
+following two DG free algebras:
+ ISOMORPHISM PROBLEM AND HOMOLOGICAL PROPERTIES OF DG FREE ALGEBRAS13
+
+                                                                                                   
+                                                           1       0                      0       0
+    (1) B1 whose differential ∂B1 is defined by                            and                            ;
+                                                           0       0                      1       0
+                                                                                                   
+                                                           1       0                      0       1
+    (2) B2 whose differential ∂B2 is defined by                            and                         .
+                                                           0       0                      0       0
+
+Proof. Since M 1 and M 2 are not both symmetric matrixes, we have m211 = m122 = 0,
+and the crisscross ordered 2-tuple (M 1 , M 2 ) of 2 × 2 matrixes belongs to one of
+following cases:
+           Case                 M1                M2                       Parameters
+                                                            
+                            ν    0                0        0
+               2.                                                          ν ∈ k×
+                            0    0                ν        0
+                                                            
+                            ν    0                0        ν
+               3.                                                          ν ∈ k×
+                            0    0                0        0
+                                                            
+                            ν    0                0 ν
+               5.                                                          µ ∈ k× , ν ∈ k
+                            µ    0                0 µ
+                                                            
+                            ν    0                0 ν
+               6.                                                          µ ∈ k, ν ∈ k×
+                            µ    0                0 µ
+                                                            
+                            0    µ                0 0
+               8.                                                          µ ∈ k×
+                            0    0                0 µ
+                                                            
+                            0    0                0 0
+             10.                                                           µ ∈ k×
+                            µ    0                0 µ
+                                                            
+                            ν    µ                0       0
+             11.                                                           µ ∈ k× , ν ∈ k
+                            0    0                ν       µ
+                                                            
+                            ν    µ                0       0
+             12.                                                           µ ∈ k, ν ∈ k×
+                            0    0                ν       µ
+
+
+by the classification above. Let (M 1 , M 2 ) and (N 1 , N 2 ) are two crisscross ordered
+2-tuples of 2 × 2 matrixes belong to one of the 8 cases listed above. We want to
+check whether there exists A ∈ GL2 (k) such that (5) holds. By computations,
+                     (M 1 , M 2 )            (N 1 , N 2 )              ∃A
+                                                                             µ
+                                                                                     
+                                                                       0     ν
+             Cases      2                              8
+                                                                       1     0
+                                                                                     
+                                                                       1      0
+             Cases      8                             11               ν
+                                                                       µ      1
+                                                                             µ
+                                                                                     
+                                                                       1     ν
+             Cases      3                              6
+                                                                       0     1
+                                                                                  2
+                                                                                                  !
+                                                                       1 + µν 2               ν
+                                                                                              µ
+             Cases      10                             5                    ν
+                                                                            µ                 1
+                                                                            µ        
+                                                                       0     ν
+             Cases      3                             10                                  .
+                                                                       1     0
+
+And it is easy to see that the crisscross ordered 2-tuple (M 1 , M 2 ) of 2 × 2 matrixes
+in Case 12 belongs to Case 11 and Case 2 when µ ∈ k× and µ = 0, respectively.
+   By Theorem 3.1, A ∼  = B1 when the crisscross ordered 2-tuple (M 1 , M 2 ) of 2 × 2
+matrixes belongs to any one of the following cases: Case 2, Case 8, Case 11, and
+Case 12. And A ∼ = B2 when (M 1 , M 2 ) belongs to Case 3, Case 5, Case 6 and Case
+14                  X.-F. MAO, J.-F. XIE, Y.-N. YANG, AND ALMIRE. ABLA
+
+
+10. Since
+                                                                   
+                                  1        0          1             0
+                                 0        0        0             0 
+                           1 = r
+                                 0
+                                              6= r                   = 2,
+                                           0        0             1 
+                                  1        0          0             0
+we have B1 ∼
+           6 B2 by Corollary 3.2.
+            =
+                                                                                               
+
+Proposition 4.2. Assume that A is a DG free algebra such that
+
+                               A# = khx1 , x2 i, |x1 | = |x2 | = 1
+
+and ∂A is defined by crisscrossed 2 × 2 matrixes M 1 and M 2 . If M 1 and M 2 are
+both symmetric matrixes with m122 = m211 = 0, then A is isomorphic to one of the
+following four DG free algebras:
+                                                                   
+                                                   1 0           0 1
+     (1) B3 whose differential ∂B3 is defined by         and             ;
+                                                   0 0           1 0
+                                                                   
+                                                   1 0           0 0
+     (2) B4 whose differential ∂B4 is defined by         and            ;
+                                                   0 0           0 1
+                                                                   
+                                                   1 0           0 0
+     (3) B5 whose differential ∂B5 is defined by         and             ;
+                                                   0 0           0 0
+      (4) B0 whose differential ∂B0 = 0.
+
+Proof. Since M 1 and M 2 are both symmetric matrixes with m122 = m211 = 0, the
+crisscrossed 2 × 2 matrixes pair (M 1 , M 2 ) belongs to one of following cases:
+
+            Case               M1                        M2                Parameters
+                                                                
+                           µ       0                     0     µ
+               1.                                                             µ ∈ k× , λ ∈ k
+                           0       0                     µ     λ
+                                                                
+                           λ 0                           0     0
+               4.                                                             λ, µ ∈ k
+                           0 0                           0     µ
+                                                                
+                           λ       µ                     0     0
+               7.                                                             λ, µ ∈ k×
+                           µ       0                     0     µ
+                                                                
+                           0       ν                      0    0
+               9.                                                             ν ∈ k×
+                           ν       0                      0    ν
+
+
+by the classification above. By computations, for
+                                               
+                      1      µ 0      2      0 µ
+                    M =             ,M =
+                             0 0             µ λ
+                                               
+                             λ µ             0 0
+                      1
+                    N =               2
+                                    ,N =            , λ, µ ∈ k×
+                             µ 0             0 µ
+
+and
+                                                                 
+                       1           λ 0           2            0 0
+                     M =                       ,M =
+                                   0 0                        0 µ
+                                                                 
+                                   λ µ                       0 0
+                       1
+                     N =                        2
+                                               ,N =                     , λ, µ ∈ k× ,
+                                   µ 0                       0 µ
+ ISOMORPHISM PROBLEM AND HOMOLOGICAL PROPERTIES OF DG FREE ALGEBRAS15
+
+
+                                        0 µλ
+                                            
+                   0 1
+there exists A =           and A =      λ       , respectively, such that (5) holds.
+                   1 0                  µ    1
+On the other hand, for any λ, µ ∈ k× , and
+                                                      
+                                λ 0                0 0
+                       M1 =              ,M 2 =
+                                0 0                0 µ
+                                                     
+                                 1 0               0 0
+                       N1 =              ,N 2 =            ,
+                                 0 0               0 1
+                  1      
+                   λ   0
+there exists A =            such that (5) holds. Therefore, A is isomorphic to B4 ,
+                   0 µ1
+when M 1 and M 2 belong to each of the following cases:
+   (1) Case 7;
+   (2) Case 1, λ 6= 0;
+   (3) Case 4, λ 6= 0, µ 6= 0.
+If the parameter λ = 0 in Case 1, then
+                                                    
+                           µ 0             0       µ
+                  M =1                 2
+                                    ,M =                   , µ ∈ k× .
+                           0 0             µ       0
+Let N 1 , N 2 belong to Case 9, i.e.,
+                                                        
+                                   0 ν               0 0
+                         N1 =              , N2 =            .
+                                   ν 0               0 ν
+                            0 µν
+                                  
+Then there exists A =                 such that (5) holds. Hence A is isomorphic to
+                            1 0
+B3 , when M 1 and M 2 belong to either of the following two cases:
+   (1) Case 1, λ = 0;
+   (2) Case 9.
+If the parameter λ 6= 0 and µ = 0 in Case 4, then
+                                                   
+                                λ 0               0 0
+                        M1 =            , M2 =          .
+                                0 0               0 0
+Let N 1 , N 2 belong to Case 4 with λ = 0, µ 6= 0, i.e.,
+                                                       
+                           1      0 0        2        0 0
+                         N =             ,N =               .
+                                  0 0                 0 µ
+                            0 λµ
+                                 
+Then there exists A =               such that (5) holds. So A is isomorphic to B5 ,
+                            1 0
+          1        2
+when M and M belong to either of the following two cases:
+   (1) Case 4, λ 6= 0, µ = 0;
+   (2) Case 5, λ = 0, µ 6= 0.
+                                                                                  
+
+Remark 4.3. We have B3 ∼   6 B4 since one can’t find A = (aij )2×2 ∈ GL2 (k)
+                            =
+satisfying (5),i.e.,
+                                        a211
+                                                    
+                       a11 a12                 a11 a12
+                      a12 0   a12 a11        a212 
+                      a21 a22  =  a221
+                                                    .
+                                               a21 a22 
+                       a22 0          a21 a22   a222
+Hence B3 , B4 , B5 and B6 are 4 different isomorphism classes by Corollary 3.2.
+16                 X.-F. MAO, J.-F. XIE, Y.-N. YANG, AND ALMIRE. ABLA
+
+
+Proposition 4.4. Assume that A is a DG free algebra such that
+
+                                 A# = khx1 , x2 i, |x1 | = |x2 | = 1
+
+and ∂A is defined by a crisscross ordered 2-tuple (M 1 , M 2 ) of 2 × 2 matrixes. If M 1
+and M 2 are both symmetric matrixes with (m122 , m211 ) 6= (0, 0), then A is isomorphic
+to one of the following DG free algebras:
+                                                             
+                                         1 0              0 0
+    (1) B5 , where ∂B5 is defined by              and              ;
+                                       0 0            0 0 
+                                         0 0              0 0
+    (2) B6 , where ∂B6 is defined by              and              ;
+                                         0 1              0 0
+                                                             
+                                         0 1              0 0
+    (3) B7 , where ∂B7 is defined by              and              ;
+                                         1 1              0 1
+                                                             
+                                         0 0              0 0
+    (4) B8 , where ∂B8 is defined by              and               ;
+                                         0 1              0 1
+                                                             
+                                         1 1              0 0
+    (5) B9 , where ∂B9 is defined by              and               ;
+                                         1 0              0 1
+                                                                    
+                                           1 0                0 1
+    (6) B10 , where ∂B10 is defined by                and                ;
+                                           0 − 41             1 1
+                                                                
+                                           1 0              0 1
+    (7) B11 , where ∂B11 is defined by             and                ;
+                                           0 1             1 0                
+                                                1 + s − st 1                 s 1
+    (8) B(s, t), where ∂B(s,t) is defined by                  1       and           ,s ∈
+                                                     1        s              1 t
+        k , t ∈ k.
+          ×
+
+
+Proof. Since M 1 and M 2 are both symmetric matrixes with (m122 , m211 ) 6= (0, 0),
+the crisscross ordered 2-tuple (M 1 , M 2 ) of 2 × 2 matrixes belongs to one of the
+following cases:
+
+     Case          M1                                       M2              Parameters
+                                                                  
+                ν + λ(µ − ω) µ                           λν ν
+      13.                    µ                                                µ, ν, λ ∈ k× , ω ∈ k
+                     µ       λ                            ν ω
+               µ(µ−ω)                                       
+                         µ                                 0 0
+      14.          λ                                                          λ ∈ k× , µ, ω ∈ k
+                   µ     λ                                 0 ω
+                                                            
+                ω 0                                        0 ω
+      15.                                                                     λ ∈ k× , µ, ω ∈ k
+                0 λ                                       ω µ
+                                                            
+                ω 0                                  λ      µ
+      16.                                                                     λ ∈ k× , µ, ω ∈ k
+                0 0                                  µ µ(µ−ω)
+                                                      λ     
+                µ ω                                        λ 0
+      17.                                                                     λ ∈ k× , µ, ω ∈ k
+                ω 0                                        0 ω
+
+
+by the classification above. By computations, for
+                    µ(µ−ω)                                   
+                                   µ                    0   0
+            M1 =         λ                 ,M 2 =
+                         µ         λ                    0   ω
+                                                                  
+                             ω     0                    λ       µ
+                    1
+                   N =                     ,N =2
+                                                            µ(µ−ω)       , λ ∈ k× , µ, ω ∈ k
+                             0     0                    µ      λ
+ ISOMORPHISM PROBLEM AND HOMOLOGICAL PROPERTIES OF DG FREE ALGEBRAS17
+
+
+and
+                                                             
+                             ω   0                    0     ω
+                 M1 =                    ,M 2 =
+                             0   λ                    ω     µ
+                                                             
+                             µ   ω                    λ 0
+                  N1 =                   ,N 2 =                     , λ ∈ k× , µ, ω ∈ k,
+                             ω   0                    0 ω
+                        
+                   0 1
+there exists A =            such that (5) holds. By Theorem 3.1, we only need to
+                   1 0
+check the isomorphism classes of Case 13, Case 14 and Case 15 one by one.
+   For Case 14, we divide it into the following 5 cases:
+      Cases                               M1             M2                                  Parameters
+                                           µ2                                  
+                                                  µ        0                    0
+      14.1 ω = 0, µ 6= 0                     λ                                               λ, µ ∈ k×
+                                                           0                    0
+                                           µ λ                                 
+                                            0 0            0                    0
+      14.2 ω = 0, µ = 0                                                                      λ ∈ k×
+                                           0   λ        0                    0 
+                                            0 µ            0                    0                           .
+      14.3 µ = ω 6= 0                                                                        λ, µ ∈ k×
+                                           µ   λ        0                    µ 
+                                            0 0            0                    0
+      14.4 ω 6= 0, µ = 0                                                                     λ, ω ∈ k×
+                                            0 λ            0                    ω
+                                           µ(µ−ω)                              
+                                                     µ     0                    0
+      14.5 ω 6= 0, µ 6= ω, µ 6= 0              λ                                             λ, µ, ω ∈ k×
+                                               µ     λ     0                    ω
+
+For the cases listed above, we can choose corresponding N 1 , N 2 , such that there
+exists A ∈ GLk (2) such that (5) holds. We have the following tabular:
+               Cases         N1          N2                     A
+                                                                      λ
+                                                                                
+                               1     0     0            0             µ2        −λ
+               Case 14.1
+                               0     0     0            0
+                                                             0             µ
+                               0     0     0            0         λ 0
+               Case 14.2
+                               0     1     0            0         0 1               !
+                                                                       λ
+                                                                                0
+                                                       
+                               0     1     0            0              µ2                          .
+               Case 14.3                                                        1
+                               1     1     0            1              0        µ
+                                                                      λ
+                                                                               
+                               0     0     0            0             ω2        0
+               Case 14.4                                                   1
+                               0     1     0            1              0   ω
+                                                                    λ              λ      
+                               1     1     0            0             µ(µ−ω)         − µω
+               Case 14.5                                                                 1
+                               1     0     0            1                   0            ω
+
+By Theorem 3.1, A is isomorphic to B5 , B6 , B7 , B8 and B9 , when M 1 , M 2 belong to
+Case 14.1, Case 14.2, Case 14.3, Case 14.4 and Case 14.5, respectively.
+  For Case 15, we divide it into the following 5 cases:
+                                                    1             2
+      Cases                                       M
+                                                              M
+                                                                                           Parameters
+                                                    ω       0      0            ω
+                                                                                             λ, ω, µ ∈ k×
+                                     2
+      15.1    ω 6= 0, µ 6= 0, ωλ + µ4 6= 0
+                                                   0       λ   ω             µ 
+                                                    ω       0      0            ω
+                                                                                             λ, ω, µ ∈ k×
+                                     2
+      15.2 ω 6= 0, µ 6= 0, ωλ + µ4 = 0
+                                                   0       λ  ω              µ
+                                                    0       0     0             0                               .
+      15.3 ω = 0, µ = 0                                                                      λ ∈ k×
+                                                   0       λ   0             0 
+                                                    ω       0      0            ω
+      15.4 µ = 0, ω 6= 0                                                                     λ, ω ∈ k×
+                                                   0       λ  ω              0
+                                                    0       0     0             0
+      15.5 µ 6= 0, ω = 0                                                                     λ, µ ∈ k×
+                                                    0       λ     0             µ
+18                X.-F. MAO, J.-F. XIE, Y.-N. YANG, AND ALMIRE. ABLA
+
+
+For the cases listed above, we can choose corresponding N 1 , N 2 , such that there
+exists A ∈ GLk (2) such that (5) holds. We have the following tabular:
+
+            Cases               N1               N2                       A
+                                                                                                         
+                                                                          1           √ −µ
+                                  1       0        0          1               ω       ω       4ωλ+µ2
+            Case 15.1
+                                                                                       √ 2 2
+                                                                                                         
+                                  0       1        1          0               0
+                                                                                        4ωλ+µ
+                                                               1                   
+                                  1        0       0          1     ω                 0
+            Case 15.2
+                                  0       −1
+                                           4      1          1     0 µ1
+                                                                                                              .
+                                                                     
+                                  0       0        0          0     λ 0
+            Case 15.3
+                                  0       1        0          0     0 1
+                                                                  1
+                                                                         0
+                                                                         
+                                  1       0        0          1     ω
+            Case 15.4                                               0 √λω1
+                                  0       1        1          0
+                                                                           !
+                                                                     λ
+                                                                        0
+                                                             
+                                  0       0        0          0     µ2
+            Case 15.5
+                                  0       1        0          1      0 µ1
+
+By Theorem 3.1, A is isomorphic to B11 , B10 , B6 , B11 and B8 , when M 1 , M 2 belong
+to Case 15.1, Case 15.2, Case 15.3, Case 15.4 and Case 15.5, respectively.
+   For Case 13, we have
+                                                                
+                          ν + λ(µ − ω) µ                   λν ν
+                M1 =                     µ      , M2 =
+                               µ         λ                  ν ω
+with λ, µ, ν ∈ k× , ω ∈ k. Let
+                                                              !
+                                 1 + λ(µ−w)
+                                                                               µλ                
+                    1                                 1                                       1
+                 N =                    ν
+                                                       ν          , N2 =          ν
+                                                                                              w       .
+                                      1               λµ
+                                                                                  1           µ
+                     1               
+                                 0
+There exists A =        ν
+                                 1        such that (5) holds. Let s = λµ       ω
+                                                                        ν , t = µ . Then
+                        0        µ
+                                                                                           
+                            1            1 + s − st    1              2           s       1
+                        N =                               1       ,N =
+                                             1            s                       1       t
+with s ∈ k× , t ∈ k. By Theorem 3.1, A is isomorphic to B(s, t).                                                  
+
+Proposition 4.5. For any s ∈ k× , we have
+   (1) B(s, s−1 ) ∼
+                  = B8 , if s 6= −1;
+   (2) B(s, s−1 ) ∼
+                  = B6 , if s = −1.
+Proof. By definition, B8 and B(s, s−1 ) are defined by crisscrossed ordered 2-tuples
+(M 1 , M 2 ) and (N 1 , N 2 ), where
+                                                                 
+                         0 0                             s      1
+               M1 =                = M 2 and N 1 =                    = N 2.
+                         0 1                             1 s−1
+                                                                1
+                                                                      
+                                                        s       s +2
+When s 6= −1, we can choose A = (aij )2×2 =                               in GLk (2) such
+                                                      s + 1 s+1   s
+that (5) hold, i.e.,
+                                                           a221
+                                                                         
+                a11 s + a12 s       a11 + a12                       a21 a22
+              a11 + a12
+                               a11 s−1 + a12 s−1 
+                                                   =  a212a22
+                                                                    a222  .
+              a21 s + a22 s        a21 + a22       a21           a21 a22 
+                 a21 + a22      a21 s−1 + a22 s−1       a21 a22      a222
+By Theorem 3.1, B(s, s−1 ) ∼
+                           = B8 , when s 6= −1.
+ ISOMORPHISM PROBLEM AND HOMOLOGICAL PROPERTIES OF DG FREE ALGEBRAS19
+
+
+  When s = −1, B(s, s−1 ) = B(−1, −1) is defined by the crisscross ordered 2-tuple
+(N 1 , N 2 ) of 2 × 2 matrixes, where
+                                            
+                                       −1 1
+                               N1 =            = N 2.
+                                       1 −1
+By definition, B6 is defined by the crisscrossed ordered 2-tuple (M 1 , M 2 ) with
+                                                       
+                                  0 0               0 0
+                        M1 =              , M2 =            .
+                                  0 1               0 0
+                                            
+                                   −1 0
+We can choose A = (aij )2×2 =                  in GLk (2) such that (5) hold, i.e.,
+                                    1 −1
+                                                     a221
+                                                                  
+                −a11 − a12 s a11 + a12                       a21 a22
+              a11 + a12
+                              −a11 − a12   =  a21 a22
+                                                             a222  .
+              −a21 − a22 s a21 + a22               0         0    
+                  a21 + a22    −a21 − a22             0         0
+By Theorem 3.1, B(−1, −1) ∼
+                          = B6 .                                                      
+
+          5. cohomology graded algebras of DG free algebras
+   In this section, we will compute the cohomology graded algebra of DG free
+algebras with two degree one generators. Due to the classifications finished in the
+previous section, we only need to compute
+            H(B1 ), H(B2 ), · · · , H(B11 ), H(B(s, t)) with st 6= 1, s ∈ k× ,
+by Proposition 4.1, Proposition 4.2, Proposition 4.4 and Proposition 4.5. For any
+                                                     i
+cochain DG algebra A and cocycle element z ∈ ker(∂A    ), we write ⌈z⌉ as the coho-
+mology class in H(A) represented by z. The following proposition gives all possible
+cohomology graded algebras for non-trivial DG free algebras with two degree one
+generators.
+Proposition 5.1. We have
+   (1) H(B1 ) = k;
+   (2) H(B2 ) = k;
+   (3) H(B3 ) = k;
+   (4) H(B4 ) = k;
+   (5) H(B5 ) = k[⌈x2 ⌉];
+   (6) H(B6 ) = k[⌈x2 ⌉, ⌈x1 x2 + x2 x1 ⌉]/(⌈x2 ⌉2 );
+   (7) H(B7 ) = k;
+   (8) H(B8 ) = k[⌈x1 − x2 ⌉];
+   (9) H(B9 ) = k;
+  (10) H(B10 ) = k;
+  (11) H(B11 ) = k;
+  (12) H(B(s, t)) = k, when st 6= 1 and s ∈ k× .
+Proof. (1)It is easy to see that H 0 (B1 ) = k and H 1 (B1 ) = 0 since ∂B1 (x1 ) = x21
+and ∂B1 (x2 ) = x2 x1 . One only need to prove that H i (B1 ) = 0, for any i ≥ 2. For
+any cocycle element in B1i , we may write it as a1 x1 + a2 x2 for some a1 , a2 ∈ B1i−1 .
+We have
+               0 =∂B1 [a1 x1 + a2 x2 ]
+                 =∂B1 (a1 )x1 + (−1)i a1 x21 + ∂B1 (a2 )x2 + (−1)i a2 x2 x1
+                 =[∂B1 (a1 ) + (−1)i a1 x1 + (−1)i a2 x2 ]x1 + ∂B1 (a2 )x2 .
+20                 X.-F. MAO, J.-F. XIE, Y.-N. YANG, AND ALMIRE. ABLA
+
+
+Hence ∂B1 (a1 ) + (−1)i a1 x1 + (−1)i a2 x2 = 0 and ∂B1 (a2 ) = 0. Then
+                             ∂B1 [(−1)i−1 a1 ] = a1 x1 + a2 x2 .
+So H i (B1 ) = 0, for any i ≥ 2. Hence H(B1 ) = k.
+   (2)Since ∂B2 (x1 ) = x21 and ∂B2 (x2 ) = x1 x2 , one sees that H 0 (B2 ) = k and
+  1
+H (B2 ) = 0. It suffices to show that H i (B2 ) = 0 for any i ≥ 2. For any cocycle
+element in B2i , we may write it as x1 a1 + x2 a2 for some a1 , a2 ∈ B2i−1 . We have
+                      0 =∂B2 [x1 a1 + x2 a2 ]
+                        =x21 a1 − x1 ∂B2 (a1 ) + x1 x2 a2 − x2 ∂B2 (a2 )
+                        =x1 [x1 a1 − ∂B2 (a1 ) + x2 a2 ] − x2 ∂B2 (a2 ).
+
+Hence ∂B2 (a1 ) = x1 a1 + x2 a2 and ∂B2 (a2 ) = 0. So H i (B2 ) = 0, for any i ≥ 2.
+Hence H(B2 ) = k.
+  (3)The differential of B3 is defined by ∂B3 (x1 ) = x21 , ∂B3 (x2 ) = x1 x2 + x2 x1 .
+Obviously, we have H 0 (B3 ) = k and H 1 (B3 ) = 0. For any cocycle element in B3i ,
+we may write it as x1 a1 + x2 a2 for some a1 , a2 ∈ B1i−1 . Since
+                 0 =∂B3 [x1 a1 + x2 a2 ]
+                   =x21 a1 − x1 ∂B3 (a1 ) + (x1 x2 + x2 x1 )a2 − x2 ∂B3 (a2 )
+                   =x1 [x1 a1 − ∂B3 (a1 ) + x2 a2 ] + x2 (x1 a2 − ∂B3 (a2 )),
+
+we have ∂B3 (a1 ) = x1 a1 + x2 a2 and ∂B3 (a2 ) = x1 a2 . So H i (B3 ) = 0, for any i ≥ 2.
+Hence H(B3 ) = k.
+   (4)Since ∂B4 (x1 ) = x21 and ∂B4 (x2 ) = x22 , one sees that H 0 (B2 ) = k and
+  1
+H (B2 ) = 0. We should prove that H i (B4 ) = 0, for any i ≥ 2. For any cocy-
+cle element in B4i , we may write it as x1 a1 + x2 a2 for some a1 , a2 ∈ B4i−1 . We
+have
+                     0 =∂B4 [x1 a1 + x2 a2 ]
+                        =x21 a1 − x1 ∂B4 (a1 ) + x22 a2 − x2 ∂B4 (a2 )
+                        =x1 [x1 a1 − ∂B4 (a1 )] + x2 [x2 a2 − ∂B4 (a2 )].
+Hence ∂B4 (a1 ) = x1 a1 and ∂B4 (a2 ) = x2 a2 . Since ∂B4 (a1 + a2 ) = x1 a1 + x2 a2 , we
+have H i (B4 ) = 0 for any i ≥ 2. So H(B4 ) = k.
+   (5)The differential of B5 is defined by ∂B5 (x1 ) = x21 , ∂B5 (x2 ) = 0. Obviously,
+we have H 0 (B5 ) = k and H 1 (B5 ) = k⌈x2 ⌉. We want to show inductively that
+H j (B5 ) = k⌈xj2 ⌉ for any j ≥ 1. Suppose that we have proved that H i (B5 ) = k⌈xi2 ⌉.
+For any cocycle element in B5i+1 , we may write it as x1 a1 + x2 a2 , a1 , a2 ∈ B5i . Since
+                           0 =∂B5 [x1 a1 + x2 a2 ]
+                             =x21 a1 − x1 ∂B5 (a1 ) − x2 ∂B5 (a2 )
+                             =x1 [x1 a1 − ∂B5 (a1 )] − x2 ∂B5 (a2 ),
+we have x1 a1 = ∂B5 (a1 ) and ∂B5 (a2 ) = 0. By the induction hypothesis, we have
+H i (B5 ) = k⌈xi2 ⌉. Hence there exists some l ∈ k such that ⌈a2 ⌉ = l⌈xi2 ⌉. So
+        ⌈x1 a1 + x2 a2 ⌉ = ⌈∂B5 (a1 ) + x2 a2 ⌉ = ⌈x2 a2 ⌉ = ⌈x2 ⌉ · ⌈a2 ⌉ = l⌈xi+1
+                                                                                2 ⌉.
+
+Then H i+1 (B5 ) = k⌈xi+12 ⌉. By the induction above, we get H(B5 ) = k[⌈x2 ⌉].
+   (6)The differential of B6 is defined by ∂B6 (x1 ) = x22 , ∂B6 (x2 ) = 0. It is easy for one
+to see that H 0 (B6 ) = k and H 1 (B6 ) = k⌈x2 ⌉. Since B62 = kx21 ⊕kx1 x2 ⊕kx2 x1 ⊕kx22 ,
+any cocycle element in B62 can be written as l1 x21 + l2 x1 x2 + l3 x2 x1 + l4 x22 for some
+ ISOMORPHISM PROBLEM AND HOMOLOGICAL PROPERTIES OF DG FREE ALGEBRAS21
+
+
+l1 , l2 , l3 , l4 ∈ k. We have
+                           0 = ∂B6 (l1 x21 + l2 x1 x2 + l3 x2 x1 + l4 x22 )
+                             = l1 x22 x1 − l1 x1 x22 + l2 x32 − l3 x32
+                             = l1 (x22 x1 − x1 x22 ) + (l2 − l3 )x32 .
+We have l1 = 0 and l2 = l3 . Hence ker(∂B2 6 ) = k(x1 x2 + x2 x1 ) ⊕ kx22 . By the
+definition of ∂B6 , one sees that im(∂B1 6 ) = kx22 . So H 2 (B6 ) = k⌈x1 x2 + x2 x1 ⌉.
+Assume that we have proved H 2i−1 (B6 ) = k⌈x2 (x1 x2 + x2 x1 )i−1 ⌉ and H 2i (B6 ) =
+k⌈(x1 x2 + x2 x1 )i ⌉, i ≥ 1. We should show that
+                                 H 2i+1 (B6 ) = k⌈x2 (x1 x2 + x2 x1 )i ⌉
+                          and H 2i+2 (B6 ) = k⌈(x1 x2 + x2 x1 )i+1 ⌉.
+For any cocycle element in B62i+1 , we may write it as x1 a1 + x2 a2 , a1 , a2 ∈ B62i . We
+have
+                             0 =∂B6 (x1 a1 + x2 a2 )
+                                 =x22 a1 − x1 ∂B6 (a1 ) − x2 ∂B6 (a2 )
+                                 =x2 [x2 a1 − ∂B6 (a2 )] − x1 ∂B6 (a1 ).
+Then ∂B6 (a2 ) = x2 a1 and ∂B6 (a1 ) = 0. Since Z 2i (B6 ) ∼    = H 2i (B6 ) ⊕ B 2i (B6 ),
+we may let a1 = l(x1 x2 + x2 x1 ) + ∂B6 (χ) for some l ∈ k and χ ∈ B62i−1 . We
+                                     i
+
+have ∂B6 (a2 ) = lx2 (x1 x2 + x2 x1 )i + x2 ∂B6 (χ). This implies that l = 0 and a2 =
+−x2 χ + t(x1 x2 + x2 x1 )i + ∂B6 (λ), for some t ∈ k and λ ∈ B62i−1 . Then
+         ⌈x1 a1 + x2 a2 ⌉ = ⌈x1 ∂B6 (χ) − x22 χ + tx2 (x1 x2 + x2 x1 )i + x2 ∂B6 (λ)⌉
+                           = ⌈∂B6 (−x1 χ − x2 λ) + tx2 (x1 x2 + x2 x1 )i ⌉
+                           = t⌈x2 (x1 x2 + x2 x1 )i ⌉.
+So H 2i+1 (B6 ) = k⌈x2 (x1 x2 + x2 x1 )i ⌉.
+  Now, let x1 b1 + x2 b2 be an arbitrary cocycle element in B62i+2 . Then we have
+                             0 =∂B6 (x1 b1 + x2 b2 )
+                                 =x22 b1 − x1 ∂B6 (b1 ) − x2 ∂B6 (b2 )
+                                 =x2 [x2 b1 − ∂B6 (b2 )] − x1 ∂B6 (b1 ).
+                                                           ∼ H 2i+1 (B6 ) ⊕ B 2i+1 (B6 ),
+So ∂B6 (b2 ) = x2 b1 and ∂B6 (b1 ) = 0. Since Z 2i+1 (B6 ) =
+we may let b1 = rx2 (x1 x2 + x2 x1 ) + ∂B6 (ω) for some r ∈ k and ω ∈ B62i . Then
+                                         i
+
+∂B6 (b2 ) = rx22 (x1 x2 + x2 x1 )i + x2 ∂B6 (ω). So
+             b2 = rx1 (x1 x2 + x2 x1 )i − x2 ω + sx2 (x1 x2 + x2 x1 )i + ∂B6 (ϕ)
+for some s ∈ k and ϕ ∈ B62i Therefore,
+   ⌈x1 b1 + x2 b2 ⌉ = ⌈r(x1 x2 + x2 x1 )i+1 + ∂B6 [−x1 ω + sx1 (x1 x2 + x2 x1 )i − x2 ϕ]⌉
+                    = r⌈(x1 x2 + x2 x1 )i+1 ⌉.
+Thus H 2i+2 (B6 ) = k⌈(x1 x2 + x2 x1 )i+1 ⌉. By the induction above, we obtain that
+                          H 2n−1 (B6 ) = k⌈x2 (x1 x2 + x2 x1 )n−1 ⌉
+                        and H 2n (B6 ) = k⌈(x1 x2 + x2 x1 )n ⌉, ∀n ≥ 1.
+Since x2 (x1 x2 + x2 x1 ) − (x1 x2 + x2 x1 )x2 = x22 x1 − x1 x22 = ∂B6 (x21 ), we have
+                        ⌈x2 ⌉ · ⌈x1 x2 + x2 x1 ⌉ = ⌈x1 x2 + x2 x1 ⌉ · ⌈x2 ⌉
+in H(B6 ). Hence H(B6 ) = k[⌈x2 ⌉, ⌈x1 x2 + x2 x1 ⌉]/(⌈x2 ⌉2 ).
+22                X.-F. MAO, J.-F. XIE, Y.-N. YANG, AND ALMIRE. ABLA
+
+
+   (7)Since ∂B7 (x1 ) = x1 x2 +x2 x1 +x22 and ∂B7 (x2 ) = x22 , one sees that H 0 (B7 ) = k
+and H 1 (B7 ) = 0. It suffices to show that H i (B7 ) = 0 for any i ≥ 2. For any cocycle
+element in B7i , we may write it as x1 a1 + x2 a2 for some a1 , a2 ∈ B7i−1 . We have
+             0 =∂B7 [x1 a1 + x2 a2 ]
+               =(x1 x2 + x2 x1 + x22 )a1 − x1 ∂B7 (a1 ) + x22 a2 − x2 ∂B7 (a2 )
+               =x1 [x2 a1 − ∂B7 (a1 )] + x2 [x1 a1 + x2 a1 + x2 a2 − ∂B7 (a2 )].
+Hence ∂B7 (a1 ) = x2 a1 and ∂B2 (a2 ) = x1 a1 + x2 a1 + x2 a2 . Then
+                              ∂B2 (a2 − a1 ) = x1 a1 + x2 a2 .
+So H i (B2 ) = 0, for any i ≥ 2. Hence H(B2 ) = k.
+   (8)The differential of B8 is defined by ∂B8 (x1 ) = x22 , ∂B8 (x2 ) = x22 . It is easy
+for one to see that H 0 (B8 ) = k and H 1 (B8 ) = k⌈x2 − x1 ⌉. We want to show
+inductively that H j (B8 ) = k⌈(x2 − x1 )j ⌉ for any j ≥ 1. Suppose that we have
+proved that H i (B8 ) = k⌈(x2 − x1 )i ⌉. For any cocycle element in B8i+1 , we may
+write it as x1 a1 + x2 a2 , a1 , a2 ∈ B8i . Since
+                    0 =∂B8 [x1 a1 + x2 a2 ]
+                      =x22 a1 − x1 ∂B8 (a1 ) + x22 a2 − x2 ∂B8 (a2 )
+                      = − x1 ∂B8 (a1 ) + x2 [x2 a1 + x2 a2 − ∂B8 (a2 )],
+we have x2 a1 + x2 a2 = ∂B8 (a2 ) and ∂B8 (a1 ) = 0. By the induction hypothesis, we
+have H i (B8 ) = k⌈(x2 − x1 )i ⌉. So ⌈a1 ⌉ = l⌈(x2 − x1 )i ⌉, for some l ∈ k. So
+                    ⌈x1 a1 + x2 a2 ⌉ = ⌈x2 a1 + x2 a2 + x1 a1 − x2 a1 ⌉
+                                       = ⌈∂B8 (a2 ) + (x1 − x2 )a1 ⌉
+                                       = ⌈(x1 − x2 )a1 ⌉
+                                       = l⌈(x2 − x1 )i+1 ⌉
+and H i+1 (B8 ) = k⌈(x2 − x1 )i+1 ⌉. By the induction above, we have
+                                 H(B8 ) = k[⌈x2 − x1 ⌉].
+  (9)We have ∂B9 (x1 ) = x21 +x1 x2 +x2 x1 and ∂B9 (x2 ) = x22 . Obviously, H 0 (B9 ) = k
+and H 1 (B9 ) = 0. Any cocycle element in B9i can be written by x1 a1 + x2 a2 for
+some a1 , a2 ∈ B9i−1 , i ≥ 2. We have
+             0 =∂B9 [x1 a1 + x2 a2 ]
+               =(x21 + x1 x2 + x2 x1 )a1 − x1 ∂B9 (a1 ) + x22 a2 − x2 ∂B9 (a2 )
+               =x1 [x1 a1 + x2 a1 − ∂B9 (a1 )] + x2 [x1 a1 + x2 a2 − ∂B9 (a2 )].
+Then ∂B9 (a1 ) = x1 a1 + x2 a1 and ∂B9 (a2 ) = x1 a1 + x2 a2 , which implies that
+H i (B9 ) = 0 and hence H(B9 ) = k.
+   (10)The differential of B10 is defined by
+                                   1
+                 ∂B10 (x1 ) = x21 − x22 , ∂B10 (x2 ) = x1 x2 + x2 x1 + x22 .
+                                   4
+Obviously, H (B10 ) = k and H 1 (B10 ) = 0. For any x1 a1 + x2 a2 ∈ Z i (B10 ), i ≥ 2,
+               0
+
+we have
+        0 =∂B10 [x1 a1 + x2 a2 ]
+                   1
+          =(x21 − x22 )a1 − x1 ∂B10 (a1 ) + [x1 x2 + x2 x1 + x22 ]a2 − x2 ∂B10 (a2 )
+                   4
+                                                  1
+          =x1 [x1 a1 + x2 a2 − ∂B10 (a1 )] + x2 [− x2 a1 + x2 a2 − ∂B10 (a2 )].
+                                                  4
+ ISOMORPHISM PROBLEM AND HOMOLOGICAL PROPERTIES OF DG FREE ALGEBRAS23
+
+
+Then ∂B10 (a1 ) = x1 a1 + x2 a2 and ∂B10 (a2 ) = − 41 x2 a1 + x2 a2 . So H i (B10 ) = 0.
+   (11)We have ∂B11 (x1 ) = x21 + x22 and ∂B11 (x2 ) = x1 x2 + x2 x1 . It is easy to check
+that H 0 (B11 ) = k and H 1 (B11 ) = 0. For any x1 a1 + x2 a2 ∈ Z i (B11 ), i ≥ 2, we have
+             0 =∂B11 [x1 a1 + x2 a2 ]
+               =(x21 + x22 )a1 − x1 ∂B11 (a1 ) + [x1 x2 + x2 x1 ]a2 − x2 ∂B11 (a2 )
+               =x1 [x1 a1 + x2 a2 − ∂B11 (a1 )] + x2 [x2 a1 + x1 a2 − ∂B11 (a2 )].
+Thus ∂B11 (a1 ) = x1 a1 + x2 a2 and ∂B11 (a2 ) = x2 a1 + x1 a2 . Then H i (B11 ) = 0 and
+hence H(B11 ) = k.
+  (12)The differential of Bst is defined by
+                 (
+                   ∂Bst (x1 ) = (1 + s − st)x21 + x1 x2 + x2 x1 + 1s x22
+                   ∂Bst (x2 ) = sx21 + x1 x2 + x2 x1 + tx22 ,
+where s ∈ k× , t ∈ k and st 6= 1. Obviously, H 0 (Bst ) = k. Let l1 x1 + l2 x2 be a
+                    1
+cocycle element in Bst . Then
+     0 =∂Bst (l1 x1 + l2 x2 )
+                                              1
+     =l1 [(1 + s − st)x21 + x1 x2 + x2 x1 + x22 ] + l2 [sx21 + x1 x2 + x2 x1 + tx22 ]
+                                              s
+                                                                 l1
+     =[l1 (1 + s − st) + l2 s]x1 + (l1 + l2 )(x1 x2 + x2 x1 ) + ( + l2 t)x22 .
+                                2
+                                                                 s
+We have
+                            
+                            l1 (1 + s − st) + l2 s = 0
+                            
+                               l1 + l2 = 0
+                             l1
+                            
+                                s + l2 t = 0.
+
+Then l1 = l2 = 0 and hence H 1 (Bst ) = 0. For any i ≥ 2, any element in Z i (Bst )
+                                                      i−1
+can be written by x1 a1 + x2 a2 , for some a1 , a2 ∈ Bst  . And we have
+               0 = ∂Bst (x1 a1 + x2 a2 )
+                                                       1
+                = [(1 + s − st)x21 + x1 x2 + x2 x1 + x22 ]a1 − x1 ∂Bst (a1 )
+                                                       s
+                    + [sx21 + x1 x2 + x2 x1 + tx22 ]a2 − x2 ∂Bst (a2 )
+                = x1 [(1 + s − st)x1 a1 + x2 a1 − ∂Bst (a1 ) + sx1 a2 + x2 a2 ]
+                                  1
+                    + x2 [x1 a1 + x2 a1 + x1 a2 + tx2 a2 − ∂Bst (a2 )].
+                                  s
+Hence
+         (
+             (1 + s − st)x1 a1 + x2 a1 − ∂Bst (a1 ) + sx1 a2 + x2 a2 = 0      (1)
+                                                                                      .
+             x1 a1 + 1s x2 a1 + x1 a2 + tx2 a2 − ∂Bst (a2 ) = 0               (2)
+(1) − (2) × s implies that (1 − st)x1 a1 + (1 − st)x2 a2 − ∂Bst (a1 − sa2 ) = 0. Then
+                                 a1     sa2
+                        ∂Bst [       −       ] = x1 a1 + x2 a2 .
+                               1 − st 1 − st
+Thus H i (Bst ) = 0 and H(Bst ) = k.                                                 
+
+               6. Homological properties of DG free algebras
+    For any k-vector space V , we write V ∗ = Homk (V, k). Let {ei |i ∈ I} be a basis of
+a finite dimensional k-vector space V . We denote the dual basis of V by {e∗i |i ∈ I},
+i.e., {e∗i |i ∈ I} is a basis of V ∗ such that e∗i (ej ) = δi,j . For any graded vector space
+W and j ∈ Z, the j-th suspension Σj W of W is a graded vector space defined by
+(Σj W )i = W i+j .
+24               X.-F. MAO, J.-F. XIE, Y.-N. YANG, AND ALMIRE. ABLA
+
+
+   In this section, we will study homological properties of DG free algebras. Now,
+let us review some fundamental homological properties for DG algebras.
+Definition 6.1. Let A be a connected cochain DG algebra.
+   (1) If dimk H(RHomA (k, A)) = 1, then A is called Gorenstein (cf. [FHT1, FM,
+       Gam]);
+   (2) If A k, or equivalently Ae A, has a minimal semi-free resolution with a semi-
+       basis concentrated in degree 0, then A is called Koszul (cf. [HW]);
+   (3) If A k, or equivalently the DG Ae -module A is compact, then A is called
+       homologically smooth (cf. [MW3, Corollary 2.7]);
+   (4) If A is homologically smooth and
+                             RHomAe (A, Ae ) ∼ = Σ−n A
+        in the derived category D((Ae )op ) of right DG Ae -modules, then A is called
+        an n-Calabi-Yau DG algebra (cf. [Gin, VdB]).
+  A natural question is whether DG free algebras have the properties listed in
+Definition 6.1. It is reasonable for us to consider the cases from easy to difficult.
+We have the following proposition for trivial DG free algebras.
+Proposition 6.2. Let A be a connected cochain DG algebra such that
+                               H(A) = kh⌈y1 ⌉, · · · , ⌈yn ⌉i,
+for some degree 1 cocycle elements y1 , · · · , yn in A. Then A is not a Gorenstein
+DG algebra but a Koszul and homologically smooth DG algebra.
+Proof. The graded module H(A) k has the following minimal graded free resolution:
+                                  n
+                                    keyi ) →
+                                           d1
+                                              H(A) → k → 0,
+                                                   ε
+                                 M
+                     0 → H(A) ⊗ (
+                                      i=1
+
+where µ and ∂1 are defined by µ(⌈a⌉ ⊗ ⌈b⌉) = ⌈ab⌉, ∀⌈a⌉ ∈ H(A), ⌈b⌉ ∈ H(A)op ;
+d1 (eyi ) = yi , i = 1, 2, · · · , n. Applying the constructing procedure of Eilenberg-
+Moore resolution, we can construct a minimal semi-free resolution F of the DG
+A-module k. We have
+                                                     n
+                                                       kΣeyi )]
+                                                    M
+                                F # = A# ⊕ [A# ⊗ (
+                                                    i=1
+
+and ∂F is defined by ∂F (Σeyi ) = yi , i = 1, 2, · · · , n. Hence A is a Koszul and
+homologically smooth DG algebra. The DG Aop -module HomA (F, A) is a minimal
+semi-free DG module whose underlying graded module is
+                                  n
+                         {k1∗ ⊕ [     k(Σeyi )∗ ]} ⊗ A# .
+                                  M
+
+                                       i=1
+
+Hence HomA (F, A) is concentrated in degrees ≥ 0. On the other hand, we have
+                                                              n
+∂Hom [(Σeyi )∗ ] = 0, ∀i ∈ {1, 2, · · · , n} and ∂Hom (1∗ ) =   −(Σeyi )∗ yi , since the
+                                                              P
+                                                                 i=1
+differential ∂Hom of HomA (F, A) is defined by
+              ∂Hom (f ) = ∂A ◦ f − (−1)j f ◦ ∂F , ∀f ∈ [HomA (F, A)]j .
+                         n
+So H 0 (HomA (F, A)) =     k(Σeyi )∗ and hence A is not Gorenstein.
+                        L
+                                                                                      
+                         i=1
+
+Remark 6.3. By Theorem 6.2, any trivial DG free algebra is not Gorenstein but a
+Koszul and homologically smooth DG algebra. The following proposition indicates
+that is not Calabi-Yau.
+ ISOMORPHISM PROBLEM AND HOMOLOGICAL PROPERTIES OF DG FREE ALGEBRAS25
+
+
+Proposition 6.4. Any Calabi-Yau connected cochain DG algebra A is a Gorenstein
+DG algebra.
+Proof. Since A is a Calabi-Yau connected cochain DG algebra, A is homologically
+smooth and
+                           Ω = RHomAe (A, Ae ) ∼
+                                               = Σi A
+in D(Ae ), for some i ∈ Z. Let F be the minimal semi-free resolution of A k. Then
+F admits a finite semi-basis. Let I be a semi-injective resolution of the DG A-
+module A. One sees that Homk (F, I) is a homotopically injective DG Ae -module.
+By [MW3, Lemma 2.4], we have
+                      HomA (F, I) ∼
+                                  = HomAe (A, Homk (F, I)).
+Since A ∈ Dc (Ae ), it admits a minimal semi-free resolution G, which has a finite
+semi-basis. We have
+              [HomA (F, I)]∗ ∼= [HomAe (A, Homk (F, I))]∗
+                               ≃ [HomAe (G, Homk (F, I))]∗
+                               ∼
+                               = [HomAe (G, Ae ) ⊗Ae Homk (F, I)]∗
+                               ≃ [HomAe (G, Ae ) ⊗Ae (F ∗ ⊗ I)]∗
+                               (a)
+                               ≃ [F ∗ ⊗A HomAe (G, Ae ) ⊗A I]∗
+                               ∼
+                               = HomA (HomAe (G, Ae ) ⊗A I, (F ∗ )∗ )
+                               ≃ HomA (HomAe (G, Ae ) ⊗A A, (F ∗ )∗ )
+                               ∼
+                               = HomA (HomAe (G, Ae ), (F ∗ )∗ )
+                               ≃ HomA (Σi A, (F ∗ )∗ )
+                               ∼
+                               = Σ−i (F ∗ )∗
+                               ≃ Σ−i k,
+where (a) is obtained by [Shk, A1]. So
+          H(RHomA (k, A)) = H(HomA (F, A)) ∼                = Σi k
+                                           = H(HomA (F, I)) ∼
+and A is Gorenstein.                                                                          
+   It remains to consider the homological properties of non-trivial DG free algebras.
+We have classified all the isomorphism classes of DG free algebras with two degree
+one generators. Hence, we only need to check case by case when n = 2. In [MH],
+it is proved that a connected cochain DG algebra A is a Kozul Calabi-Yau DG
+algebra if H(A) belongs to either of the following cases:
+                  (a)H(A) ∼  = k; (b)H(A) = k[⌈z⌉], z ∈ ker(∂ 1 ).      A
+
+So Proposition 5.1 indicates that B1 , B2 , · · · B11 and B(s, t) with s ∈ k× and st 6= 1
+are all Koszul Calabi-Yau DG algebras except B6 . For B6 , we have the following
+proposition.
+Proposition 6.5. The connected cochain DG algebra B6 is a Koszul Calabi-Yau
+DG algebra.
+Proof. By definition, B6# = khx1 , x2 i and the differential ∂B6 is defined by
+                              ∂B6 (x1 ) = x22 , ∂B6 (x2 ) = 0.
+According to the constructing procedure of the minimal semi-free resolution in
+[MW1, Proposition 2.4], we get a minimal semi-free resolution f : F → B6 k, where
+                                                                    ≃
+
+F is a semi-free DG B6 -module with
+   F # = B6# ⊕ B6#Σex2 ⊕ B6# Σez ,      ∂F (Σex2 ) = x2 ,        ∂F (Σez ) = x1 + x2 Σex2 ;
+26                   X.-F. MAO, J.-F. XIE, Y.-N. YANG, AND ALMIRE. ABLA
+
+
+and f is defined by f |B6 = ε, f (Σex2 ) = 0 and f (Σez ) = 0.
+  We should prove that f is a quasi-isomorphism. It suffices to show H(F ) = k.
+For any graded cocycle element az Σez + ax2 Σex2 + a ∈ Z 2k (F ), we have
+         0 = ∂F (az Σez + ax2 Σex2 + a)
+           = ∂B6 (az )Σez + az (x1 + x2 Σex2 ) + ∂B6 (ax2 )Σex2 + ax2 x2 + ∂B6 (a)
+        = ∂B6 (az )Σez + [az x2 + ∂B6 (ax2 )]Σex2 + az x1 + ax2 x2 + ∂B6 (a).
+                  
+                  ∂B6 (az ) = 0
+                  
+This implies that az x2 + ∂B6 (ax2 ) = 0            Since
+                  
+                    az x1 + ax2 x2 + ∂B6 (a) = 0.
+                  
+
+                               Z 2k (B6 ) = H 2k (B6 ) ⊕ B 2k (B6 )
+and
+                         H(B6 ) = k[⌈x2 ⌉, ⌈x1 x2 + x2 x1 ⌉]/(⌈x2 ⌉2 ),
+we have az = ∂B6 (c) + t(x1 x2 + x2 x1 )k for some c ∈ B62k−1 , t ∈ k. Then
+                       [∂B6 (c) + t(x1 x2 + x2 x1 )k ]x2 + ∂B6 (ax2 ) = 0.
+Hence t = 0 and ∂B6 (c)x2 + ∂B6 (ax2 ) = 0. Then
+                         ax2 = −cx2 + ∂B6 (µ) + s(x1 x2 + x2 x1 )k
+for some µ ∈ B62k−1 and s ∈ k. We have
+            ∂B6 (c)x1 + [−cx2 + ∂B6 (µ) + s(x1 x2 + x2 x1 )k ]x2 + ∂B6 (a) = 0,
+which implies that ∂B6 (c) = 0, s = 0, and ∂B6 (a) = cx22 − ∂B6 (µ)x2 . Then az = 0,
+ax2 = −cx2 + ∂B6 (µ) and
+                    a = −cx1 − µx2 + ∂B6 (λ) + τ (x1 x2 + x2 x1 )k
+for some λ ∈ B 2k−1 , τ ∈ k. Since c ∈ Z 2k−1 (B6 ) ∼
+                 6                                  = H 2k−1 (B6 )⊕B 2k−1 (B6 ), we may
+let c = ∂B6 (χ) + ω(x1 x2 + x2 x1 )k−1 x2 , for some χ ∈ B62k−2 and ω ∈ k. Therefore,
+       az Σez + ax2 Σex2 + a
+      =[−cx2 + ∂B6 (µ)]Σex2 − cx1 − µx2 + ∂B6 (λ) + τ (x1 x2 + x2 x1 )k
+      ={−[∂B6 (χ) + ω(x1 x2 + x2 x1 )k−1 x2 ]x2 + ∂B6 (µ)}Σex2
+        − [∂B6 (χ) + ω(x1 x2 + x2 x1 )k−1 x2 ]x1 − µx2 + ∂B6 (λ) + τ (x1 x2 + x2 x1 )k
+      =∂F [(ω − τ )(x1 x2 + x2 x1 )k−1 x2 Σez ]
+        + ∂F {[−χx2 + µ − τ (x1 x2 + x2 x1 )k−1 x1 ]Σex2 − χx1 }.
+Hence H 2k (F ) = 0, for any k ∈ N. It remains to show H 2k−1 (F ) = 0, for any
+k ∈ N. Let az Σez + ax2 Σex2 + a ∈ Z 2k−1 (F ), we have
+         0 = ∂F (az Σez + ax2 Σex2 + a)
+           = ∂B6 (az )Σez − az (x1 + x2 Σex2 ) + ∂B6 (ax2 )Σex2 − ax2 x2 + ∂B6 (a)
+        = ∂B6 (az )Σez + [−az x2 + ∂B6 (ax2 )]Σex2 − az x1 − ax2 x2 + ∂B6 (a).
+                  
+                  ∂B6 (az ) = 0
+                  
+This implies that −az x2 + ∂B6 (ax2 ) = 0            Since
+                  
+                    −az x1 − ax2 x2 + ∂B6 (a) = 0.
+                  
+
+                           Z 2k−1 (B6 ) = H 2k−1 (B6 ) ⊕ B 2k−1 (B6 )
+and
+                         H(B6 ) = k[⌈x2 ⌉, ⌈x1 x2 + x2 x1 ⌉]/(⌈x2 ⌉2 ),
+ ISOMORPHISM PROBLEM AND HOMOLOGICAL PROPERTIES OF DG FREE ALGEBRAS27
+
+
+we have az = ∂B6 (c) + t(x1 x2 + x2 x1 )k−1 x2 for some c ∈ B62k−2 , t ∈ k. Then
+                 −[∂B6 (c) + t(x1 x2 + x2 x1 )k−1 x2 ]x2 + ∂B6 (ax2 ) = 0.
+Then
+         ax2 = cx2 + t(x1 x2 + x2 x1 )k−1 x1 + ∂B6 (µ) + s(x1 x2 + x2 x1 )k−1 x2
+for some µ ∈ B62k−2 and s ∈ k. We have
+       0 = − [cx2 + t(x1 x2 + x2 x1 )k−1 x1 + ∂B6 (µ) + s(x1 x2 + x2 x1 )k−1 x2 ]x2
+            − [∂B6 (c) + t(x1 x2 + x2 x1 )k−1 x2 ]x1 + ∂B6 (a),
+which implies that t = 0, az = ∂B6 (c), ax2 = cx2 + ∂B6 (µ) + s(x1 x2 + x2 x1 )k−1 x2
+and a = cx1 + µx2 + s(x1 x2 + x2 x1 )k−1 x1 + ∂B6 (λ) + τ (x1 x2 + x2 x1 )k−1 x2 , for some
+λ ∈ B62k−2 , τ ∈ k. Hence
+        az Σez + ax2 Σex2 + a
+       =∂B6 (c)Σez + [cx2 + ∂B6 (µ) + s(x1 x2 + x2 x1 )k−1 x2 ]Σex2
+         + cx1 + µx2 + s(x1 x2 + x2 x1 )k−1 x1 + ∂B6 (λ) + τ (x1 x2 + x2 x1 )k−1 x2
+       =∂F {[c + s(x1 x2 + x2 x1 )k−1 ]Σez + [µ + τ (x1 x2 + x2 x1 )k−1 ]Σex2 + λ}.
+Hence H 2k−1 (F ) = 0, for any k ∈ N. Therefore, f is a quasi-isomorphism.
+  Since F has a semi-basis {1, Σex2 , Σez } concentrated in degree 0, B6 is a Koszul
+homologically smooth DG algebra. By the minimality of F , we have
+         H(HomB6 (F, k)) = HomB6 (F, k) = k · 1∗ ⊕ k · (Σex2 )∗ ⊕ k · (Σez )∗ .
+So the Ext-algebra E = H(HomB6 (F, F )) is concentrated in degree 0. On the other
+hand,
+                           = (k · 1∗ ⊕ k · (Σex2 )∗ ⊕ k · (Σez )∗ ) ⊗k F #
+            HomB6 (F, F )# ∼
+is concentrated in degree ≥ 0. This implies that E = Z 0 (HomB6 (F, F )). Since F #
+is a free graded B6# -module with a basis {1, Σey , Σez } concentrated in degree 0,
+the elements in HomB6 (F, F )0 are in one to one correspondence with the matrices
+in M3 (k). Indeed, any f ∈ HomB6 (Fk , Fk )0 is uniquely determined by a matrix
+Af = (aij )3×3 ∈ M3 (k) with
+                                                      
+                              f (1)                 1
+                         f (Σex2 )  = Af ·  Σex2  .
+                            f (Σez )              Σez
+We see f ∈ Z 0 (HomB6 (F, F ) if and only if ∂F ◦ f = f ◦ ∂F , if and only if
+                                                        
+                          0      0 0            0   0 0
+                  Af ·  x2 0 0  =  x2 0 0  · Af ,
+                          x1 x2 0              x1 x2 0
+which is also equivalent to
+                                
+                                a12 = a13 = a23 = 0
+                                
+                                  a11 = a22 = a33
+                                
+                                  a21 = a32
+                                
+
+by a direct computation. Let
+                                            
+                                a 0        0
+                         E = { b a        0      | a, b, c, ∈ k}
+                                c b        a
+28                 X.-F. MAO, J.-F. XIE, Y.-N. YANG, AND ALMIRE. ABLA
+
+
+be the subalgebra of the matrix algebra. Then one sees E ∼
+                                                         = E. Set
+                                                             
+                  1 0 0               0 0 0               0 0 0
+          e1 =  0 1 0  ,e2 =  1 0 0  , e3 =  0 0 0  .
+                  0 0 1               0 1 0               1 0 0
+Then {e1 , e2 , e3 } is a k-linear bases of the k-algebra E. The multiplication on E is
+defined by the following relations
+                            (
+                              e1 · ei = ei · e1 = ei , i = 1, 2, 3
+                                                                   .
+                              e22 = e3 , e2 · e3 = e3 · e2 = 0
+So E is a local commutative k-algebra isomorphic to k[X]/(X 3 ). Hence E ∼      =
+k[X]/(X 3) is a symmetric Frobenius algebra concentrated in degree 0. This implies
+that Tor0B6 (kB6 , B6 k) ∼
+                         = E ∗ is a symmetric coalgebra. By [HM1, Theorem 4.2], B6
+is a Koszul Calabi-Yau DG algebra.
+                                                                                
+   By Proposition 4.1, Proposition 4.2, Proposition 4.4, Proposition 4.5, Proposition
+5.1 and Proposition 6.5, we reach the following conclusion.
+Theorem 6.6. Let A be a DG free algebra with 2 degree one generators. Then A
+is a Koszul Calabi-Yau DG algebra if and only if ∂A 6= 0.
+
+                                    Acknowledgments
+   The first author is supported by NSFC (Grant No.11001056), the China Post-
+doctoral Science Foundation (Grant Nos. 20090450066 and 201003244), the Key
+Disciplines of Shanghai Municipality (Grant No.S30104) and the Innovation Pro-
+gram of Shanghai Municipal Education Commission (Grant No.12YZ031).
+
+                                         References
+[AFH] L. L. Avramov, H.-B. Foxby and S. Halperin, Differential graded homologcial algebra, In
+       preparation, 2004. Version from 02.07.2004.
+[AT] W. Andrezejewski and A. Tralle, Cohomology of some graded differential algebras, Fund.
+       Math. 145 (1994), 181–203.
+[Bez] R. Bezrukavnikov, Koszul DG-algebras arising from configuration spaces, Geom. Funct.
+       Anal, 4 (1994), 119–135.
+[FHT1] Y. Félix, S. Halperin, and J. C. Thomas, Gorenstein spaces, Adv. Math. 71 (1988), 92–
+       112.
+[FHT2] Y. Félix, S. Halperin and J. C. Thomas, “Rational Homotopy Theory”, Grad. Texts in
+       Math. 205, Springer, Berlin, 2000.
+[FIJ] A. Frankild and P. Jørgensen, Dualizing Differential Graded modules and Gorenstein Dif-
+       ferential Graded Algebras, J. London Math. Soc. (2) 68 (2003), 288–306.
+[FJ1] A. Frankild and P. Jørgensen, Gorenstein Differential Graded Algebras, Israel J. Math. 135
+       (2003), 327-353.
+[FJ2] A. Frankild and P. Jørgensen Homological properties of cochain differential graded algebras,
+       J. Algebra, 320 (2008),3311–3326.
+[FM] Y. Félix and A. Murillo, Gorenstein graded algebras and the evaluation map, Canad. Math.
+       Bull. Vol. 41 (1998), 28–32.
+[Gam] H. Gammelin, Gorenstein space with nonzero evaluation map, Trans. Amer. Math Soc.
+       351 (1999), 3433–3440.
+[Gin] V. Ginzberg, Calabi-Yau algebra, arxiv: math. AG/0612.139 v3.
+[HM1] J.-W. He and X.-F. Mao, Connected cochain DG algebras of Calabi-Yau dimension 0,
+       Proc. Amer. Math. Soc. 145 (2017), 937–953.
+[HW] J.-W. He and Q.-S. Wu, Koszul differential graded algebras and BGG correspondence, J.
+       Algebra 320 (2008), 2934–2962.
+[Jorg1] P. Jørgensen, Auslander-Reiten theory over topological spaces. Comment. Math. Helv.,
+       79 (2004), 160-182.
+[Jorg2] P. Jørgensen, Duality for cochain DG algebras. Sci. China Math.,56 (2013), 79–89.
+[Kal] D. Kaledin, Some remarks on formality in families, Moscow Math. J., 7 (2007), 643–652.
+ ISOMORPHISM PROBLEM AND HOMOLOGICAL PROPERTIES OF DG FREE ALGEBRAS29
+
+
+[Lunt] V. A. Lunts, Formality of DG algebras (after Kaledin), J. Algebra, 323 (2010), 878–898.
+[Mao] X.-F. Mao, DG algebra structures on AS-regular algebras of dimension 2, Sci. China Math.,
+       54, (2011) 2235–2248.
+[MGYC] X.-F. Mao, X.-D. Gao, Y.-N. Yang and J.-H. Chen, DG polynomial algebras and their
+       homological properties, Sci. China Math. http://engine.scichina.com/doi/10.1007/s11425-
+       017-9182-1
+[MH] X.-F. Mao and J.-W. He, A special class of Koszul Calabi-Yau DG algebras, Acta Math.
+       Sinica, Chinese series, 60 (2017), 475–504
+[MHLX] X.-F. Mao, J.-W. He, M. Liu and J.-F. Xie, Calabi-Yau properties of non-trivial Noe-
+       therian DG down-up algebras, J. Algebra Appl. 17, no.5 (2018), 1850090-45
+[MW1] X.-F. Mao and Q.-S. Wu, Homological invariants for connected DG algebra, Comm. Al-
+       gebra, 36 (2008), 3050–3072.
+[MW2] X.-F. Mao and Q.-S. Wu, Compact DG modules and Gorenstein DG algebra, Sci. China
+       Ser. A, 52 (2009), 711–740.
+[MW3] X.-F. Mao and Q.-S. Wu, Cone length for DG modules and global dimension of DG
+       algebras, Comm. Algebra, 39 (2011), 1536-1562.
+[Sch] K. Schmidt, Families of Auslander-Reiten theory for simply connected differential graded
+       algebras, Math. Z. 264 (2010), 43–62.
+[Shk] D. Shklyarov, On Serre duality for compact homologically smooth DG algebras, arxiv:
+       math. RA/0702590 v1.
+[VdB] M. Van den Bergh, Calabi-Yau algebras and superpotentials, Sel. Math. New Ser. 21 (2015),
+       555–603.
+
+   Department of Mathematics, Shanghai University, Shanghai 200444, China
+   E-mail address: xuefengmao@shu.edu.cn
+
+   Department of Mathematics, Shanghai University, Shanghai 200444, China
+   E-mail address: jianfengxie@yahoo.com
+
+   Department of Mathematics, Shanghai University, Shanghai 200444, China
+   E-mail address: mooly@shu.edu.cn
+
+   Department of Mathematics, College of Mathematics and Statistics, Kashgar Uni-
+versity, Kashgar, Xinjiang, 844006, China
+   E-mail address: 657731648@qq.com
+

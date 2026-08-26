@@ -1,0 +1,80 @@
+{
+  "schema": "CodexAIGC.m2-three-layer-boundary.theorem-certificate.v1",
+  "created_date": "2026-08-26",
+  "status": "proved",
+  "task": "Q002 boundary support {2,2n-1,2n} for connected cochain associative tensor DG algebras",
+  "scope": {
+    "base": "arbitrary field k",
+    "n": "integer n>=2",
+    "dimensions": "finite but arbitrary",
+    "isomorphism": "strict unital degree-preserving DG algebra isomorphism",
+    "coproduct": "free product amalgamated over k"
+  },
+  "arbitrary_field_result": {
+    "parameters": "C:X->Z only at n=2; L:Z->Y; Q:Z->X^tensor n; A:Y->X tensor Z; B:Y->Z tensor X",
+    "equations_n_ge_3": [
+      "A L=0",
+      "B L=0",
+      "(id_X tensor L) A=0",
+      "(L tensor id_X) B=0",
+      "(id_X tensor Q) A+(Q tensor id_X) B=0"
+    ],
+    "equations_n_eq_2": [
+      "L C=0",
+      "Q C=0",
+      "A L+(id_X tensor C) Q=0",
+      "B L+(C tensor id_X) Q=0",
+      "(C tensor id_Z) A-(id_Z tensor C) B=0",
+      "(id_X tensor L) A=0",
+      "(L tensor id_X) B=0",
+      "(id_X tensor Q) A+(Q tensor id_X) B=0"
+    ],
+    "complete_triangular_isomorphism": "F(x)=P x, F(z)=S z, F(y)=R y+H(y), with H:Y->X^tensor n; the full action is recorded in the theorem file",
+    "linear_complex": "X --C--> Z --L--> Y, with C=0 for n>=3",
+    "homology_colors": {
+      "H2": "ker C",
+      "H3": "ker L / im C",
+      "H4": "coker L"
+    },
+    "normal_form": "A is D_2^(rank C) * D_(2n-1)^(rank L) * N_n(H2,H3,H4;q,a,b), where rank C=0 for n>=3",
+    "reduced_relation": "(id_H2 tensor q) a+(q tensor id_H2) b=0",
+    "complete_invariant": "rank C, rank L, and the linear isomorphism class of (H2,H3,H4;q,a,b)",
+    "importance_rating": 5,
+    "relevance_rating": 5,
+    "proof_confidence": "A"
+  },
+  "coproduct_result": {
+    "block_sum": "C,L and the homology colors add directly; Q,A,B and q,a,b occupy only pure tensor blocks, with all mixed-word coefficients zero",
+    "ambient_factor_heredity": true,
+    "krull_schmidt": "proved for each fixed-n family via finite colored multioperator centroid/Fitting theory",
+    "cancellation": "If A, B, and C belong to the same fixed-n factor-closed family and A*C is isomorphic to B*C, then A is isomorphic to B",
+    "arbitrary_outside_common_factor": false,
+    "normal_form_failure_is_cancellation_counterexample": false
+  },
+  "finite_F2_profile_111": {
+    "stable_n_ge_3": {
+      "raw_parameter_points": 16,
+      "square_zero_points": 8,
+      "strict_orbits": 7,
+      "atomic_orbits": 4,
+      "decomposable_orbits": 3
+    },
+    "corner_n_eq_2": {
+      "raw_parameter_points": 32,
+      "square_zero_points": 10,
+      "strict_orbits": 8,
+      "atomic_orbits": 4,
+      "decomposable_orbits": 4
+    },
+    "primary_payload_sha256": "e9d2f0a03bf9230ea1e37887765323854d5ad59b39a3ee23d78b1a07a1ccea7f",
+    "independent_literal_payload_sha256": "36425172359f87c5c64c657a71a6d4f997ae9380336eca66b5fafe8a99916360",
+    "general_theorem_inferred_from_finite_computation": false
+  },
+  "logic_boundary": [
+    "All tensor words are ordered and noncommutative; no symmetric-power replacement is used.",
+    "The minus sign in the n=2 Z tensor Z equation is retained over arbitrary fields.",
+    "Reduced DG isomorphism classes correspond to colored-datum isomorphism classes, but the groupoids are not equivalent because triangular stabilizers act trivially on reduced data.",
+    "The theorem concerns strict isomorphism, not quasi-isomorphism.",
+    "The finite programs certify only F2 profile (1,1,1)."
+  ]
+}

@@ -1,0 +1,649 @@
+                                                                 A note on group actions on algebraic stacks
+
+                                                                                             Matthieu Romagny
+                                                            Stockholms Universitet, Matematiska institutionen, 106 91 Stockholm, Sweden
+arXiv:math/0305243v1 [math.AG] 16 May 2003
+
+
+
+
+                                                                            e-mail address: romagny@matematik.su.se
+
+
+
+
+                                             Abstract: we give the basic definitions of group actions on (algebraic) stacks, and prove the existence of fixed points and
+                                             quotients as (algebraic) stacks.
+
+
+
+
+                                             1     Introduction
+                                             For people using algebraic stacks, it is inevitable, one day or another, to meet a group acting on it. Thus
+                                             it is no surprise that group actions on algebraic stacks must be studied. What is more surprising is
+                                             that, up to now, no systematic treatment has been done. On many occasions, such actions appear in the
+                                             literature, for example the action of a torus on a stack of stable maps in [Ko], (3.2) and the action of the
+                                             symmetric group Sd on a stack of multisections in [L-MB], (6.6). We can also mention the increasing
+                                             need of these concepts in (orbifold) Gromov-Witten theory. But certainly the most natural instance of
+                                             an action on an algebraic stack comes when we consider a scheme X with an action of an algebraic group
+                                             G. Indeed, then the normalizer of G in Aut(X) (= the automorphism group scheme of X) acts on the
+                                             quotient stack [X/G] ; it is in some sense ”what remains” of the symmetries of X.
+                                                 Another natural example of group action on an algebraic stack comes from Hurwitz stacks (this is the
+                                             example that initially motivated this note). These are stacks parameterizing covers of algebraic curves.
+                                             If one restricts attention to Galois covers of group G, then the automorphism group of G acts on the
+                                             resulting stack by twisting the action of G. If the curves have marked points then the symmetric group
+                                             acts on the stack by permutation of the points. Recently these stacks have been extensively studied. One
+                                             should mention works of Bertin [Be], Ekedahl [E], Wewers [We], Abramovich-Corti-Vistoli [ACV].
+                                                 The aim of this note is to give basic definitions of actions, and existence theorems for fixed points
+                                             and quotients. Here is an overview of both its contents and organization. Section 2 is rather informal
+                                             and prepares the definitions related to actions on stacks in section 3. The ”main course” is in section 4
+                                             where we prove algebraicity of fixed point stacks under a proper flat group scheme, and of quotients
+                                             under a separated flat group scheme (in this section, groups are finitely presented). Having in mind the
+                                             application to covers of curves in mixed characteristic, where the framework of finite constant groups is
+                                             outdated by the last developments (such as works of Raynaud, Henrio, Wewers, Saı̈di and others), we
+                                             study particularly closely the case of (arbitrary) finite flat group schemes.
+                                             Notations. In the article, a scheme S is fixed once for all. Most schemes, spaces, and stacks will be
+                                             over S, and quite often the mention of S (for instance in fibred products) will be omitted. If X is an
+                                             S-scheme and T → S a base change, we often write XT = X ×S T . We write categories in calligraphic
+                                             letters (such as C) and 2-categories in fraktur letters (such as C). A category fibred in groupoids over S is
+                                             simply called a groupoid over S. In such a groupoid M, the functor of isomorphisms between two objects
+                                             x, y ∈ M(T ) is denoted IsomT (x, y) or IsomMT (x, y) if mention of M is needed. An algebraic stack is an
+                                             algebraic stack in the sense of [L-MB], def. 4.1.
+                                             Acknowledgments. I thank B. Toen, L. Moret-Bailly and A. Vistoli for various discussions and indications.
+                                             I thank Stockholm University for hospitality and the EAGER Network for financial support.
+
+                                             Key words: algebraic stack, group action.
+                                             Mathematics Subject Classification: 14A20, 14L30.
+
+
+                                                                                                         1
+2    Preliminaries
+We need first to recall some basics concerning diagrams in a 2-category. Loosely speaking, a diagram in
+a 2-category C is a set of objects, with a set of 1-morphisms between certain pairs of objects, and a set
+of 2-morphisms between certain pairs of 1-morphisms (understood, with same source and target). We
+will write D = {M, f, α} to indicate that M ranges through the set of objects, f ranges through the set
+of 1-morphisms and α ranges through the set of 2-morphisms of the diagram D. Notice that, by the set
+of 1-morphisms of the diagram, we mean a set which is saturated under composition, i.e. including all
+possible compositions we can make with the original 1-morphisms, and similarly with the 2-morphisms.
+We call circuit a pair of morphisms of D with same source and target. A circuit commutes if its two
+morphisms coincide. Here is a first example :
+                                                                         ′
+                                                      f
+                                            M            / M′ f / M′′
+                                                       
+                                                       <D       ′ 
+                                                                        ;C
+                                                                        
+                                                 α  ′
+                                                                α     
+                                           h                               h′′
+                                                 h 
+                                                 
+                                               g              
+                                                               ′          
+                                            N             / N′ g / N′′
+
+Here (gh, h′ f ) is a circuit of 1-morphisms (or 1-cicuit), and α is a 2-morphism between gh and h′ f , so
+that the 1-circuit commutes if α = id. A second example may be given by the same diagram, plus a
+2-morphism α′′ : g ′ gh ⇒ h′′ f ′ f attached to the exterior rectangular 1-circuit ; then there is a 2-circuit
+
+                                                          g;C ′ h′ fA
+                                                  ′
+                                                                    AAAA ′
+                                                g α                    AAAAα f
+                                                                          AAAA
+                                                                              A $
+                                           g ′ gh                           +3 h′′ f ′ f
+                                                                 ′′
+                                                             α
+
+If ⋆ denotes the composition of 2-morphisms, we will write this 2-circuit (α′′ , α′ ⋆α), though to be rigorous
+we should write (α′′ , α′ f ⋆ g ′ α). A diagram in C is said to be 2-commutative if any of its 2-circuits
+commutes, i.e. we have α′′ = α′ ⋆ α in the example above. Given a diagram in C, by forgetting the
+2-morphisms we get a diagram in the underlying category Cat(C) of C. Sometimes we refer to diagrams
+of C as 2-diagrams, and diagrams of Cat(C) as 1-diagrams. So for example we will say that a 2-diagram
+in C is 1-commutative if the associated 1-diagram is 1-commutative.
+    Our main aim in the article is to discuss group actions on algebraic stacks ; of course this will just be
+an action on the underlying stack, and even on the underlying groupoid. Thus we simplify the approach
+by looking first at the case of the 2-category Grpd/S of groupoids over S. In this particular 2-category,
+2-commutativity means ”(1-)commutativity up to (given) isomorphisms”.
+    Let M be such a groupoid, and G be a functor in groups over S. We denote by m the multiplication
+of G, and by e, or sometimes simply 1, its unit section. As is natural, one defines an action of G on M
+to be a morphism of groupoids µ : G × M → M satisfying the usual commutative diagrams concerning
+compatibility with respect to the unit section of G and to associativity of the multiplication. Using the
+more natural notion of 2-commutativity in Grpd/S, we are led to 2-commutative diagrams
+                                       m×idM                                                    µ
+                          G×G×M              / G×M                                   G ×O M           /    (1)
+                                               4<                                         ?????       ;M
+                                       αppp
+                                           pp                                                ???a wwww
+                          idG ×µ       p              µ                           e×idM         # w
+                                     pp                                                        ww
+                                  pp µ                                                   ww idM
+                             G×M                  /M                                   M
+
+where α : µ ◦ (id ×µ) ⇒ µ ◦ (m × id) and a : µ ◦ (e × id) ⇒ id are 2-isomorphisms. Let’s make the usual
+notational convention that, when we have an action of G on M, and sections x ∈ M and g ∈ G over a
+scheme T , we will write g.x or gx, rather than µ(g, x); for an arrow ϕ : x → y we will write g.ϕ or gϕ
+rather than µ(g, ϕ). So what the above 2-commutative diagrams mean is that we are given isomorphisms
+in M, natural in (g, h, x),
+                                       ∼                                                             ∼
+                       αxg,h : g.(h.x) −→ (gh).x                       and                 ax : 1.x −→ x
+
+                                                               2
+Similarly, a morphism of G-groupoids f : M → N should be given by a 2-commutative diagram
+                                                                 µ
+                                                  G×M                /M                                     (2)
+                                                                 w
+                                                                 www 7?
+                                                            σ www
+                                               idG ×f                      f
+                                                         wwwwwww
+                                                       w ν
+                                                        w                
+                                                   G×N                  /N
+
+where σ can be written more concretely by
+                                                                ∼
+                                              σgx : g.f (x) −→ f (g.x)
+
+   Furthermore, if we want a triple (µ, α, a) as above to define an action, the isomorphisms αxg,h should
+be compatible with associativity in G. In the same vein, a pair (f, σ) will give rise to a morphism if
+σ is compatible to α, a and the corresponding 2-isomorphisms β, b for N. We arrive at the following
+provisional definition of an action.
+
+Definition 2.1 Let M be a groupoid over S and G a functor in groups over S.
+(i) An action of G on M is a triple (µ, α, a) where µ : G × M → M is a morphism of groupoids satisfying
+the above 2-commutative diagrams (1), and such that for all x and g, h, k we have
+
+                      αxg,hk ◦ g.αxh,k = αxgh,k ◦ αk.x
+                                                   g,h                 and     1.ax = αx1,1
+
+We also say that M is a G-groupoid. If α and a are the identity 2-isomorphisms, we say that the action
+(or the G-groupoid) is strict. Usually we simply note M for (M, µ, α, a).
+(ii) A morphism of G-groupoids between (M, µ, α, a) and (N, ν, β, b) is a pair (f, σ) where f : M → N is
+a morphism of groupoids over S satisfying the above 2-commutative diagram (2), and such that for all x
+and g, h we have
+                                                   f (x)
+               f (αxg,h ) ◦ σgh.x ◦ g.σhx = σgh
+                                             x
+                                                ◦ βg,h                and      f (ax ) ◦ σ1x = bf (x)
+
+(iii) An isomorphism of G-groupoids is a morphism of G-groupoids which is also an equivalence of cate-
+gories fibred over S.
+
+    The 2-category of G-groupoids over S is denoted G-Grpd/S. Before getting a headache trying to check
+if these are really the good compatibilities, note that the key point in making these definitions is the
+following remark. Once we make the definition of a G-groupoid, we can recognize the data (M, µ, α, a)
+as giving exactly what is called a lax presheaf in groupoids F over C = B0 G, where B0 G is the groupoid
+associated to G, i.e. the groupoid whose fibre over a scheme T /S has only one object, and morphisms
+the elements of G(T ). This lax presheaf (see for instance [Ho], Appendix B) is described as follows :
+(i) To an object of B0 G, i.e. a scheme T over S, is associated the groupoid F(T ) = M(T ).
+(ii) To a morphism of B0 G, i.e. an element g ∈ G(T ), is associated the functor µ(g −1 , .) : M(T ) → M(T )
+denoted µg .
+                                                                                                        ∼
+(iii) For each g, h ∈ G(T ) (= pair of composable arrows), there is a natural transformation µg ◦µh −→ µhg
+given by αg−1 ,h−1 .
+So now, the definition of a morphism of G-groupoids is just a translation of the definition of a morphism
+of lax presheaves as we find it in [Ho]. This link with lax presheaves also explains why in fact, given a
+G-groupoid M, we will always be able to find an equivalent G-groupoid Mstr such that the 2-isomorphisms
+α and a are the identities.
+
+Proposition 2.2 There is a ”strictification” functor G-Grpd/S → G-Grpd/S sending any G-groupoid
+to an isomorphic G-groupoid with strict action.
+
+Proof : Let M be a G-groupoid, and define a G-groupoid Mstr in the following way :
+
+                                                            3
+(i) the sections of Mstr over a scheme T are pairs (g, x) with g ∈ G(T ), x ∈ M(T ),
+(ii) the arrows in Mstr bewteen (g, x) and (h, y) are arrows ϕ : x → (g −1 h).y in M(T ),
+(iii) composition of two arrows ϕ : (g, x) → (h, y) and ψ : (h, y) → (k, z) is given by
+                       ϕ                  (g−1 h).ψ                                      αzg−1 h,h−1 k
+                  x        / (g −1 h).y                 / (g −1 h).((h−1 k).z)                           / (g −1 k).z
+
+There is a strict action of G on Mstr : an element γ ∈ G(T ) sends an object (g, x) to (γg, x), and sends
+an arrow ϕ : x → (g −1 h).y to the same arrow as a morphism between (γg, x) and (γh, y). Furthermore
+it is clear that Mstr is functorial in M.
+     It only remains to check that M and Mstr are isomorphic. We define a morphism of groupoids
+u : Mstr → M by mapping an object (g, x) to g.x, and an arrow (g, x) → (h, y) represented by ϕ : x →
+(g −1 h).y to the composition αyg,g−1 h ◦ (g.ϕ). Clearly, u is a G-morphism. Furthermore it is essentially
+surjective because any object x in M is isomorphic via ax to 1.x. Finally it is straightforward to see that
+it is fully faithful, so u is an isomorphism.                                                            
+
+    Now assume that the scheme S, viewed as the category of S-schemes, is endowed with a Grothendieck
+topology. In practice, for us this will be the fppf or étale topology. Then it is clear that an action of
+G on a groupoid M extends uniquely to an action on the associated stack M.         e We could make, in the
+context of stacks over S, statements similar to all ones in this section, taking associated stacks at the
+right moments. (For example the groupoid B0 G would be replaced by the stack of G-torsors BG.)
+    In the next section we develop the basics of the theory of actions on stacks, starting from the idea
+that we can restrict to considering strict actions. This is made legitimate by proposition 2.2. Note that
+the theory could certainly be developped with general weak actions, at the cost of substantial technical
+complications. This seems unnecessary : the practice will show that all constructions we wish to make
+will yield strict actions, and if that were not the case, strictifying at the right place would bring back to
+this context.
+
+
+3     Group actions on stacks
+Below is the minimal number of definitions that we will need for G-stacks. There are two ways to present
+these concepts, according to whether we define morphisms before commutative diagrams, or after them.
+We take the first option and explain the second in a remark.
+Definition 3.1 Let M be a stack over S and G a sheaf in groups over S. Let m denote the multiplication
+of G, and e its unit section.
+(i) An action of G on M is a morphism of stacks µ : G × M → M with 1-commutative diagrams
+                                            m×id                                                µ
+                            G×G×M                  /G×M                            G ×O M          /
+                                                                                                   ;M
+                                                                                                www
+                             id ×µ                         µ                      e×id        ww
+                                                                                            ww
+                                            µ                                           ww id
+                               G×M                     /M                            M
+We say that (M, µ) is a G-stack.
+(ii) A 1-morphism of G-stacks, or 1-G-morphism, between (M, µ) and (N, ν) is a pair (f, σ) where
+f : M → N is a morphism of stacks with a 2-commutative diagram
+                                                                    µ
+                                                      G×M              /M
+                                                                    w
+                                                                    www7?
+                                                               σ www
+                                                   id ×f                      f
+                                                            wwwwwww
+                                                          w ν
+                                                           w                
+                                                      G×N                 /N
+
+such that for all sections x ∈ M(T ) and g, h ∈ G(T ) over a scheme T , the isomorphisms σgx : g.f (x) ≃
+                                                      x
+f (g.x) satisfy the cocycle relation σgh.x ◦ g.σhx = σgh . Composition of 1-morphisms of G-stacks is defined
+                                                                                         x          x                   f (x)
+in the obvious way, namely, (f2 , σ2 ) ◦ (f1 , σ1 ) = (f3 , σ3 ) where f3 = f2 ◦ f1 and σ3,g = f2 (σ1,g ) ◦ σ2,g .
+
+                                                                4
+(iii) A 2-morphism of G-stacks, or 2-G-morphism, between 1-morphisms (f1 , σ1 ) and (f2 , σ2 ) is a 2-
+morphism of stacks τ : f1 ⇒ f2 compatible with the σi i.e. such that for all sections x ∈ M(T ) and
+                                     x
+g ∈ G(T ) over a scheme T , we have σ2,g                    x
+                                         ◦ g.τ x = τ g.x ◦ σ1,g . In this way we have defined a 2-category of
+G-stacks over S, which will be denoted by G-St/S or simply G-St if the base S is clear. In particular,
+given two G-stacks M, N there is the stack HomG-St (M, N) of 1-morphisms and 2-morphisms between
+them.
+(iv) Two actions µ, µ′ on the stack M are said to be equivalent if there exists σ such that the pair (id, σ)
+is a 1-G-morphism between (M, µ) and (M, µ′ ).
+(v) An isomorphism of G-stacks is a 1-G-morphism which is also an equivalence of groupoids over S.
+Remark 3.2 We can restate definitions (ii) and (iii) using only diagrams in the 2-category of stacks.
+Indeed, let D = {M, f, α} be a diagram of stacks where M, f , α range through objects, 1-morphisms,
+and 2-morphisms of D respectively. Consider
+(a) the diagram G × D := {G × M , idG ×f , ididG ×α},
+(b) the diagram G × G × D := {G × G × M , idG×G ×f , ididG×G ×α}.
+Assume that the objects are in fact G-stacks (M, µ) and for any objects (M, µ), (N, ν) and any 1-morphism
+f : M → N we are given a 2-isomorphism σ : ν ◦ (idG ×f ) ⇒ f ◦ µ. Then we can form a new diagram
+G×G×D → G×D → D. Precisely, at the stage G×D → D the 1-morphisms are the µ’s, the 2-morphisms
+are the σ’s. At the stage G×G×D → G×D, the 1-morphisms are the (idG ×µ)’s, the 2-morphisms are the
+(idG ×σ)’s. Then we can define a 2-commutative diagram of G-stacks to be given by data (D, {µ}, {σ})
+such that G × G × D → G × D → D is a 2-commutative diagram of stacks. In particular, we can now
+define the notions of 1-morphisms of G-stacks and 2-morphisms between 1-morphisms of G-stacks, by
+the 2-commutativity of the following two elementary diagrams :
+                                                                         (f1 ,σ1 )
+                                   (f,σ)                                             *
+                          (M, µ)           / (N, ν)     and     (M, µ)      ⇓τ           4 (N, ν)
+                                                                         (f2 ,σ2 )
+
+which means checking 2-commutativity of the following ”prisms”
+
+                                                                                                    ,
+                                                                         G×G×M                      2G × G × N
+                    1×µ               µ
+      G×G×M             / G×M                 /
+                      oo   ; 3            ooo 3; M                                                      + 
+                1×σooo               σ ooo                               G×M                            3 G×N
+     1×1×f      ooo      1×f        ooo             f         and
+              oo                  oo
+            o 1×ν              o    ν           
+      G×G×N              / G×N                  /N                                                      *4 
+                                                                             M                             N
+
+
+   Observe that if we already know that all pairs (f, σ) in a diagram are 1-morphisms of G-stacks, then
+we only have to check 2-commutativity of the ”lower stage” of the prisms.                            
+
+
+   The 2-category G-St/S has arbitrary projective and inductive limits. In particular G-St/S has fibred
+products, defined in the obvious way, so we have the notion of a 2-cartesian square. Any stack M over S
+gives a trivial G-stack (M, pr2 ) and this gives a 2-functor ı : St → G-St. The invariants and coinvariants
+are the 2-adjoints of this functor :
+Definition 3.3 Let G be a sheaf in groups over S and M a G-stack over S.
+(i) A stack of fixed points MG is a stack that represents the 2-functor St◦ → Cat defined by
+                                           F (N) = HomG-St (ı(N), M)
+(the latter is the stack of 3.1(iii), and Cat is the 2-category of categories).
+
+                                                         5
+(ii) A quotient stack M/G is a stack that represents the 2-functor St → Cat defined by
+
+                                          F (N) = HomG-St (M, ı(N))
+
+Remark 3.4 There are in fact several candidates for the notion of a trivial action, needed to define
+fixed points and quotients. The trivial G-stacks as defined in 3.1(iii) form a full 2-subcategory of G-St,
+denoted T-G-St. Its essential image in G-St defines the essentially trivial G-stacks and we will denote
+it by ET-G-St. The final picture of the factorization of ı is :
+
+                                          / T-G-St   ∼       / ET-G-St 
+                                                                           
+                                                                               / G-St
+                               St
+                                     ↑               ↑
+                               ess. surjective     eq. of
+                               not f. faithful   categories
+
+
+In definition 3.3 we could have chosen N among either of these categories of trivial G-stacks. Here the
+crucial point is to note the uncommon feature of G-St that, unlike most usual categories where we can
+consider group actions (e.g. sets, modules, algebras, varieties, schemes,...), the quotient of an object with
+trivial G-action is not the object itself. The example of M = S and G acting trivially is in the mind of
+everyone : then the stack-quotient is [S/G] = BG, and more generally, for any M with trivial G-action
+we should have M/G = M × BG. For this reason it would be meaningless to choose trivial objects among
+a full subcategory ”?” of G-St, because then we would have
+
+          HomG-St (S, N) = Hom ? (BG, N) = HomG-St (BG, N) = Hom ? (BG × BG, N) = . . .
+
+and so on. This is why St is the only possibility.                                                         
+
+
+Proposition 3.5 Let G be a sheaf in groups over S and M a G-stack over S. Then there exists a stack
+of fixed points MG , and its formation commutes with base change on S. The essentially trivial stacks of
+remark 3.4 are the stacks (M, µ) isomorphic to ı(MG ).
+
+Proof : From the definition we must have HomSt (N, MG ) = HomG-St (ı(N), M). From the particular
+case N = S we deduce MG = HomSt (S, MG ) = HomG-St (ı(S), M). This is the stack of G-invariant
+sections of M, whose objects over a base T are pairs (x, {αg }g∈G(T ) ) where x ∈ M(T ) and αg : x → g.x are
+isomorphisms such that g.αh ◦αg = αgh for all sections g, h ∈ G(T ). The second assertion follows because,
+by definition, an essentially trivial G-stack is a G-stack (M, µ) such that there exists an isomorphism
+(M, µ) ≃ ı(N) for some N. Taking fixed points and then ı, we obtain the result.                          
+
+
+Proposition 3.6 Let G be a sheaf in groups over S and M a G-stack over S. Then there exists a quotient
+stack M/G, and its formation commutes with base change on S.
+
+Proof : We define a prestack P as follows : sections of P(T ) are sections of M(T ), and morphisms in
+P(T ) between x and y are pairs (g, ϕ) with g ∈ G(T ) and ϕ : g.x → y a morphism in M(T ). Let M/G
+be the stack associated to P. It is straightforward to check the universal 2-property.            
+
+
+
+4    Group actions on algebraic stacks
+In this section we will prove algebraicity of fixed points and quotients for certain algebraic groups G acting
+on algebraic stacks. We consider the category G-AlgSt/S of algebraic G-stacks over S : this is defined
+to be the full subcategory of G-St/S of G-stacks whose underlying stack is algebraic. In particular all
+definitions of 3.1 apply, so we do not have to rewrite them. The definitions of 3.3 carry on in an obvious
+way, namely the algebraic stack of fixed points represents a 2-functor AlgSt◦ → Cat, and the quotient
+algebraic stack represents a 2-functor AlgSt → Cat.
+    Before we go further we recall a few examples :
+
+                                                         6
+Examples 4.1 (i) Let G be a flat, separated group scheme of finite presentation over S. Then the sheaf
+Aut(G) acts on the stack of G-torsors BG by twisting the action : given θ ∈ Aut(G) and E → T a
+G-torsor over T /S, the twisted action is defined by g ∗ e = θ(g).e.
+(ii) Let Mg,n be the stack of stable curves of genus g with n marked points. Then the symmetric group
+Sn acts on it by permuting the marked points.
+(iii) Let Mg (n) be the stack of smooth curves of genus g together with a level n structure, i.e. an
+                         ∼
+isomorphism ϕ : C[n] −→ (Z/nZ)2g . Then G = GL2g (Z/nZ) acts on Mg (n) by twisting the level
+structure.
+(iv) Let X1 (N ) be the stack of elliptic curves together with a ”point of N -torsion” (see [KaMa]). Then
+G = (Z/nZ)× acts on X1 (N ) by acting on the point of N -torsion.
+
+4.1    Fixed points
+Theorem 4.2 Let G be a proper, flat group scheme of finite presentation over S. Let M be an algebraic
+G-stack, with diagonal locally of finite presentation over S. Then the fixed point stack MG (prop. 3.5) is
+algebraic (so it is a fixed point stack in AlgSt). The morphism ǫ : MG → M is representable, separated
+and locally of finite presentation. The formation of MG commutes with base change on S.
+
+Proof : It is enough to show that the morphism MG → M is representable with the desired properties.
+So let f : T → M be a 1-morphism, corresponding to an object x ∈ M(T ). The fibre product MG ×M T
+is the sheaf whose sections over T ′ /T are collections of isomorphisms {αg : x ≃ g.x}g∈G(T ′ ) such that
+for all sections g, h ∈ G(T ′ ) we have g.αh ◦ αg = αgh . Denote by x1 and x2 the objects of M(G × T )
+corresponding to the 1-morphisms pr2 ◦(idG ×f ) and µ ◦ (idG ×f ). Reformulating what we said above,
+there is a closed immersion, locally of finite presentation, MG ×M T ֒→ HomT (GT , IsomGT (x1 , x2 )). With
+our assumptions, a section of this Hom sheaf gives, via its graph, a closed subspace of GT ×IsomGT (x1 , x2 )
+which is proper and flat over the base, being isomorphic to GT via the first projection. So the sheaf is
+representable by the corresponding open constructible subspace of the Hilbert space, which is algebraic,
+separated and locally of finite presentation by (Artin [Ar] cor. 6.2). The result follows.                
+
+
+Remarks 4.3 (i) If M is representable, then MG is representable also, and so the fixed points of M as
+a space or as a stack are the same (in general the Yoneda functor from spaces into stacks commutes with
+projective limits when they exist, but not with inductive limits; see also 4.11).
+(ii) For an essentially trivial G-stack (N, ν) (see 3.4 and 3.5), arbitrary G-morphisms (f, σ) : N → M still
+factor through MG , because (N, ν) ≃ (NG , pr2 ). This factorization is of course not unique.
+
+    If we relax the assumption of properness of G, it does not seem plausible that we can say much on
+representability of ǫ : MG → M, at least if the diagonal of M is not flat. If we put conditions on G and
+on the diagonal of M such as flatness or smoothness, then it may be that using arguments such as these
+developped in [SGA3], tome 2, we obtain representability of MG → M in some cases.
+    We now wish to give more properties of the morphism ǫ : MG → M when the group G is finite
+and M is separated. In this case, it is not possible to deduce that the space HomT (GT , IsomGT (x1 , x2 ))
+in the proof above is finite, or even proper, because G may be ramified. However we will deduce the
+corresponding property for ǫ by giving a slightly different construction of MG . We start with a lemma :
+
+Lemma 4.4 Let Q be a finite flat scheme of finite presentation over S. Let M be an algebraic stack
+locally of finite presentation over S. Then the stack HomS (Q, M) of morphisms of stacks from Q to M
+is algebraic and locally of finite presentation over S.
+
+Proof : Let’s note H := HomS (Q, M) and n = [Q : S]. Notice that, given an S-scheme T , we have
+H(T ) = M(Q × T ). From this and the fact that Q is affine, after algebraicity is proved it will follow that
+H is locally of finite presentation over S because given a filtering inductive system of S-algebras Ai , we
+have isomorphisms
+
+            lim H(Ai ) ≃ lim M(OQ ⊗ Ai ) ≃ M(lim OQ ⊗ Ai ) ≃ M(OQ ⊗ lim Ai ) ≃ H(lim Ai )
+            −→            −→                     −→                        −→            −→
+
+
+                                                      7
+Now we show that the diagonal of H is representable, separated and quasi-compact. It is enough to study
+the sheaf IsomHT (x, y) for two fixed objects x, y ∈ H(T ). These correspond to objects η ∈ M(Q × T )
+and ξ ∈ M(Q × T ), and
+                                                                         
+                              IsomHT (x, y) = HomT QT , IsomMQ×T (η, ξ)
+Here the sheaf I := IsomMQ×T (η, ξ) is representable and of finite presentation over QT (it is locally of
+finite presentation because M is, by [EGA], I, 6.2.6. which extends to stacks). It keeps these properties as
+a T -sheaf. Let us introduce the functor Hn which is the component of the full Hilbert functor of QT × I
+parametrizing 0-dimensional subspaces of length n. It is representable by a separated algebraic space
+locally of finite presentation (Artin [Ar] cor. 6.2), and in fact the length n component is quasi-compact
+because QT × I is. Now, the graph of a morphism QT → I defines a point in Hn (by separation of I),
+such that the restriction of the first projection QT × I → QT is an isomorphism. The sheaf IsomHT (x, y)
+is thus isomorphic to the corresponding constructible open subspace of Hn . By constructibility this open
+immersion is quasi-compact ([EGA], 0III , 9.1.5), and, of course, separated.
+    Now let U → M be an atlas ; we can choose U separated. Then I claim that V := HomS (Q, U ) will
+be an atlas for H. First, by Artin’s result again V is representable and locally of finite presentation. As
+H is also locally of finite presentation this shows that the map V → H has the same property. Thus we
+only have to prove that it is formally smooth and surjective.
+    To prove surjectivity take an algebraically closed field k and a morphism Spec(k) → H i.e. a morphism
+f : Qk → Mk . Then Qk is an artinian scheme, hence a sum of local artinian k-schemes, so we reduce to
+the local case. By surjectivity of U → M, the image of the underlying point of Qk lifts to Uk , and by
+smoothness the whole morphism lifts.
+    It remains to prove formal smoothness. Let A → A0 be a surjection of artinian rings with nilpotent
+kernel. Assume we have a 2-commutative diagram
+
+                     VO ???        /H                                      U A0 ?         /M
+                         ????δ vvv:                                          O ??? δ y< A0
+                           ? # vv         meaning that we have                   ?
+                                                                                  ? # yyy
+                             vv                                                    yy
+                          vv                                                    yy
+                  Spec(A0 )                                                Q A0
+
+As QA0 is artinian, by smoothness of UA → MA , the map QA0 → UA0 → UA immediately lifts to
+QA → UA , and we are done.                                                              
+
+
+Remarks 4.5 (i) If Q = S[ε]/ε2 we recover the tangent stack T (M/S), and the lemma gives a proof of
+its algebraicity which is simpler than in [L-MB], chap. 17. If Q = S[x]/xn we get the stack of n-truncated
+arcs in M. If Q is sum of n = [Q : S] copies of S then HomS (Q, M) = Mn so the result is trivial.
+(ii) The result of [OS] of representability of Quot functors for Deligne-Mumford stacks does not allow
+to derive algebraicity of HomS (Q, M) because one can not express this stack as an open substack of the
+”Hilbert space” (graph morphisms of algebraic stacks are no longer closed immersions, not even for M
+separated).
+
+Proposition 4.6 Let G be a finite, flat group scheme of finite presentation over S. Let M be an algebraic
+G-stack, locally of finite presentation over S. Then the morphism MG → M is furthermore quasicompact,
+and enjoys any property enjoyed by the diagonal of M, by closed immersions, and stable by composition.
+In particular it is proper if M is separated.
+
+Proof : Throughout, we will omit the description of the morphisms of the different stacks introduced,
+since they are obvious and quite lengthy to write completely. By the lemma applied to Q = G the stack
+H = Hom(G, M) is algebraic. We now define two morphisms a, b : M → H. Let x ∈ M(T ), corresponding
+to a morphism f : T → M, and look at the compositions
+
+                                              id ×f           µ
+                                        G×T           / G×M         // M
+                                                              pr2
+
+
+
+                                                       8
+Then we define a(x) = (µ ◦ (idG ×f ))∗ (x) and b(x) = (pr2 ◦(idG ×f ))∗ (x) = xGT . In more naive terms,
+a(x) = (g 7→ g.x) and b(x) = (g 7→ x). Now look at the fibre product defined by the diagram
+
+                                                N        /M
+
+                                                           b
+                                                    a     
+                                               M         /H
+
+An object of N is a pair (x, ψ x : a(x) ≃ b(x)) where ψ x consists in isomorphisms ψgx : g.x ≃ x. We
+define a closed substack Z ⊂ H by considering the morphisms ψ : G → M such that for all sections
+g, h ∈ G(T ) we have g(ψh ) ◦ ψg = ψgh . The stack MG is isomorphic to the preimage of Z in N. The
+morphism ǫ : MG → M is the first projection. Finally, it is not hard to check that MG is locally of finite
+presentation, using that it is the case for a and for H and its diagonal.
+    It remains to prove the properties of the morphism MG → M. First we look at the morphism
+b : M → H. Let U → H be a morphism, corresponding to an object ξ ∈ M(G × U ). The fibre product
+M ×H U is the stack of triples (T, η, α) composed of a map of schemes T → U , an object η ∈ M(T )
+and an isomorphism α between ηGT and ξGT . By fppf descent, this is none other than the functor of
+descent data for ξ with respect to the fppf covering GU → U . It is represented by a closed sub-algebraic
+space of IsomGU ×U GU (pr∗1 ξ, pr∗2 ξ). This space inherits the properties such as quasi-compactness and
+separatedness of the diagonal of M. It follows that b has these properties, and similarly for N and MG .
+
+
+  In the case of a finite constant group G, everything is much simpler because we have HomS (G, M) =
+Mn as noticed earlier, and we do not need to make assumptions on M.
+
+Example 4.7 The following example shows that the morphism MG → M needs not be a monomorphism
+of algebraic stacks, although ı(MG ) → M is necessarily a monomorphism of G-algebraic stacks, because
+of the 2-universal property. Let Mg,2 be the stack of smooth 2-pointed curves of genus g (see 4.1(ii)).
+It has an action of the symmetric group S2 . Let (C, a, b) be a curve over a base S, and suppose that
+C has two distinct automorphisms σ1 and σ2 which exchange the marked points. Then these give two
+morphisms S → (Mg,2 )S2 , and the compositions S → Mg,2 are equal as morphisms of algebraic stacks.
+However, they are not equal as morphisms of S2 -algebraic stacks because the maps σ1 , σ2 enter in the
+definition of such a morphism.
+
+Example 4.8 The following example shows that ”fixed points” and ”coarse moduli space” do not com-
+mute. Let Q = {±1, ±i, ±j, ±k} be the quaternion group, of order 8. Its unique involution generates its
+center Z, and G = Q/Z ≃ Z/2Z × Z/2Z is not isomorphic to a subgroup of Q. There is a faithful action
+of G on Q by conjugation, whence an action of G on BQ (see 4.1(i)). For the trivial Q-torsor x : Q → S,
+for all g the left multiplication by g −1 is an isomorphism g.x ≃ x, and however there is no G-linearization
+so x is not a fixed point. Actually (BQ)G is empty, whereas the moduli space of BQ is S and we have
+S G = S for the induced action.
+
+Example 4.9 The following example shows that MG may not be algebraic when G is not proper. If H
+is a commutative group scheme and G a group scheme acting trivially on BH, then an objet of (BH)G is
+an H-torsor x together with a morphism G → Aut(x) = H, so (BH)G = BH × Hom(G, H). This stack
+is not algebraic in general, though for special groups G, H it may be the case (for instance if both G, H
+are of multiplicative type — see [SGA3], tome 2 again).
+
+4.2    Quotients
+Let G be a flat, separated group scheme of finite presentation over S. By a G-torsor over an S-scheme T ,
+we will mean an algebraic space with G-action p : E → T that locally on T is isomorphic to the trivial
+G-space G × T . In general such a torsor will not be a scheme, unless if for example G is quasi-affine.
+   Let M be a G-algebraic stack over S. In case M = X is an algebraic space, the quotient of 3.6 is
+known under the more familiar decription of the stack of G-torsors with an equivariant morphism to X.
+
+                                                     9
+It is traditionnally denoted [X/G], to avoid confusion with a hypothetical quotient algebraic space, but
+when M is a general stack no such confusion is possible so it is natural to suppress the brackets.
+    For general M we can still define a stack whose objects are G-torsors p : E → T with an equivariant
+morphism (f, σ) : E → M. More precisely we define a stack (M/G)∗ whose sections over T are triples
+t = (p, f, σ) as above, and the isomorphisms between t and t′ in (M/G)∗ are pairs (u, α) with a G-
+morphism u : E → E ′ and a 2-commutative diagram of G-stacks (see 3.2)
+
+                                                      u     /4< E ′
+                                              E6
+                                                 66 rαrrrrr
+                                                   6 rr  ′ ′
+                                             (f,σ) 66     
+                                                       (f ,σ )
+                                                     M
+
+Theorem 4.10 Let G be a flat, separated group scheme of finite presentation over S. Let M be a G-
+algebraic stack over S. Then the quotient stack M/G (prop. 3.6) is isomorphic to the stack of G-torsors
+(M/G)∗ , and it is algebraic (so it is a quotient stack in AlgSt). The canonical morphism π : M → M/G
+is the universal torsor over M/G. The formation of M/G commutes with base change on S.
+
+Proof : There are two things to show. First, we explain why M/G ≃ (M/G)∗ . Let M/G be the quotient
+as described in 3.6, which is the stack associated to a prestack P. We define a morphism u : P → (M/G)∗
+by sending an object x ∈ M(T ) viewed as a map x : T → M, to the trivial torsor together with the map
+G × T → M given by µ ◦ (id ×x), which is clearly equivariant. The image of a morphism (g, ϕ) : x → y
+in P is the multiplication by g (as a map of torsors). This morphism u extends to a morphism of stacks
+u′ : M/G → (M/G)∗ . It is clearly fully faithful, and also locally essentially surjective by the definition of
+a torsor. So it is an isomorphism of stacks. From now on we identify M/G and (M/G)∗ .
+    Second, we prove algebraicity. We keep the above notations of t = (p, f, σ) for sections of M/G and
+ϕ = (u, α) for morphisms between t and t′ . Note that there is a morphism ω : M → BG obtained by
+forgetting the maps to M. To study the diagonal of M/G, we take t, t′ ∈ (M/G)(T ), then ω induces a
+morphism IsomT (t, t′ ) → IsomBG (E, E ′ ) given by (u, α) 7→ u. The latter space is algebraic, and the fibre
+of this projection above an isomorphism u : E → E ′ is the closed (algebraic) subspace of IsomMT (E, u∗ E ′ )
+of 2-G-isomorphisms. This shows that IsomT (t, t′ ) is representable, separated, quasi-compact. From the
+fact the morphism S → BG is fppf, and the obvious 2-cartesian diagram
+
+                                                M            /S
+
+
+                                                              
+                                              M/G           / BG
+
+we deduce that M → M/G is fppf, and by composition with an atlas of M we get an fppf presentation of
+M/G, whence the result.                                                                          
+
+
+
+Remark 4.11 It is clear that if M is representable, then the quotient M/G depends on if we compute
+it in the category of spaces or of stacks. Any algebraic space X with non-free action of a finite group G
+has a quotient space X/G, distinct from the quotient stack.
+
+                                                                                        µ,pr2
+Example 4.12 Let M be a G-algebraic stack over S, so we have morphisms G × M                  // M . Given a
+                                                                                      ∗
+sheaf F on the smooth-étale site of M, a G-linearization of F is an isomorphism α : µ F ≃ pr∗2 F which is
+compatible with associativity : (m × idM )∗ α = (idG ×µ)∗ α. We define a (smooth-étale) G-sheaf on M to
+be a pair (F, α) as above. We can look at the stack of invertible G-sheaves (with obvious isomorphisms of
+G-sheaves between them), denoted PicG (M), and it is easy to see that we have canonical isomorphisms
+of stacks Pic(M/G) ≃ PicG (M) ≃ Pic(M)G . In particular if Pic(M) is algebraic and G is proper, flat, of
+finite presentation, we obtain algebraicity of the first two stacks, by theorem 4.2.
+
+
+                                                      10
+References
+[ACV] D. Abramovich, A. Corti, A. Vistoli, Twisted bundles and admissible covers, electronic
+   preprint arXiv:math.AG/0106211.
+[Ar] M. Artin, Algebrization of formal moduli I, Global Analysis, papers in honor of K. Kodaira, Spencer
+     and Iyanaga Eds, Univ. Tokyo Press, 21-71 (1969).
+[Be] J. Bertin, Compactification des schémas de Hurwitz, C. R. Acad. Sci. Paris, Sér. I 322, No.11,
+     1063-1066 (1996).
+[EGA] A. Grothendieck, Eléments de géométrie algébrique I, II, III, IV, Publ. Math. IHÉS 4, 8, 11,
+   17, 20, 24, 28, 32 (1961-1967).
+[E] T. Ekedahl, Boundary behaviour of Hurwitz schemes, in Resolution of singularities, Hauser et al.
+    (ed.), tribute to Oscar Zariski, Obergurgl, Austria, 1997. Birkhäuser, PM 181, 285-298 (2000).
+[Ho] S. Hollander, A Homotopy Theory for Stacks, electronic preprint arXiv:math.AT/0110247.
+[JKK] T. Jarvis, R. Kaufmann, T. Kimura, electronic preprint arXiv:math.AG/0302316.
+[Ko] M. Kontsevitch, Enumeration of rational curves via torus actions, Dijkgraaf et al. (ed.), The
+    moduli space of curves, Texel Island, Netherlands, April 1994. Birkhäuser. PM 129, 335-368 (1995).
+[L-MB] G. Laumon, L. Moret-Bailly, Champs algébriques, Ergebnisse der Mathematik und ihrer
+    Grenzgebiete. 3. Folge. 39. Springer (2000).
+[OS] M. Olsson, J. Starr, Quot Functors for Deligne-Mumford Stacks, electronic preprint
+    arXiv:math.AG/0204307.
+[SGA3] M. Demazure, A. Grothendieck, Schémas en groupes (SGA3), LNM 152. Springer-Verlag
+    (1970).
+[We] S. Wewers, Construction of Hurwitz spaces, thesis, Universität GH Essen, preprint 21 (1998).
+
+
+
+
+                                                  11
+

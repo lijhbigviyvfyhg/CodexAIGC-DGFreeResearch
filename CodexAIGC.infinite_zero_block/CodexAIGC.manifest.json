@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "all-characteristic rank-two classification of the zero-product (1,1,2) tensor block, plus characteristic-not-3 symmetric and generic rank-one coordinates",
+  "replay_command": "python CodexAIGC.verify_infinite_zero_block.py",
+  "check_command": "python CodexAIGC.verify_infinite_zero_block.py --check-only",
+  "files": {
+    "CodexAIGC.verify_infinite_zero_block.py": {
+      "bytes": 26411,
+      "sha256": "35e7a80137be699af00ec295b591a8f1425e9ab734fdf89976464fa6ce51bc6e"
+    },
+    "CodexAIGC.infinite_zero_block_theorem.zh-CN.md": {
+      "bytes": 16411,
+      "sha256": "ae7eb4c0b03d4934e5a85d9f0cbc1648ad8254a063867360090c51942e68b2ea"
+    },
+    "CodexAIGC.infinite_zero_block_certificate.json": {
+      "bytes": 5047,
+      "sha256": "31a422f8dfed3c50b0be6d10543ad448cdebffdc450cf58610f84e2688803801"
+    }
+  },
+  "boundary": {
+    "proved": "rank(W)=2 dense open set over every field; generic rank(W)=1 slice when characteristic is not 3",
+    "reduced": "rank(W)=0 to binary cubic equivalence when characteristic is not 3",
+    "open": [
+      "complete degenerate E*K=0 part of the rank(W)=1 boundary",
+      "rank-zero and rank-one replacement coordinates in characteristic 3"
+    ]
+  }
+}

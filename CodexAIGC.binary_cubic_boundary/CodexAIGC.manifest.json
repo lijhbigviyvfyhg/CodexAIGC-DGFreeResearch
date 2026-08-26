@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-08-26T04:27:39+08:00",
+  "scope": "isolated rank(W)=0 binary-cubic boundary under diagonal GL2 x Gm",
+  "action_convention": "in every characteristic, (g,s).T=s*g^(tensor 3)T is the pullback through Phi(g,s)=s*det(g)*g of twisted GL2 on Gamma^3; only if char != 3 does Gamma^3 -> Sym^3 identify this with ordinary binary cubics",
+  "key_results": [
+    "all characteristics: Gamma^3/G has the same orbits as twisted-tensor GL2 on Gamma^3; no unconditional identification with Sym^3 is made",
+    "char != 3: rank-zero orbits are isomorphism classes of 3-dimensional commutative unital algebras",
+    "algebraically closed char != 2,3: four orbits with stabilizers and a strict closure chain",
+    "arbitrary char != 2,3: squarefree layer is classified by etale cubic algebras; discriminant squareclass is not complete",
+    "char 2: cubic-algebra reduction remains exact; imperfect-field singular refinements are retained",
+    "perfect char 3: divided-power normal forms are indexed by k^*/(k^*)^2; F3 and F9 were exhaustively verified",
+    "imperfect char 3: uniform explicit normal forms remain open"
+  ],
+  "replay_commands": [
+    "python CodexAIGC.verify_binary_cubic_boundary.py"
+  ],
+  "check_commands": [
+    "python -m py_compile CodexAIGC.verify_binary_cubic_boundary.py",
+    "python CodexAIGC.verify_binary_cubic_boundary.py --check-only"
+  ],
+  "source_policy": "primary sources only; versioned arXiv PDF/source archives retained",
+  "files": {
+    "CodexAIGC.binary_cubic_boundary_certificate.json": {
+      "bytes": 4334,
+      "sha256": "b095221128826b248a4b8b50de5705ded5fd4277339d4cc2074d926153a6f4e7"
+    },
+    "CodexAIGC.binary_cubic_boundary_theorem.zh-CN.md": {
+      "bytes": 15975,
+      "sha256": "d8210cfea797d86ae8924c771d142e761a86eda3f9410baa58a02719e5d2dce1"
+    },
+    "CodexAIGC.citations.md": {
+      "bytes": 3803,
+      "sha256": "25cf8503aed4357305e855cbd783ecd2f18f1272ae16d5fd56a6296414c17481"
+    },
+    "CodexAIGC.Cremona_2212.02120_version_audit.zh-CN.md": {
+      "bytes": 3734,
+      "sha256": "5aeadc1afa527a679a9ea876fd4a45978df7877df5952fa10931722f00fb8035"
+    },
+    "CodexAIGC.literature/CodexAIGC.1005.0672v3.layout.txt": {
+      "bytes": 189234,
+      "sha256": "a36bc40b5cf43318eede72b8f37f82ecda05e39071ba173737b23f1fa312fcab"
+    },
+    "CodexAIGC.literature/CodexAIGC.1610.05759v1.layout.txt": {
+      "bytes": 91433,
+      "sha256": "a8dcb9ea79cb09ca4dfb3ae67a45b40aa76ec6684c7f74b2b057382833bb51eb"
+    },
+    "CodexAIGC.literature/CodexAIGC.1610.09208v2.layout.txt": {
+      "bytes": 53916,
+      "sha256": "28fb70e09d1097e806b9370178543906807fee6b22801b550c9308e3f07e2774"
+    },
+    "CodexAIGC.literature/CodexAIGC.1712.09932v1.layout.txt": {
+      "bytes": 139412,
+      "sha256": "e9ff40488e59fb6ff18e6de8febdc1ea4d1979d9a9c06592b51eaa170b758a72"
+    },
+    "CodexAIGC.literature/CodexAIGC.2103.16691v1.layout.txt": {
+      "bytes": 97298,
+      "sha256": "4b9ccb62d5c1cfc6961b726e1daf77e8a576ac4bd053267662209a278b45aa27"
+    },
+    "CodexAIGC.literature/CodexAIGC.2212.02120v1.layout.txt": {
+      "bytes": 48457,
+      "sha256": "f127f1b6e43f8c4b41816fe7c8d84857349556c10f91f223bb52ace7b30d5948"
+    },
+    "CodexAIGC.literature/CodexAIGC.2212.02120v4.layout.txt": {
+      "bytes": 53515,
+      "sha256": "1996c7135a95d6d744d8371caa2ac75de706dae0d792ba23fa61d8cb345b44b2"
+    },
+    "CodexAIGC.literature/CodexAIGC.papers.json": {
+      "bytes": 9480,
+      "sha256": "0cc874c5a566617c356cac7449509a725eb46eea6cb410e27917188528d3eb38"
+    },
+    "CodexAIGC.literature/CodexAIGC.papers/CodexAIGC.1005.0672v3.pdf": {
+      "bytes": 512541,
+      "sha256": "d45b16cdb6b34655634f4305416ad68083d6e6e5674907aefc85a30ac8937f74"
+    },
+    "CodexAIGC.literature/CodexAIGC.papers/CodexAIGC.1610.05759v1.pdf": {
+      "bytes": 366368,
+      "sha256": "283e922c7def3b282ede0298d6f0ec9ff91cc8c6a2ee23b9e4383c77d2080590"
+    },
+    "CodexAIGC.literature/CodexAIGC.papers/CodexAIGC.1610.09208v2.pdf": {
+      "bytes": 219975,
+      "sha256": "457c77e54a82f0783ee9389a2dee4f046356f57f54e59adf6d63eceb4209d150"
+    },
+    "CodexAIGC.literature/CodexAIGC.papers/CodexAIGC.1712.09932v1.pdf": {
+      "bytes": 416649,
+      "sha256": "7ec87da1c13ad0c2332b1826c589370a24c5d3289066f5bb379a8cd6d86a0f48"
+    },
+    "CodexAIGC.literature/CodexAIGC.papers/CodexAIGC.2103.16691v1.pdf": {
+      "bytes": 351357,
+      "sha256": "5a97a097cfbf0ee1dfe102bc5c854e0aeb0f0a4bb74748b6548304cc9740e428"
+    },
+    "CodexAIGC.literature/CodexAIGC.papers/CodexAIGC.2212.02120v1.pdf": {
+      "bytes": 208508,
+      "sha256": "e63e815323693db678ba75ea306cdfd3264d183347c003eac2438fc1724a0890"
+    },
+    "CodexAIGC.literature/CodexAIGC.papers/CodexAIGC.2212.02120v4.pdf": {
+      "bytes": 360547,
+      "sha256": "b81d996a25567f33d13e855ab77e13c2e4d7c3815800b86ab14638b9bc169ed4"
+    },
+    "CodexAIGC.literature/CodexAIGC.search_log.md": {
+      "bytes": 3485,
+      "sha256": "033c601f984ede492a6b0973e57c22b0276e85000182e869bffc66037ebbb228"
+    },
+    "CodexAIGC.literature/CodexAIGC.session-001.summary.zh-CN.md": {
+      "bytes": 4282,
+      "sha256": "90ec32151b50968ea5b863aa01619790b593e7960d5dfd9cca896238ae9bb21b"
+    },
+    "CodexAIGC.literature/CodexAIGC.sources/CodexAIGC.1005.0672v3.tar": {
+      "bytes": 52318,
+      "sha256": "f248ad9ff1c1cb448025d3e01bd647e2874fa008507ff47c4c1a595b256bdee6"
+    },
+    "CodexAIGC.literature/CodexAIGC.sources/CodexAIGC.1610.05759v1.tar": {
+      "bytes": 44890,
+      "sha256": "ef944fe9256dfbb73c03f267dd22b7e2936b663d2711fbf3c474b4aa7ad04fd8"
+    },
+    "CodexAIGC.literature/CodexAIGC.sources/CodexAIGC.1610.09208v2.tar": {
+      "bytes": 17243,
+      "sha256": "52d194f1a684ab9cc82ad7c10da6c5f783c7292fbccd7ad539e0ea67a13edc9f"
+    },
+    "CodexAIGC.literature/CodexAIGC.sources/CodexAIGC.1712.09932v1.tar": {
+      "bytes": 38224,
+      "sha256": "b78cbf57c4c2829655d8da9d3457558faa0928814fa924c3f11196fbd2601748"
+    },
+    "CodexAIGC.literature/CodexAIGC.sources/CodexAIGC.2103.16691v1.tar": {
+      "bytes": 34933,
+      "sha256": "463ab4dcef9685f73a87ae6b00af1bd78c53a6730e17f29ae5958703880b3bb3"
+    },
+    "CodexAIGC.literature/CodexAIGC.sources/CodexAIGC.2212.02120v1.tar": {
+      "bytes": 17243,
+      "sha256": "47a0b5bddbd1152ab989a1a233277278636caa793262e0a3781dd5ad94bbbe41"
+    },
+    "CodexAIGC.literature/CodexAIGC.sources/CodexAIGC.2212.02120v4.tar": {
+      "bytes": 18694,
+      "sha256": "7fa2de30a3bc4b7caa7a5ac1bbce8f71c1b5c76f73d68c74fd1161c63261a2e5"
+    },
+    "CodexAIGC.verify_binary_cubic_boundary.py": {
+      "bytes": 19377,
+      "sha256": "d1780ef0744a4a5cfbb907a6d114edcdd74a896f2ac0d70fffac91385714ba1f"
+    }
+  },
+  "excluded_local_artifacts": [
+    "CodexAIGC.tmp/ (rendered PDF page images)",
+    "__pycache__/"
+  ],
+  "excluded_parent_state": [
+    "../CodexAIGC.README.md",
+    "../CodexAIGC.01_research_ledger.md",
+    "../CodexAIGC.research.sqlite3",
+    "../CodexAIGC.literature_work/CodexAIGC.papers.json"
+  ]
+}

@@ -1,0 +1,1299 @@
+                                              CUBICAL RIGIDIFICATION, THE COBAR CONSTRUCTION,
+                                                         AND THE BASED LOOP SPACE
+arXiv:1612.04801v5 [math.AT] 22 Dec 2018
+
+
+
+
+                                                                MANUEL RIVERA AND MAHMOUD ZEINALIAN
+
+
+                                                   Abstract. We prove the following generalization of a classical result of Adams:
+                                                   for any pointed path connected topological space (X, b), that is not necessarily
+                                                   simply connected, the cobar construction of the differential graded (dg) coalge-
+                                                   bra of normalized singular chains in X with vertices at b is weakly equivalent as a
+                                                   differential graded associative algebra (dga) to the singular chains on the Moore
+                                                   based loop space of X at b. We deduce this statement from several more general
+                                                   categorical results of independent interest. We construct a functor Cc from
+                                                   simplicial sets to categories enriched over cubical sets with connections which,
+                                                   after triangulation of their mapping spaces, coincides with Lurie’s rigidification
+                                                   functor C from simplicial sets to simplicial categories. Taking normalized chains
+                                                   of the mapping spaces of Cc yields a functor Λ from simplicial sets to dg cate-
+                                                   gories which is the left adjoint to the dg nerve functor. For any simplicial set S
+                                                   with S0 = {x}, Λ(S)(x, x) is a dga isomorphic to ΩQ∆ (S), the cobar construc-
+                                                   tion on the dg coalgebra Q∆ (S) of normalized chains on S. We use these facts
+                                                   to show that Q∆ sends categorical equivalences between simplicial sets to maps
+                                                   of connected dg coalgebras which induce quasi-isomorphisms of dga’s under the
+                                                   cobar functor, which is strictly stronger than saying the resulting dg coalgebras
+                                                   are quasi-isomorphic.
+
+                                                   Mathematics Subject Classification (2010). 55U40, 57T30, 16T15.
+                                                   Keywords. rigidification, cobar construction, based loop space.
+
+
+
+
+                                                                                 1. Introduction
+                                               In order to compare two different models for ∞-categories, Lurie constructs in
+                                           [Lur09] a rigidification, or categorification, functor C : Set∆ → Cat∆ , where Set∆
+                                           denotes the category of simplicial sets and Cat∆ the category of simplicial categories
+                                           (categories enriched over simplicial sets). For a standard n-simplex ∆n the simplicial
+                                           category C(∆n ) has the set [n] = {0, 1, ..., n} as objects and for any i, j ∈ [n] with
+                                           i ≤ j the mapping space C(∆n )(i, j) is isomorphic to the simplicial cube (∆1 )×j−i−1
+                                           if i < j, ∆0 if i = j, and empty if i > j. In particular, C(∆n )(0, n) ∼  = (∆1 )×n−1
+                                           for n > 0 and we think of this simplicial (n − 1)-cube as parametrizing a family of
+                                           paths in ∆n from 0 to n. Adams described in [Ada52] an algebraic construction,
+                                           known as the cobar construction, that when applied to a suitable differential graded
+                                           coassociative coalgebra model of a simply connected space X produces a differential
+                                           graded associative algebra (dga) model for the based loop space of X. Adams’ con-
+                                           struction is based on certain geometric maps θn : I n−1 → P0,n |∆n |, where P0,n |∆n |
+                                           is the space of paths in the topological n-simplex |∆n | from vertex 0 to vertex n,
+                                           satisfying a compatibility equation that relates the cubical boundary to the simpli-
+                                           cial face maps and the Alexander-Whitney coproduct. The definition of C(∆n )(0, n)
+                                           resembles the construction of Adams’ maps θn and it suggests that behind Adams’
+                                                                                           1
+2                     MANUEL RIVERA AND MAHMOUD ZEINALIAN
+
+
+constructions there is a space level story.
+
+   In this article we describe explicitly the relationship between Lurie’s functor C
+and Adams’ cobar construction. As a consequence we obtain a generalization of
+the main theorem of [Ada52] to path connected spaces with possibly non-trivial
+fundamental group. To achieve this, we factor the functor C through a functor
+Cc : Set∆ → Catc from the category of simplicial sets to the category of categories
+enriched over cubical sets with connections. If we apply the functor of normalized
+cubical chains (over a fixed commutative ring k) to the mapping spaces of Cc we
+obtain a functor Λ : Set∆ → dgCatk from simplicial sets to dg categories satisfying
+the following properties. The functor Λ is the left adjoint of the dg nerve functor de-
+scribed by Lurie in [Lur11]. Moreover, if S is a 0-reduced simplicial set, i.e. S0 = {x},
+then Λ(S)(x, x) is a dga isomorphic to ΩQ∆ (S), the cobar construction on the dg
+coalgebra Q∆ (S) of normalized simplicial chains with Alexander-Whitney coproduct.
+
+    From the properties of Cc described in the above paragraph we deduce that
+Λ(S)(x, x) and Q∆ (C(S)(x, x)) are weakly equivalent as dga’s, where Q∆ (C(S)(x, x))
+is considered as a dga obtained by taking normalized simplicial chains on the simpli-
+cial monoid C(S)(x, x). In fact, Q∆ (C(S)(x, x)) is a dg bialgebra (with Alexander-
+Whitney coproduct) but we are not concerned with the dg coalgebra structure
+in this article. From these results, it follows that if f : S → S ′ is a map be-
+tween 0-reduced simplicial sets such that C(f ) : C(S) → C(S ′ ) is a weak equiva-
+lence of simplicial categories (these maps are called categorical equivalences) then
+Q∆ (f ) : Q∆ (S) → Q∆ (S ′ ) is a map of connected dg coalgebras which induces a
+quasi-isomorphism of dga’s after applying the cobar functor. Maps f : C → C ′
+between connected dg coalgebras which induce a quasi-isomorphism of dg algebras
+Ωf : ΩC → ΩC ′ after applying the cobar functor Ω are called Ω-quasi-isomorphisms.
+
+   We apply the preceding discussion to the 0-reduced simplicial set Sing(X, b) of sin-
+gular simplices on a path conencted space X with vertices at a fixed point b. From
+the relationships between C and C , between C and the cobar functor Ω, and from
+some basic homotopy theoretic properties of C, we deduce that ΩQ∆ (Sing(X, b)) is
+weakly equivalent as a dga to the singular chains on ΩM b X, the topological monoid
+of Moore loops in X based at b. In [Ada52] Adams obtained a similar statement for
+a simply connected space X using different methods. Our statement does not as-
+sume X is simply connected and therefore extends Adams’ classical result. The key
+homotopy theoretic property of C that implies our result is the following space level
+statement which lies at the heart of Section 2.2 of [Lur09]: for any path connected
+pointed space (X, b) there is a weak homotopy equivalence of simplicial monoids be-
+tween C(Sing(X, b))(b, b) and Sing(ΩMb X).
+
+
+  We believe this extension of Adams’ result has not been observed in the literature
+mainly because of the historical development of the cobar construction. We highlight
+two situations in which the simply connected hypothesis comes into play:
+
+   1) In [Ada52], Adams constructs a map of dg algebras from the cobar construction
+of the dg coalgebras of chains to the cubical singular chains on the based loop space.
+        CUBICAL RIGIDIFICATION, COBAR CONSTRUCTION, BASED LOOP SPACE                  3
+
+
+Comparison of spectral sequences was the main technique used at the time to mea-
+sure how far a chain map is from being a quasi-isomorphism. In Adams’ setup, the
+hypotheses in Zeeman’s spectral sequence comparison theorem hold if the underlying
+space is simply connected and fail in general for spaces with non-trivial fundamental
+group.
+
+   2) The cobar construction is not invariant under quasi-isomorphisms of dg coal-
+gebras. Namely, there are quasi-isomorphisms of dg coalgebras f : C → C ′ for
+which Ω(f ) : ΩC → ΩC ′ is not a quasi-isomorphism of dg algebras. An explicit
+example is described in Proposition 2.4.3 of [LoVa12]. However, the cobar construc-
+tion is invariant under quasi-isomorphisms of simply connected dg coalgebras, i.e.
+dg coalgebras C for which C0 ∼  = k and C1 = 0, as shown in Proposition 2.2.7 of
+[LoVa12]. Hence, Adams’ main statement regarding the relationship between the
+cobar construction and the based loop space also holds if we replace singular chains
+on a simply connected space X with the quasi-isomorphic dg coalgebra of simplicial
+chains associated to any simplicial set S with no non-degenerate 1-simplices whose
+geometric realization is weakly homotopy equivalent to X. This generalization of
+this statement to spaces with non-trivial fundamental group fails.
+
+   In the non-simply connected case we go around the use of spectral sequences
+as described in 1) by turning the problem of showing that two dga’s are quasi-
+isomorphic into the more fundamental problem of showing that the two simplicial
+monoids C(Sing(X, b))(b, b) and Sing(ΩM  b X) are weakly homotopy equivalent. Then
+by looking closely at the combinatorics we realize that the simplicial chain com-
+plex on C(Sing(X, b))(b, b) is weakly equivalent as a dga to the cobar construc-
+tion ΩQ∆ (Sing(X, b)). We go around 2) by using the following observation: if
+Set0∆ denotes the category of simplicial sets with a single vertex, then the functor
+          0
+QK                                     K
+  ∆ : Set∆ → dgCoalgk defined by Q∆ (S) = Q∆ (Sing(|S|, x)) sends weak homotopy
+equivalences of simplicial sets to Ω-quasi-isomorphisms of dg coalgebras. Notice that,
+in general, for any S ∈ Set0∆ the connected dg coalgebra of simplicial chains Q∆ (S) is
+quasi-isomorphic to QK ∆ (S) but not Ω-quasi-isomorphic. Hence, in order to preserve
+all the homological information of the based loop space, the chains functor should be
+always precomposed with a Kan replacement functor and the notion of weak equiv-
+alences of dg coalgebras should be taken to be Ω-quasi-isomorphisms.
+
+   We now say a few words regarding how the combinatorics in the construction of
+C is unraveled and how its cubical version Cc is constructed. For any simplicial set
+S, Dugger and Spivak computed in [DS11] the mapping spaces C(S)(x, y) in terms of
+necklaces. A necklace is a simplicial set of the form T = ∆n1 ∨ ... ∨ ∆nk where in the
+wedge the final vertex of ∆ni has been glued to the initial vertex of ∆ni+1 ; a necklace
+in S from x to y is a map of simplicial sets f : T → S, where T is a necklace, and
+f sends the first vertex of T to x and the last vertex of T to y. For any necklace T
+one may associate functorially a simplicial cube C(T ) and one of the main results in
+[DS11] is that C(S)(x, y) is isomorphic to the colimit of the simplicial sets C(T ) over
+necklaces T in S from x to y. It is tempting to replace the simplicial cubes C(T )
+with standard cubical sets of the same dimension to obtain a cubical version of C.
+However, there are certain maps between necklaces that are not realized by maps
+of cubical sets. For example the codegeneracy map s1 : ∆3 → ∆2 which collapses
+4                    MANUEL RIVERA AND MAHMOUD ZEINALIAN
+
+
+the edge [1, 2] in ∆3 yields a map between simplicial cubes C(s1 ) : C(∆3 ) → C(∆2 )
+which does not correspond to a codegeneracy map between standard cubical sets.
+Nonetheless, C(s1 ) corresponds to a co-connection morphism, whose definition is
+recalled in section 2. Cubical sets with connections were introduced in [BH81] and
+can be thought of as cubical sets with extra degeneracies. In section 3 we describe
+explicitly the morphisms in the category of necklaces and then in section 4 we explain
+how cubical sets with connections arise naturally from necklaces. We use the results
+in sections 3 and 4 and the description of C(S)(x, y) in terms of necklaces to define
+Cc in section 5. In section 6 we show that Cc gives rise to the functor Λ which
+is the left adjoint of the dg nerve functor described by Lurie in [Lur11]. Finally,
+in section 7 we explain how Λ relates to the cobar construction and how to obtain
+an algebraic model for the based loop space of a path connected space. We also
+explain how our results yield a model for the free loop space of a path connected
+space X. Namely, we deduce that the coHochschild complex of the dg coalgebra
+Q∆ (Sing(X, b)) is quasi-isomorphic to the singular chains on the free loop space of
+X.
+   Over a year since the results of this paper were posted on the Arxiv, two other
+preprints ([KaVo18] and [LG18]) discussing a cubical factorization of C also appeared.
+In [KaVo18], the authors use a cubical version of C to describe a cubical approach
+to Lurie’s theory of straightening and unstraightening. In [LG18], the author dis-
+cusses some homotopy theoretic properties of the category of categories enriched over
+cubical sets with connections using the framework of model categories.
+
+Acknowledgments. We would like to thank Micah Miller who was a part of the
+early stages of this project. We would also like to thank Thomas Nikolaus, Ronnie
+Brown, Thomas Tradler, and Gabriel Drummond-Cole for conversations and their
+comments. The first author acknowledges support by the ERC via the grant StG-
+259118-STEIN and the excellent working conditions at Institut de Mathématiques de
+Jussieu-Paris Rive Gauche (IMJ-PRG). The second author was partially supported
+by the NSF grant DMS-1309099 and would like to thank the Max Planck Institute
+for Mathematics for their support and hospitality during his visits.
+
+
+                                 2. Preliminaries
+   Denote by Set the category of sets. For any small category C denote by SetC
+the category of presheaves on C with values in Set, so the objects of SetC are func-
+tors Cop → Set and morphisms are natural transformations between them. For
+example, if ∆ is the category of non-empty finite ordinals with order preserving
+maps then Set∆ is the category of simplicial sets. We denote by ∆n the stan-
+dard n-simplex, so ∆n is obtained by applying the Yoneda emedding to [n], namely
+∆n : [m] 7→ Hom∆ ([m], [n]). Recall that morphisms in the category ∆ are generated
+by functions of two types: cofaces di : [n] → [n + 1], 0 ≤ i ≤ n + 1, and codegenera-
+cies sj : [n] → [n − 1], 0 ≤ j ≤ n − 1. The Yoneda embedding yields simplicial set
+morphisms between standard simplices Y (di ) : ∆n → ∆n+1 and Y (sj ) : ∆n → ∆n−1
+which we call coface and codegeneracy (simplicial) morphisms. We say a simplicial
+set S is 0-reduced if the set S0 is a singleton and we denote by Set0∆ be the full
+subcategory of the category Set∆ of simplicial sets whose objects are 0-reduced sim-
+plicial sets.
+        CUBICAL RIGIDIFICATION, COBAR CONSTRUCTION, BASED LOOP SPACE                      5
+
+
+   For any positive integer n, let 1n be the n-fold cartesian product of copies of the
+category 1 = {0, 1} which has two objects and one non-identity morphism. Denote
+by 10 the category with one object and one morphism. We will consider presheaves
+over the category c which is defined as follows. The objects of c are the categories
+1n for n = 0, 1, 2, .... The morphisms in c are generated by functors of the following
+three kinds:
+                             ǫ
+cubical co-face functors δj,n  : 1n → 1n+1 , where j = 0, 1, ..., n + 1, and ǫ ∈ {0, 1},
+defined by
+                       ǫ
+                      δj,n (s1 , ..., sn ) = (s1 , ..., sj−1 , ǫ, sj , ..., sn ),
+
+cubical co-degeneracy functors εj,n : 1n → 1n−1 , where j = 1, ..., n, defined by
+
+                  εj,n (s1 , ..., sn ) = (s1 , ..., sj−1 , sj+1 , ..., sn ), and
+
+cubical co-connection functors γj,n : 1n → 1n−1 , where j = 1, ..., n−1, n ≥ 2, defined
+by
+
+            γj,n (s1 , ..., sn ) = (s1 , ..., sj−1 , max(sj , sj+1 ), sj+2 , ..., sn ).
+
+
+
+    Objects in the category Setc are called cubical sets with connections and were
+introduced by Brown and Higgins in [BH81]. For any cubical set with connections
+K we have a collection of sets {Kn := K(1n )}n∈Z≥0 together with cubical face maps
+  ǫ          ǫ
+∂j,n := K(δj,n ) : Kn+1 → Kn , cubical degeneracy maps Ej,n := K(εj,n ) : Kn−1 →
+Kn , and connections Γj,n := K(γj,n ) : Kn−1 → Kn . For simplicity we often drop the
+second index in this notation and, for example, write ∂j instead of ∂j,n . Elements
+of Kn are called n-cells. The structure maps satisfy certain identities described in
+[BH81]. The standard n-cube with connections nc is the presheaf on c represented
+by 1n , namely, Homc ( , 1n ) : op
+                                  c → Set.
+
+
+   For a fixed commutative unital ring k denote by Chk the category of non-negatively
+graded chain complexes over k. The tensor product over k defines on Chk a symmet-
+ric monoidal structure. We have normalized chains functors Q∆ : Set∆ → Chk and
+Qc : Setc → Chk . The definition of Q∆ is standard; we recall the definition of
+Qc following [Ant02]. First let C∗ K be the chain complex such that Cn K is the free
+k-module generatedP by elements of Kn with differential ∂ : Kn → Kn−1 defined on
+                      n           1           0
+σ ∈ Kn by ∂(σ) := j=1 (−1)j (∂j,n−1    (σ) − ∂j,n−1 (σ)). Let Dn K be the submodule
+of Cn K which is generated by those cells in Kn which are the image of a degeneracy
+or of a connection map Kn−1 → Kn . The graded module D∗ K forms a subcomplex
+of C∗ K. Define Qc (K) to be the quotient chain complex C∗ K/D∗ K.
+
+   The functor Q∆ : Set∆ → Chk lifts to a functor Q∆ : Set∆ → dgCoalgk , where
+dgCoalgk is the category of dg coalgebras over k, via the Alexander-Whitney con-
+struction as recalled in Section 7. There is a slight abuse of notation throughout the
+article: depending on the context Q∆ (S) may be considered as a chain complex or as
+a dg coalgebra. For example, by ΩQ∆ (S) we mean the cobar construction of Q∆ (S)
+considered as a dg coalgebra.
+6                     MANUEL RIVERA AND MAHMOUD ZEINALIAN
+
+
+   The category Set∆ has a symmetric monoidal structure given by the cartesian
+product of simplicial sets. We will use the following (non-symmetric) monoidal struc-
+ture on Setc : for cubical sets with connections K and K ′ define
+                       K ⊗ K ′ :=         colim      ′
+                                                         n+m
+                                                          c   .
+                                    σ:n        m
+                                       c →K,τ :c →K
+
+   Using the above monoidal structures we may define Cat∆ the category of small
+categories enriched over simplicial sets; these are called simplicial categories. Sim-
+ilarly denote by Catc the category of small categories enriched over cubical sets
+with connections; these are called cubical categories with connections. We will also
+consider the category dgCatk of small categories enriched over chain complexes over
+k; these are called dg categories.
+
+   The symbol ∼ = will always denote isomorphism and ≃ will mean weakly equivalent
+(in the derived sense) whenever there is a notion of weak equivalence in the underlying
+category. Namely, we write A ≃ B if there is a zig-zag of weak equivalences between
+A and B.
+
+                          3. The category of necklaces
+   We follow [DS11] for the next definitions and notation. A necklace T is a simplicial
+set of the form T = ∆n1 ∨ ... ∨ ∆nk where ni ≥ 0 and in the wedge the final vertex
+of ∆ni has been glued to the initial vertex of ∆ni+1 . Each ∆ni is called a bead of
+T . Since the beads of T are ordered and the vertices of each bead ∆ni are ordered
+as well, there is a canonical ordering on the set VT of vertices of any necklace T .
+We denote by αT and ωT the first and last vertices of the necklace T . A morphism
+f : T → T ′ of necklaces is a map of simplicial sets which preserves the first and last
+vertices. We say a necklace ∆n1 ∨...∨∆nk is of preferred form if k = 0 or each ni ≥ 1.
+Let T = ∆n1 ∨ ... ∨ ∆nk be a necklace in preferred form. Denote by bT the number
+of beads in T . A joint of T is either an initial or a final vertex in some bead. Given
+a necklace T write JT for the subset of VT consisting of all the joints of T . For any
+two vertices a, b ∈ VT we write VT (a, b) and JT (a, b) for the set of vertices and joints
+between a and b inclusive. Note that there is a unique subnecklace T (a, b) ⊆ T with
+joints JT (a, b) and vertices VT (a, b). Denote by N ec the category whose objects are
+necklaces in preferred form and morphisms are morphisms of necklaces. Note that
+N ec is a full subcategory of Set∗,∗        1
+                                   ∆ = ∂∆ ↓ Set∆ .
+
+Proposition 3.1. Any non-identity morphism in N ec is a composition of morphisms
+of the following type
+
+(i) f : T → T ′ is an injective morphism of necklaces and |VT ′ − JT ′ | − |VT − JT | = 1
+
+(ii) f : ∆n1 ∨ ... ∨ ∆nk → ∆m1 ∨ ... ∨ ∆mk is a morphism of necklaces of the form
+f = f1 ∨ ... ∨ fk such that for exactly one p, fp : ∆np → ∆mp is a codegeneracy
+morphism (so mp = np − 1) and for all i 6= p, fi : ∆ni → ∆mi is the identity map of
+standard simplices (so ni = mi for i 6= p)
+
+(iii) f : ∆n1 ∨...∨∆np−1 ∨∆1 ∨∆np+1 ∨...∨∆nk → ∆n1 ∨...∨∆np−1 ∨∆np+1 ∨...∨∆nk
+is a morphism of necklaces such that f collapses the p-th bead ∆1 in the domain to
+the last vertex of the (p − 1)-th bead in the target and the restriction of f to all the
+other beads is injective.
+        CUBICAL RIGIDIFICATION, COBAR CONSTRUCTION, BASED LOOP SPACE                           7
+
+
+Proof. We prove that any non-identity morphism of necklaces f : T → T ′ is a
+composition of morphisms of type (i), (ii), and (iii) by induction on bT , the number
+of beads of T . If bT = 1, then we must have bT ′ = 1 as well, so f is a morphism of
+simplicial sets between standard simplices which preserves first and last vertices. It
+follows that f is a composition of (simplicial) coface and codegeneracy morphisms.
+Cofaces and codegeneracies between standard simplices are morphisms of necklaces of
+type (i) and of type (ii) or (iii), respectively. Assume we have shown the proposition
+for bT ≤ k and suppose bT = k + 1. Let VT = {x0 , ..., xp } be the vertices of T and
+xi  xi+1 . Let xj0 be the last vertex of the first bead of T , so T = T (x0 , xj0 ) ∨
+T (xj0 , xp ) where T (x0 , xj0 ) has one bead and T (xj0 , xp ) has k beads. Let Tf =
+T ′ (f (x0 ), f (xj0 )) ∨ T ′ (f (xj0 ), f (xp )). We have an injective morphism of necklaces
+t : Tf → T ′ (notice that it is possible for Tf 6= T ′ since f (xj0 ) might not be a
+joint of T ′ ). It follows that f = t ◦ (g ∨ h) where g : T (x0 , xj0 ) → T ′ (f (x0 ), f (xj0 ))
+and h : T (xj0 , xp ) → T ′ (f (xj0 ), f (xp )) are the morphisms of necklaces induced by
+restricting f to T (x0 , xj0 ) and T (xj0 , xp ) respectively. By the induction hypothesis
+each of g and h is a composition of morphisms of type (i), (ii), and (iii) and this
+implies that g ∨ h is a composition of such morphisms as well. In fact, we have
+                  g ∨ h = (idT ′ (f (x0 ),f (xj0 )) ∨ h) ◦ (g ∨ idT (xj0 ,xp ) )
+and, clearly, the wedge of an identity morphism and a morphism which is a compo-
+sition of morphisms of type (i), (ii), and (iii) is again a morphism of such form.
+   To conclude the proof we show that t : Tf → T ′ is of the desired form. More
+generally, let us prove that any non-identity injective morphism of necklaces t :
+R → R′ is a composition of morphisms of type (i) by induction on the integer
+l(R, R′ ) := |VR′ − JR′ | − |VR − JR |. If l(R, R′ ) = 1 then t is of type (i). Assume
+we have shown the claim for l(R, R′ ) = k. Suppose t : R → R′ is injective and
+l(R, R′ ) = k + 1, then we have two cases: either (a) JR′ = t(JR ) or (b) JR′ ⊂ t(JR ).
+In case (a), it follows that both R and R′ have the same number of beads, thus
+t = i ◦ j for inclusions of necklaces j : R → S, i : S → R′ where S is the subnecklace
+of R′ spanned by t(VR )∪{v} and v is the smallest element of VR′ −t(VR ). Then j is of
+type (i) and i is a composition of morphisms of type (i) by the induction hypothesis.
+For case (b), let t(JR )−JR′ = {t(xi1 ), ..., t(xin )} and consider the unique subnecklace
+S of R′ defined by VS = t(VR ) and JS = t(JR ) − {t(xi1 )}. Then we have t = i ◦ j for
+inclusions of necklaces j : R → S, i : S → R′ with j of type (i) and i a composition
+of type (i) morphisms by the induction hypothesis.                                      
+
+Remark 3.2. Let us consider type (i) morphisms of the form f : T → ∆p for
+some integer p ≥ 1. If bT = 1 then we have an injective map of simplicial sets
+f : ∆p−1 → ∆p which sends the first (resp. last) vertex of ∆p−1 to the first (resp.
+last) vertex of ∆p . The morphism f determines a (p − 1)-simplex of the simplicial set
+∆p , i.e. an element of (∆p )p−1 . There are p + 1 non-degenerate elements in (∆p )p−1 ,
+however only p − 1 of these can correspond to f based on the constraint that f must
+preserve first and last vertices, namely, all the faces of the unique non-degenerate
+element in (∆p )p except the first and last. If bT > 1 then there is a joint v ∈ JT
+such that f (v) 6∈ JT ′ . Moreover, since f is injective and |VT ′ − JT ′ | − |VT − JT | = 1,
+we have f (JT − {v}) = JT′ and f (VT ) = VT ′ . It follows that bT = 2 and the
+image of f is a subnecklace T1′ ∨ T2′ of ∆p starting and ending with the first and
+last vertices of ∆p , respectively, and containing all the vertices of ∆p . Hence, we
+have T1′ ∨ T2′ = ∆p−i ∨ ∆i for some 0 < i < p and each of these subnecklaces of ∆p
+8                      MANUEL RIVERA AND MAHMOUD ZEINALIAN
+
+
+corresponds to a unique term in the formula for the Alexander-Whitney diagonal
+Q∆ (∆p ) → Q∆ (∆p ) ⊗ Q∆ (∆p ) applied to the generator represented by the unique
+non-degenerate p-simplex in (∆p )p .
+
+                         4. The functor Cc : N ec → Setc
+     There is a functor Cc : N ec → Setc which associates functorially to any ∆n1 ∨
+... ∨ ∆nk ∈ N ec a standard cube with connections of dimension n1 + ... + nk − k.
+The goal of this section is to define this functor carefully in a way which will be
+useful later. We start by defining a functor P : N ec → Cat where Cat is the
+category of small categories. Given a necklace T and two vertices a, b ∈ VT we may
+define a small category PT (a, b) whose objects are subsets X ⊆ VT (a, b) such that
+JT (a, b) ⊆ X and morphisms are inclusions of sets. For any necklace T ∈ N ec let
+P (T ) = PT (α, ω) where α, ω ∈ VT are the first and last vertices of T . Let f : T → T ′
+be a morphism in N ec, so f is a map of simplicial sets such that f (α) = α′ and
+f (ω) = ω ′ where α, ω ∈ VT and α′ , ω ′ ∈ VT ′ are the first and last vertices of T and
+T ′ , respectively. Notice that we have an inclusion JT ′ ⊆ f (JT ). Thus f induces a
+functor Pf : PT (α, ω) → PT ′ (α′ , ω ′ ) defined on objects by Pf (X) = f (X) and on
+morphisms by the induced inclusion of sets. This yields a functor P : N ec → Cat.
+We might think of the objects of P (T ) as strings of 0’s and 1’s as discussed below.
+This interpretation will yield a functor P1 which is naturally isomorphic to P . We
+define a total order on the vertices of a necklace by setting a  b if there is a directed
+path from a to b.
+Proposition 4.1. For any necklace T and any a, b ∈ VT such that a  b, there is
+an isomorphism of categories φT : PT (a, b) ∼
+                                            = 1N where N = |VT (a, b) − JT (a, b)|.
+Proof. Let VT (a, b) − JT (a, b) = {y1 , ..., yN } and yi  yi+1 for i = 1, ..., N − 1.
+Given any object X of PT (a, b) (so JT (a, b) ⊆ X ⊆ VT (a, b)) we define φT (X) :=
+(φ1T (X), ..., φN
+                T (X)) to be the object in the category 1
+                                                          N
+                                                              where, for 1 ≤ i ≤ N , we
+         i                          i
+have φT (X) = 1 if yi ∈ X and φT (X) = 0 if yi 6∈ X. Given a morphism f : X → Y
+in PT (a, b) (so f is an inclusion of sets) we have an induced morphism φT (f ) :
+φT (X) → φT (Y ) defined by φT (f ) := (φ1T (f ), ..., φN
+                                                        T (f )) where, for 1 ≤ i ≤ N ,
+φiT (f ) : φiT (X) → φiT (Y ) is the unique non-identity morphism in 1 if φiT (X) = 0
+and φiT (Y ) = 1, and φiT (f ) is an identity morphism otherwise. It is clear that the
+functor φT : PT (a, b) → 1N is an isomorphism of categories.                          
+   Consider the functor P1 : N ec → Cat defined on objects by P1 (T ) = 1|VT −JT |
+and on morphisms f : T → T ′ by P1 (f ) = φT ′ ◦ P (f ) ◦ φT−1 : 1|VT −JT | → 1|VT ′ −JT ′ | .
+The above proposition implies that P1 is naturally isomorphic to P . In the following
+proposition we describe explicitly the functor P1 (f ) for morphisms f : T → T ′ of
+type (i), (ii), and (iii) as in Proposition 3.1.
+Proposition 4.2. Let f : T → T ′ be a morphism in N ec and let N = |VT − JT |.
+   (1) If f is of type (i) then P1 (f ) : 1N → 1N +1 is a cubical co-face functor.
+   (2) If f is of type (ii) then P1 (f ) : 1N → 1N −1 is either a cubical co-connection
+       functor or a cubical co-degeneracy functor.
+   (3) If f is of type (iii) then P1 (f ) : 1N → 1N is the identity functor.
+Proof. For any morphism of necklaces f : T → T ′ we have JT ′ ⊆ f (JT ). For
+f : T → T ′ of type (i) we prove below that if JT ′ ⊂ f (JT ) then P1 (T )(f ) is a cubical
+                  1
+co-face functor δj,N  and if JT ′ = f (JT ) then P1 (T )(f ) is a cubical co-face functor
+        CUBICAL RIGIDIFICATION, COBAR CONSTRUCTION, BASED LOOP SPACE                       9
+
+ 0
+δj,N . A morphism f : T → T ′ of type (ii) collapses two vertices v and w of T into a
+vertex v ′ of T ′ and is injective on VT − {v, w}. We prove below that if v ′ 6∈ JT ′ then
+P1 (T )(f ) is a cubical co-connection functor γj,N and if v ′ ∈ JT ′ then P1 (T )(f ) is a
+cubical co-degeneracy functor εj,N . The proof for the third part of the proposition
+will be straightforward.
+                                                               ′
+     (1) Let f : T → T ′ be of type (i) and write {y1′ , ..., yN +1 } = VT ′ − JT ′ where
+           ′      ′
+         yi  yi+1 . We have JT ′ ⊆ f (JT ) since f is a morphism of necklaces. If
+         JT ′ ⊂ f (JT ) then there is v ∈ JT such that f (v) = yj′ ∈ VT ′ − JT ′ for
+         some j ∈ {1, ..., N + 1} and f (JT − {v}) ⊆ JT′ . Then for any object X in
+         P (T ), v ∈ JT ⊆ X so yj = f (v) ∈ f (X). Using the fact that f is injective
+         and identifying objects X in P (T ) with sequences of 0’s and 1’s via the
+         isomorphism φT : P (T ) ∼   = 1N we see that P1 (f ) : 1N → 1N +1 is given on
+         objects by
+                   P1 (f )(s1 , ..., sN ) = (s1 , ...., sj−1 , 1, sj , ..., sN )
+        and on morphisms λ = (λ1 , ..., λN ) : (s1 , ..., sN ) → (s′1 , ..., s′N ) by
+                      P1 (f )(λ) = (λ1 , ..., λj−1 , id1 , λj , ..., λN ).
+                                                     1
+        Thus P1 (f ) is the cubical co-face functor δj,N .
+
+        If JT ′ = f (JT ) then there exists exactly one j ∈ {1, ..., N + 1} such that
+        f −1 (yj′ ) = ∅. Then for any object X in P (T ), yj′ will never be an element of
+        f (X). Using the fact that f is injective and identifying objects X in P (T )
+        with sequences of 0’s and 1’s via the isomorphism φT : P (T ) ∼     = 1N we see
+                         N     N +1
+        that P1 (f ) : 1 → 1        is given on objects by
+                   P1 (f )(s1 , ..., sN ) = (s1 , ...., sj−1 , 0, sj , ..., sN )
+        and on morphisms λ = (λ1 , ..., λN ) : (s1 , ..., sN ) → (s′1 , ..., s′N ) by
+                      P1 (f )(λ) = (λ1 , ..., λj−1 , id0 , λj , ..., λN ).
+                                                                0
+        It follows that P1 (f ) is the cubical co-face functor δj,N .
+                          ′
+    (2) Let f : T → T be of type (ii) and write {y1 , ..., yN } = VT − JT where
+                                   ′
+        yi  yi+1 and {y1′ , ..., yN                            ′     ′
+                                     −1 } = VT ′ − JT ′ where yi  yi+1 . There exists
+        v ∈ VT ′ such that f (v ) = {v, w} for some v, w ∈ VT and |f −1 (x′ )| = 1
+         ′                     −1    ′
+
+        for all x′ ∈ VT ′ − {v ′ }. Note that v and w are consecutive vertices in the
+        p-th bead of T . We have two cases: either v ′ ∈ VT ′ − JT ′ or v ′ ∈ JT ′ .
+
+        If v ′ ∈ VT ′ − JT ′ , then v, w ∈ VT − JT so we may write v = yj and w = yj+1
+        for some j ∈ {1, ..., N − 1}. Hence, for any object X of P (T ) we have that if
+        X ∩ {yj , yj+1 } 6= ∅ then v ′ ∈ f (X) and if X ∩ {yj , yj+1 } = ∅ then v ′ 6∈ f (X).
+        By identifying objects X in P (T ) with sequences of 0’s and 1’s via the iso-
+        morphism φT : P (T ) ∼      = 1N we see that P1 (f ) : 1N → 1N −1 is given on
+        objects by
+           P1 (f )(s1 , ..., sN ) = (s1 , ....sj−1 , max(sj , sj+1 ), sj+2 , ..., sN )
+        and on morphisms λ = (λ1 , ..., λN ) : (s1 , ..., sN ) → (s′1 , ..., s′N ) by
+                   P1 (f )(λ) = (λ1 , ..., λj−1 , σj,j+1 , λj+2 , ..., λN ),
+        where σj,j+1 is the unique morphism max(sj , sj+1 ) → max(s′j , s′j+1 ) in the
+        category 1. It follows that P1 (f ) is the cubical co-connection functor γj,N .
+10                      MANUEL RIVERA AND MAHMOUD ZEINALIAN
+
+
+
+
+         If v ′ ∈ JT ′ , we may assume without loss of generality that w ∈ JT and
+         v = yj ∈ VT − JT for some j ∈ {1, ..., N }. Let X be any object of P (T ).
+         Every element of X − {yj } corresponds to a unique element in f (X) via
+         P (f ) (since f is of type (ii)) and if yj ∈ X then P (f ) sends yj to the joint
+         v ′ ∈ f (X). By identifying objects X in P (T ) with sequences of 0’s and 1’s
+         via the isomorphism φ : P (T ) ∼ = 1N we see that P1 (f ) : 1N → 1N −1 is given
+         on objects by
+                    P1 (f )(s1 , ..., sN ) = (s1 , ..., sj−1 , sj+1 , ..., sN )
+         and on morphisms λ = (λ1 , ..., λN ) : (s1 , ..., sN ) → (s′1 , ..., s′N ) by
+                        P1 (f )(λ) = (λ1 , ..., λi−1 , λi+1 , ..., λN ).
+         It follows that P1 (f ) is the cubical co-degeneracy functor εj,N .
+     (3) If f is of type (iii) then |VT | = |VT ′ | + 1 and the injectivity of f only fails
+         when it collapses two joints (the endpoints of the p-th bead ∆1 ) to a joint in
+         T ′ . Under the isomorphism φT : P (T ) ∼   = 1N this collapse does not have any
+         effect since given an object X of P (T ) the entries in the string φT (X) of 0’s
+         and 1’s only indicate which non-joint vertices of T are in X. It follows that
+         P1 (f ) : 1N → 1N is the identity functor.
+                                                                                         
+Remark 4.3. Consider two morphisms of necklaces f : U → T and g : V → T .
+If f and g are both of type (i) and f 6= g then P1 (f ) 6= P1 (g). If f and g are
+of both of type (ii) and f 6= g we may have P1 (f ) = P1 (g). For example, let
+U = W ∨ ∆m+1 ∨ ∆n ∨ W ′ , V = W ∨ ∆m ∨ ∆n+1 ∨ W ′ , T = W ∨ ∆m ∨ ∆n ∨ W ′ , for
+any two necklaces W and W ′ . Consider the maps f = idW ∨ sm+1 ∨ id∆n ∨ idW ′ and
+g = idW ∨ id∆m ∨ s1 ∨ idW ′ , where sm+1 : ∆m+1 → ∆m and s1 : ∆n+1 → ∆n are
+the last and first (simplicial) codegeneracy morphisms respectively. It follows that
+P1 (f ) = P1 (g). The identification of these two morphisms after applying P1 should
+be compared with the identification in the colimit defining the monoidal structure of
+the category of cubical sets with connections discussed in the next section. Finally,
+if f and g are of type (iii), then we always have P1 (f ) = P1 (g).
+Corollary 4.4. The functor P1 : N ec → Cat factors as a composition N ec → c ֒→
+Cat.
+Proof. For any object T in N ec, P1 (T ) = 1N is an object of c and, by Proposition
+4.2, for any morphism f in N ec, P1 (f ) is a morphism in c .                     
+   Hence, we may consider P1 as a functor from N ec to c . Finally, we define a
+functor from the category of necklaces to the category of cubical sets as follows.
+Definition 4.5. Define the functor Cc : N ec → Setc to be the composition of
+functors Cc := Y ◦ P1 where Y : c → HomCat ((c )op , Set) = Setc is the Yoneda
+embedding.
+  Note that for any T in N ec, Cc (T ) is the standard cube with connections N
+                                                                               c
+where N = |VT − JT |.
+Remark 4.6. All non-degenerate cells of Cc (T ) can be realized by injective maps of
+necklaces T ′ → T . More precisely, for every non-degenerate cell σ ∈ Cc (T )n there
+        CUBICAL RIGIDIFICATION, COBAR CONSTRUCTION, BASED LOOP SPACE                  11
+
+
+is a necklace Tσ , with |VTσ − JTσ | = n together with an injective map of necklaces
+ισ : Tσ → T such that the induced map of cubical sets with connections
+                                           C (ισ )
+                         nc ∼              c
+                             = Cc (Tσ ) −−−−−→ Cc (T )
+corresponds to the cell σ. Notice Tσ is not unique, since any other Tσ′ for which there
+is a map Tσ′ → Tσ of type (iii) also works.
+
+         5. The cubical rigidification functor Cc : Set∆ → Catc
+   The goal of this section is to show that the functor C : Set∆ → Cat∆ defined by
+Lurie factors naturally through categories enriched over cubical sets with connections
+via a functor Cc : Set∆ → Catc . More precisely, we construct functors Cc :
+Set∆ → Catc and T : Catc → Cat∆ such that T ◦ Cc is naturally isomorphic to
+C.
+Definition 5.1. For any simplicial set S we define a category Cc (S) enriched over
+cubical sets with connections. Define the objects of Cc (S) to be the vertices of S,
+i.e. the elements of S0 . For any x, y ∈ S0 define
+                     Cc (S)(x, y) :=        colim         Cc (T )
+                                        T →S∈(N ec↓S)x,y
+
+where (N ec ↓ S)x,y is the category whose objects are morphisms f : T → S for some
+T ∈ N ec such that f (αT ) = x and f (ωT ) = y. For any x, y, z ∈ S0 the composition
+law
+                  Cc (S)(y, z) ⊗ Cc (S)(x, y) → Cc (S)(x, z)
+is induced as follows. Note that given T → S ∈ (N ec ↓ S)x,y and U → S ∈ (N ec ↓
+S)y,z , we obtain T ∨ U → S ∈ (N ec ↓ S)x,z . Then the composition
+Cc (U ) ⊗ Cc (T ) → Cc ((T ∨ U )(αU , ωU )) ⊗ Cc ((T ∨ U )(αT , ωT )) → Cc (T ∨ U )
+of morphisms of cubical sets with connections induces the desired composition law
+after taking colimits. Recall that (T ∨ U )(αU , ωU ) denotes the unique subnecklace
+of T ∨ U with joints JT ∨U (αU , ωU ) and vertices VT ∨U (αU , ωU ). It follows from
+Remark 4.3 that the above composition passes to the colimit and yields a well defined
+composition rule. Finally, it is clear that Cc (S) is functorial in S.
+Remark 5.2. The set of n-cells in Cc (S)(x, y) is
+                             G                    
+                                        Cc (T )n / ∼
+                          (T →S)∈(N ec↓S)x,y
+
+where the equivalence relation is generated by (t : T → S, σ) ∼ (t′ : T ′ → S, σ ′ ) if
+there is a map of necklaces f : T → T ′ such that t = t′ ◦ f and Cc (f )(σ) = σ ′ .
+Here t : T → S and t′ : T ′ → S are objects in (N ec ↓ S)x,y , and σ and σ ′ are n-cells
+in Cc (T ) and Cc (T ′ ), respectively. Any non-degenerate n-cell [t : T → S, σ] ∈
+Cc (S)(x, y)n may be represented by a pair (r : R → S, σR ) where
+     • R is a necklace with |VR − JR | = n such that there are no (u : U → S) ∈
+       (N ec ↓ S)x,y with |VU − JU | = n − 1 and f : R → U satisfying r = u ◦ f , and
+     • σR ∈ Cc (R)n is the unique non-degenerate n-cell in Cc (R).
+12                    MANUEL RIVERA AND MAHMOUD ZEINALIAN
+
+
+In fact, one can let R = Tσ and r = t ◦ ισ as in Remark 4.6. These representatives
+are not unique since we may have another representative (r′ : R′ → S, σR′ ) if there
+is a morphism of necklaces h : R → R′ of type (iii) such that r′ ◦ h = r. We write
+[r : R → S] for the equivalence class of the non-degenerate n-cell in Cc (S)(x, y)
+represented by (r : R → S, σR ). Let v be the j-th vertex in VR − JR . The face map
+∂j1 : Cc (S)(x, y)n → Cc (S)(x, y)n−1 is given by ∂j1 [r : R → S] = [∂j1 r : Rv → S]
+where Rv is the subnecklace of R spanned by vertices VR − {v} and ∂j1 r is the
+restriction of r to Rv . The face map ∂j0 : Cc (S)(x, y)n → Cc (S)(x, y)n−1 is given
+by ∂j0 [r : R → S] = [∂j0 r : R(αR , v) ∨ R(v, ωR ) → S] where ∂j0 r is the restriction of r
+to R(αR , v)∨R(v, ωR ). Of course [∂j1 r : Rv → S] and [∂j0 r : R(αR , v)∨R(v, ωR ) → S]
+may be degenerate cells in Cc (S)(x, y)n−1 even if [r : R → S] is non-degenerate.
+
+    Let us recall Lurie’s construction of C : Set∆ → Cat∆ . Given integers 0 ≤ i ≤ j
+denote by Pi,j the category whose objects are subsets of the set {i, i + 1, ..., j} con-
+taining both i and j and morphisms are inclusions of sets. We have an isomorphism
+                   = 1j−i−1 if i < j and Pi,i ∼
+of categories Pi,j ∼                             = 10 . For each integer n ≥ 0 define
+                            n
+a simplicial category C(∆ ) whose objects are the elements of the set {0, ..., n} and
+for any two objects i and j such that i ≤ j, C(∆n )(i, j) is the simplicial set N (Pi,j ),
+where N : Cat → Set∆ is the nerve functor. If j < i, C(∆n )(i, j) is defined to be
+empty. The composition law in the simplicial category C(∆n ) is induced by the map
+of categories Pj,k × Pi,k → Pi,k given by union of sets. The construction of C(∆n )
+is functorial with respect to simplicial maps between standard simplices. Then the
+functor C : Set∆ → Cat∆ is defined by C(S) := colim∆n →S C(∆n ).
+
+   C is defined as a colimit in the category of simplicial categories. Dugger and
+Spivak computed in [DS11] the mapping spaces of C explicitly via necklaces. More
+precisely, Proposition 4.3 of [DS11] states that there is an isomorphism of simplicial
+sets
+
+                        colim         [C(T )(αT , ωT )] ∼
+                                                        = C(S)(x, y).
+                   T →S∈(N ec↓S)x,y
+
+
+We defined Cc having this formula in mind. We do it this way, as opposed to first
+defining Cc on standard simplices and then extending as a left Kan extension, to
+emphasize that maps of necklaces give rise to maps of cubical sets with connections
+and the relationship of this fact with Adams’ cobar construction, as we will explain
+later on. The mapping spaces of the functor Cc are cubical sets with connections
+constructed by applying the Yoneda embedding to the category P1 (T ) associated
+to a necklace T and then taking a colimit, while the mapping spaces in C are sim-
+plicial sets obtained by applying the nerve functor to P1 (T ) and then taking a colimit.
+
+   Recall we have a triangulation functor | · | : Setc → Set∆ defined on a cubical
+set with connections K by |K| := colimnc →K N (1n ) ∼  = colimnc →K (∆1 )×n . Define
+a functor T : Catc → Cat∆ as follows. Given a category K enriched over Setc
+define T(K) to be the simplicial category whose objects are the objects of K and
+whose mapping spaces are given by |K(x, y)| for any objects x and y in K. We have
+a composition law on T(K) induced by applying the functor | · | to the composition
+law in K and using the fact that for cubical sets with connections K and K ′ we have
+a natural isomorphism |K ⊗ K ′ | ∼= |K| × |K ′ |. In fact, since colimits commute we
+        CUBICAL RIGIDIFICATION, COBAR CONSTRUCTION, BASED LOOP SPACE                                13
+
+
+have the following isomorphisms of simplicial sets
+|K ⊗ K ′ | ∼
+           = | n colim          n+m
+                                 c   |∼
+                                      =          colim         |n+m
+                                                                 c   |∼
+                                                                      =       colim         (∆1 )×n+m
+              c →K,c →K ′
+                     m                       n     m
+                                              c →K,c →K
+                                                         ′                 n     m
+                                                                            c →K,c →K
+                                                                                       ′
+
+ ∼
+ =       colim       (∆1 )×n × (∆1 )×m ∼
+                                       = colim (∆1 )×n × colim   (∆1 )×m ∼
+                                                                         = |K| × |K ′ |.
+     n     m    ′                        n     c →K     m    ′    c →K
+      c →K,c →K
+
+
+Proposition 5.3. The functor C : Set∆ → Cat∆ is naturally isomorphic to the
+composition of functors
+                                      C
+                                      c               T
+                               Set∆ −−→       → Cat∆ .
+                                        Catc −
+Proof. Let Y (c ) ↓ N                                                       n
+                         c be the category whose objects are morphisms c → c of
+                                                                                     N
+
+cubical sets with connections and whose morphisms are given by the corresponding
+commutative triangles. Note |N      c | is the colimit in simplicial sets of the functor
+                                                                      n ∼     1 ×n
+Y (c ) ↓ N                                        n     N
+           c → Set∆ that sends an object (c → c ) to N (1 ) = (∆ )                and a
+                           N
+morphism in Y (c ) ↓ c to the corresponding induced morphism between nerves.
+The identity morphism N             N                                     N
+                             c → c is a terminal object in Y (c ) ↓ c . Therefore,
+   N                        n
+|c | = colimnc →N c
+                       N (1 ) is given by the value of the functor on the identity mor-
+phism N c →    N
+                 c , so |N           N
+                           c | = N (1 ).
+
+
+  Let S be a simplicial set. The objects of the simplicial categories T(Cc (S)) and
+C(S) are the same, i.e. the elements of S0 . Since the triangulation functor | · |
+commutes with colimits, we have the following natural isomorphisms
+  (T(Cc (S)))(x, y) ∼
+                     =           colim         |Cc (T )| ∼
+                                                          =        colim         N (1|VT −JT | ).
+                           T →S∈(N ec↓S)x,y                   T →S∈(N ec↓S)x,y
+
+Moreover, by Proposition 4.3 of [DS11] it follows that we have natural isomorphisms
+          colim         N (1|VT −JT | ) ∼
+                                        =        colim         [C(T )(α, ω)] ∼
+                                                                             = C(S)(x, y).
+     T →S∈(N ec↓S)x,y                       T →S∈(N ec↓S)x,y
+
+Hence, we have an isomorphism of simplicial categories T(Cc (S)) ∼ = C(S) which is
+functorial on S. It follows that T ◦ Cc and C are naturally isomorphic functors. 
+
+     6. The left adjoint Λ : Set∆ → dgCatk of the DG nerve functor
+   In section 1.3.1 of [Lur11] Lurie defines a functor Ndg : dgCatk → Set∆ , called
+the dg nerve, which is weakly equivalent to the left adjoint of the composite functor
+                                         C     ∆     Q
+                                      → Cat∆ −−→
+                             Γ : Set∆ −          dgCatk
+where Q∆ is the functor obtained by applying the normalized chains functor Q∆ :
+Set∆ → Chk on the mapping spaces. In this section we prove that the composite
+functor
+                                      C
+                                      c              Q   c
+                           Λ : Set∆ −−→ Catc −−−→ dgCatk ,
+where Qc is the functor obtained by applying the normalized chains functor Qc :
+Setc → Chk on the mapping spaces, is left adjoint to Ndg .
+
+  Recall Lurie’s definition of Ndg . Let C be a dg category. For each n ≥ 0, define
+Ndg (C)n to be the set of all ordered pairs of sets ({Xi }0≤i≤n , {fI }), such that:
+     (1) X0 , X1 , ..., Xn are objects of the dg category C
+14                     MANUEL RIVERA AND MAHMOUD ZEINALIAN
+
+
+     (2) I is a subset I = {i− < im < im−1 < ... < i1 < i+ } ⊆ [n] with m ≥ 0 and fI
+         is an element of C(Xi− , Xi+ )m satisfying
+                    X
+             dfI =       (−1)j (fI−{ij } − fij <...<i1 <i+ ◦ fi− <im <...<ij ).
+                   1≤j≤m
+
+The structure maps in Ndg (C) are defined as follows. If α : [m] → [n] is a nonde-
+creasing function, then the induced map Ndg (C)n → Ndg (C)m is given by
+                   ({Xi }0≤1≤n , {fI }) 7→ ({Xα(j) }0≤j≤m , {gJ }),
+where gJ = fα(J) if α|J is injective, gJ = idXi if J = {j, j ′ } with α(j) = i = α(j ′ ),
+and gJ = 0 otherwise.
+Theorem 6.1. The functor Λ : Set∆ → dgCatk is left adjoint to Ndg : dgCatk →
+Set∆ .
+Proof. First, we show that for any standard simplex ∆n and any dg category C there
+is bijection
+                  θn,C : dgCatk (Λ(∆n ), C) ∼
+                                            = Set∆ (∆n , Ndg (C))
+which is functorial with respect to morphisms in the category ∆. Given a dg functor
+F : Λ(∆n ) → C we construct an n-simplex
+                              θn,C (F ) = ({X0 , ..., Xn }, {fI })
+in Ndg (C)n . The objects of Λ(∆n ) are the integers 0, 1, ..., n so we let Xi = F (i)
+for i = 0, 1, ..., n. For every subset I = {i− < i1 < ... < im < i+ } ⊆ [n] define
+σI to be the generator of the chain complex Λ(∆n )(i− , i+ ) = Qc (Cc (∆n )(i− , i+ ))
+represented by the non-degenerate element of (Cc (∆n )(i− , i+ ))m which is the one
+bead sub-necklace inside ∆n consisting of the (m + 1)-simplex with i− as first vertex,
+i+ as last vertex, and i1 , ..., im as non-joint vertices, in other words, σI is represented
+by the (m+1)-simplex inside ∆n spanned by vertices i− , i1 , ..., im , i+ . It follows from
+Remark 3.2 that
+       Xm                             Xm
+dσI =      (−1)j (∂j1 σI − ∂j0 σI ) =    (−1)j (σI−{ij } − σij <...<i1 <i+ ◦ σi− <im <...<ij ).
+       j=1                           j=1
+
+Define fI = F (σI ) : Xi− → Xi+ . Since the dg functor F commutes with differentials
+at the level of mapping spaces, fI satisfies property (2) in the definition of the
+dg nerve functor. The functoriality of θn,C with respect to simplicial maps between
+standard simplices follows from Proposition 4.2. Finally, since the functor Λ preserves
+colimits, θn,C induces a functorial bijection
+                       dgCatk (Λ(S), C) =∼ Set∆ (S, Ndg (C))
+for any simplicial set S and dg category C.                                                 
+Remark 6.2. Let S be a simplicial set and x, y ∈ S0 . A generator ξ of degree n
+in the chain complex Λ(S)(x, y) is an equivalence class which may be represented
+by a non-degenerate n-cell σ in the cubical set with connections Cc (S)(x, y). Since
+Cc (S)(x, y) is defined as a colimit, the non-degenerate n-cell σ is itself an equivalence
+class [r : ∆n1 ∨ ... ∨ ∆nk → S], where (r : ∆n1 ∨ ... ∨ ∆nk → S) ∈ (N ec ↓ S)x,y ,
+n1 +...+nk −k = n and such that there is no (u : ∆m1 ∨...∨∆ml → S) ∈ (N ec ↓ S)x,y
+with m1 + ... + ml − l < n together with a map of necklaces
+                       f : ∆n1 ∨ ... ∨ ∆nk → ∆m1 ∨ ... ∨ ∆ml
+       CUBICAL RIGIDIFICATION, COBAR CONSTRUCTION, BASED LOOP SPACE                  15
+
+
+satisfying r = u ◦ f . Moreover, any
+                s : ∆n1 ∨ ... ∨ ∆ni ∨ ∆1 ∨ ∆ni+1 ∨ ... ∨ ∆nk → S
+satisfying r◦π = s, where π : ∆n1 ∨...∨∆ni ∨∆1 ∨∆ni+1 ∨...∨∆nk → ∆n1 ∨...∨∆nk is
+the map of simplicial sets which collapses the (i + 1)-th bead in the domain necklace
+to a point, also represents the equivalence class σ. This follows essentially from
+Proposition 4.2 (3).
+
+               7. Rigidification and the cobar construction
+   In this section, we relate the functor Cc : Set0∆ → Catc to the cobar functor
+Ω : dgCoalgk0 → dgAlgk . More precisely, we prove that ΩQ∆ (S), the cobar con-
+struction on the dg coalgebra of normalized chains on a simplicial set S with one
+vertex x, is isomorphic as a dga to Λ(S)(x, x), where Λ is the functor obtained by
+applying the normalized cubical chains functor on the mapping spaces of Cc , or
+naturally isomorphically, the left adjoint to the dg nerve functor, as described in the
+previous section. Then we deduce a relationship between C : Set0∆ → Cat∆ and
+Ω : dgCoalgk0 → dgAlgk : we show ΩQ∆ (S) is naturally weakly equivalent (quasi-
+isomorphic) as a dga to Γ(S)(x, x), where Γ : Set∆ → dgCat is the functor obtained
+by applying normalized chains to the mapping spaces of C.
+
+     Let k be a fixed commutative ring. We may consider k as a graded k-module
+concentrated on degree 0. A graded coassociative coalgebra (C, ∆) over k is counital
+if it is equipped with a degree 0 map ǫ : C → k, called the counit, such that
+(ǫ ⊗ id) ◦ ∆ = id = (id ⊗ ǫ) ◦ ∆.
+     We say a differential graded coassociative coalgebra (dg coalgebra, for short)
+(C, ∂, ∆) over a commutative ring k is connected if C0 ∼   = k. Given a connected dg
+coalgebra (C, ∂, ∆) which is free as a k-module in each degree, the cobar construc-
+tion of C is the differential graded associative algebra (ΩC, D) defined as follows.
+Consider the graded k-module sC where C i = Ci for i > 0 and C 0 = 0 and s is the
+shift by −1,
+          P i.e.  (sC)i = C i+1 . Let ∆ = Id ⊗ 1 + 1 ⊗ Id + ∆′ and for any c ∈ C write
+   ′
+∆ (c) =       ′
+             c ⊗ c′′ . The underlying algebra of the cobar construction is the tensor
+algebra
+               ΩC = T sC = k ⊕ sC ⊕ (sC ⊗ sC) ⊕ (sC ⊗ sC ⊗ sC) ⊕ ...
+                                                                           ′
+and the differential D is defined by extending D(sc) = −s∂c+ (−1)deg c sc′ ⊗sc′′ as
+                                                                P
+a derivation to all of ΩC. This construction yields a functor Ω : dgCoalgk0 → dgAlgk
+where dgAlgk is the category of augmented dg algebras over k.
+
+  For any simplicial set S, the chain complex Q′∆ (S) of unnormalized chains over k
+has a natural coproduct ∆ : Q′∆ (S) → Q′∆ (S) ⊗ Q′∆ (S) given by
+                                   M
+                          ∆(x) =        f p (x) ⊗ lq (x)
+                                   p+q=n
+                               p
+for any x ∈ Q∆ (S)n , where f denotes the front p-face map (induced by the map
+[p] → [p + q], i 7→ i) and lq is the last q-face map (induced by the map [q] → [p + q],
+i 7→ i + p). This coproduct is known as the Alexander-Whitney diagonal map.
+Moreover, this dg coalgebra structure passes to the normalized chain complex Q∆ (S).
+Thus, we may consider Q∆ as a functor Q∆ : Set∆ → dgCoalgk . In particular,
+16                    MANUEL RIVERA AND MAHMOUD ZEINALIAN
+
+
+Q∆ (S) is a dg coalgebra which is free as a k-module in each degree. If S is 0-
+reduced, i.e. S0 = {x}, then Q∆ (S) is counital and connected with counit map
+                                                       ∼
+                                                       =
+given by the composition Q∆ (S) ։ Q∆ (S)0 = k[x] −     → k. From now on all of the
+coalgebras in this article will be assumed to be counital.
+Theorem 7.1. Let S be a 0-reduced simplicial set with S0 = {x}. There is an
+isomorphism of differential graded algebras Λ(S)(x, x) ∼
+                                                       = ΩQ∆ (S).
+Proof. For each integer n ≥L0 the boundary map ∂ : Q′∆ (S)n → Q′∆ (S)n−1 and the
+coproduct ∆ : Q′∆ (S)n → p+q=n Q′∆ (S)p ⊗ Q′∆ (S)q can be written as sums ∂ =
+Pn         i
+                         Pn
+   i=0 (−1) ∂i and ∆ =     i=0 ∆i as usual. In particular, for σ ∈ Sn , ∆0 (σ) = minσ⊗σ
+and ∆n σ = σ ⊗ maxσ where minσ and maxσ      Pn−1denote   the first andPlast vertices of σ,
+                                                                         n−1
+respectively. The truncated maps ∂ ′ = i=1        (−1)i ∂i and ∆′ = i=1      (−1)i ∆i also
+                                                                      ′
+define a differential graded coassociative coalgebra structure on Q∆ (S). Consider the
+dga ΩQ′∆ (S) = Ω(Q′∆ (S), ∂ ′ , ∆′ ). First, we show Λ(S)(x, x) = Qc (Cc (S)(x, x)) ∼  =
+ΩQ′∆ (S)/ ∼ for some equivalence relation ∼ and then we construct an isomorphism
+                             ΩQ′ (S)/ ∼ =    ∼ ΩQ∆ (S).
+                                  ∆
+
+The dga ΩQ′∆ (S) has as underlying complex the tensor algebra T sQ′∆(S) together
+                   ′
+with differential DΩ = ∂ ′ + ∆′ extended as a derivation to all of T sQ′∆ (S). We
+denote a monomial sσ1 ⊗ ... ⊗ sσk ∈ T sQ′∆(S) by [σ1 |...|σk ]. Let s0 (x) ∈ Q′∆ (S)1 be
+the generator corresponding to the degenerate 1-simplex at x. We take a quotient of
+T sQ′∆(S) by the equivalence relation generated by
+                        [σ1 |...|σk ] ∼ [σ1 |...|σi−1 |σi+1 |...|σk ]
+if for some 1 ≤ i ≤ k we have σi = s0 (x) (in particular [σ1 ] ∼ 1k if σ1 = s0 (x)); and
+                                      [σ1 |...|σk ] ∼ 0
+if σi ∈ Q′∆ (S)ni is a degenerate simplex with ni > 1 for some 1 ≤ i ≤ k.      The first
+relation corresponds to the identification in the colimit defining Cc (S)(x, x) arising
+from Remark 4.6; the second relation corresponds to modding out by degenerate
+chains in the definition of the normalized chain complex Qc (Cc (S)(x, x)). Both
+                  ′
+the differential DΩ and the algebra structure of T sQ′∆(S) pass to the quotient
+                                      T sQ′∆(S)/ ∼ .
+It is clear that we have an isomorphism of dga’s
+                                          ∼ ΩQ′ (S)/ ∼
+                        Q (C (S)(x, x)) =
+                            c     c                       ∆
+
+since necklaces in S correspond to monomials of generators in Q′∆ (S).
+
+     We define an isomorphism of dga’s
+                           ϕ̃ : ΩQ′∆ (S)/ ∼ → ΩQ∆ (S).
+Given σ ∈ Q′∆ (S) denote by σ the equivalence class of σ in Q∆ (S). First define
+ϕ[σ] = [σ] if degσ > 1, ϕ[σ] = σ + 1k if degσ = 1, and ϕ(1k ) = 1k . Extend ϕ
+as an algebra map to obtain a map ϕ : ΩQ′∆ (S) → ΩQ∆ (S). It follows by a short
+computation that the map ϕ is a chain map. Moreover, ϕ induces a map of dga’s
+ϕ̃ : ΩQ′∆ (S)/ ∼ → ΩQ∆ (S). The map ϕ̃ is an isomorphism of dga’s, in     fact,
+                                   ′
+                                                                             
+the inverse map ψ : ΩQ ∆
+                       (S) → ΩQ ∆ (S)/ ∼  is given by
+                                                       defining ψ[σ] =  [σ] if
+degσ > 1, ψ[σ] = [σ] − 1k if degσ = 1, and ψ(1k ) = 1k and then extending ψ
+         CUBICAL RIGIDIFICATION, COBAR CONSTRUCTION, BASED LOOP SPACE                             17
+
+
+as an algebra map, where [σ] denotes the equivalence class of [σ] ∈ ΩQ′∆ in the
+                         
+
+quotient ΩQ′∆ (S)/ ∼.                                                        
+
+  We now relate the dga’s ΩQ∆ (S) and Γ(S)(x, x). We will use the following lemma
+which follows from an acyclic models argument.
+Lemma 7.2. For any cubical set with connections K the chain complex Q∆ (|K|) is
+naturally weakly equivalent to Qc (K), where |·| : Setc → Set∆ is the triangulation
+functor.
+Proof. This proposition follows from the Acyclic Models Theorem applied to the two
+functors
+                             Q∆ ◦ | · |, Qc : Setc → Chk .
+Define the collection of models in Setc to be M = {0c , 1c , ...}, where jc is the
+standard j-cube with connections. It is clear that both Q∆ ◦ | · | and Qc are acyclic
+on these models. Recall a functor F : C → Chk is free on M if there exist a collection
+{Mj }j∈J where each Mj is an object in M (possibly with repetitions, possibly not
+including all of the objects in M) together with elements mj ∈ F (Mj ) such that for
+any object X of C we have that {F (f )(mj ) ∈ F (X)|j ∈ J, (f : Mj → X) ∈ C(Mi , X)}
+forms a basis for F (X). Clearly Qc is free on M since we can take Mj = jc , J =
+{0, 1, 2, ..., }, and define mj ∈ Qc (Mj ) = Qc (jc ) to be the generator correspond-
+ing to the unique non-degenerate element in (jc )j (i.e. mj is the top non-degenerate
+cell of jc ). Note that the simplicial set |jc | ∼           = (∆1 )×j has j! non-degenerate j-
+                j     j
+simplices σ1 , ..., σj! ∈ |jc |j . Hence, Q∆ ◦ | · | is also free on M since we can take
+{M10 , M11 , M12 , M22 , ..., M1j , ..., Mj!j , M1j+1 , ...}j∈J where Mkj = jc , J = {0, 1, 2, ...},
+and mjk ∈ Q∆ (|Mkj |) the generator corresponding to the j-simplex σkj ∈ |jc |j .
+
+   We have a natural isomorphism of functors H0 (Q∆ ◦ | · |) ∼   = H0 (Qc ), in fact,
+for any K ∈ Setc there is a natural bijection between |K|0 and K0 and any two
+vertices x and y are connected by a sequence of 1-simplices in |K|1 if and only if
+they are connected by a sequence of 1-cubes in K1 . By the Acyclic Models Theorem
+there exist natural transformations φ : Q∆ ◦ | · | → Qc and ψ : Qc → Q∆ ◦ | · | such
+that each composition φ ◦ ψ and ψ ◦ φ is chain homotopic to the identity map. 
+
+   We use the above lemma to relate ΩQ∆ (S) and Γ(S)(x, x).
+Proposition 7.3. Let S be a 0-reduced simplicial set with S0 = {x}. The differential
+graded associative algebras ΩQ∆ (S) and Γ(S)(x, x) are naturally weakly equivalent.
+Proof. By Theorem 7.1 we have an isomorphism
+                     ΩQ∆ (S) ∼
+                             = Λ(S)(x, x) = Qc (Cc (S)(x, x)).
+By Lemma 7.2 and the fact that the triangulation functor and chains functor preserve
+the monoidal structures, it follows that the dga’s Qc (Cc (S)(x, x)) and Q∆ |Cc (S)(x, x)|
+are naturally weakly equivalent. Finally, note that we have isomorphisms
+ Q∆ |Cc (S)(x, x)| = Q∆ ((T ◦ Cc )(S)(x, x)) ∼
+                                               = Q∆ (C(S)(x, x)) = Γ(S)(x, x).
+                                                                                                  
+18                    MANUEL RIVERA AND MAHMOUD ZEINALIAN
+
+
+                        8. Properties of C : Set∆ → Cat∆
+    We recall several homotopy theoretic properties of the rigidification functor C :
+Set∆ → Cat∆ , in particular, its behavior with respect to Kan weak equivalences and
+its relationship with path spaces. These will be used in the final section of the article.
+
+   A map of simplicial sets f : S → S ′ is called a Kan weak equivalence if it is a weak
+equivalence in the Quillen model structure, namely, if f induces a weak homotopy
+equivalence of spaces |f | : |S| → |S ′ |. A map of simplicial sets f : S → S ′ is
+called a categorical equivalence if f induces a weak equivalence C(f ) : C(S) → C(S ′ )
+of simplicial categories in the Bergner model structure. Recall that a functor of
+simplicial categories F : C → C′ is called a weak equivalence of simplicial categories
+if
+      • F induces an essentially surjective functor at the level of homotopy cate-
+        gories, and
+      • for all x, y ∈ C, F : C(S)(x, y) → C′ (F (x), F (y)) is a Kan weak equivalence
+        of simplicial sets.
+   The Quillen model structure on Set∆ has Kan equivalences as weak equivalences
+and Kan complexes as fibrant objects. There is a different model structure on Set∆ ,
+the Joyal model structure, which has categorical equivalences as weak equivalences
+and quasi-categories as fibrant objects. Moreover, the Quillen model structure is a
+left Bousfield localization of the Joyal model structure. In particular, a categorical
+equivalence is always a Kan weak equivalence. The converse is not true in general, but
+a Kan weak equivalence between Kan complexes is always a categorical equivalence.
+This is Proposition 17.2.8 in [Rie14], which we record below.
+
+Proposition 8.1. If f : S → S ′ is a Kan weak equivalence between Kan complexes
+S and S ′ then C(f ) : C(S) → C(S ′ ) is a weak equivalence of simplicial categories.
+
+   A map f : C → C ′ of connected dg coalgebras is called a quasi-isomorphism if f
+induces an isomorphism of coalgebras after passing to homology. On the other hand,
+a map f : C → C ′ of connected dg coalgebras is called an Ω-quasi-isomorphism if
+f induces a quasi-isomorphism of dga’s Ωf : ΩC → ΩC ′ . An Ω-quasi-isomorphism
+between connected dg coalgebras is always a quasi-isomorphism. The converse is not
+true in general, namely, a quasi-isomorphism between connected dg coalgebras might
+not be an Ω-quasi-isomorphism. However, if C and C ′ are connected dg coalgebras
+which are simply connected (i.e. C1 = 0 = C1′ ) then a quasi-isomorphism f : C → C ′
+is an Ω-quasi-isomorphism. This follows by comparing Eilenberg-Moore spectral se-
+quences. There are model structures of the category of connected dg coalgebras
+having each of these two notions as the weak equivalences, but we do not need these
+for the purposes of this paper.
+
+   Let Set0∆ be the full subcategory of the category Set∆ of simplicial sets whose
+objects are 0-reduced simplicial sets. Let dgCoalgk0 be the full subcategory of the
+category dgCoalgk of dg coalgebras whose objects are connected dg coalgebras. The
+normalized chains functor restricts to a functor Q∆ : Set0∆ → dgCoalgk0 .
+
+Proposition 8.2. The functor Q∆ : Set0∆ → dgCoalgk0 sends Kan weak equivalences
+to quasi-isomorphisms and categorical equivalences to Ω-quasi-isomorphisms.
+        CUBICAL RIGIDIFICATION, COBAR CONSTRUCTION, BASED LOOP SPACE                    19
+
+
+Proof. The proof of the first part of the proposition is well known. For the second sup-
+pose f : S → S ′ is a categorical equivalence and S0 = {x}, S0′ = {x′ }. Then we have
+an induced Kan weak equivalence of simplicial sets C(f ) : C(S)(x, x) → C(S)(x′ , x′ ).
+This induces a dga quasi-isomorphism Q∆ C(f ) : Q∆ (C(S)(x, x)) → Q∆ (C(S)(x′ , x′ )).
+The result follows since the dga’s Q∆ (C(S)(x, x)) and Q∆ (C(S)(x′ , x′ )) are naturally
+weakly equivalent to the dga’s ΩQ∆ (S) and ΩQ∆ (S ′ ), respectively, by Proposition
+7.3.                                                                                  
+   For any pointed topological space (X, b) denote by Sing(X, b) the sub-simplicial
+set of Sing(X) whose n-simplices are the continuous maps |∆n | → X that take all
+                                                         0             0
+vertices of |∆n | to b. Define a new functor QK                                K
+                                                ∆ : Set∆ → dgCoalgk by Q∆ (S) :=
+Q∆ (Sing(|S|, x)), where S0 = {x} and Sing(|S|, x) is the Kan complex of singular
+simplices |∆n | → |S| sending all vertices of |∆n | to x ∈ |S|. In general, the functor
+Q∆ does not send Kan weak equivalences of simplicial sets to Ω-quasi-isomorphisms,
+but QK ∆ does.
+                                         0            0
+Proposition 8.3. The functor QK   ∆ : Set∆ → dgCoalgk sends Kan weak equivalences
+of simplicial sets to Ω-quasi-isomorphisms of dg coalgebras.
+Proof. Let S, S ′ ∈ Set0∆ with S0 = {x} and S0′ = {x′ }. If f : S → S ′ is a Kan
+weak equivalence then |f | : (|S|, x) → (|S ′ |, x′ ) is a homotopy equivalence of pointed
+spaces. The functor (X, b) 7→ Sing(X, b) from the category of pointed spaces to
+Set0∆ sends homotopy equivalences of pointed spaces to Kan weak equivalences of
+0-reduced Kan complexes. Thus Sing(|f |) : Sing(|S|, x) → Sing(|S ′ |, x′ ) is a Kan
+weak equivalence. It follows from Propositions 8.1 and 8.2 that Q∆ (Sing(|f |)) :
+Q∆ (Sing(|S|, x)) → Q∆ (Sing(|S ′ |, x′ )) is an Ω-quasi-isomorphism.                    
+   We now explain the relationship between mapping spaces of C and different kinds
+of spaces of paths in a path connected topological space. This relationship is deduced
+from the homotopy theoretic properties of C as studied in Section 2.2 of [Lur09] and
+in [DS211] using different methods.
+
+   For any simplicial category C define the simplicial nerve N∆ (C) to be the simplicial
+set whose set of n-simplices is given by
+                        (N∆ (C))n = HomCat∆ (C(∆n ), C).
+It follows that N∆ : Cat∆ → Set∆ is the right adjoint of C : Set∆ → Cat∆ . If
+C is a topological category, then the topological nerve NT op (C) is defined to be the
+simplicial nerve of the simplicial category Sing(C) obtained by applying Sing to each
+morphism space of C. As its well known, for any topological monoid G, |NT op (G)|
+is a model for the classifying space BG.
+
+   In Section 2.2 of [Lur09], Lurie shows that the pair of adjoint functors (C, N∆ )
+defines a Quillen equivalence between model categories Set∆ with the Joyal model
+structure and Cat∆ with the Bergner model structure. In particular, for any fibrant
+simplicial category C (a simplicial category whose mapping spaces are Kan com-
+plexes) the counit map C(N∆ (C)) → C is a weak equivalence of simplicial categories.
+This also follows from Theorem 1.5 of [DS211].
+
+   Let X be a path connected topological space and let x, y ∈ X. Define the space
+                                             M
+of Moore paths in X between x and y to be Px,y X = {(γ, r)|γ : [0, ∞) → X, γ(0) =
+20                     MANUEL RIVERA AND MAHMOUD ZEINALIAN
+
+
+x, γ(s) = y for r ≤ s, r ∈ [0, ∞)} topologized as a subset of Map([0, ∞), X) × [0, ∞),
+where Map([0, ∞), X) is equipped with the compact-open topology. Define a functor
+                                   P : T op → CatT op
+from the category of topological spaces to the category of topological categories as
+follows. For any X ∈ T op the objects of P(X) are the points of X. For any x, y ∈ X,
+                                                M
+define the space of morphisms P(X)(x, y) := Px,y  X with composition rule induced
+by concatenation of paths. We call P : T op → CatT op the path category functor.
+
+   The functor C : Set∆ → Cat∆ is a simplicial model for the path category functor
+as shown in Proposition 8.4 below. Denote by Sing(PX) the simplicial category
+obtained by applying Sing to the morphism spaces of the topological category PX.
+Proposition 8.4. Let X be a path connected topological space. The simplicial cate-
+gories C(Sing(X)) and Sing(PX) are weakly equivalent.
+Proof. Choose b ∈ X. The topological category PX is weakly equivalent to ΩX, the
+topological category with a single object b and as morphism space ΩX(b, b) = ΩM   b X
+the space of based Moore loops at b with composition law given by concatenation
+of loops. A weak equivalence PX → ΩX of topological categories is given by fixing
+a collection of paths O = {γx }x∈X where γx is a path from b to x. More precisely,
+we have a functor FO : PX → ΩX given on objects by sending all objects of PX
+to the single object of ΩX and on morphisms FO : PX(x, y) → ΩX(b, b) is the
+continuous map FO (γ) = γy−1 ∗ γ ∗ γx , where ∗ denotes concatenation. The functor
+FO is clearly a weak equivalence of topological categories. The topological nerve
+NT op = N∆ ◦ Sing : CatT op → Set∆ sends weak homotopy equivalences of topo-
+logical categories to Kan weak equivalence of simplicial sets. Thus, the simplicial
+sets NT op (PX) and NT op (ΩX) are Kan weakly equivalent. Moreover, the geometric
+realization |NT op (ΩX)| is a model for B(ΩX), the classifying space of the topological
+monoid of based loops. It follows from B(ΩX) ≃ X that the simplicial sets NT op (PX)
+and Sing(X) are Kan weakly equivalent. On the other hand, since the homotopy cat-
+egory of NT op (PX) is a groupoid it follows that NT op (PX) is a Kan complex [Joy02].
+By Proposition 8.1 we have that C(NT op (PX)) and C(Sing(X)) are weakly equivalent
+as simplicial categories. Since C ◦ N∆ (C) ≃ C for any C ∈ S∆ whose mapping spaces
+are Kan complexes, it follows that C(NT op (PX)) = C(N∆ (Sing(PX))) ≃ Sing(PX).
+Hence, the simplicial categories C(Sing(X)) and Sing(PX) are weakly equivalent. 
+
+     We have the following corollary.
+Corollary 8.5. Let X be a path connected topological space and b ∈ X. The simpli-
+cial categories with one object C(Sing(X, b)) and Sing(ΩX) are weakly equivalent.
+Proof. For path connected X the inclusion Sing(X, b) ֒→ Sing(X) is a Kan weak
+equivalence of Kan complexes, so C(Sing(X))(b, b) ≃ C(Sing(X, b))(b, b). Hence, by
+Proposition 8.4, C(Sing(X, b)) ≃ Sing(ΩX).                                       
+
+   We finish this section by describing more explicitly the weak equivalence of sim-
+plicial sets between C(Sing(X))(x, y) and Sing(PX)(x, y) given by Proposition 8.4.
+We review this for completeness but it is not strictly necessary to follow Section 9.
+We follow Chapter 2 of [Lur09].
+        CUBICAL RIGIDIFICATION, COBAR CONSTRUCTION, BASED LOOP SPACE                   21
+
+
+   Define a cosimplicial object J • : ∆ → (∂∆1 ↓ Set∆ ), by letting J n to be the
+quotient of the standard simplex ∆n+1 by collapsing the last face (i.e. the face
+spanned by vertices [0, ..., n]) to a vertex. The quotient simplicial set J n has exactly
+two vertices which we denote by the integers 0 and n + 1. For any S ∈ Set∆ and
+x, y ∈ S0 , there is a simplicial set HomR S (x, y) called the right mapping space defined
+by letting HomR   S (x, y)n be the  set of all morphisms of simplicial sets ϕ : J n → S
+such that ϕ(0) = x and ϕ(n + 1) = y, together with structure face and degeneracy
+maps defined to coincide with the corresponding structure maps of on Sn+1 . Define
+a cosimplicial simplicial set Q• by letting Qn := C(J n )(0, n + 1) and denote by
+| − |Q• : Set∆ → Set∆ the realization functor associated to Q• . Recall Proposition
+2.2.4.1 of [Lur09]:
+Proposition 8.6. Let S be an quasi-category containing a pair of objects x and y.
+There is a natural Kan weak equivalence of simplicial sets
+                        f : |HomR
+                                S (x, y)|Q• → C(S)(x, y).
+
+   In Proposition 2.2.2.7 of [Lur09], Lurie shows there is a Kan weak equivalence of
+simplicial sets
+                          = colim C(J n )(0, n + 1) → colim ∆n ∼
+                g : |S|Q• ∼                                    =S
+                            ∆n →S                     ∆n →S
+for any simplicial set S. Hence, for a quasi-category S and x, y ∈ S0 we have a zig
+zag of Kan weak equivalences
+                                    g                 f
+                    HomR        − |HomR
+                       S (x, y) ←                 → C(S)(x, y).
+                                      S (x, y)|Q• −
+
+Now consider the above zig zag of Kan weak equivalences in the case S = Sing(X)
+for a topological space X. There is a Kan weak equivalence of simplicial sets
+                       θ : HomR                      M
+                              Sing(X) (x, y) → Sing(Px,y X)
+
+given as follows. A simplex ϕ : J n → Sing(X) ∈ HomR     Sing(X) (x, y) corresponds to a
+continuous map σϕ : |∆n+1 | → X which collapses the last face of |∆n+1 | to x and
+sends the last vertex of |∆n+1 | to y. For each point p in the last face of |∆n+1 | there
+is a straight line segment from p to the last vertex of |∆n+1 |. These straight line
+segments give a family of disjoint paths inside |∆n+1 | which start in the last face and
+end in the last vertex and such a family is parametrized by |∆n |. The continuous
+map σϕ induces a continuous map |∆n | → Px,y     M
+                                                   X which corresponds to a simplex
+θ(ϕ) : ∆n → Sing(Px,yM
+                       X). The map θ is clearly a Kan weak equivalence of simplicial
+sets. It follows from the above zig zag formed by Kan weak equivalences f and g
+                                  M
+that C(Sing(X))(x, y) ≃ Sing(Px,y   X).
+
+
+                     9. Algebraic models for loop spaces
+   In this section we deduce an extension of a classical theorem of Adams from our
+previous results and discuss a few consequences. We start by showing that for a
+path connected pointed space (X, b), Λ(Sing(X, b))(b, b) and S∗ (ΩM
+                                                                  b X; k) are weakly
+equivalent as dga’s.
+Proposition 9.1. Let (X, b) be a pointed path connected topological space. The
+differential graded associative algebras Λ(Sing(X, b))(b, b) and S∗ (ΩM
+                                                                      b X; k) are weakly
+equivalent.
+22                     MANUEL RIVERA AND MAHMOUD ZEINALIAN
+
+
+Proof. By definition Λ(Sing(X, b))(b, b) = Qc (Cc (Sing(X, b))(b, b)). By Lemma
+7.2 we have a quasi-isomorphism of chain complexes
+             Qc (Cc (Sing(X, b))(b, b)) ≃ Q∆ (|Cc (Sing(X, b))(b, b)|).
+Moreover, this is quasi-isomorphism is a weak equivalence of dga’s since the monoidal
+structures are preserved under the triangulation functor. By Proposition 5.3, we have
+an isomorphism
+             Q∆ (|C (Sing(X, b))(b, b)|) ∼
+                       c                  = Q∆ (C(Sing(X, b))(b, b)).
+Finally, by Corollary 8.5, we have
+                      Q∆ (C(Sing(X, b))(b, b)) ≃ S∗ (ΩM
+                                                      b X; k)
+
+as dga’s.                                                                          
+   In [Ada52], Adams introduced the cobar construction and constructed a chain
+map of dga’s ϕ : ΩQ∆ (Sing(X, b)) → C∗ (ΩM                     M
+                                             b X; k), where C∗ (Ωb X; k) denotes the
+                                           M
+normalized singular cubical chains on Ωb X. Moreover, Adams showed that if X
+is simply connected then ϕ is a quasi-isomorphism. The proof of this fact relied
+on associating a spectral sequence to ΩQ∆ (Sing(X, b)) and then comparing it to the
+Serre spectral sequence for the fibration ΩM
+                                           b X → P X → X. The simple connectivity
+assumption was used in order for the hypotheses of the Zeeman comparison theorem
+for spectral sequences to be satisfied.
+
+   We now deduce an extension of Adams’ classical theorem (Corollary 9.2 below)
+to the case when X is a path connected space with possibly non-trivial fundamental
+group. Note that we have not relied on spectral sequence arguments but rather on
+categorical and space level arguments as discussed in the previous section.
+Corollary 9.2. For any pointed path connected space (X, b), the differential graded
+algebras Ω(Q∆ (Sing(X, b))) and S∗ (ΩM
+                                     b X; k) are weakly equivalent.
+
+Proof. This follows directly from Theorem 7.1 and Proposition 9.1.                 
+     We conclude with two remarks and an application to model the free loop space.
+Remark 9.3. It follows from the above discussion that we may recover the homol-
+ogy of the based loop space of |S| by taking the cobar construction on any con-
+nected dg coalgebra Ω-quasi-isomorphic to QK                                  K
+                                               ∆ (S). In general, Q∆ (S) and Q∆ (S)
+are quasi-isomorphic but not necessarily Ω-quasi-isomorphic. However, if S0 = {x}
+and S1 = {s0 (x)}, where s0 (x) denotes the degenerate 1-simplex at x, then Q∆ (S)
+and QK∆ (S) are simply connected dg coalgebras and the natural map of dg coalge-
+bras ι : Q∆ (S) → QK   ∆ (S) is a quasi-isomorphism. Thus, by Propoisition 2.2.7 in
+[LoVa12], ι is an Ω-quasi-isomorphism. Consequently, ΩQ∆ (S) is weakly equivalent
+as a dg algebra (i.e. quasi-isomorphic) to S∗ (ΩM
+                                                x |S|; k).
+
+Remark 9.4. In the case of a simplicial complex, an explicit and smaller model
+for the based loop space can be given using a Kan fibrant replacement functor. Let
+K be a simplicial complex with an ordering of its vertices and let v be a vertex of
+K. Let f K be the simplicial set obtained by defining the face maps in accordance
+with the ordering of the vertices and adding degeneracies freely to K. The cobar
+construction on Q∆ (f K) might not yield the homology of the based loop space of
+|f K|. However, we may consider the Kan fibrant replacement Ex∞ (f K) of f K.
+         CUBICAL RIGIDIFICATION, COBAR CONSTRUCTION, BASED LOOP SPACE                            23
+
+
+Ex∞ (f K) is a Kan complex weakly equivalent to f K, so it follows that the Kan
+complexes Ex∞ (f K) and Sing(|f K|) are weakly equivalent. Thus C(Ex∞ (f K)),
+C(Sing(|f K|)), and Sing(P|f K|) are weakly equivalent simplicial categories. There-
+fore Λ(Ex∞ (f K))(v, v) is a dga model for the based loop space of |f K| at v. This
+remark explains an example of Kontsevich outlined in [Kon09]. In [HT10], a similar
+construction was also described for any simplicial set, which was then compared to
+Kan’s loop group construction.
+   Finally, a chain complex model for the free loop space of a path connected topo-
+logical space may be obtained as follows. For any dga A denote by CH∗ (A) the
+Hochschild chain complex of A. For the definition we refer the reader to any stan-
+dard reference such as [Lod98].
+Corollary 9.5. For any pointed path connected space (X, b), the Hochschild chain
+complex CH∗ (Ω(Q∆ (Sing(X, b)))) is quasi-isomorphic to S∗ (LX; k), the singular
+chains on the free loop space of X.
+Proof. This is a direct consequence of the fact that the Hochschild chain complex of
+the dga S∗ (ΩM X; k) is quasi-isomorphic to S∗ (LX; k) (a theorem usually attributed
+to Goodwillie [Goo85]), Corollary 9.2, and the invariance of Hochschild chains under
+weak equivalences of dga’s.                                                        
+   As explained in remark 2.23 of [Hes16], for any connected dg coalgebra C there is
+a quasi-isomorphism of chain complexes
+                                   coCH∗ (C) ≃ CH∗ (ΩC)
+where coCH∗ (C) denotes the coHochschild chain complex of C; we refer to [Hes16]
+for definitions and further details. As a consequence, we obtain a model for the free
+loop space LX of a path connected space space X that does not require passing to
+the based loop space, which we expect to be convenient in studying string topology.
+Corollary 9.6. For any pointed path connected space (X, b), the coHochschild com-
+plex coCH∗ (Q∆ (Sing(X, b))) is quasi-isomorphic to S∗ (LX; k).
+Proof. This follows directly from Corollary 7.2 and the fact that coCH∗ (C) ≃
+CH∗ (ΩC) for any connected dg coalgebra C.                                  
+   .
+
+                                          References
+[Ada52] J. Adams, On the cobar construction, Proc. Nat. Acad. Sci. U.S.A. 42 (1956), 409-412.
+[Ant02] R. Antolini, Geometric realisations of cubical sets with connections, and classifying spaces
+     of categories, Appl. Categ. Structures, 10 (2002) 481-494.
+[BH81] R. Brown and P.J. Higgins, On the algebra of cubes, J. Pure Appl. Algebra, 21 (1981),
+     233-260.
+[Cis06] D. Cisinski, Les préfaisceaux comme modèle de types d’homotopie, Asterisque., vol. 308,
+     Soc. Math., France (2006)
+[DS11] D. Dugger and D.I. Spivak, Rigification of quasi-categories, Algebr. Geom. Topol., 11(1)
+     (2011), 225-261.
+[DS211] D. Dugger and D.I. Spivak, Mapping spaces in quasi-categories, Algebr. Geom. Topol.,
+     11(1) (2011), 263-325.
+[Goo85] T. Goodwillie, Cyclic homology, derivations, and the free loop space Topology, 24(2)
+     (1985), 187-215.
+[LG18] B. Le Grignou, Composition + Homotopy = Cubes, preprint arXiv:1612.04801
+[Hes16] K. Hess, The Hochschild complex of a twisting cochain, J. Algebra, 451 (2016), 302–356.
+24                       MANUEL RIVERA AND MAHMOUD ZEINALIAN
+
+
+[HT10] K. Hess and A. Tonks, The loop group and the cobar construction, Proc. Amer. Math. Soc
+     138 (2010), 1861-1876.
+[Jar06] J. Jardine, Categorical homotopy theory, Homol. Homotopy Appl. 8(1) (1981), 71-144.
+[Joy02] A. Joyal, Quasi-categories and Kan complexes J. Pure Appl. Algebra, 175(1-3) (2002),
+     207-222.
+[KaSa05] T. Kadeishvili and S. Saneblidze, A cubical model of a fibration, J. Pure Appl. Algebra,
+     196 (2005), 203-228.
+[KaVo18] C. Kapulkin, V. Voevodsky, Cubical approach to straightening, preprint available at the
+     first author’s webpage.
+[Kon09] M. Kontsevich Symplectic geometry of homological algebra preprint available at the au-
+     thor’s homepage, 2009.
+[Lod98] J.L. Loday, Cyclic homology. Grundlehren der Mathematischen Wissenschaften 301.
+     Springer-Verlag, Berlin, 1998.
+[LoVa12] J. L. Loday and B. Vallette, Algebraic operads, Grundlehren der Mathematischen Wis-
+     senschaften 346. Springer-Verlag, Berlin, 2012.
+[Lur09] J. Lurie, Higher topos theory, volume 170 of Annals of Mathematics Studies. Princeton
+     University Press, Princeton NJ, 2009.
+[Lur11] J. Lurie. Higher algebra, preprint available at the author’s webpage, May 2011.
+[Mal09] G. Maltsioniotis, La catégorie cubique avec connexions est une catégorie test stricte, Homol,
+     Homotopy, Appl., 11(2) (2009), 309-326.
+[Rie14] E. Riehl, Categorical homotopy theory, New Mathematical Monographs. Cambridge Uni-
+     versity Press. (2004).
+
+  Manuel Rivera, Department of Mathematics, University of Miami, 1365 Memorial
+Drive, Coral Gables, FL 33146
+  E-mail address manuelr@math.miami.edu
+
+  Mahmoud Zeinalian, Department of Mathematics, City University of New York, Lehman
+College, 250 Bedford Park Blvd W, Bronx, NY 10468
+  E-mail address mahmoud.zeinalian@lehman.cuny.edu
+

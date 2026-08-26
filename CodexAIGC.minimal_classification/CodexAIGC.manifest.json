@@ -1,0 +1,9 @@
+{
+  "sha256": {
+    "CodexAIGC.classify_minimal_f2_112.py": "3a8a8a1231faba5e41ad7931aaca285ba7c0b5d2a27d31d1ba832a53460b67b5",
+    "CodexAIGC.minimal_classification.json": "fade95e92a4463bc19520129ae11d42f639a829404e4eb4ddf94dbd89b6ce055",
+    "CodexAIGC.minimal_classification.zh-CN.md": "eb8bd159886e1cab651cac9910a3fc9aa1a032f6c99724bb4bc4796fdd0d4159",
+    "CodexAIGC.summary.json": "34cfe02d5b5a70057d531632e57f86ef950acc1b0101ee2d22f63cac66db02af"
+  },
+  "excluded_self_referential_file": "CodexAIGC.manifest.json"
+}

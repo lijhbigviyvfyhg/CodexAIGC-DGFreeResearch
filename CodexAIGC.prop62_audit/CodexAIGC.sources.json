@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "target": {
+    "title": "Isomorphism Problem and Homological Properties of DG Free Algebras",
+    "authors": [
+      "X.-F. Mao",
+      "J.-F. Xie",
+      "Y.-N. Yang",
+      "Almire Abla"
+    ],
+    "arxiv_id": "1805.02001v1",
+    "version_date": "2018-05-05",
+    "official_abstract_url": "https://arxiv.org/abs/1805.02001v1",
+    "official_pdf_url": "https://arxiv.org/pdf/1805.02001v1",
+    "official_source_url": "https://arxiv.org/e-print/1805.02001v1",
+    "published_doi_url": "https://doi.org/10.1080/00927872.2019.1576187",
+    "local_pdf": "../CodexAIGC.literature_work/CodexAIGC.papers/CodexAIGC.1805.02001v1.pdf",
+    "local_tex": "../CodexAIGC.literature_work/CodexAIGC.sources/CodexAIGC.1805.02001v1.tex",
+    "local_layout_text": "../CodexAIGC.literature_work/CodexAIGC.1805.02001v1.layout.txt",
+    "local_page_png": "../CodexAIGC.literature_work/CodexAIGC.tmp/pdfs/CodexAIGC.1805.02001v1.page-24.png"
+  },
+  "external_search": {
+    "performed": true,
+    "result": "Official arXiv metadata confirms a single v1 dated 2018-05-05. The rank-one Calabi-Yau conclusion is proved directly; arXiv:1711.01156 provides a consistent external cross-check already cited by the target paper.",
+    "new_papers_added": 0,
+    "papers_json_modified": false
+  },
+  "rank_one_cy_cross_check": {
+    "title": "DG polynomial algebras and their homological properties",
+    "authors": [
+      "X.-F. Mao",
+      "X.-D. Gao",
+      "Y.-N. Yang",
+      "J.-H. Chen"
+    ],
+    "arxiv_id": "1711.01156",
+    "official_abstract_url": "https://arxiv.org/abs/1711.01156",
+    "verified_claim": "A trivial DG polynomial algebra is Calabi-Yau exactly when its number of generators is odd.",
+    "relevance": "For one generator, k<x>=k[x], so this independently agrees with the direct conclusion that T_k(x), d=0 is Calabi-Yau.",
+    "downloaded_or_added_to_papers_json": false
+  },
+  "audit_locations": {
+    "definition_6_1": "PDF p.24; TeX lines 2562-2570",
+    "proposition_6_2": "PDF p.24; TeX lines 2574-2593",
+    "remark_6_3": "PDF p.24; TeX lines 2594-2595",
+    "introduction_claim": "PDF p.2; TeX lines 171-179"
+  }
+}

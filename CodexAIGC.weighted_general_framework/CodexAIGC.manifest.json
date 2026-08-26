@@ -1,0 +1,47 @@
+{
+  "package": "weighted_general_framework",
+  "frozen_at": "2026-08-26T00:58:10+08:00",
+  "scope": "General strict DG-isomorphism orbit framework for finite positive weighted profiles",
+  "status": "proved_with_arithmetic_regression_checks",
+  "files": [
+    {
+      "name": "CodexAIGC.verify_weighted_profile_formulas.py",
+      "bytes": 5094,
+      "sha256": "0921181a5ac01e3c45c297274c01d9766c31df9f64adbb4fc5b4adb57d6d1e8f"
+    },
+    {
+      "name": "CodexAIGC.weighted_orbit_framework.zh-CN.md",
+      "bytes": 8361,
+      "sha256": "9f3f6938b6a32b702ae99e16b8d431bc247c7802964e91c44c95c0a1c5d86672"
+    },
+    {
+      "name": "CodexAIGC.weighted_profile_formula_checks.json",
+      "bytes": 1572,
+      "sha256": "52590faa539c1798c98590d32bf4d7d89103a01ef957d70c7f337af96823c24f"
+    }
+  ],
+  "replay": [
+    "python CodexAIGC.verify_weighted_profile_formulas.py",
+    "python CodexAIGC.verify_weighted_profile_formulas.py --check-only"
+  ],
+  "verified_regressions": {
+    "F2_(1,1,2)": {
+      "parameter_dimension": 22,
+      "equation_slots": 53,
+      "automorphism_order": 96
+    },
+    "F3_(1,1,2)": {
+      "automorphism_order": 7776
+    },
+    "F2_(1,2,2)": {
+      "parameter_dimension": 13,
+      "equation_slots": 27,
+      "automorphism_order": 24
+    }
+  },
+  "limitations": [
+    "The theorem concerns strict degree-preserving DG isomorphism, not quasi-isomorphism.",
+    "The orbit reduction does not by itself prove weighted Krull-Schmidt or cancellation.",
+    "The arithmetic script verifies dimension and order formulas, not the universal-property proof."
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct under the stated F2, strict degree-preserving DG-isomorphism conventions. The weight arithmetic forces d(V)=0 and d(z) in V tensor-cubed and eliminates every nonlinear graded-automorphism correction. Exact recomputation and two consecutive source-rebuilt replays confirm the Burnside data, all 801184 orbits, the full orbit-size histogram, the record-stream SHA256, the support strata, and the invariant tensor. The essential-support argument proves the coproduct criterion and unique core-plus-spheres atom multiset; it also proves injectivity for all six capped stabilizations, whose source counts total 59. R045 is a local project theorem rather than an external-paper citation, and its exact generator-separated and cancellation quantifiers were audited and match S={2,5}. The shifted A_infinity degree calculation is consistent and excludes nonlinear higher isomorphism components. No arbitrary-field or general cancellation conclusion is inferred from the finite census.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

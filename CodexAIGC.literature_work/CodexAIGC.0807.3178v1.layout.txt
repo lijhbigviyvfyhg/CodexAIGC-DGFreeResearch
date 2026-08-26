@@ -1,0 +1,1033 @@
+                                                  THE MODULI SPACE OF 3-DIMENSIONAL
+                                                        ASSOCIATIVE ALGEBRAS
+arXiv:0807.3178v1 [math.RT] 20 Jul 2008
+
+
+
+
+                                                        ALICE FIALOWSKI AND MICHAEL PENKAVA
+
+                                                          Dedicated to Jim Stasheff on his 70’th birthday
+
+                                                 Abstract. In this paper, we give a classification of the 3-dimen-
+                                                 sional associative algebras over the complex numbers, including
+                                                 a construction of the moduli space, using versal deformations to
+                                                 determine how the space is glued together.
+
+
+
+
+                                                                      1. Introduction
+                                             The classification of low dimensional complex associative algebras is
+                                          one of the earliest classification theorems, dating to 1870. The notion of
+                                          deformations of associative algebras is more recent, and was thoroughly
+                                          studied by Murray Gerstenhaber in the 1960’s. Recently, the notion
+                                          of moduli spaces of algebras of fixed dimension has appeared in the
+                                          literature, which gives a new, more geometric view of the space of
+                                          equivalence classes of algebras.
+                                             The classification of the algebras refers only to the set of equivalence
+                                          classes, and can be said to have been solved if representatives for all
+                                          equivalence classes have been found and described in terms of some
+                                          families and special elements. The main concern in the classification
+                                          problem is to avoid duplicate listings.
+                                             The moduli space problem is to give a description of these equiva-
+                                          lence classes in terms of geometry. The set of all associative algebra
+                                          structures is described by some homogenous quadratic polynomials on
+                                          the structure constants, so these algebras determine an algebraic set.
+                                          The group of automorphisms acts on the space of structure constants,
+                                          and preserves this algebraic set. The moduli space is the quotient by
+                                          this group action, and thus is not a variety, and as a topological space,
+                                          is not Hausdorff.
+                                             In this paper, we give a different interpretation of this moduli space,
+                                          by decomposing the set of equivalence classes of associative algebras
+
+                                            The research of the authors was partially supported by OTKA grants T043641
+                                          and T043034 and by grants from the University of Wisconsin-Eau Claire.
+                                                                                 1
+2              ALICE FIALOWSKI AND MICHAEL PENKAVA
+
+according to deformation theory. More specifically, the versal deforma-
+tions of an element in this space give a picture of a local neighborhood
+of the element. From this local analysis, the authors were able to de-
+termine that for Lie algebras at least up to dimension 4 (see [7]), a
+geometric picture emerges. Even though the moduli space is not Haus-
+dorff, it has a stratification by orbifolds, which are connected by special
+types of deformations, called jump deformations, which capture all of
+the non-Hausdorff behaviour of the moduli space.
+   Our primary aim in this paper was to examine whether the same
+phenomena applied to moduli spaces of associative algebras. As the
+results in this paper show, the moduli space of complex associative
+algebras of dimension 3 has a stratification of the same type observed
+for Lie algebras.
+   There are parallels and differences between the moduli spaces of com-
+plex Lie algebras and associative algebras on a space of dimension n.
+For example, for 2-dimensional spaces, all strata are singleton points,
+but in the case of associative algebras there are six such points, and
+there is only one complex Lie algebra on a space of dimension 2. In
+this paper, we shall show that on a 3-dimensional complex space, the
+moduli space of complex associative algebras consists of 22 different
+strata, of which 21 are singleton points, and one an orbifold modelled
+on the space P2 /Σ2 . For the 3-dimensional Lie algebra case, there were
+4 strata, 3 of which were singleton points, and one given by the orbifold
+P2 /Σ2 .
+
+                          2. Early History
+   Complex associative algebras of dimension up to 5 were first classified
+by Benjamin Peirce as early as 1870, originally in the form of a self-
+published text, which appeared later in [20]. Peirce’s methodology
+was criticized by his son Charles Peirce, who pointed out that the
+quaternions cannot be realized as a complex associative algebra, but
+are only a real algebra. It was Charles Peirce who first showed that
+the only division algebras over the reals are the real, complex and
+quaternionic algebras (see [21]). In [16], an analysis of Peirce’s method
+of construction of the complex asssociative algebras is given, and some
+of the problems with the presentation of the classification in [20] are
+discussed.
+   Since Peirce, there are other classifications of 3, 4 and 5 dimensional
+associative algebras, like of B.G. Scorza, 1938 [23], P. Gabriel [10] and
+G. Mazzola [19]. They all use different from ours techniques, and we
+rather stayed at the original Peirce’s classification.
+    THE MODULI SPACE OF 3-DIMENSIONAL ASSOCIATIVE ALGEBRAS              3
+
+   The main issue, which we found to be problematic when we com-
+pared our classification with Benjamin Peirce’s, is that he analyzes
+only those algebras which are called by him pure algebras, but does
+not give a definition of what he means by this concept. Charles Peirce,
+in footnotes added in publication, partially explains what is meant by
+a non-pure algebra; more clarification is provided in [16]. The fact
+remains that Peirce did not classify the non-pure algebras, although
+we note that such a classification would not be difficult to achieve, so
+Peirce’s classification of the pure algebras does provide the key insight
+into the classification of complex associative algebras.
+   The main technique introduced by Benjamin Peirce is his proof that
+every complex algebra either contains an idempotent element, defined
+as an element a such that a2 = a, or every element is nilpotent, that
+is am = 0, for some m ≥ 2. From this observation alone, he obtains
+a classification of complex algebras up through dimension 5, so it is a
+quite powerful tool.
+   Our approach to the classification problem is completely different
+from the existing approaches. We use versal deformations to analyze
+the moduli space, and decompose it into strata, determined by a de-
+composition in terms of smooth and jump deformations. This is a new
+approach to the study of moduli spaces of low dimensional algebras,
+which was first introduced in [7].
+
+
+
+                          3. Preliminaries
+   Let V be a vector space over a field K. Then an associative algebra
+structure over K is given by a K-linear map d : V ⊗ V → V , in other
+words, an element of Hom(T 2 (V ), V ). If C k (V ) = Hom(T k (V ), V ) is
+                                                Q∞C(Vk) = Hom(T (V ), V )
+the space of k-cochains, then the space of cochains
+can be expressed as a direct product C(V ) = k=0 C (V ).
+   In [11], a bracket operation, the Gerstenhaber bracket on C(V ) was
+introduced, which equips the space of cochains with the structure of
+a Z2 -graded Lie algebra, where an element of C k (V ) is odd when k is
+even and even otherwise. Moreover d is an element of C 2 (V ), thus odd,
+and d is an associative algebra structure precisely when [d, d] = 0.
+   Jim Stasheff in [24] realized that one could identify C(V ) with the
+coderivations of the tensor coalgebra T (V ) in a natural manner, and
+that the bracket of cochains corresponds to the usual bracket of coderiva-
+tions. An odd coderivation d satisfying [d, d] = 0 is called a codiffer-
+ential. Thus associative algebra structures are simply codifferentials
+d ∈ C 2 (V ).
+4              ALICE FIALOWSKI AND MICHAEL PENKAVA
+
+   Two associative algebras, given by the codifferentials d and d′, are
+isomorphic when the codifferentials are equivalent under the following
+action of G = GL(V ) on C(V ) given as follows. Any linear map
+g : V → V induces a map g : T k (V ) → T k (V ) by g(v1 ⊗ · · · ⊗ vk ) =
+g(v1) ⊗ · · · ⊗ g(vk ), which is bijective precisely when g is invertible.
+Then g acts on ϕ ∈ C(V ) by g ∗ (ϕ) = G−1 ϕg. If d and d′ are the
+two multiplication structures, then this definition of equivalence is the
+same as the usual notion of isomorphism, that is
+
+                       d′ (g(a), g(b)) = g(d(a, b)).
+
+The set of equivalence classes of codifferentials in C 2 (V ) is called the
+moduli space of associative algebra structures on V .
+    In [17], the notion of Hochschild cohomology of an associative algebra
+was defined. It is given by a map D : C(V ) → C(V ) which maps
+C k (V ) to C k+1(V ). Gerstenhaber expressed this Hochschild coboundary
+operator D in terms of the Gerstenhaber bracket, by D(ϕ) = [d, ϕ].
+From this point of view, the fact that D 2 = 0 follows immediately from
+the codifferential property [m, m] = 0.
+    In a series of articles [12, 13, 14, 15], Gerstenhaber went on to use
+Hochschild cohomology to study the deformation theory of associative
+algebras. A more general definition of deformation was given in [3], in
+terms of a base given by a local, augmented, commutative algebra A.
+A local algebra is an algebra with a unique maximal ideal m, and an
+augmentation is a morphism ǫ : A → K. If A is a local algebra with
+an augmentation, then the augmentation is unique, and is given by the
+map ǫ → A/m ∼     = K. We shall call the algebra A infinitesimal if m2 =0,
+and complete if A = lim A/mn . If V is a K-vector space, then VA =
+                          ←−
+                         n→∞
+V ⊗ A is a free A-module, the tensor coalgebra TA (VA ) of VA over A
+can be identified with T (V ) ⊗ A, and the space of cochains CA (VA ) =
+Hom(TA (VA ), VA ) can be identified with C(V ) ⊗ A. (When A is a
+complete local algebra, one uses V ⊗A ˆ = lim (V ⊗A/mn ) and T (V )⊗A   ˆ
+                                               ←−
+                                              n→∞
+instead.) Note that the augmentation induces the structure of an A-
+module on any K-vector space.
+    A deformation of an associative algebra structure on V with base
+A is a codifferential dA on A-module V ⊗ A , satisfying the following
+property. The map ǫ∗ : C(V ) ⊗ A → C(V ) ⊗ K = C(V ), given by
+ǫ∗ (ϕ ⊗ a) = ϕ ⊗ ǫ(a) must satisfy ǫ∗ (dA ) = d. An automorphism of
+V over A is an A-linear map gA : VA → VA , such that ǫ∗ (gA ) is the
+identity map on V . If d′A = gA   ∗
+                                    (dA ) for some automorphism of V over
+    THE MODULI SPACE OF 3-DIMENSIONAL ASSOCIATIVE ALGEBRAS              5
+
+A, then the deformation d′A is said to be equivalent to the deformation
+dA .
+   If A is infinitesimal, then the deformation is called an infinitesimal
+deformation, and if A is complete, the deformation is called a formal
+deformation. This latter terminology comes from the fact that in the
+classical example of a 1-parameter formal deformation, the deformation
+is given as a formal power series in a parameter.
+   The classical example of an infinitesimal 1-parameter deformation
+can be described in terms of the infinitesimal base A = K[[t]]/(t2 ), and
+is given by a codifferential of the form
+                              dt = d + tψ,
+where d is the codifferential giving the original multiplication. The
+property that dt is a codifferential is simply D(ψ) = 0. where D is the
+Hochschild coboundary operator. In terms of brackets of cochains, this
+property is [d, ψ] = 0. The classical example of a formal 1-parameter
+deformation is one of the form
+                      dt = d + tψ1 + t2 ψ2 + · · · ,
+with base K[[t]]. The conditions which must be satisfied for a formal
+          P can be expressed in terms of brackets of the cochains ψi ,
+deformation
+and are k+l=n [ψk , ψl ] = 0. for n = 1, . . . , where d = ψ0 .
+   If dA is a deformation with base A, and f : A → B is a morphism
+of K-algebras, then there is an induced deformation dB with base B,
+given by dB = f∗ (dA ). This allows one to define the notion of a
+universal infinitesimal deformation dA , with infinitesimal base A as
+follows. The deformation dA is universal if, given any infinitesimal
+deformation dB with infinitesimal base B, there is a unique morphism
+f : A → B such that f∗ (dA ) is infinitesimally equivalent to dB , in
+other words, equivalent as infinitesimal deformations of d. In [4], it
+was proven that there is a universal infinitesimal deformation for finite
+dimensional Lie algebras, over a certain universal infinitesimal base.
+The proof for associative algebras is essentially the same.
+   In general, there is no universal formal deformation, but there is a
+weaker notion of a versal deformation. In [22] a general framework was
+established for proving the existence of a versal deformation, which was
+applied to Lie algebras in [2, 3]. A construction of a versal deformation
+for Lie algebras was given in [4], which carries over without any dif-
+ficulties for associative algebras. A generalization of this construction
+to the case of infinity algebras appeared in [5]. A versal deformation of
+an associative algebra given by the codifferential d is a formal deforma-
+tion dA of d with base A, such that if dB is a formal deformation of d
+6                ALICE FIALOWSKI AND MICHAEL PENKAVA
+
+with base B, then there is a morphism f : A → B such that f∗ (dA ) is
+formally equivalent to dB , where formal equivalence means equivalent
+as formal deformations with base B. Because the morphism f is not in
+general, unique, a versal deformation is not universal.
+  The cohomology of a codifferential d is H(d) = ker(D)/ Im(D),
+where D is the Hochschild coboundary operator determined by d. Since
+D(C k (V )) ⊆ (C k+1(V ), we have a natural stratification of the coho-
+mology by spaces
+    H k (d) = ker(d : C k (V ) → C k+1 (V ))/ Im(d : C k−1 (V ) → C k (V )).
+Note that in deformation theory, we are only interested in calculating
+cohomology with coefficients in V , so our notation refers to this notion.
+   Let δ i be a prebasis of H 2 (d). By prebasis, we mean a set of preim-
+ages of a basis of H 2 , lying in C 2 , also called a set of representative
+cocycles. The universal infinitesimal deformation dinf of a codifferential
+d is of the form
+                                  dinf = d + ti δ i ,
+(we are using the summation convention on i), and ti are a set of
+infinitesimal parameters, meaning that tj tk = 0 in the infinitesimal base
+A = K[[ti ]]/(tj tk ). Since the δ i are cocycles, it follows that [dinf , dinf ] =
+0.
+   The infinitesimal deformation is also called the first order deforma-
+tion. To construct the second order deformation, consider the bracket
+[dinf , dinf ], but this time, without assuming any property of the param-
+eters ti . In general, there will be second order terms in this bracket.
+However, it is easy to see that [dinf , dinf ] is a 3-cocycle, so if αi is a basis
+of H 3 and β i is a basis of the coboundaries D(C 2 (V )), then
+                      [dinf , dinf] = aij       k   ij       k
+                                       k ti tj α + bk ti tj β .
+
+Now the βi = − 21 D(γi ) for some 2-cochains γi , and if we consider the
+second order deformation d2 = dinf + aij     k t1 tj γk , it is easy to see that
+                   2    2
+in the bracket [d , d ], the second order terms involving β k drop out,
+and third order terms are added to the bracket. The second order
+terms involving the αk do not drop out. Therefore, we assume that the
+polynomials r k = aij  k ti tj must be equal to zero, up to third order, so
+for a base of the second order deformation is given by K[[ti ]]/(r k , m2 ),
+where m = (t1 , . . . ) is the maximal ideal in K[[ti ]]. Continuing in this
+fashion, we eventually arrive at an expression for the versal deformation
+                             d∞ = d + ti δ i + xi γ i
+where the xi are formal power series of order at least two in the param-
+eters ti , and the γ i are a prebasis of the 3-coboundaries, i.e., a preimage
+    THE MODULI SPACE OF 3-DIMENSIONAL ASSOCIATIVE ALGEBRAS                  7
+
+in C 2 of a basis of B 3 . By order, we mean the degree of the smallest
+term in the formal power series. We also obtain a series of relations
+rk , which are also given by formal power series of order at least two,
+one relation for each basis element in H 3 . Thus the base of the formal
+deformations is K[[ti ]]/(rk ). Note that the number of parameters xi
+is equal to the dimension of the 3-coboundaries, while the number of
+parameters ti is equal to the dimension of H 2 .
+    This process of constructing the versal deformation order by order
+is quite tedious, although it often terminates rather quickly. However,
+the process may not terminate at all, so we have been using the fol-
+lowing method of computing the versal deformation. We simply write
+the formula for the versal deformation above, with undetermined co-
+efficients xi . Consider the bracket [dinf , dinf ], and project this to the
+space of 3-coboundaries. If the deformation is versal, this projection
+should be equal to zero. If M = dim H 3 (d), then we obtain M qua-
+dratic polynomials in the M variables xi , in terms of the parameters
+ti . In good cases, there should be a unique solution for the xi as func-
+tions of the parameters ti . Next, the projection of [dinf , dinf ] onto H 3 ,
+will give N polynomials in the variables ti and xi , where N = dim H 3 .
+Substituting the solutions for the xi into these polynomials give the N
+relations on the base of the versal deformation. This gives the versal
+deformation and the relations on the base. Note that the construction
+of the versal deformation depends on the choice of prebases for H 2 , H 3 ,
+B 3 and B 4 as well as a choice of basis of B 3 . The relations on the base
+and the form of the versal deformation depend on these choices, so a
+lucky choice can greatly simplify the construction.
+    Now, how can we use the versal deformation to construct actual
+deformations, which are convergent formal power series? If one is lucky,
+the relations will turn out to be rational functions of the parameters ti ,
+and it will be possible to solve these relations to yield simple solutions.
+Every such solution will determine a deformation of d. Some of the
+solutions are bounded away from the origin. In this case, we say that
+the solution is not local, because it is not defined for small values of
+the parameters. Local solutions to the relations on the base determine
+how the codifferential deforms to other codifferentials.
+    Our method for constructing the moduli space as a geometric ob-
+ject is based on the idea that codifferentials which can be obtained by
+deformations with small parameters are “close” to each other. From
+the small deformations, we can construct 1-parameter families or even
+multi-parameter families, which are defined for small values of the pa-
+rameter, except possibly when the parameters vanish. Let us consider
+8               ALICE FIALOWSKI AND MICHAEL PENKAVA
+
+the 1-parameter case, since the multi-parameter case can be reduced
+to studying 1-parameter families.
+   If dt is a one parameter family of deformations, then two things can
+occur. First, it may happen that for every small value of t except zero
+dt is equivalent to a certain codifferential d′ . Then we say that dt is a
+jump deformation from d to d′ . It will never occur that d′ is equivalent
+to d, so there are no jump deformations from a codifferential to itself.
+Otherwise, the codifferentials dt will all be nonequivalent if t is small
+enough. In this case, we say that dt is a smooth deformation.
+   In [9], it was proved for Lie algebras that if one has three codiffer-
+entials d, d′ and d′′ , and there are jump deformations from d to d′ and
+from d′ to d′′ , then there is a jump deformation from d to d′′ . Similarly,
+if there is a jump deformation from d to d′ , and a family of smooth
+deformations d′t , then there is a family dt of smooth deformations of d,
+such that every deformation in the image of d′t lies in the image of dt ,
+for sufficiently small values of t. In this case, we say that the smooth
+deformation of d factors through the jump deformation to d′ .
+   In the examples of complex moduli spaces of Lie algebra which we
+have studied, it turns out that there is a natural stratification of the
+moduli space of n-dimensional Lie algebras by orbifolds, where the
+codifferentials on a given strata are all connected by smooth deforma-
+tions, which determine the local neighborhood structure. The strata
+are connected by jump deformations, in the sense that any smooth
+deformation from a codifferential on one strata to another strata fac-
+tors through a jump deformation. Moreover, all of the strata are given
+by projective orbifolds. In fact, in all the complex examples we have
+studied, the orbifolds either are single points, P1 , P1 /Σ2 or P2 /Σ3 . For
+higher dimensional complex Lie algebras, we know that there are strata
+of the form Pn /Σn+1 in the moduli space of Lie algebras of dimension
+n + 2. We don’t have any proof, but we conjecture that this pattern
+holds in general. In other words, we believe the following conjecture.
+Conjecture 3.1. The moduli space of Lie or associative algebras of
+a fixed finite dimension n are stratified by projective orbifolds, with
+jump deformations and smooth deformations factoring through jump
+deformations providing the only deformations between the strata.
+
+            4. Extensions of Associative Algebras
+   Extensions of algebraic structures have been studied and classified
+by many people, for example [1, 18]. In [6, 8], we gave a treatment
+of this old problem that is useful in constructing equivalence classes
+of extensions, because it uses cohomology as the primary tool in the
+      THE MODULI SPACE OF 3-DIMENSIONAL ASSOCIATIVE ALGEBRAS             9
+
+construction, so is well adapted to our computational methods. We
+describe our approach to the extension problem below.
+  The notion of an extension of an associative algebra W by an ideal
+M is given by the exact sequence of algebras
+(1)                     0 → M → V → W → 0,
+where V = M ⊕ W . Let µ be the multiplication structure on M and δ
+the multiplication structure on W . Then the multiplication structure
+d on V is given by two additional structures: the “module structure”
+λ ∈ Hom(M ⊗W ⊕W ⊗M, M), and the “cocycle” ψ ∈ Hom(W ⊗W, M).
+We have d = δ + µ + λ + ψ, and the fact that d is an associative algebra
+structure is given by the codifferential property [d, d] = 0. This fact is
+equivalent to the three conditions
+                       [µ, λ] = 0
+                       [δ, λ] + 12 [λ, λ] + [µ, ψ] = 0
+                       [δ + λ, ψ] = 0.
+If we define Dµ (ϕ) = [µ, ϕ], then Dµ2 = 0, so the first condition says
+that λ is a Dµ -cocycle.
+   Under a natural notion of equivalence of extensions, cohomologous
+cocycles determine equivalent extensions. This notion of equivalence
+is such that if two extensions are equivalent, then the codifferentials
+on the space V are equivalent, so equivalent extensions determine the
+same element in the moduli space of codifferentials on V . Denoting the
+cohomology on the space of cochains C(V ) = Hom(T (V ), V ) of V by
+Hµ , we note that the bracket on C(V ) descends to a bracket on Hµ .
+Denoting the image of a Dµ -cocycle ϕ in Hµ by ϕ̄, we note that λ̄ and
+δ̄ are well defined.
+   We can define an operator Dδ+λ on Hµ by Dδ+λ (ϕ̄) = [δ̄ + λ̄, ϕ̄].
+                             2
+By the second condition, Dδ+λ    = 0, Denote the cohomology class of a
+Dδ+λ -cocycle ϕ̄ in the cohomology Hµ,δ+λ induced by Dδ+λ by [ϕ̄].
+   We also note that Dµ commutes with Dδ+λ on C(V ), which means
+that Dµ (ker(Dδ+λ )) ⊆ ker(Dδ+λ ), so induces a cohomology on this
+subcomplex, which we denote by Hµ (ker(Dδ+λ )).
+   Let G∆ (µ, δ) be the subgroup of GL(M) × GL(W ) ⊆ GL(V ), con-
+sisting of those linear automorphisms g of V such that g(M) = M,
+g(W ) = W , g ∗ (µ) = µ and g ∗ (δ) = δ. Then g ∗ also descends to an
+action on Hµ , so g ∗(λ̄) is well defined. Finally, let Ggen (µ, δ, λ) be
+the subgroup linear transformations of the form h = g exp(β), where
+g ∈ G∆ (µ, δ), and β : W → M, such that λ = g ∗ (λ) + [µ, β]. These are
+the automorphisms of V which have the property that the δ, µ and λ
+10              ALICE FIALOWSKI AND MICHAEL PENKAVA
+
+parts of d are preserved under the action of h∗ , and are a subgroup of
+the group Ggen (µ, δ) of automorphisms h which preserve only δ and µ.
+  In [8], the following classification of extensions was proved.
+Theorem 4.1. The equivalence classes of extensions of a codifferen-
+tial δ on W by a codifferential µ on M under the action of the group
+Ggen(µ, δ)
+     (1) Isomorphism classes of Dµ -cohomology classes λ̄ ∈ Hµ1,1 which
+         satisfy the MC-equation
+
+                   [δ + λ, δ + λ] = 0 ∈ Hµ1,2 (ker(Dδ+λ ))
+
+         under the action of the group G∆ (µ, δ) on Hµ .
+                                                                    0,2
+     (2) Isomorphism classes of Dδ̄+λ̄ -cohomology classes [τ̄ ] ∈ Hµ,δ+λ
+         under the action of the group G(δ, µ, λ).
+   Here Hµ1,1 is the subspace of Hµ given by the image of elements
+                                                   0,2
+λ ∈ Hom(M ⊗ W ⊕ W ⊗ M, M) and similarly, Hµ,δ+λ          is the subspace
+given by the image of τ ∈ Hom(W ⊗ W, M) in Hµ,δ+λ . The cochain
+τ in the theorem arises in the following manner. Given a fixed λ, if
+ψ is one solution to the conditions for an extension, then the set of
+all such solutions is of the form ψ + τ . The cohomology class [τ̄ ] is
+well defined, and the equivalence class of the extension depends only
+on this cohomology class, with isomorphism classes giving equivalent
+extensions as stated in the theorem.
+   There is a nice prescription that one can follow in applying the the-
+orem to construct extensions, with a minimal amount of duplication.
+Note that two extensions can be equivalent as associative algebras on
+V without determining equivalent extensions, so some duplication can
+still occur in following the prescription.
+     (1) Solve Dµ (λ) = 0. For a fixed µ, this gives linear constraints on
+         λ.
+     (2) Solve Dµ (β) = λ for β ∈ Hom(W, M). Simplify λ by removing
+         coboundary terms.
+     (3) Solve the second condition on an extension. This puts linear
+         constraints on ψ and quadratic constraints on λ.
+     (4) Determine the group G∆ (µ, δ) and apply generic elements to
+         λ to simplify the choice of a representative. Now fix λ and
+         determine Ggen (µ, δ, λ).
+     (5) Solve the equation [δ + λ, ψ] = 0, which gives linear constraints
+         on ψ. Fix some ψ giving an extension.
+     (6) Solve [µ, τ ] = [δ + λ, τ ] = 0 for τ .
+     THE MODULI SPACE OF 3-DIMENSIONAL ASSOCIATIVE ALGEBRAS                                   11
+
+    (7) Determine the group Ggen (µ, δ, λ) and apply it to τ to determine
+        the equivalence classes of τ .
+To use this methodology to construct the moduli space, one simply
+begins with the first choice of δ and µ, determines equivalence classes
+of extensions, then further checks to see which ones are independent of
+the others, and then proceeds with additional choices for δ and µ.
+   All 3-dimensional complex associative algebras can be constructed
+as extensions of a 1-dimensional algebra by a 2-dimensional ideal. This
+follows from the classification of simple associative algebras. There are
+no simple 3-dimensional complex associative algebras, and thus every
+3-dimensional associative algebra must contain a 2-dimensional ideal.
+Since there are 7 nonequivalent 2-dimensional associative algebras and
+2 nonequivalent 1-dimensional associative algebras, there are 14 cases
+which need to be checked. The procedure is straightforward, and we
+were able to check them all easily.
+
+       5. The Moduli space of 3-dimensional Associative
+                            algebras
+  In order to describe the types of associative algebras on a vector
+space W , we introduce the following notation. Let {e1 , · · · , en } be a
+basis of W . Define ψkij : W 2 → W by
+                                   ψkij (em en ) = δmn
+                                                    ij
+                                                       ek .
+Then any codifferential can be expressed in the form d = ψkij ckij , where
+ckij are called the structure constants of the algebra. It is also convenient
+to represent d in terms of a matrix. We consider the basis of W 2 given
+by {e21 , e1 e2 , e2 e1 , e22 , e1 e3 , e2 e3 , e3 e1 , e3 e2 , e23 , . . . }. Then d is given in
+terms of this input basis and the standard output basis by an n × n2
+matrix A. It is often easier to see what is going on when studying the
+deformations of a codifferential to look at the matrix of the deformed
+algebra.
+    There are only two 1-dimensional complex algebras, the trivial alge-
+bra structure, and the structure given by the codifferential d1 = ψ11,1 ,
+which is the ordinary multiplication on C. We will denote the complex
+numbers equipped with the first structure by C0 , and with the sec-
+ond structure by C1 . The types of 2-dimensional complex associative
+algebras are given in table 5 below.
+    The classification of the algebras can already be determined from
+[20], which explicitly gives d2 , d5 and d6 , and implicitly d3 . The alge-
+bras d1 and d4 are decomposable as direct sums. We will denote C2 ,
+equipped with the algebra structure given by the codifferential di as
+12               ALICE FIALOWSKI AND MICHAEL PENKAVA
+
+
+             Codifferential                H0 H1 H2 H3 H4
+
+             d1 = ψ11,1                     2     1     1     1     1
+             d2 = ψ11,1 + ψ21,2             2     0     0     0     0
+             d3 = ψ11,1 + ψ22,1             0     0     0     0     0
+             d4 = ψ11,1 + ψ22,2             0     0     0     0     0
+             d5 = ψ21,1                     2     2     2     2     2
+             d6 = ψ11,1 + ψ21,2 + ψ22,1     2     1     1     1     1
+
+        Table 1. Cohomology of two dimensional complex as-
+        sociative algebras
+
+
+C2i . Thus C21 = C1 ⊕ C0 , and C24 = C1 ⊕ C1 gives a representation of
+the structures d1 and d4 as direct sums.
+   Of these algebras, only d2 and d3 are not commutative. In terms of
+Peirce’s classification by nilpotent and idempotent elements, types d2 ,
+d3 and d5 contain nonzero idempotents, while d5 is a nilpotent algebra.
+The algebras d4 and d6 ∼  = C[x]/(x2 ) are the only unital algebras.
+
+5.1. Three dimensional algebras. A complete list of the 22 distinct
+types of 3-dimensional complex associative algebras is given in Table
+2. There is a family of algebras labeled d22 (x : y), where the parameter
+(x : y) in d22 is a projective coordinate, representing the fact that any
+nonzero multiple of the parameter gives an equivalent deformation.
+Actually, d22 (x : y) ∼ d22 (y : x), so that this family of differentials is
+parameterized by P1 /Σ2 , where the action of the permutation group
+Σ2 on P1 is by interchanging coordinates.
+   The codifferential d19 is expressed as an extension of a 2-dimensional
+algebra by a 1-dimensional algebra. However, it is equivalent to the
+codifferential
+     d = ψ11,1 + ψ21,1 + ψ21,2 + ψ22,1 + ψ31,2 + ψ32,1 + ψ32,2 + ψ31,3 + ψ33,1 ,
+which is an extension of a 1-dimensional algebra by a 2-dimensional
+algebra. The reason it is given in the form in which it appears in the
+table is that the cohomology was much simpler to compute in this form.
+However, the fact that it is equivalent to the codifferential above implies
+that every 3-dimensional associative algebra has a 2-dimensional ideal.
+   A partial classification of 3-dimensional associative algebras appears
+already in [20]. Our method of obtaining these codifferentials differs
+from Peirce’s in that we constructed them by studying extensions of
+     THE MODULI SPACE OF 3-DIMENSIONAL ASSOCIATIVE ALGEBRAS                         13
+
+
+ Codifferential                                          H0 H1 H2 H3 H4
+
+ d1 = ψ11,1                                                3     4     8    16    32
+ d2 = ψ11,1 + ψ32,2                                        3     2     2     2     2
+ d3 = ψ11,1 + ψ31,3                                        1     1     2     2     2
+ d4 = ψ11,1 + ψ33,1                                        1     1     2     2     2
+ d5 = ψ11,1 + ψ31,3 + ψ33,1                                3     2     2     2     2
+ d6 = ψ11,1 + ψ33,3                                        3     1     1     1     1
+ d7 = ψ11,1 + ψ22,1 + ψ31,3                                0     1     0     1     0
+ d8 = ψ11,1 + ψ22,1 + ψ33,1                                0     3     0     0     0
+ d9 = ψ11,1 + ψ22,1 + ψ31,3 + ψ33,1                        1     1     1     1     1
+ d10 = ψ11,1 + ψ22,1 + ψ33,3                               1     0     0     0     0
+ d11 = ψ11,1 + ψ22,2 + ψ32,3                               1     0     0     0     0
+ d12 = ψ11,1 + ψ22.2 + ψ32,3 + ψ33.2                       3     1     1     1     1
+ d13 = ψ11.1 + ψ22,2 + ψ32,3 + ψ33,1                       1     0     0     0     0
+ d14 = ψ11,1 + ψ22,2 + ψ33,3                               3     0     0     0     0
+ d15 = ψ21,1                                               3     5     9    17    33
+ d16 = ψ21.1 + ψ31,2 + ψ32,1                               3     3     3     3     3
+ d17 = ψ11,1 + ψ21,1 + ψ21,2 + ψ22,1 + ψ31,3               1     1     1     1     1
+ d18 = ψ11,1 + ψ21,1 + ψ21,2 + ψ22,1 + ψ31,3 + ψ33,1       3     4     6    12    24
+ d19 = ψ33,3 + ψ21,1 + ψ11,3 + ψ13,1 + ψ22,3 + ψ23,2       3     2     2     2     2
+ d20 = ψ11,1 + ψ21,2 + ψ31,3                               3     0     0     0     0
+ d21 = ψ31,1 + ψ31,2 − ψ32,1                               1     2     3     4     5
+ d22 (1 : 0) = ψ31,2                                       1     2     5     8    11
+ d22 (1 : 1) = ψ31,2 + ψ32,1                               3     4     5     7     8
+ d22 (1 : −1) = ψ31,2 − ψ32,1                              1     4     5     8     9
+ d22 (x : y) = xψ31,2 + yψ32,1                             1     2     2     3     4
+Table 2. Three dimensional complex algebras and their cohomology
+
+
+
+
+2-dimensional associative algebras by 1-dimensional algebras (and vice-
+versa). By Wedderburn’s theorem, there are no simple 3-dimensional
+complex associative algebras, so all three dimensional complex associa-
+tive algebras arise as extensions.
+   The algebras d1 , · · · , d6 , as well as d10 , · · · , d13 , d14 and d15 are direct
+sums, while the algebras d7 , · · · , d9, d13 , d17 , d18 and d20 are examples
+of what Peirce calls not pure algebras. The algebras d16 , d19 , d21 and
+d22 all correspond to algebras on Peirce’s list.
+14             ALICE FIALOWSKI AND MICHAEL PENKAVA
+
+   In a footnote in [20], added by Peirce’s son Charles Peirce, there is
+an explanation that a not pure algebra is one in which there is a basis
+a, b and c such that a and b span a subalgebra, a and c span another,
+and bc = cb = 0. If one assumes that products of a and b are multiples
+of b and that products of a and c are multiples of c, then one obtains
+automatically the structure of an associative algebra, whenever the two
+subalgebras are associative. Of course, the algebras which are direct
+sums are also not pure in this sense.
+   Peirce does not give a classification of the algebras which are not
+pure, confining himself to classifying the pure algebras. However, it
+would probably not be a difficult task to classify the not pure algebras
+using the methods in Peirce’s paper. Thus, our analysis concurs with
+Peirce’s classification.
+   To compute the nonequivalent codifferentials, we used the methods
+outlined in [8], which outlines a method of computing nonequivalent
+extensions using cohomological methods.
+
+
+
+
+      6. Versal Deformations of the codifferentials
+6.1. Type d1 . The codifferential d1 = ψ11,1 represents the multiplica-
+tion structure C1 ⊕ C0 ⊕ C0 . Since dim H 2 = 8 and dim H 3 = 16, one
+might expect that the versal deformation would be quite complicated.
+However, it turns out that the infinitesimal deformation coincides with
+the versal deformation. The matrix of the versal deformation is given
+by
+
+
+                                                   
+                      1 0 0 0 0 0 0 0           0
+                   0 0 0 t8 0 t6 0 t4 t3  .
+                                         
+
+                    0 0 0 t7 0 t5 0 t2 t1
+
+
+There are 16 relations on the base of the versal deformation, which we
+omit, for sake of brevity. Although the relations are numerous, their
+solution is not so complicated. Using Maple, we found the following
+    THE MODULI SPACE OF 3-DIMENSIONAL ASSOCIATIVE ALGEBRAS               15
+
+seven solutions to the relations.
+           t3 = t5 = t4 = t7 = 0, t8 = t2 , t1 = t6
+                                     t5 (−t5 + t8 )
+           t3 = t4 = t6 = 0, t1 = −                 , t2 = t5
+                                           t7
+           t3 = t5 = t2 = 0, t1 = t6 , t4 = t6
+           t2 = t3 = t6 = t7 = 0, t8 = t5 , t1 = t4
+           t2 = t5 = t7 = t8 = 0, t1 = t6 , t4 = t6
+                                                 t4 (t1 − t4 )
+           t2 = t5 = t7 = 0, t6 = t4 , t3 = −
+                                                       t8
+                                    −t1 t4 + t3 t5 + t4 2        t4 t5
+           t2 = t5 , t6 = t4 , t8 =                       , t7 =
+                                            t3                    t3
+In order to determine which codifferential a deformation is equivalent
+to, one needs to substitute a solution to the relations into the general
+form for the versal deformation. Thus we studied 7 versions of the
+versal deformation, corresponding to the 7 solutions above. We omit
+giving details about which codifferentials each of the 7 turns out to
+be equivalent to. What is important is which codifferentials arise as
+deformations for small values of the parameters. Note each of the
+solutions above remains valid if we substitute all of the parameters with
+zero. Such a solution will be called local. Only the local solutions are
+relevant to the description of how the moduli space is glued together.
+We found that d1 deforms to types d2 , d6 , d10 , d11 , d12 , and d14 .
+
+6.2. Type d2 . The codifferential d2 represents the multiplication struc-
+ture C1 ⊕ C25 . Since dim H 2 = dim H 3 = 2, the versal deformation is
+not so difficult to compute, and it turns out that the infinitesimal de-
+formation is versal in this case as well; moreover, the relations on the
+base vanish, so that the coderivation d∞ , represented by the matrix
+                                                   
+                      1 0 0 0 0 0 0 0 0
+                     0 0 0 t1 0 t2 0 t2 0 
+                                                   
+
+                      0 0 0 1 0 0 0 0 t2
+is indeed a codifferential for all values of the parameters. We found
+that d2 deforms to d6 , d12 and d14 .
+
+6.3. Type d3 . The codifferential represents the multiplication struc-
+ture C22 ⊕ C0 . We have dim H 2 = dim H 3 = 2, and the versal defor-
+mation is given by the infinitesimal deformation. The matrix of d∞ is
+16             ALICE FIALOWSKI AND MICHAEL PENKAVA
+
+given by
+                                                  
+                       1 0 0 0 0 0 0 0 0
+                    0 0 0 t2 0 0 0 0 0  .
+                                       
+
+                     0 0 0 0 1 0 0 t1 0
+There is one nontrivial relation t1 (t2 − t1 ) = 0, which has the two
+solutions t1 = 0 and t2 = t1 , both of which are local. We found that d3
+deforms to d11 and d13 .
+
+6.4. Type d4 . The codifferential d4 represents the multiplication struc-
+ture C23 ⊕ C0 . The infinitesimal deformation is versal, and is given by
+the matrix
+                                                  
+                      1 0 0 0 0 0 0 0 0
+                    0 0 0 t1 0 0 0 0 0  .
+                                                  
+
+                       0 0 0 0 0 t2 1 0 0
+There is one nontrivial relation t2 (t1 − t2 ) = 0. We found that d4
+deforms to types d10 and d13 . Note that d3 and d4 are mirror images
+of each other, so they should have the same type of pattern to their
+deformations.
+
+6.5. Type d5 . The codifferential d5 represents the multiplication struc-
+ture C62 ⊕ C0 . The infinitesimal deformation, given by the matrix
+                                                  
+                      1 0 0 0 0 0 0 0 t1
+                    0 0 0 t2 0 0 0 0 0  ,
+                                                  
+
+                       0 0 0 0 1 0 1 0 0
+is versal and there are no relations. We found that d5 deforms to types
+d6 , d12 and d14 .
+
+6.6. Type d6 . The codifferential d6 represents the multiplication struc-
+ture C24 ⊕ C0 = C1 ⊕ C1 ⊕ C0 . The matrix of the infinitesimal defor-
+mation, which is versal, is given by
+                                                 
+                     1 0 0 0 0 0 0 0 0
+                   0 0 0 t1 0 0 0 0 0  .
+                                                 
+
+                       0 0 0 0 0 0 0 0 1
+There are no relations on the base. We found that d6 deforms only to
+type d14 .
+    THE MODULI SPACE OF 3-DIMENSIONAL ASSOCIATIVE ALGEBRAS          17
+
+6.7. Type d7 . The codifferential d7 does not decompose as a direct
+sum. Since H 2 = 0, there are no deformations. Note that the coho-
+mology vanishes in even degrees, and has dimension 1 in odd degrees.
+Therefore, there are no odd elements.
+
+6.8. Type d8 . The codifferential d8 does not decompose as a direct
+sum. Since H 2 = 0, there are no deformations. In this case, only H 1
+does not vanish.
+
+6.9. Type d9 . The codifferential d9 does not decompose as a direct
+sum. Its infinitesimal deformation, which is versal, is given by the
+matrix
+                                              
+                     1 0 0 0 0 0 0 0 0
+                    0 0 1 0 0 0 0 0 0 .
+                                              
+
+                     0 0 0 0 1 0 1 0 t1
+We found that d9 deforms only to d10 .
+
+6.10. Type d10 . The codifferential d10 represents the multiplication
+structure C23 ⊕ C1 . Since H 2 = 0, it does not deform.
+
+6.11. Type d11 . The codifferential d11 represents the multiplication
+structure C22 ⊕ C1 . Since H 2 = 0 it does not deform.
+
+6.12. Type d12 . The codifferential d12 does not decompose as a direct
+sum. Its infinitesimal deformation, given by the matrix
+                                                
+                      1 0 0 0 0 0 0 0 0
+                     0 0 0 1 0 0 0 0 t1  ,
+                                                
+
+                      0 0 0 0 0 1 0 1 0
+
+is versal, and there are no relations. We found that d12 deforms only
+to d14 .
+
+6.13. Type d13 . The codifferential d13 does not decompose as a direct
+sum, and it has no deformations, since H 2 = 0.
+
+6.14. Type d14 . The codifferential d14 decomposes as C24 ⊕ C1 = C1 ⊕
+C1 ⊕ C1 . There are no deformations, since H 2 = 0.
+18               ALICE FIALOWSKI AND MICHAEL PENKAVA
+
+6.15. Type d15 . The codifferential d15 represents the multiplication
+structure C25 ⊕ C0 . Since the dimension of H 2 is 9, the largest dimen-
+sion of H 2 for any of the codifferentials, it is not surprising that the
+versal deformation is quite complex. Its infinitesimal deformation is
+not versal. We shall omit giving the matrix of the versal deformation,
+but mention that it is given in terms of at most cubic polynomials
+in the parameters, so that the third order deformation is versal. We
+also omit the 17 relations on the base of the versal deformation. We
+note that with the help of Maple, we decomposed the relations into 9
+solutions, all of which are local.
+   We found that d15 deforms to types d1 , d2 , d3 , d4 , d5 , d6 , d9 , d10 , d11 ,
+d12 , d13 , d14 , d16 ,d17 , d18 , d19 , d21 and d22 (x : y) for every value of the
+parameter (x : y) except (1 : −1). In other words, it deforms to all of
+the codifferentials except for d7 , d8 , d20 , and d22 (1 : −1).
+6.16. Type d16 . The codifferential d16 is not a direct sum, and one of
+the algebra’s given in Peirce’s article. The infiniitesimal deformation
+is versal and has matrix
+                                                      
+                   −t2 t3 t3 t1 t1 0 t1 0 0
+                 1 0 0 t3 0 t1 0 t1 0 
+                                                      
+
+                    0 1 1 t2 0 0 0 0 t1
+We found that d16 deforms to d2 , d5 , d6 , d12 d14 and d19 .
+6.17. Type d17 . The codifferential d17 is not a direct sum. We found
+that d17 deforms only to type d11 .
+6.18. Type d18 . The codifferential d18 is not a direct sum. Since
+dim H 2 = 6 and dim H 3 = 12, it is not surprising that there might
+be some difficulty computing the versal deformation, and indeed, we
+were unable to compute the relations on the base of the versal defor-
+mation explicitly. Nevertheless, we were able to determine all the local
+solutions to the relations and determine which codifferentials they were
+equivalent to. We found that d18 deforms to types d12 , d13 , d14 and d19 .
+6.19. Type d19 . The codifferential d19 is not a direct sum, and it ap-
+pears in Peirce’s classification. Its infinitesimal deformation is versal,
+and is given by the matrix
+                                                     
+                      0 0 0 t2 1 0 1 0 0
+                   1 0 0 t1 0 1 0 1 0  .
+                                                     
+
+                       −t1 t2 t2       0 0 0 0 0 1
+We found that d19 deforms to types d12 and d14 .
+    THE MODULI SPACE OF 3-DIMENSIONAL ASSOCIATIVE ALGEBRAS               19
+
+6.20. Type d20 . The codifferential d20 is not a direct sum. Since H 2 =
+0, it has no deformations.
+
+6.21. Type d21 . The codifferential d21 is not a direct sum, and it ap-
+pears in Peirce’s classification. The relations on the base of the versal
+deformation are
+         (t3 + 1) (−t1 + t2 ) (2 t1 − t2 + t2 t3 ) t3
+                                                      =0
+                    (−3 + t3 ) (t3 − 1)
+         (2 t1 − t2 + t2 t3 ) (2 t1 t3 − 2 t1 − t2 − 4 t2 t3 + t2 t3 2 )
+                                                                         =0
+                             (−3 + t3 ) (t3 − 1)
+         (−t1 + t2 ) (2 t1 − t2 + t2 t3 )
+                                            =0
+                    −3 + t3
+         (−t1 + t2 ) (t1 + t2 ) (t3 + 1)
+                                            = 0.
+                    −3 + t3
+Note that these expressions are rational, not polynomial, in the t-
+parameters. As a consequence, calculation of the versal deformation
+order by order would not be successful. However, there are only two
+solutions to these equations, given by
+                             t3 = −1, t2 = t1
+                             t1 = t2 = 0
+
+
+The first of these is not local. The other solution give a very simple
+matrix for the versal deformation:
+                                                 
+                     0 0 0 0 0 0 0 0 0
+                   0 0 0 0 0 0 0 0 0 .
+                                                 
+
+                     1 1 −1 t3 0 0 0 0 0
+Thus, even though H 2 has dimension 3, effectively it as is if the dimen-
+sion was only 1, because the relations force such a simplification in any
+true deformation.
+   We found that d21 deforms to d22 (x : y), except for the values (1 : 0),
+(1 : 1) and (1 : −1). The exceptions turn out to be important, because
+for these exceptional values of the parameter (x : y), the codifferential
+d22 has extra deformations. Since d21 does not have any extra defor-
+mations, it would be impossible for it to deform into these types. This
+is not the reason we know it has no such deformations; rather we were
+gratified to see that our computations of the deformations of d21 did
+not lead to any contradictions.
+20              ALICE FIALOWSKI AND MICHAEL PENKAVA
+
+6.22. Type d22 (x : y). The codifferential d22 (x : y) is not a direct sum,
+and appears as a family on Peirce’s list. More precisely, Peirce gives
+a 1-parameter family of associative algebra structures, parameterized
+by a, which mostly coincides with our family. The case a = −2, which
+Peirce points out as being special, coincides with our codifferential d19 .
+Also a = 2 corresponds to the codifferential d19 , and more generally,
+the multiplication determined by any parameter a is equivalent to that
+determined by −a, although this fact was not mentioned in [20]. The
+coderivations d22 (1 : 0) and d22 (1 : −1) are not equivalent to members
+of Peirce’s family, but all the rest are.
+   As was mentioned in the beginning of the section, the family d22 (x :
+y) is parameterized by (x : y) ∈ P1 /Σ2 . Note that Peirce’s family is pa-
+rameterized by C/Σ2 , where Σ2 acts by taking a to −a. Topologically,
+the resulting quotient is still C, and if we remove the point correspond-
+ing to a = 2, we obtain P1 minus two points. Since the orbifold P1 /Σ2
+which parameterizes d22 is topologically P1 , removing the points (1 : 0)
+and (1 : −1) gives the same topological type as Peirce’s family.
+   Generically, the dimension of H 3 is 3, but for the special cases (1 : 0),
+(1 : 1), and (1 : −1) the cohomology has dimension 5, so these cases
+require separate treatment. Let us describe the generic case first. The
+matrix of the versal deformation is complicated, so we omit it. The
+relations on the base of the versal deformation are
+                       (r + t1 ) (t1 + s + r) t3 t2
+                                                    =0
+                             s (r + t1 − s)
+                       (r + t1 )2 (t1 + s + r) t3 2
+                                                    =0
+                            s2 (r + t1 − s)
+                         (t1 + s + r) t2 2 s2
+                                                = 0,
+                       (r + t1 )2 (r + t1 − s)
+with two solutions:
+                                  t2 = t3 = 0
+                              t1 = −(x + y).
+The second solution is not local, unless y = −x, which is the special case
+d(1 : −1) to be considered later. Thus, we can restrict our attention
+to the first solution, in which case the versal deformation is simply
+d∞ = d22 (x + t1 : y). This is the first case we have studied in which
+a deformation occurs which is not a jump deformation. This smooth
+deformation is simply a deformation along the family. Thus generically,
+a codifferential d22 (x : y) only deforms along the family d22 , and it
+deforms smoothly along the family.
+    THE MODULI SPACE OF 3-DIMENSIONAL ASSOCIATIVE ALGEBRAS                    21
+
+6.22.1. The codifferential d22 (1 : 0). For this special case, the base of
+the versal deformation is given by 8 relations, two of which are trivial.
+Solving the relations, one obtains 6 solutions, only 4 of which turn out
+to be local. We found that d22 (1 : 0) deforms to types d3 , d4 , d9 , d10 ,
+d11 , d13 and d17 , as well as smoothly deforming along the family.
+
+6.22.2. The codifferential d22 (1 : 1). For this special case, the base of
+the versal deformation is given by 7 relations, which yield 3 solutions,
+2 of which are local. We found that d22 (1 : 1) deforms to types d2 , d5 ,
+d6 , d12 , d14 , d16 and d19 . Once you know that it deforms to type d16 ,
+this determines all the rest, because d16 deforms to all the other ones.
+We also found that d22 (1 : 1) deforms along the family d22 .
+
+6.22.3. The codifferential d22 (1 : −1). For this special case, the base of
+the versal deformations is given by 8 relations, which are very compli-
+cated, but still only give 3 solutions, 2 of which are local. As well as
+deforming along the family, we find that d(1 : −1) also deforms to type
+d7 .
+
+              7. Gluing the moduli space together
+   Let us define the level of an algebra as follows. A codifferential is
+on level 0 if it has no deformations. A codifferential is on level k + 1
+if some element of its family has a deformation to an element on level
+k, and other than deformations along its own family, all deformations
+are to elements of level k or below. Using this definition of level, there
+are 7 levels for the elements in our moduli space.
+   On level 0, there are 7 elements: d7 , d8 , d10 , d11 , d13 , d14 and d20 . Of
+these, d8 and d20 don’t even have any jump deformations to them from
+higher level objects, so they are truly isolated.
+   On level 1, there are 6 elements: d3 , d4 , d6 , d9 , d12 and d17 . We have
+d3 deforming to both d11 and d13 , d4 to both d10 and d13 , d6 deforms to
+d14 only, d9 deforms only to d10 , d12 to d14 only, and d17 deforms only
+to d11 .
+   On level 2, there are 3 elements: d2 , d5 and d19 . Both d2 and d5
+deform to d6 and d12 on level 1, and d19 deforms to d12 on level 1.
+   On level 3, there are 3 elements: d1 , d16 and d18 . Here the picture is
+more complex, because the jumps to lower levels do not always factor
+through a jump to level 2. We have d1 deforming to d2 on level 2,
+as well as directly to d10 and d11 on level 0. The behaviour of d16 is
+determined by jumps to d2 , d5 and d19 on level 2. Finally, d18 deforms
+to d19 on level 2, as well as to d13 on level 0.
+22              ALICE FIALOWSKI AND MICHAEL PENKAVA
+
+   On level 4, there is only the family d22 (x : y). While most elements
+deform only along the family, the special element d22 (1 : 1) deforms to
+d16 on level 3, which puts the family on level 4. In addition, d22 (1 : 0)
+deforms to d3 , d4 , d9 and d17 on level 1, while d22 (1 : −1) has a jump
+to d7 on level 0.
+   On level 5, there is only the element d21 , which has jump deforma-
+tions to most elements of the family d22 (x : y) on level 4.
+   Finally, on level 6, there is only d15 , which has a jump to d21 on level
+5, as well as jumps to almost all the other codifferentials.
+   The moduli space of three dimensional complex associative algebras
+is illustrated in Figure 1 below .
+
+
+
+
+       Figure 1. The Moduli Space of 3-dimensional associa-
+       tive algebras.
+
+                            8. Conclusions
+   The authors have been studying moduli spaces of low dimensional
+Lie algebras, and have noticed that the description of the moduli space
+can be given in terms of a stratification by complex projective orb-
+ifolds, with families given by very special orbifolds of the type Pn /Σn+1 .
+There are a lot of similarities between the picture for three dimensional
+associative algebras and the Lie algebra case. There is one family, pa-
+rameterized by P1 /Σ2 , and some special points, for both the three
+     THE MODULI SPACE OF 3-DIMENSIONAL ASSOCIATIVE ALGEBRAS                      23
+
+dimensional Lie and the three dimensional associative algebra cases.
+However, there are only 6 special points in the Lie case, and 21 special
+points in the associative algebra case. In the Lie case, there are no
+elements which have the property that they neither deform, nor does
+any element deform to them, but in the associative case, there are two
+such elements. So there are similarities and differences in the pictures
+of Lie and associative algebras.
+
+                           9. Acknowledgments
+   The authors would like to thank Jim Stasheff, who read this manu-
+script and made many helpful remarks. In addition, the authors thank
+Mitch Phillipson, an undergraduate student, for creating the illustra-
+tion in Figure 1. We also thank the referee for providing useful histor-
+ical references.
+
+                                 References
+ 1. H. Cartan and S. Eilenberg, Homological algebra, Princeton University Press,
+    Princeton, NJ, 1956.
+ 2. A. Fialowski, Deformations of Lie algebras, Math. USSR-Sbornik 55 (1986),
+    no. 2, 467–473.
+ 3.         , An example of formal deformations of Lie algebras, NATO Conference
+    on Deformation Theory of Algebras and Applications (Dordrecht), Kluwer,
+    1988, Proceedings of a NATO conference held in Il Ciocco, Italy, 1986, pp. 375–
+    401.
+ 4. A. Fialowski and D. Fuchs, Construction of miniversal deformations of Lie
+    algebras, Journal of Functional Analysis (1999), no. 161(1), 76–110.
+ 5. A. Fialowski and M. Penkava, Deformation theory of infinity algebras, Journal
+    of Algebra 255 (2002), no. 1, 59–88, math.RT/0101097.
+ 6.         , Extensions of (super) Lie algebras, math.RT/0611234, Comm. in Con-
+    temp. Math., to appear.
+ 7.         , Deformations of four dimensional Lie algebras, Communications in
+    Contemporary Mathematics 9 (2007), no. 1, 41–79, math.RT/0512354.
+ 8.         , Extensions of associative algebras, preprint, 2007.
+ 9.         , Formal deformations, contractions and moduli spaces of Lie algebras,
+    International Journal of Theoretical Physics 47 (2008), 561–582.
+10. P. Gabriel, Finite representation type is open, Lect. Notes in Math. 488 (1975),
+    132–155.
+11. M. Gerstenhaber, The cohomology structure of an associative ring, Annals of
+    Mathematics 78 (1963), 267–288.
+12.         , On the deformations of ringe and algebras I, Annals of Mathematics
+    79 (1964), 59–103.
+13.         , On the deformations of ringe and algebras II, Annals of Mathematics
+    84 (1966), 1–19.
+14.         , On the deformations of ringe and algebras III, Annals of Mathematics
+    88 (1968), 1–34.
+24               ALICE FIALOWSKI AND MICHAEL PENKAVA
+
+15.         , On the deformations of ringe and algebras IV, Annals of Mathematics
+    99 (1974), 257–276.
+16. H. E. Hawkes, Estimate of peirce’s linear associative algebra, American Journal
+    of Mathematics 24 (1902), no. 1, 87–95.
+17. G. Hochschild, On the cohomology groups of an associative algebra, Annals of
+    Mathematics 46 (1945), 58–67.
+18. S MacLane, Homology, Springer-Verlag, 1963.
+19. G. Mazzola, The algebraic and Geometric Classification of Associative Algebras
+    of Dimension Five, Manuscripta Math. 27 (1979), 81–101.
+20. B. Peirce, Linear associative algebra, American Journal of Mathematics 4
+    (1881), 97.
+21. H. Pycior, Benjamin Peirce’s linear associative algebra, American Journal of
+    Mathematics 70 (1979), no. 4, 537–551.
+22. M. Schlessinger, Functors of Artin rings, Trans. Amer. Math. Soc. 130 (1968),
+    208–222.
+23. B. G. Scorza, Le algebre del 3 ordine, Atti. Nap. 20, no.13 (1938), Le algebre
+    del 4 ordine, Atti. Nap. 20, no.14 (1938).
+24. J.D. Stasheff, The intrinsic bracket on the deformation complex of an associa-
+    tive algebra, Journal of Pure and Applied Algebra 89 (1993), 231–235.
+
+     Eötvös Loránd University, Budapest, Hungary
+     E-mail address: fialowsk@cs.elte.hu
+
+     University of Wisconsin, Eau Claire, WI 54702-4004
+     E-mail address: penkavmr@uwec.edu
+

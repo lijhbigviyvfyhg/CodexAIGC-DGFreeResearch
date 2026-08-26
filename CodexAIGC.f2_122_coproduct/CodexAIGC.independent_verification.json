@@ -1,0 +1,205 @@
+{
+  "all_primary_comparisons_pass": true,
+  "burnside_fixed_sum": 432,
+  "burnside_sorted_fixed_counts": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    44,
+    44,
+    44,
+    128
+  ],
+  "coproduct_audit": {
+    "all_unordered_nontrivial_profile_splits": [
+      "(1)+(2,2)",
+      "(1,2)+(2)"
+    ],
+    "ambiguous_atomic_factorization_count": 0,
+    "ambiguous_atomic_factorizations": {},
+    "atomic_signature_sets": {
+      "0": [
+        [
+          "P1[dx=0]",
+          "P2[d=0]",
+          "P2[d=0]"
+        ]
+      ],
+      "1": [
+        [
+          "P1[dx=x^2]",
+          "P2[d=0]",
+          "P2[d=0]"
+        ]
+      ],
+      "17": [
+        [
+          "P12-atom[4]",
+          "P2[d=0]"
+        ]
+      ],
+      "2": [
+        [
+          "P12-atom[2]",
+          "P2[d=0]"
+        ]
+      ],
+      "65": [
+        [
+          "P12-atom[5]",
+          "P2[d=0]"
+        ]
+      ],
+      "8": [
+        [
+          "P12-atom[3]",
+          "P2[d=0]"
+        ]
+      ],
+      "81": [
+        [
+          "P12-atom[6]",
+          "P2[d=0]"
+        ]
+      ]
+    },
+    "cancellation_counterexample_count": 0,
+    "cancellation_counterexamples": [],
+    "cancellation_scope": "all A*C and B*C of total generator profile (1,2,2), with C nonempty",
+    "decomposable_target_count": 7,
+    "decomposable_target_representatives": [
+      0,
+      1,
+      2,
+      8,
+      17,
+      65,
+      81
+    ],
+    "factor12_representatives": [
+      0,
+      1,
+      2,
+      8,
+      17,
+      65,
+      81
+    ],
+    "indecomposable_target_count": 11,
+    "proper_profile_counts": {
+      "(1)": {
+        "orbits": 2,
+        "raw_square_zero": 2
+      },
+      "(1,2)": {
+        "orbits": 7,
+        "raw_square_zero": 10
+      },
+      "(2)": {
+        "orbits": 1,
+        "raw_square_zero": 1
+      },
+      "(2,2)": {
+        "orbits": 1,
+        "raw_square_zero": 1
+      }
+    },
+    "stable_maps": {
+      "P12_plus_P2": {
+        "0": 0,
+        "1": 1,
+        "17": 17,
+        "2": 2,
+        "65": 65,
+        "8": 8,
+        "81": 81
+      },
+      "P1_plus_P22": {
+        "0": 0,
+        "1": 1
+      }
+    }
+  },
+  "dg_isomorphism_classes": 18,
+  "equation_truth_table_audit": {
+    "coefficient_slots": 27,
+    "distinct_nonzero_truth_tables": 27,
+    "nonzero_truth_tables": 27,
+    "truth_table_sha256": "40f9f3ad4f1d04dba7b82e659671134502255ee32484b2e41046221e587dd564"
+  },
+  "group_audit": {
+    "action_law_checked_ordered_group_pairs_per_state": 576,
+    "action_law_checked_states": 8192,
+    "closed_under_composition": true,
+    "order": 24,
+    "unique_two_sided_inverses": true
+  },
+  "method": "literal-word frozenset polynomials; no import from primary enumerator",
+  "orbit_representatives": [
+    0,
+    1,
+    2,
+    8,
+    17,
+    32,
+    65,
+    81,
+    128,
+    160,
+    168,
+    416,
+    1041,
+    1089,
+    1105,
+    4161,
+    4177,
+    5201
+  ],
+  "orbits_by_size": {
+    "1": 3,
+    "12": 5,
+    "24": 1,
+    "3": 3,
+    "4": 2,
+    "6": 4
+  },
+  "primary_comparisons": {
+    "atomic_signature_sets_equal": true,
+    "burnside_fixed_count_multiset_equal": true,
+    "cancellation_count_equal": true,
+    "decomposable_representatives_equal": true,
+    "factor12_representatives_equal": true,
+    "orbit_count_equal": true,
+    "orbit_representatives_equal": true,
+    "orbit_sizes_equal_in_representative_order": true,
+    "valid_count_equal": true
+  },
+  "primary_json_sha256": "2318886cdae034310cee8d2bfd25c79ecc98abb82c1fbe812c483f3bfa0429a7",
+  "raw_candidates": 8192,
+  "square_zero_derivations": 128,
+  "square_zero_state_sha256": "6218a086d983b4c32abf97b9a74c2da12d6a3581457ca7f231d8212fd545817a",
+  "word_basis_sizes_0_through_4": [
+    1,
+    1,
+    3,
+    5,
+    11
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "independent cohomology and downstream-boundary audit of arXiv:1711.01156v1 Proposition 5.1",
+  "replay_command": "python CodexAIGC.verify_veronese_cohomology.py",
+  "check_command": "python CodexAIGC.verify_veronese_cohomology.py --check-only",
+  "files": {
+    "CodexAIGC.verify_veronese_cohomology.py": {
+      "bytes": 11880,
+      "sha256": "c70e3e72463187f578ed312035b78950932fa487dee9b459862c18da5f39ce5f"
+    },
+    "CodexAIGC.veronese_correction.zh-CN.md": {
+      "bytes": 6298,
+      "sha256": "9bf2d54689f250bb17c559c956638b69a0366b33acaa58091f62550b7f3c3470"
+    },
+    "CodexAIGC.veronese_cohomology_certificate.json": {
+      "bytes": 7920,
+      "sha256": "be7d3c6d79a526172303a6b8df6885d3e68ecc0886c41f12bc19013de7d1e7e6"
+    }
+  },
+  "verification": {
+    "prime_fields": [2, 3, 5],
+    "generator_counts": [1, 6],
+    "cohomological_degrees": [0, 10],
+    "dimension_checks": 198,
+    "status": "PASS"
+  },
+  "boundary": "The executable certificate is finite regression only; the general ring isomorphism, formality, smoothness, canonical-module criterion, and the bimodule chain maps in Theorems 6.2 and 6.4 are prose mathematics rather than formalized here."
+}

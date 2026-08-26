@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "frozen_at": "2026-08-26T02:05:18+08:00",
+  "scope": {
+    "field": "F2",
+    "profile": "(1,1,3)",
+    "isomorphism": "strict degree-preserving unital DG-algebra isomorphism",
+    "parameter_bits": 28,
+    "d2_equation_slots": 62,
+    "nonzero_formal_equations": 56,
+    "logical_limit": "Coproduct uniqueness and zero cancellation-counterexample claims are restricted to the explicitly enumerated proper-factor and 17-map profile window; they are not general Krull-Schmidt or cancellation theorems."
+  },
+  "core_results": {
+    "coassociative_q_maps": 28,
+    "coassociative_q_GL2_orbits": 8,
+    "ordered_character_blocks": 106,
+    "raw_square_zero_differentials": 70432,
+    "translation_quotient_objects_before_GL2": 65656,
+    "graded_automorphism_group_order": 1536,
+    "strict_DG_isomorphism_classes": 11098,
+    "coproduct_block_witnesses": 20,
+    "decomposable_classes": 16,
+    "indecomposable_classes": 11082,
+    "ambiguous_atomic_multiset_classes": 0,
+    "cancellation_stabilization_maps": 17,
+    "cancellation_counterexamples": 0,
+    "burnside_fixed_sum": 17046528
+  },
+  "verification": {
+    "primary_command": "python \"D:\\CS rival\\CodexAIGC.DGFreeResearch\\CodexAIGC.f2_113_classification\\CodexAIGC.classify_f2_113.py\" --check-only",
+    "independent_command": "python \"D:\\CS rival\\CodexAIGC.DGFreeResearch\\CodexAIGC.f2_113_classification\\CodexAIGC.verify_f2_113_independent.py\" --check-only",
+    "primary_expected_status": "PASS",
+    "primary_global_certificate_sha256": "e5651e9c5da60ecdb18d6786a12a7011caf45769d6568e5f8610a0e419028ce3",
+    "independent_expected_status": "PASS",
+    "independent_certificate_sha256": "29620ab2f94843c476e9bfb6de8f52777496e2e4d44f8576a4a6c3182a0608a6",
+    "implementation_independence": "The verifier imports no primary implementation code and uses literal-word frozenset polynomials, literal graded Leibniz d^2, and literal substitution.",
+    "independent_checks": {
+      "raw_square_zero_checked_literally": 70432,
+      "ANF_equation_evaluations_on_valid_states": 4366784,
+      "orbits_cross_checked": 11098,
+      "burnside_group_elements_cross_checked": 1536,
+      "full_group_law_ordered_pairs_checked": 2359296
+    }
+  },
+  "files": {
+    "CodexAIGC.classify_f2_113.py": {
+      "bytes": 31240,
+      "sha256": "f9f7adf76cd03d5162cefc351d3756ddb3df48bd66610ebf33af117cdd23e29d"
+    },
+    "CodexAIGC.f2_113_classification.json": {
+      "bytes": 6915494,
+      "sha256": "2ebe479b6b0b2f8bfc90118499d6825b3d04204f472d39e2c841572531bfad97"
+    },
+    "CodexAIGC.f2_113_equations.json": {
+      "bytes": 26335,
+      "sha256": "460ed1e19482c4e1bfd01e2c88fab87539da3f886d25b6c95948c5b1aea24072"
+    },
+    "CodexAIGC.f2_113_summary.zh-CN.md": {
+      "bytes": 594,
+      "sha256": "ee894c2010ea66da20032348f8c8c273fa8da58463a7b4a0b3250d65be5c50b6"
+    },
+    "CodexAIGC.f2_113_theorems.zh-CN.md": {
+      "bytes": 10270,
+      "sha256": "42f73147b6db26da43349da3624ab3c3daabb321305c3772ad25b710fd3a8f09"
+    },
+    "CodexAIGC.independent_verification.json": {
+      "bytes": 959,
+      "sha256": "62f0ddb989c596087ceca24e55cbc95dc4f0651761d1cd23aa7a8d0eba19c628"
+    },
+    "CodexAIGC.verify_f2_113_independent.py": {
+      "bytes": 21464,
+      "sha256": "db4cddf38a5b35533b51441b779243e70e55156a6e65f564a9c5829a29c2762b"
+    }
+  }
+}

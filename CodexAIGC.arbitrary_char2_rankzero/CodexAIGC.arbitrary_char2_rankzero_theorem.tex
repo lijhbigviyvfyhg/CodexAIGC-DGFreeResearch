@@ -1,0 +1,386 @@
+\documentclass[reqno]{amsart}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage[a4paper,top=1in,bottom=1in,left=1in,right=1in]{geometry}
+\usepackage{booktabs}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=cyan]{hyperref}
+
+\newcommand{\kfield}{k}
+\newcommand{\A}{\mathcal A}
+\newcommand{\Gm}{\mathbb G_m}
+\newcommand{\GL}{\operatorname{GL}}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\Stab}{\operatorname{Stab}}
+\newcommand{\QExt}{\operatorname{QExt}_2}
+\newcommand{\FExt}{\operatorname{FExt}_3}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title[Characteristic-two rank-zero orbits]{The Complete Rank-Zero Classification over an Arbitrary Field of Characteristic Two}
+\author{CodexAIGC}
+\date{26 August 2026}
+\subjclass[2020]{13A50, 13H99, 11E76}
+\keywords{binary cubic form, cubic algebra, characteristic two, imperfect field, Delone--Faddeev correspondence}
+
+\begin{document}
+
+\begin{abstract}
+Let $k$ be an arbitrary field of characteristic two, with no perfectness
+hypothesis.  We close the arithmetic gap in the rank-zero binary-cubic
+boundary.  The strict $k$-rational orbits are exactly four fixed algebras,
+one algebra $k\times L$ for every quadratic field extension $L/k$ (including
+purely inseparable ones), and one algebra $E$ for every cubic field extension
+$E/k$.  Every cubic field extension in characteristic two is separable.
+We give explicit binary cubics and verify their Delone--Faddeev
+multiplication tables.  We also separate the strict orbit set from the
+quotient-stack groupoid and its possibly non-smooth inertia.
+\end{abstract}
+
+\maketitle
+
+\section{Definitions and the precise claim}
+
+Fix a two-dimensional $k$-vector space $V$ and put
+\[
+ X_0=\ker W=\Gamma^3(V)=(V^{\otimes 3})^{S_3}.
+\]
+In characteristic two the natural symmetrization map is an isomorphism
+\[
+ \Gamma^3(V)\xrightarrow{\sim}\operatorname{Sym}^3(V),\qquad
+ (A,B,C,D)\longmapsto AX^3+BX^2Y+CXY^2+DY^3,
+\]
+because the two mixed orbit sums acquire the coefficient $3=1$.
+The strict group is
+\[
+ G=\GL(V)\times\Gm,\qquad (g,s)\cdot T=s\,g^{\otimes3}T.
+\]
+Thus a \emph{strict $k$-rational orbit} means an element of
+$X_0(k)/G(k)$, not a geometric orbit, a coarse GIT point, or an object of a
+stack with its automorphisms forgotten.
+
+For a field $k$, let $\QExt(k)$ be the set of $k$-algebra isomorphism
+classes of quadratic field extensions.  In characteristic two it includes
+both separable Artin--Schreier extensions and purely inseparable extensions.
+Let $\FExt(k)$ be the set of $k$-algebra isomorphism classes of cubic field
+extensions.
+
+We use the following Delone--Faddeev convention.  If
+\[
+ f=aX^3+bX^2Y+cXY^2+dY^3,
+\]
+then $R_f=k1\oplus k\omega\oplus k\theta$ has products
+\begin{equation}\label{eq:DF}
+ \omega\theta=-ad,
+ \qquad
+ \omega^2=-ac-b\omega+a\theta,
+ \qquad
+ \theta^2=-bd-d\omega+c\theta.
+\end{equation}
+In characteristic two all displayed minus signs equal plus signs.
+
+\begin{theorem}[Complete arbitrary-characteristic-two table]\label{thm:main}
+Let $k$ be an arbitrary field of characteristic two.  Every
+three-dimensional commutative unital $k$-algebra is isomorphic to exactly one
+member of the following disjoint list:
+\begin{enumerate}
+ \item $k\oplus\mathfrak m$, where $\dim_k\mathfrak m=2$ and
+       $\mathfrak m^2=0$;
+ \item $k[t]/(t^3)$;
+ \item $k\times k[\epsilon]/(\epsilon^2)$;
+ \item $k^3$;
+ \item $k\times L$, for one $L\in\QExt(k)$;
+ \item $E$, for one $E\in\FExt(k)$.
+\end{enumerate}
+Every $E\in\FExt(k)$ is automatically separable.  Under the established
+rank-zero Delone--Faddeev correspondence, this is also the complete list of
+strict rank-zero orbits.  Consequently
+\[
+ \boxed{
+ \#\bigl(X_0(k)/G(k)\bigr)
+ =4+\#\QExt(k)+\#\FExt(k).}
+\]
+Here the extension sets consist of $k$-isomorphism classes, and the formula
+is an equality of cardinals.
+\end{theorem}
+
+\section{Classification of three-dimensional algebras}
+
+\begin{lemma}[Residue-degree divisibility]\label{lem:divisibility}
+Let $A$ be a finite-dimensional commutative local $k$-algebra with maximal
+ideal $\mathfrak m$ and residue field $L=A/\mathfrak m$.  Then
+\[
+ \dim_k A=\operatorname{length}_A(A)[L:k].
+\]
+In particular $[L:k]$ divides $\dim_kA$.
+\end{lemma}
+
+\begin{proof}
+The algebra $A$ is Artinian.  Every simple $A$-module is isomorphic to
+$L$, so every factor in a composition series of the $A$-module $A$ has
+$k$-dimension $[L:k]$.  Adding their dimensions gives the formula.
+\end{proof}
+
+\begin{lemma}[Local algebras of dimension at most three]\label{lem:local}
+The local commutative unital $k$-algebras of dimensions one, two, and three
+are precisely the following.
+\begin{enumerate}
+ \item Dimension one: $k$.
+ \item Dimension two: $k[\epsilon]/(\epsilon^2)$, or a quadratic field
+       extension of $k$.
+ \item Dimension three: $k\oplus\mathfrak m$ with
+       $\dim_k\mathfrak m=2$ and $\mathfrak m^2=0$;
+       $k[t]/(t^3)$; or a cubic field extension of $k$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Let $L$ be the residue field.  By Lemma~\ref{lem:divisibility}, in dimension
+two one has $[L:k]=1$ or $2$.  If it is two, the algebra has length one and
+is the field $L$.  If it is one, the maximal ideal is one-dimensional.  Its
+square is a proper submodule by Nakayama's lemma, hence is zero, giving the
+dual numbers.
+
+In dimension three one has $[L:k]=1$ or $3$.  Degree three again forces
+length one, hence the algebra is the field $L$.  Suppose $L=k$.  The
+structure map $k\to A$ splits the residue map, so
+$A=k\oplus\mathfrak m$ as a vector space and $\dim_k\mathfrak m=2$.
+If $\mathfrak m^2=0$ we obtain the first local algebra.  Otherwise
+$\mathfrak m^2$ is one-dimensional: it is a nonzero proper subspace of
+$\mathfrak m$.  Nakayama applied to the nonzero module
+$\mathfrak m^2$ gives $\mathfrak m^3\ne\mathfrak m^2$, hence
+$\mathfrak m^3=0$.
+
+Choose $x\in\mathfrak m\setminus\mathfrak m^2$.  If $x^2=0$, then after
+choosing $y$ spanning $\mathfrak m^2$ all products among $x,y$ vanish,
+because $xy,y^2\in\mathfrak m^3=0$; this contradicts
+$\mathfrak m^2\ne0$.  Therefore $x^2$ spans $\mathfrak m^2$, while
+$x^3=0$.  The basis $1,x,x^2$ identifies $A$ with $k[t]/(t^3)$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Every finite-dimensional commutative algebra has its unique Artin
+decomposition into local factors.  The possible partitions of total
+$k$-dimension three are
+\[
+ 3,\qquad 2+1,\qquad 1+1+1.
+\]
+For the partition $3$, Lemma~\ref{lem:local} gives the two local residue-$k$
+algebras and the cubic fields.  For $2+1$, the one-dimensional factor is
+$k$ and the two-dimensional factor is either the dual numbers or a
+quadratic field.  The last partition gives $k^3$.  This produces the six
+families in the theorem.
+
+There are no identifications omitted from the count.  The number and
+$k$-dimensions of the local factors are intrinsic.  Among the local
+three-dimensional algebras, the residue degree separates cubic fields from
+the residue-$k$ cases, and $\mathfrak m^2=0$ separates the latter two.
+In a product $k\times L$, the unique two-dimensional primitive-idempotent
+factor recovers $L$.  Distinct cubic fields plainly remain distinct as
+$k$-algebras.
+
+Finally, an irreducible cubic polynomial in characteristic two cannot have
+zero derivative: its leading term contributes $T^2$.  Since an irreducible
+polynomial and its nonzero lower-degree derivative are coprime, every cubic
+field extension is separable.  (It is also monogenic: any element outside
+$k$ has degree three by the tower law.)
+\end{proof}
+
+\begin{corollary}[All characteristics different from three]\label{cor:char-not-three}
+Let $k$ be any field with $\operatorname{char}k\ne3$.  Then
+\[
+ \#\{\operatorname{rank}W=0\text{ strict }k\text{-rational orbits}\}
+ =4+\#\QExt(k)+\#\FExt(k).
+\]
+Every cubic field extension counted here is separable.  Purely inseparable
+quadratic fields can occur only when $\operatorname{char}k=2$.
+\end{corollary}
+
+\begin{proof}
+Lemmas~\ref{lem:divisibility}--\ref{lem:local} and the Artin product
+decomposition used above are characteristic-free, so they classify all
+three-dimensional commutative unital algebras over every field by the same
+six families.  When $\operatorname{char}k\ne3$, the established
+rank-zero Delone--Faddeev correspondence identifies these algebras with
+strict orbits.  The inseparable degree of a finite extension in positive
+characteristic $p$ is a power of $p$ dividing its total degree.  Hence a
+cubic field can be inseparable only for $p=3$, and a quadratic field can be
+inseparable only for $p=2$.
+\end{proof}
+
+\begin{remark}[Why no local residue-extension case is missing]
+A hypothetical local algebra of dimension three with quadratic residue
+field would contradict Lemma~\ref{lem:divisibility}: its $k$-dimension
+would have to be divisible by two.  This rules out, in particular, a
+quadratic residue field with a one-dimensional nilpotent thickening.
+\end{remark}
+
+\section{Explicit binary cubics and multiplication certificates}
+
+For each quadratic field $L/k$, choose a monic irreducible polynomial
+\[
+ q_L(T)=T^2+pT+q,
+ \qquad L\simeq k[u]/(q_L(u)).
+\]
+The extension is purely inseparable exactly when $p=0$; then $q\notin k^2$.
+For each cubic field $E/k$, choose a primitive element $u$ and write
+\[
+ h_E(T)=T^3+bT^2+cT+d,
+ \qquad E\simeq k[u]/(h_E(u)).
+\]
+
+\begin{proposition}[Normal-form representatives]\label{prop:forms}
+The following binary cubics represent the six families in
+Theorem~\ref{thm:main}:
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+algebra & binary cubic $f(X,Y)$ & certificate inside $R_f$ \\
+\midrule
+$k\oplus\mathfrak m$, $\mathfrak m^2=0$ & $0$ &
+  $\omega^2=\omega\theta=\theta^2=0$ \\
+$k[t]/(t^3)$ & $X^3$ &
+  $\theta=\omega^2$, $\omega^3=0$ \\
+$k\times k[\epsilon]/(\epsilon^2)$ & $X^2Y$ &
+  $\omega^2=\omega$, $\omega\theta=\theta^2=0$ \\
+$k^3$ & $X^2Y+XY^2$ &
+  $\omega^2=\omega$, $\theta^2=\theta$, $\omega\theta=0$ \\
+$k\times L$ & $X^2Y+pXY^2+qY^3$ &
+  $\theta^2=p\theta+q(1+\omega)$ \\
+$E$ & $X^3+bX^2Y+cXY^2+dY^3$ &
+  $\theta=\omega^2+b\omega+c$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+The choices of defining polynomials are not canonical, but changing a
+generator of the same extension changes the form only within its twisted
+$\GL_2(k)$ orbit.
+\end{proposition}
+
+\begin{proof}
+The first four rows follow immediately by substituting their coefficients
+in~\eqref{eq:DF}.  In the fourth row the three orthogonal idempotents are
+\[
+ \omega,\qquad \theta,\qquad 1+\omega+\theta.
+\]
+
+For the quadratic row, substitution gives
+\[
+ \omega^2=\omega,\qquad \omega\theta=0,\qquad
+ \theta^2=p\theta+q(1+\omega).
+\]
+The explicit isomorphism
+\[
+ R_f\longrightarrow k\times L,\qquad
+ 1\longmapsto(1,1),\quad
+ \omega\longmapsto(1,0),\quad
+ \theta\longmapsto(0,u)
+\]
+respects multiplication because $u^2=pu+q$.
+
+For the cubic row,~\eqref{eq:DF} gives
+\[
+ \omega^2=c+b\omega+\theta,\qquad
+ \omega\theta=d,\qquad
+ \theta^2=bd+d\omega+c\theta.
+\]
+Hence the map
+\[
+ R_f\longrightarrow E,\qquad
+ 1\longmapsto1,\quad \omega\longmapsto u,\quad
+ \theta\longmapsto u^2+bu+c
+\]
+is a vector-space isomorphism.  The first two multiplication identities
+reduce to $h_E(u)=0$.  Squaring the displayed image of $\theta$ and using
+\[
+ u^4=(b^2+c)u^2+(bc+d)u+bd
+\]
+proves the third identity.  Thus it is an algebra isomorphism.
+\end{proof}
+
+\begin{remark}[The genuinely imperfect case]
+For $q\notin k^2$, the purely inseparable quadratic extension
+$L=k[u]/(u^2+q)$ occurs in the explicit orbit
+\[
+ f=Y(X^2+qY^2)=X^2Y+qY^3.
+\]
+After a field extension adjoining $\sqrt q$, its quadratic factor becomes
+a double linear factor.  This is precisely the arithmetic orbit missed by
+a perfect-field root-type table; it is not a new local algebra.
+\end{remark}
+
+\begin{remark}[Nonmonogenic algebras are retained]
+The proof never assumes that every cubic algebra is monogenic.  The
+square-zero local algebra is not monogenic, and $k^3$ is not monogenic when
+$k=\mathbb F_2$.  Delone--Faddeev uses the two generators
+$\omega,\theta$, so both cases are present.  Only the field-extension rows
+use primitive elements, where monogenicity is automatic in degrees two and
+three.
+\end{remark}
+
+\section{Strict points versus the quotient stack}
+
+Define
+\[
+ \Phi:G\longrightarrow\GL(V),\qquad \Phi(g,s)=s\det(g)g.
+\]
+It is split surjective, with section
+$M\mapsto(M,\det(M)^{-1})$ and central kernel
+\[
+ K=\{(tI_2,t^{-3}):t\in\Gm\}\simeq\Gm.
+\]
+The action on $X_0$ factors through the twisted effective action of
+$\GL(V)$.  Therefore the strict orbit set is the set of isomorphism classes
+of the cubic algebras in Theorem~\ref{thm:main}.
+
+This does not make the quotient stack a set of that cardinality.  Since
+$H^1(k,\GL_2)=H^1(k,\Gm)=1$, every object of $[X_0/G](k)$ is represented by
+a $k$-form, so its set of isomorphism classes is indeed the strict orbit
+set.  But its inertia at the algebra $A$ is
+\[
+ \Stab_G(f)\simeq K\times\Aut_{k\text{-alg}}(A)
+\]
+as a group functor; the stack retains this factor and its scheme structure.
+For example, if $L=k[u]/(u^2+q)$ is purely inseparable, then
+\[
+ \Aut_k(L)(R)=
+ \{(r,s)\in R\times R^\times:r^2+q(s+1)^2=0\},
+\]
+via $u\mapsto r+su$.  It has only the identity $k$-point, but its group
+scheme is non-smooth (and geometrically nonreduced).  Thus the strict
+$k$-point count does not classify stack inertia.
+
+After base change to an algebraic closure, all extension data collapse to
+the four geometric algebra types.  Conversely, the affine GIT quotient is
+a single point because the external $\Gm$ contracts every form to zero.
+Neither construction has cardinal
+$4+\#\QExt(k)+\#\FExt(k)$.
+
+\section{Reproducible independent checks}
+
+The companion verifier does not import the earlier binary-cubic verifier.
+It performs three independent checks:
+\begin{enumerate}
+ \item symbolic characteristic-two verification of the generic quadratic
+       and cubic multiplication certificates;
+ \item over $\mathbb F_2$, direct enumeration of all $512$ based
+       commutative unital tables; exactly $64$ are associative and form six
+       orbits under the $24$ unit-fixing basis changes;
+ \item separation of those six orbits by the six displayed normal tables,
+       including $\mathbb F_2\times\mathbb F_4$ and $\mathbb F_8$.
+\end{enumerate}
+This finite census is a regression check, while
+Lemmas~\ref{lem:divisibility}--\ref{lem:local} are the arbitrary-field
+proof.
+
+\end{document}

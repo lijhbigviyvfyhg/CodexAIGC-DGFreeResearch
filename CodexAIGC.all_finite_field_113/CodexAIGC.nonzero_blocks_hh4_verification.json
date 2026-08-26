@@ -1,0 +1,3635 @@
+{
+  "schema_version": "1.0.0",
+  "material_passport": {
+    "origin_skill": "experiment-agent",
+    "origin_mode": "validate",
+    "origin_date": "2026-08-26",
+    "verification_status": "VERIFIED",
+    "version_label": "validation_v1",
+    "reproducibility_verdict": "REPRODUCIBLE"
+  },
+  "integral_Smith_records": [
+    {
+      "block": "B1",
+      "left_character": [
+        0,
+        0
+      ],
+      "right_character": [
+        0,
+        0
+      ],
+      "rank_delta3_every_field": 5,
+      "rank_delta4_every_field": 10,
+      "HH4_dimension_every_field": 1,
+      "all_nonzero_Smith_factors_are_1": true
+    },
+    {
+      "block": "B1",
+      "left_character": [
+        0,
+        0
+      ],
+      "right_character": [
+        1,
+        0
+      ],
+      "rank_delta3_every_field": 5,
+      "rank_delta4_every_field": 11,
+      "HH4_dimension_every_field": 0,
+      "all_nonzero_Smith_factors_are_1": true
+    },
+    {
+      "block": "B1",
+      "left_character": [
+        1,
+        0
+      ],
+      "right_character": [
+        0,
+        0
+      ],
+      "rank_delta3_every_field": 5,
+      "rank_delta4_every_field": 11,
+      "HH4_dimension_every_field": 0,
+      "all_nonzero_Smith_factors_are_1": true
+    },
+    {
+      "block": "B1",
+      "left_character": [
+        1,
+        0
+      ],
+      "right_character": [
+        1,
+        0
+      ],
+      "rank_delta3_every_field": 6,
+      "rank_delta4_every_field": 10,
+      "HH4_dimension_every_field": 0,
+      "all_nonzero_Smith_factors_are_1": true
+    },
+    {
+      "block": "B2",
+      "left_character": [
+        0,
+        0
+      ],
+      "right_character": [
+        0,
+        0
+      ],
+      "rank_delta3_every_field": 5,
+      "rank_delta4_every_field": 10,
+      "HH4_dimension_every_field": 1,
+      "all_nonzero_Smith_factors_are_1": true
+    },
+    {
+      "block": "B3",
+      "left_character": [
+        0,
+        0
+      ],
+      "right_character": [
+        0,
+        0
+      ],
+      "rank_delta3_every_field": 6,
+      "rank_delta4_every_field": 10,
+      "HH4_dimension_every_field": 0,
+      "all_nonzero_Smith_factors_are_1": true
+    },
+    {
+      "block": "B3",
+      "left_character": [
+        0,
+        0
+      ],
+      "right_character": [
+        1,
+        0
+      ],
+      "rank_delta3_every_field": 5,
+      "rank_delta4_every_field": 11,
+      "HH4_dimension_every_field": 0,
+      "all_nonzero_Smith_factors_are_1": true
+    },
+    {
+      "block": "B3",
+      "left_character": [
+        1,
+        0
+      ],
+      "right_character": [
+        0,
+        0
+      ],
+      "rank_delta3_every_field": 4,
+      "rank_delta4_every_field": 12,
+      "HH4_dimension_every_field": 0,
+      "all_nonzero_Smith_factors_are_1": true
+    },
+    {
+      "block": "B3",
+      "left_character": [
+        1,
+        0
+      ],
+      "right_character": [
+        1,
+        0
+      ],
+      "rank_delta3_every_field": 6,
+      "rank_delta4_every_field": 10,
+      "HH4_dimension_every_field": 0,
+      "all_nonzero_Smith_factors_are_1": true
+    },
+    {
+      "block": "B4",
+      "left_character": [
+        0,
+        0
+      ],
+      "right_character": [
+        0,
+        0
+      ],
+      "rank_delta3_every_field": 6,
+      "rank_delta4_every_field": 10,
+      "HH4_dimension_every_field": 0,
+      "all_nonzero_Smith_factors_are_1": true
+    },
+    {
+      "block": "B4",
+      "left_character": [
+        0,
+        0
+      ],
+      "right_character": [
+        1,
+        0
+      ],
+      "rank_delta3_every_field": 4,
+      "rank_delta4_every_field": 12,
+      "HH4_dimension_every_field": 0,
+      "all_nonzero_Smith_factors_are_1": true
+    },
+    {
+      "block": "B4",
+      "left_character": [
+        1,
+        0
+      ],
+      "right_character": [
+        0,
+        0
+      ],
+      "rank_delta3_every_field": 5,
+      "rank_delta4_every_field": 11,
+      "HH4_dimension_every_field": 0,
+      "all_nonzero_Smith_factors_are_1": true
+    },
+    {
+      "block": "B4",
+      "left_character": [
+        1,
+        0
+      ],
+      "right_character": [
+        1,
+        0
+      ],
+      "rank_delta3_every_field": 6,
+      "rank_delta4_every_field": 10,
+      "HH4_dimension_every_field": 0,
+      "all_nonzero_Smith_factors_are_1": true
+    },
+    {
+      "block": "B5",
+      "left_character": [
+        0,
+        0
+      ],
+      "right_character": [
+        0,
+        0
+      ],
+      "rank_delta3_every_field": 6,
+      "rank_delta4_every_field": 10,
+      "HH4_dimension_every_field": 0,
+      "all_nonzero_Smith_factors_are_1": true
+    },
+    {
+      "block": "B5",
+      "left_character": [
+        0,
+        0
+      ],
+      "right_character": [
+        1,
+        0
+      ],
+      "rank_delta3_every_field": 5,
+      "rank_delta4_every_field": 11,
+      "HH4_dimension_every_field": 0,
+      "all_nonzero_Smith_factors_are_1": true
+    },
+    {
+      "block": "B5",
+      "left_character": [
+        1,
+        0
+      ],
+      "right_character": [
+        0,
+        0
+      ],
+      "rank_delta3_every_field": 5,
+      "rank_delta4_every_field": 11,
+      "HH4_dimension_every_field": 0,
+      "all_nonzero_Smith_factors_are_1": true
+    },
+    {
+      "block": "B5",
+      "left_character": [
+        1,
+        0
+      ],
+      "right_character": [
+        1,
+        0
+      ],
+      "rank_delta3_every_field": 5,
+      "rank_delta4_every_field": 10,
+      "HH4_dimension_every_field": 1,
+      "all_nonzero_Smith_factors_are_1": true
+    }
+  ],
+  "finite_field_records": [
+    {
+      "q": 2,
+      "field_model": {
+        "p": 2,
+        "degree": 1,
+        "modulus_low_to_high": [
+          0,
+          1
+        ]
+      },
+      "blocks": [
+        {
+          "block": "B1_idempotent_plus_annihilator",
+          "character_count": 2,
+          "Aut_order": 1,
+          "ordered_character_pair_orbit_count": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 10,
+              "HH4_dimension": 1,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 2
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 5
+        },
+        {
+          "block": "B2_nilpotent_square",
+          "character_count": 1,
+          "Aut_order": 2,
+          "ordered_character_pair_orbit_count": 1,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 10,
+              "HH4_dimension": 1,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 2
+            }
+          ],
+          "Aut_x_scaling_contribution": 2
+        },
+        {
+          "block": "B3_left_unital",
+          "character_count": 2,
+          "Aut_order": 2,
+          "ordered_character_pair_orbit_count": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 4,
+              "rank_delta4": 12,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 4
+        },
+        {
+          "block": "B4_right_unital",
+          "character_count": 2,
+          "Aut_order": 2,
+          "ordered_character_pair_orbit_count": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 4,
+              "rank_delta4": 12,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 4
+        },
+        {
+          "block": "B5_dual_numbers",
+          "character_count": 2,
+          "Aut_order": 1,
+          "ordered_character_pair_orbit_count": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 10,
+              "HH4_dimension": 1,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 2
+            }
+          ],
+          "Aut_x_scaling_contribution": 5
+        },
+        {
+          "block": "B6_split_etale",
+          "character_count": 3,
+          "Aut_order": 2,
+          "ordered_character_pair_orbit_count": 5,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 5
+        },
+        {
+          "block": "B7_quadratic_field",
+          "character_count": 1,
+          "Aut_order": 2,
+          "ordered_character_pair_orbit_count": 1,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 1
+        }
+      ],
+      "contribution_vector": [
+        5,
+        2,
+        4,
+        4,
+        5,
+        5,
+        1
+      ],
+      "nonzero_block_total": 26
+    },
+    {
+      "q": 3,
+      "field_model": {
+        "p": 3,
+        "degree": 1,
+        "modulus_low_to_high": [
+          0,
+          1
+        ]
+      },
+      "blocks": [
+        {
+          "block": "B1_idempotent_plus_annihilator",
+          "character_count": 2,
+          "Aut_order": 2,
+          "ordered_character_pair_orbit_count": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 10,
+              "HH4_dimension": 1,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 2
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 5
+        },
+        {
+          "block": "B2_nilpotent_square",
+          "character_count": 1,
+          "Aut_order": 6,
+          "ordered_character_pair_orbit_count": 1,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 10,
+              "HH4_dimension": 1,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 2
+            }
+          ],
+          "Aut_x_scaling_contribution": 2
+        },
+        {
+          "block": "B3_left_unital",
+          "character_count": 2,
+          "Aut_order": 6,
+          "ordered_character_pair_orbit_count": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 4,
+              "rank_delta4": 12,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 4
+        },
+        {
+          "block": "B4_right_unital",
+          "character_count": 2,
+          "Aut_order": 6,
+          "ordered_character_pair_orbit_count": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 4,
+              "rank_delta4": 12,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 4
+        },
+        {
+          "block": "B5_dual_numbers",
+          "character_count": 2,
+          "Aut_order": 2,
+          "ordered_character_pair_orbit_count": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 10,
+              "HH4_dimension": 1,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 2
+            }
+          ],
+          "Aut_x_scaling_contribution": 5
+        },
+        {
+          "block": "B6_split_etale",
+          "character_count": 3,
+          "Aut_order": 2,
+          "ordered_character_pair_orbit_count": 5,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 5
+        },
+        {
+          "block": "B7_quadratic_field",
+          "character_count": 1,
+          "Aut_order": 2,
+          "ordered_character_pair_orbit_count": 1,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 1
+        }
+      ],
+      "contribution_vector": [
+        5,
+        2,
+        4,
+        4,
+        5,
+        5,
+        1
+      ],
+      "nonzero_block_total": 26
+    },
+    {
+      "q": 4,
+      "field_model": {
+        "p": 2,
+        "degree": 2,
+        "modulus_low_to_high": [
+          1,
+          1,
+          1
+        ]
+      },
+      "blocks": [
+        {
+          "block": "B1_idempotent_plus_annihilator",
+          "character_count": 2,
+          "Aut_order": 3,
+          "ordered_character_pair_orbit_count": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 10,
+              "HH4_dimension": 1,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 2
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 5
+        },
+        {
+          "block": "B2_nilpotent_square",
+          "character_count": 1,
+          "Aut_order": 12,
+          "ordered_character_pair_orbit_count": 1,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 10,
+              "HH4_dimension": 1,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 2
+            }
+          ],
+          "Aut_x_scaling_contribution": 2
+        },
+        {
+          "block": "B3_left_unital",
+          "character_count": 2,
+          "Aut_order": 12,
+          "ordered_character_pair_orbit_count": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 4,
+              "rank_delta4": 12,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 4
+        },
+        {
+          "block": "B4_right_unital",
+          "character_count": 2,
+          "Aut_order": 12,
+          "ordered_character_pair_orbit_count": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 4,
+              "rank_delta4": 12,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 4
+        },
+        {
+          "block": "B5_dual_numbers",
+          "character_count": 2,
+          "Aut_order": 3,
+          "ordered_character_pair_orbit_count": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 10,
+              "HH4_dimension": 1,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 2
+            }
+          ],
+          "Aut_x_scaling_contribution": 5
+        },
+        {
+          "block": "B6_split_etale",
+          "character_count": 3,
+          "Aut_order": 2,
+          "ordered_character_pair_orbit_count": 5,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 5
+        },
+        {
+          "block": "B7_quadratic_field",
+          "character_count": 1,
+          "Aut_order": 2,
+          "ordered_character_pair_orbit_count": 1,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 1
+        }
+      ],
+      "contribution_vector": [
+        5,
+        2,
+        4,
+        4,
+        5,
+        5,
+        1
+      ],
+      "nonzero_block_total": 26
+    },
+    {
+      "q": 5,
+      "field_model": {
+        "p": 5,
+        "degree": 1,
+        "modulus_low_to_high": [
+          0,
+          1
+        ]
+      },
+      "blocks": [
+        {
+          "block": "B1_idempotent_plus_annihilator",
+          "character_count": 2,
+          "Aut_order": 4,
+          "ordered_character_pair_orbit_count": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 10,
+              "HH4_dimension": 1,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 2
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 5
+        },
+        {
+          "block": "B2_nilpotent_square",
+          "character_count": 1,
+          "Aut_order": 20,
+          "ordered_character_pair_orbit_count": 1,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 10,
+              "HH4_dimension": 1,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 2
+            }
+          ],
+          "Aut_x_scaling_contribution": 2
+        },
+        {
+          "block": "B3_left_unital",
+          "character_count": 2,
+          "Aut_order": 20,
+          "ordered_character_pair_orbit_count": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 4,
+              "rank_delta4": 12,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 4
+        },
+        {
+          "block": "B4_right_unital",
+          "character_count": 2,
+          "Aut_order": 20,
+          "ordered_character_pair_orbit_count": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 4,
+              "rank_delta4": 12,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 4
+        },
+        {
+          "block": "B5_dual_numbers",
+          "character_count": 2,
+          "Aut_order": 4,
+          "ordered_character_pair_orbit_count": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 10,
+              "HH4_dimension": 1,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 2
+            }
+          ],
+          "Aut_x_scaling_contribution": 5
+        },
+        {
+          "block": "B6_split_etale",
+          "character_count": 3,
+          "Aut_order": 2,
+          "ordered_character_pair_orbit_count": 5,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  4
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 5
+        },
+        {
+          "block": "B7_quadratic_field",
+          "character_count": 1,
+          "Aut_order": 2,
+          "ordered_character_pair_orbit_count": 1,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 1
+        }
+      ],
+      "contribution_vector": [
+        5,
+        2,
+        4,
+        4,
+        5,
+        5,
+        1
+      ],
+      "nonzero_block_total": 26
+    },
+    {
+      "q": 7,
+      "field_model": {
+        "p": 7,
+        "degree": 1,
+        "modulus_low_to_high": [
+          0,
+          1
+        ]
+      },
+      "blocks": [
+        {
+          "block": "B1_idempotent_plus_annihilator",
+          "character_count": 2,
+          "Aut_order": 6,
+          "ordered_character_pair_orbit_count": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 10,
+              "HH4_dimension": 1,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 2
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 5
+        },
+        {
+          "block": "B2_nilpotent_square",
+          "character_count": 1,
+          "Aut_order": 42,
+          "ordered_character_pair_orbit_count": 1,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 10,
+              "HH4_dimension": 1,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 2
+            }
+          ],
+          "Aut_x_scaling_contribution": 2
+        },
+        {
+          "block": "B3_left_unital",
+          "character_count": 2,
+          "Aut_order": 42,
+          "ordered_character_pair_orbit_count": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 4,
+              "rank_delta4": 12,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 4
+        },
+        {
+          "block": "B4_right_unital",
+          "character_count": 2,
+          "Aut_order": 42,
+          "ordered_character_pair_orbit_count": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 4,
+              "rank_delta4": 12,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 4
+        },
+        {
+          "block": "B5_dual_numbers",
+          "character_count": 2,
+          "Aut_order": 6,
+          "ordered_character_pair_orbit_count": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 10,
+              "HH4_dimension": 1,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 2
+            }
+          ],
+          "Aut_x_scaling_contribution": 5
+        },
+        {
+          "block": "B6_split_etale",
+          "character_count": 3,
+          "Aut_order": 2,
+          "ordered_character_pair_orbit_count": 5,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  6
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 5
+        },
+        {
+          "block": "B7_quadratic_field",
+          "character_count": 1,
+          "Aut_order": 2,
+          "ordered_character_pair_orbit_count": 1,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 1
+        }
+      ],
+      "contribution_vector": [
+        5,
+        2,
+        4,
+        4,
+        5,
+        5,
+        1
+      ],
+      "nonzero_block_total": 26
+    },
+    {
+      "q": 8,
+      "field_model": {
+        "p": 2,
+        "degree": 3,
+        "modulus_low_to_high": [
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      "blocks": [
+        {
+          "block": "B1_idempotent_plus_annihilator",
+          "character_count": 2,
+          "Aut_order": 7,
+          "ordered_character_pair_orbit_count": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 10,
+              "HH4_dimension": 1,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 2
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 5
+        },
+        {
+          "block": "B2_nilpotent_square",
+          "character_count": 1,
+          "Aut_order": 56,
+          "ordered_character_pair_orbit_count": 1,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 10,
+              "HH4_dimension": 1,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 2
+            }
+          ],
+          "Aut_x_scaling_contribution": 2
+        },
+        {
+          "block": "B3_left_unital",
+          "character_count": 2,
+          "Aut_order": 56,
+          "ordered_character_pair_orbit_count": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 4,
+              "rank_delta4": 12,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 4
+        },
+        {
+          "block": "B4_right_unital",
+          "character_count": 2,
+          "Aut_order": 56,
+          "ordered_character_pair_orbit_count": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 4,
+              "rank_delta4": 12,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 4
+        },
+        {
+          "block": "B5_dual_numbers",
+          "character_count": 2,
+          "Aut_order": 7,
+          "ordered_character_pair_orbit_count": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 10,
+              "HH4_dimension": 1,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 2
+            }
+          ],
+          "Aut_x_scaling_contribution": 5
+        },
+        {
+          "block": "B6_split_etale",
+          "character_count": 3,
+          "Aut_order": 2,
+          "ordered_character_pair_orbit_count": 5,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 5
+        },
+        {
+          "block": "B7_quadratic_field",
+          "character_count": 1,
+          "Aut_order": 2,
+          "ordered_character_pair_orbit_count": 1,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 1
+        }
+      ],
+      "contribution_vector": [
+        5,
+        2,
+        4,
+        4,
+        5,
+        5,
+        1
+      ],
+      "nonzero_block_total": 26
+    },
+    {
+      "q": 9,
+      "field_model": {
+        "p": 3,
+        "degree": 2,
+        "modulus_low_to_high": [
+          1,
+          0,
+          1
+        ]
+      },
+      "blocks": [
+        {
+          "block": "B1_idempotent_plus_annihilator",
+          "character_count": 2,
+          "Aut_order": 8,
+          "ordered_character_pair_orbit_count": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 10,
+              "HH4_dimension": 1,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 2
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 5
+        },
+        {
+          "block": "B2_nilpotent_square",
+          "character_count": 1,
+          "Aut_order": 72,
+          "ordered_character_pair_orbit_count": 1,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 10,
+              "HH4_dimension": 1,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 2
+            }
+          ],
+          "Aut_x_scaling_contribution": 2
+        },
+        {
+          "block": "B3_left_unital",
+          "character_count": 2,
+          "Aut_order": 72,
+          "ordered_character_pair_orbit_count": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 4,
+              "rank_delta4": 12,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 4
+        },
+        {
+          "block": "B4_right_unital",
+          "character_count": 2,
+          "Aut_order": 72,
+          "ordered_character_pair_orbit_count": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 4,
+              "rank_delta4": 12,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 4
+        },
+        {
+          "block": "B5_dual_numbers",
+          "character_count": 2,
+          "Aut_order": 8,
+          "ordered_character_pair_orbit_count": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 5,
+              "rank_delta4": 10,
+              "HH4_dimension": 1,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 2
+            }
+          ],
+          "Aut_x_scaling_contribution": 5
+        },
+        {
+          "block": "B6_split_etale",
+          "character_count": 3,
+          "Aut_order": 2,
+          "ordered_character_pair_orbit_count": 5,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "rank_delta3": 5,
+              "rank_delta4": 11,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 5
+        },
+        {
+          "block": "B7_quadratic_field",
+          "character_count": 1,
+          "Aut_order": 2,
+          "ordered_character_pair_orbit_count": 1,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "rank_delta3": 6,
+              "rank_delta4": 10,
+              "HH4_dimension": 0,
+              "Aut_x_scaling_orbits_over_this_pair_orbit": 1
+            }
+          ],
+          "Aut_x_scaling_contribution": 1
+        }
+      ],
+      "contribution_vector": [
+        5,
+        2,
+        4,
+        4,
+        5,
+        5,
+        1
+      ],
+      "nonzero_block_total": 26
+    }
+  ],
+  "etale_boundary": {
+    "split": "B6=F_q x F_q has characters 0,pi1,pi2; factor swap gives 5 ordered-pair orbits; positive HH vanishes",
+    "nonsplit": "B7=F_(q^2) has only the zero F_q-valued character; Frobenius is Aut of order 2; positive HH vanishes",
+    "reason": "the external unitizations are finite separable F_q-algebras"
+  },
+  "theorem": {
+    "contribution_vector": [
+      5,
+      2,
+      4,
+      4,
+      5,
+      5,
+      1
+    ],
+    "total": 26,
+    "nonzero_HH4_pairs": [
+      "B1:(0,0)",
+      "B2:(0,0)",
+      "B5:(epsilon,epsilon)"
+    ]
+  }
+}

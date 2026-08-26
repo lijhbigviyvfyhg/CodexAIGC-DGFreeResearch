@@ -1,0 +1,94 @@
+{
+  "f2_frozen_enumeration": {
+    "count": 2,
+    "decomposable_zero_block_dz": [
+      "0",
+      "xxx"
+    ],
+    "decomposable_zero_block_states": [
+      0,
+      1024
+    ],
+    "path": "D:\\CS rival\\CodexAIGC.DGFreeResearch\\CodexAIGC.coproduct_structure\\CodexAIGC.f2_coproduct_factorizations.json",
+    "sha256": "ccbca45b54d1ae9419ad8c2ff9a1d63b73d929b10f3cd97f4362fdfe98a70604"
+  },
+  "finite_field_checks": [
+    {
+      "action_invariance_checks": 24,
+      "all_contraction_ranks": [
+        0
+      ],
+      "field": "F_2",
+      "group_order_GL2_times_scalars": 6,
+      "nonzero_pure_cube_tensors": 3,
+      "nonzero_transitivity_checks": 6,
+      "pure_cube_tensors": 4,
+      "strict_orbits_on_decomposable_locus": 2
+    },
+    {
+      "action_invariance_checks": 864,
+      "all_contraction_ranks": [
+        0
+      ],
+      "field": "F_3",
+      "group_order_GL2_times_scalars": 96,
+      "nonzero_pure_cube_tensors": 8,
+      "nonzero_transitivity_checks": 96,
+      "pure_cube_tensors": 9,
+      "strict_orbits_on_decomposable_locus": 2
+    },
+    {
+      "action_invariance_checks": 48000,
+      "all_contraction_ranks": [
+        0
+      ],
+      "field": "F_5",
+      "group_order_GL2_times_scalars": 1920,
+      "nonzero_pure_cube_tensors": 24,
+      "nonzero_transitivity_checks": 1920,
+      "pure_cube_tensors": 25,
+      "strict_orbits_on_decomposable_locus": 2
+    },
+    {
+      "action_invariance_checks": 592704,
+      "all_contraction_ranks": [
+        0
+      ],
+      "field": "F_7",
+      "group_order_GL2_times_scalars": 12096,
+      "nonzero_pure_cube_tensors": 48,
+      "nonzero_transitivity_checks": 12096,
+      "pure_cube_tensors": 49,
+      "strict_orbits_on_decomposable_locus": 2
+    }
+  ],
+  "not_formalized": [
+    "the universal property of the DG free product",
+    "the argument that every coproduct splitting induces a partition of indecomposables",
+    "the general-field theorem beyond the exact finite regressions"
+  ],
+  "proof_partition": {
+    "converse": "the displayed differentials are factorwise and hence free products",
+    "possible_nontrivial_splits": [
+      "(1)+(1,2)",
+      "(1,1)+(2)"
+    ],
+    "split_11_plus_2": "the factor containing z has no weight-three word, so dz=0",
+    "split_1_plus_12": "the factor containing z permits dz only in L^tensor3"
+  },
+  "schema": "CodexAIGC.zero-block-coproduct-boundary.v1",
+  "status": "prose_proof_supported_by_exact_finite_regression",
+  "theorem": {
+    "block": "minimal zero multiplication",
+    "characteristic_restriction": "none",
+    "criterion": "decomposable iff tau=0 or tau belongs to L^tensor3 for a one-dimensional subspace L of V",
+    "nonzero_form": "tau=c*v^tensor3 with c!=0 and v!=0",
+    "orbit_consequence": "exactly two decomposable strict orbits in this block",
+    "profile": [
+      1,
+      1,
+      2
+    ],
+    "rank_consequence": "rank(W_tau)=1 or 2 implies coproduct-indecomposable"
+  }
+}

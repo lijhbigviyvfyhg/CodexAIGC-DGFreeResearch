@@ -1,0 +1,789 @@
+                                                                    ON BINARY CUBIC AND QUARTIC FORMS
+
+                                                                                           STANLEY YAO XIAO
+
+
+                                                   Abstract. In this paper we determine the group of rational automorphisms of binary cubic and
+                                                   quartic forms with integer coefficients and non-zero discriminant in terms of certain quadratic covari-
+                                                   ants of cubic and quartic forms. This allows one to give precise asymptotic formulae for the number
+arXiv:1610.09208v2 [math.NT] 23 Jan 2018
+
+
+
+
+                                                   of integers in an interval representable by a binary cubic or quartic form and extends work of Hooley.
+                                                   Further, we give the field of definition of lines contained in certain cubic and quartic surfaces related
+                                                   to binary cubic and quartic forms.
+
+
+
+
+                                                                                            1. Introduction
+                                              Let F be a binary form with integer coefficients, non-zero discriminant, and degree d ≥ 3. For
+                                           each positive number Z, put RF (Z) for the number of integers of absolute value at most Z which is
+                                           representable by the binary form F . In [14], [16], and [17] C. Hooley gave explicitly the asymptotic
+                                           formula for the quantity RF (Z) when F is an irreducible binary cubic form or a biquadratic quartic
+                                           form. Various authors have dealt with the case when F is a diagonal form; see [26] for a summary of
+                                           these results.
+
+                                           In [26], Stewart and Xiao proved the existence of an asymptotic formula for RF (Z) for all F with
+                                           integer coefficients, non-zero discriminant, and degree d ≥ 3. More precisely, they proved that for
+                                           each such F , there exists a positive rational number WF which depends only on F for which the
+                                           asymptotic formula
+                                                                                                                  2
+                                           (1.1)                                           RF (Z) ∼ WF AF Z d
+                                           holds with a power-saving error term. Here AF is the area of the region
+                                                                                      {(x, y) ∈ R2 : |F (x, y)| ≤ 1}.
+                                           The power-saving error term is obtained from the p-adic determinant method developed by Heath-
+                                           Brown in [13], and its subsequent refinement by Salberger [23].
+
+                                              Stewart and Xiao showed that WF is an explicit function of the rational automorphism group of
+                                                            group, consider the substitution action of GL2 (C) on binary forms given as follows:
+                                           F . To define this
+                                                     t1 t2
+                                           for T = t3 t4 ∈ GL2 (C), put
+                                           (1.2)                                  FT (x, y) = F (t1 x + t2 y, t3 x + t4 y).
+                                           Then the rational automorphism group Aut F of a binary form F is defined to be:
+                                           (1.3)                            Aut F = {T ∈ GL2 (Q) : FT (x, y) = F (x, y)} .
+                                           We shall also denote by AutF F to be the maximal subgroup of GL2 (F) which fixes F via the action
+                                           (1.2), for any subring F of the complex numbers C.
+
+                                              In [26], it was not shown how to obtain Aut F , and therefore WF , explicitly from the coefficients
+                                           of F , except for the case of diagonal forms of the shape Axd + By d . In general, this can be quite
+                                           difficult. We shall show in this paper how to determine WF when d = 3, 4, and thereby completing
+                                             Date: January 25, 2018.
+                                             2010 Mathematics Subject Classification. Primary 11N37, Secondary 11N36, 11D59.
+                                             Key words and phrases. determinant method, representation of integers by binary forms, Thue-Mahler inequality.
+                                                                                                      1
+
+
+===== PDF PAGE BREAK =====
+
+2                                            STANLEY YAO XIAO
+
+the work of Hooley in [14], [16], and [17] for degrees 3 and 4. The goal of this paper is to prove the
+following:
+Theorem 1.1. Let F be a binary form with integer coefficients, non-zero discriminant, and degree
+d ∈ {3, 4}. Then for each d = 3, 4 there exists a positive number βd < 2/d which depends only on d
+and a positive rational number WF such that for all ε > 0, the asymptotic formula
+                                                   2
+                                                                  
+(1.4)                          RF (Z) = WF AF Z d + OF,ε Z βd +ε
+holds. Moreover, the quantity WF can be explicitly determined in terms of the coefficients of F .
+  Theorem 1.1 will follow from Theorem 1.2 in [26] and Theorems 3.1 and 4.1, which give explicit
+methods to determine Aut F from the coefficients of F when deg F = 3, 4 respectively.
+
+It remains to give an explicit expression for the quantity AF in terms of the coefficients of F . In the
+cubic case this was done by Hooley himself in [14] and [16], where he showed that AF is a constant
+times a power of the discriminant of F , and that this constant is expressible in terms of values of the
+gamma function. Bean gave an explicit formula for AF in terms of hypergeometric functions in [2].
+We further note that for all d ≥ 3 (not necessarily d ∈ {3, 4}), AF was determined by Stewart and
+Xiao in [26] in the case of diagonal forms of the shape Axd + By d , where they gave AF in terms of
+∆(F ) and the gamma function.
+
+   To obtain an explicit expression for Aut F , we actually achieve slightly more in that we determine
+AutF F over any field F containing the field of definition of F , including the complex numbers C.
+Our explicit characterization of automorphism groups of binary cubic and quartic forms allows us to
+study lines on algebraic surfaces of the shape
+(1.5)                                XF : F (x1 , x2 ) − F (x3 , x4 ) = 0.
+   For cubic surfaces, it is a celebrated theorem of Cayley and Salmon that cubic surfaces contain
+exactly 27 lines over an algebraically closed field. However, for a cubic surface defined over Q, these
+lines are typically not defined over Q. There exists a unique smallest finite extension K/Q such that
+all 27 lines are defined. In particular, for the generic cubic surface defined over Q, this field is Galois
+over Q and its Galois group is isomorphic to W (E6 ), the Weyl group for the E6 root system. Ekedahl
+[11] found an explicit example of a cubic surface which realizes this bound. We shall prove that when
+F is a cubic form the field of definition of the lines on the surface XF given by (1.5) is very small.
+
+   For quartic surfaces, it is not known in general how many lines they contain. The generic quartic
+surface contains no lines; see [6]. Recall that the PGL2 (C)-automorphism group of a binary form F
+is the maximal subgroup of PGL2 (C) which permutes the projective roots of F via action by Mobius
+transformation. It is a consequence of Theorem 3.1 in [6] that the surface XF given in (1.5) contains
+exactly d(d + υF ) many lines, where υF is the number of elements in the PGL2 (C)-automorphism
+group of F and d is the degree of F . For the quartic case this was already known to Segre; see [24].
+
+    Put
+                         F (x, y) = a4 x4 + a3 x3 y + a2 x2 y 2 + a1 xy 3 + a0 y 4 .
+The ring of polynomial invariants of binary quartic forms with respect to the action (1.2) is generated
+by two elements, usually denoted by I(F ) and J(F ), given by
+(1.6)                                  I(F ) = 12a4 a0 − 3a3 a1 + a22
+and
+(1.7)                    J(F ) = 72a4 a2 a0 + 9a3 a2 a1 − 27a4 a21 − 27a0 a23 − 2a32 .
+It is known from the work of Klein [20] and later Segre [24] that the PGL2 (C)-automorphism group of a
+binary quartic form F with complex coefficients and non-zero discriminant is isomorphic to the Klein
+
+
+===== PDF PAGE BREAK =====
+
+                                   ON BINARY CUBIC AND QUARTIC FORMS                                       3
+
+group C2 × C2 unless the invariants I(F ), J(F ) vanishes. Specifically, the PGL2 (C)-automorphism
+group of a quartic form F is isomorphic to the dihedral group D4 if J(F ) = 0 and isomorphic to the
+alternating group A4 if I(F ) = 0; see Proposition 2.1. We do not know how to explicitly determine
+the field of definitions of the lines on XF corresponding to the extra automorphisms when I, J = 0,
+but in the generic case when I(F )·J(F ) 6= 0, we can determine the field of definition of all lines on XF .
+
+  We thus obtain the following theorem:
+Theorem 1.2. Let F be a binary cubic or quartic form with non-zero discriminant and integer
+coefficients. Let XF be the algebraic surface defined by (1.5). Then
+    (a) for deg F = 3, XF contains exactly 27 distinct lines over Q, and these lines are defined over
+         a field of degree at most 12 over Q.
+    (b) for deg F = 4, XF contains exactly 32 distinct lines over Q if both I(F ) and J(F ) are non-
+         zero, 48 lines when J(F ) = 0, and 64 lines when I(F ) = 0. Further, when I(F ) · J(F ) 6= 0,
+         these lines are defined over a field of degree at most 48 over Q.
+   We shall denote by Cn the cyclic group of order n, Dn for the dihedral group of order 2n, An for the
+alternating group on n letters, and Sn for the symmetric group on n letters throughout this paper.
+Moreover, for a binary form F , we shall denote its discriminant by ∆(F ).
+
+    2. Automorphism groups of binary cubic and quartic forms over large fields
+   For a binary form F of degree d with complex coefficients, let BF denote the set of roots of F in
+P1 (C). An element T = tt13 tt24 ∈ PGL2 (C) acts on a point θ ∈ P1 (C) via the Mobius action
+                                                     t1 θ + t2
+(2.1)                                         Tθ =             .
+                                                     t3 θ + t4
+For a finite set S ⊂ P1 (C), put
+                                     T S = {T θ : θ ∈ S}.
+Define the PGL2 (C)-automorphism group of F to be
+(2.2)                           Aut∗C F = {T ∈ PGL2 (C) : T BF = BF }.
+It is easily seen that
+(2.3)                    Aut∗C F = {T ∈ PGL2 (C) : FT = λF for some λ ∈ C× }.
+It is well-known that Aut∗C (F ) can be embedded into the symmetric group Sd via the action (2.1) of
+PGL2 on the roots of F (x, 1), viewed as elements in P1 (C). Moreover, the natural homomorphism
+                                          AutC (F ) → Aut∗C (F )
+has kernel given by {µd I2×2 : µd is a d-th root of unity}.
+
+  We shall prove the following Proposition:
+Proposition 2.1. Let F be a binary form with non-zero discriminant, complex coefficients, and
+deg F ∈ {3, 4}. Then                    (
+                                         S3 ,                if d = 3
+                           Aut∗C (F ) ∼
+                                      =
+                                         C2 × C2 , D4 , A4 , if d = 4.
+                   ∼
+Moreover AutC (F ) = D4 when d = 4 if and only if J(F ) = 0 and Aut∗C (F ) ∼
+              ∗
+                                                                           = A4 if and only if
+I(F ) = 0.
+  We have the following lemma for binary cubic forms with non-zero discriminant:
+Lemma 2.2. Let F be a binary cubic form with complex coefficients and non-zero discriminant.
+Then F is GL2 (C) equivalent to xy(x + y).
+
+
+===== PDF PAGE BREAK =====
+
+4                                            STANLEY YAO XIAO
+
+Proof. This follows from the fact that the action of PGL2 (C) on P1 (C) is 3-transitive.               
+    A similar lemma, due to Cayley (see [21] for an account), holds in the quartic case:
+Lemma 2.3. Let F be a binary quartic form with complex coefficients and non-zero discriminant.
+Then there exists a complex number A such that F is GL2 (C) equivalent to x4 +Ax2 y 2 +y 4 . Moreover,
+every binary quartic form F with complex coefficients and non-zero discriminant with I(F ) = 0 is
+GL2 (C)-equivalent to
+                                            x(x3 + y 3 )
+and equivalent to
+                                             x4 + y 4
+if J(F ) = 0.
+    We shall next require the following lemma, which follows from simple group theory:
+Lemma 2.4. Let F be a binary form with complex coefficients. Then for T ∈ GL2 (C), we have
+                                       AutC FT = T −1 (AutC F )T
+and likewise
+                                      Aut∗C FT = T −1 (Aut∗C F )T.
+    This allows us to prove the following:
+Lemma 2.5. Let F be a binary quartic form with complex coefficients and non-zero discriminant.
+Then Aut∗C F contains an element of order 3 if and only if I(F ) = 0, and contains an element of
+order 4 if and only if J(F ) = 0.
+Proof. Suppose that Aut∗C F contains an element T of order 3. By Lemma 2.4, we may assume that
+                                                    
+                                                1 0
+                                          T =          ,
+                                                0 µ3
+where µ3 is a primitive third root of unity. It then follows that F is of the shape
+                                         F (x, y) = Ax(x3 + y 3 )
+for some complex number A, and from (1.6) one immediately sees that I(F ) = 0. A similar argument
+shows that if Aut∗C F contains an element of order 4, then F is equivalent to x4 +y 4 and thus J(F ) = 0.
+
+For the converse, if ∆(F ) 6= 0 then Lemma 2.3 implies that Aut∗C F contains elements of order 3
+and 4 when I(F ) = 0 and J(F ) = 0, respectively.                                             
+    Now we may give a proof of Proposition 2.1.
+Proof of Proposition 2.1. Let F be a binary cubic form with complex coefficients and non-zero dis-
+criminant. Then, by Lemma 2.2, it follows that F is GL2 (C)-equivalent to F0 = xy(x + y). A quick
+calculation reveals that
+                                                                            
+                                0     1      −1 −1        0 1       1  0      −1 −1
+            Aut∗C F0 = I2×2 ,              ,          ,          ,         ,             .
+                                −1 −1         1   0       1 0      −1 −1       0    1
+It is routine to check that Aut∗C F0 is isomorphic to S3 , and so Lemma 2.4 shows that Aut∗C F ∼
+                                                                                               = S3 ,
+as desired.
+
+Now let F be a binary quartic form with non-zero discriminant. By Lemma 2.3 it follows that
+F is GL2 (C)-equivalent to F1 = x4 + Ax2 y 2 + y 4 for some complex number A. It is easily checked
+that Aut∗C F1 contains the set
+                                                           
+                                         1 0       0 1       0 1
+                                I2×2 ,         ,          ,         ,
+                                         0 −1     −1 0       1 0
+
+
+===== PDF PAGE BREAK =====
+
+                                 ON BINARY CUBIC AND QUARTIC FORMS                                        5
+
+which is a set of representatives of a group isomorphic to C2 × C2 in PGL2 (C).
+
+Note that Aut∗C (F ) is a subgroup of the symmetric group S4 . By Lemma 2.5, Aut∗C (F ) contains
+an element of order 3 when I(F ) = 0. The only subgroups of S4 containing both C2 × C2 and an
+element of order 3 are the alternating group A4 and S4 itself. By Lemma 2.5 we see that Aut∗C F
+cannot equal S4 , since otherwise Aut∗C F contains an element of order 4, which implies that J(F ) = 0;
+and since
+                                                4I(F )3 − J(F )2
+                                       ∆(F ) =                   ,
+                                                       27
+this contradicts the assumption that F has non-zero discriminant. Similarly, the only subgroups of
+S4 which contain C2 × C2 and an element of order 4 are D4 and S4 itself, and the latter contains
+an element of order 3; hence cannot be isomorphic to Aut∗C F for F with non-zero discriminant by
+Lemma 2.5. This completes the proof of Proposition 2.1.                                              
+
+                                         3. Binary cubic forms
+  Suppose
+                                F (x, y) = b3 x3 + b2 x2 y + b1 xy 2 + b0 y 3
+is a binary cubic form with integer coefficients and non-zero discriminant. We shall assume, after
+applying a GL2 (Z)-action if necessary, that b3 6= 0. It is known that there is a single rational quadratic
+covariant of F , given by the Hessian qF (x, y) = Ax2 + Bxy + Cy 2 , where A, B, C are as below:
+(3.1)                      A = b22 − 3b3 b1 , B = b2 b1 − 9b3 b0 , C = b21 − 3b2 b0 .
+Put D = B 2 − 4AC. It is known that D = −3∆(F ).
+
+  In his thesis, G. Julia identified three additional irrational, or algebraic, quadratic covariants which
+depend on the roots θ1 , θ2 , θ3 of F (x, 1) in [19]. We shall write the Julia covariant with respect to a
+root θ of F (x, 1) as follows:
+(3.2)                                 Jθ (x, y) = h2 x2 + h1 xy + h0 y 2 ,
+where
+                             h2 = 9b23 θ 2 + 6b3 b2 θ + 6b3 b1 − b22 ,
+                             h1 = 6b3 b2 θ 2 + 6(b22 − b3 b1 )θ + 2b2 b1 ,
+                             h0 = 3b3 b1 θ 2 + 3(b2 b1 − 3b3 b0 )θ + 2b21 − 3b2 b0 .
+Cremona showed that h2 , h1 , h0 are algebraic integers in [8], in the discussion immediately following
+equation (11). Thus, whenever θ is rational, Jθ has rational integral coefficients.
+
+For a binary quadratic form f (x, y) = ax2 + bxy + cy 2 with complex coefficients, define
+                                                          
+                                                  b     2c
+(3.3)                                    Mf =
+                                                 −2a −b
+and
+                                     p                    p            
+                            1        b −3∆(f
+(3.4)                Nf =                 p ) − ∆(f )   p2c −3∆(f )       .
+                          2∆(f )       −2a −3∆(f )    −b −3∆(f ) − ∆(f )
+Here the square root of a complex number is the principal square root with non-negative real part
+and positive imaginary part if the real part vanishes.
+
+Define
+                                                   −1
+(3.5)                                      Tθ =          MJθ MqF .
+                                                  6∆(F )
+
+
+===== PDF PAGE BREAK =====
+
+6                                            STANLEY YAO XIAO
+
+When θ is rational, the matrix 6∆(F )Tθ has integer entries since ∆(qF ) = −3∆(F ) and ∆(Jθ ) =
+12∆(F ).
+
+    We have the following theorem:
+Theorem 3.1. Let F be a binary cubic form with integer coefficients and non-zero discriminant.
+Then:
+   (1) Aut F = {I2×2 } if and only if F is irreducible and ∆(F ) is not a square.
+   (2) Aut F is generated by NqF ∈ GL2 (Q) and is isomorphic to C3 if and only if F is irreducible
+       and ∆(F ) is a square.
+   (3) Aut F is generated by Tθ for the unique rational root θ of F (x, 1) and is isomorphic to C2 if
+       and only if F has exactly one rational linear factor over Q, corresponding to the root θ.
+   (4)
+                             Aut F = {I2×2 , NqF , Nq2F , Tθ1 , Tθ2 , Tθ3 } ∼
+                                                                            = D3
+       if and only if F splits completely over Q.
+    We shall prove the following result, from which Theorem 3.1 will follow:
+Proposition 3.2. Let F be a binary cubic form with complex coefficients and non-zero discriminant.
+Suppose that the x3 -coefficient of F is non-zero and let θ1 , θ2 , θ3 be the three distinct roots of F (x, 1).
+Then a set of representatives of Aut∗C (F ) in GL2 (C) is given by
+                                       I2×2 , Tθ1 , Tθ2 , Tθ3 , NqF , Nq2F .
+                                     
+
+Proof. By Lemma 2.2 and the observation that qF and Jθi , i = 1, 2, 3 are covariants of F , it suffices
+to prove Proposition 3.2 for any binary cubic form with non-zero discriminant and non-zero leading
+coefficient. We choose
+                                    F (x, y) = 2x3 + 3x2 y + xy 2 .
+The roots of F (x, 1) are then θ1 = 0, θ2 = −1, θ3 = −1/2. Computing the Julia covariants we then
+see that they are given by
+                J1 (F ) = 3x2 + 6xy + 2y 2 , J2 (F ) = 3x2 − y 2 , J3 (F ) = −6x2 − 6xy − y 2 ,
+whence                                                             
+                             6     4             0 −2             −6 −2
+                  MJ1 =                , MJ2 =          , MJ3 =           .
+                            −6 −6                −6 0             12 6
+The Hessian covariant of F is given by
+                                         qF (x, y) = 3x2 + 3xy + y 2
+and                                                          
+                                                         3  2
+                                            MqF =               .
+                                                         −6 −3
+It thus follows that                                                   
+                               1    0                −2 −1            1 1
+                        T1 =              , T2 =              , T3 =          .
+                              −3 −1                  3    2           0 −1
+A quick calculation then shows that T1 , T2 , T3 fix F by substitution. Similarly, one can check that
+                                                           
+                                                     −2 −1
+                                          NqF =
+                                                      3   1
+and its square both fix F via substitution. This completes the proof.                                        
+   We remark that the requirement for the x3 -coefficient of F be non-zero is merely in place because
+of how the Julia covariants are defined. Indeed the statement holds for all binary cubic forms with
+non-zero discriminant, because the Julia covariants are covariants.
+
+    We may now prove Theorem 3.1.
+
+
+===== PDF PAGE BREAK =====
+
+                                   ON BINARY CUBIC AND QUARTIC FORMS                                              7
+
+Proof of Theorem 3.1. Put Aut∗ F for the subset of Aut∗C F defined over the rationals. We note that
+the natural map
+                                        Aut∗ F → Aut F
+is an isomorphism, since Q does not contain any non-trivial cube roots of unity. Thus, the elements
+of Aut F must come from the set {I2×2 , Tθ1 , Tθ2 , Tθ3 , NqF , Nq2F }.
+
+Observe that MqF ∈ GL2 (Q) for all binary cubic forms with integer coefficients. From here it is
+plain that Tθ can be in GL2 (Q) only if MJθ has rational coefficients, and from (3.2) we see that this
+can only occur when θ is a rational. Therefore if F is irreducible, then Tθ does not lie in Aut F . By
+examining the explicit formula in (3.4), it follows that NqF ∈ GL2 (Q) only when −3∆(qF ) is a square,
+which is equivalent to ∆(F ) being a square. Thus, when ∆(F ) is not a square and F is irreducible,
+Aut F contains just the identity matrix.
+
+When F is reducible, say θ is a rational root of F (x, 1), we see that Tθ does indeed lie in GL2 (Q). An
+elementary calculation shows that if F (x, 1) has a unique rational root then ∆(F ) is not a square,
+and thus NqF 6∈ GL2 (Q). Therefore, Tθ is the only non-trivial element of Aut F . Finally, if F (x, 1)
+has three rational roots, it is obvious from the definition of the discriminant that ∆(F ) is a square
+and hence Tθi , i = 1, 2, 3 and NqF , Nq2F are all rational.                                           
+
+                                         4. Binary quartic forms
+  Suppose
+                             F (x, y) = a4 x4 + a3 x3 y + a2 x2 y 2 + a1 xy 3 + a0 y 4
+is a binary quartic form with integer coefficients and non-zero discriminant. For a binary quadratic
+form f (x, y) = ax2 + bxy + cy 2 with real coefficients and non-zero discriminant, put
+                                                          1
+(4.1)                                          Uf = p              Mf .
+                                                         |∆(f )|
+We say that a binary quadratic form f with complex coefficients is rationally good if it is proportional
+over C to a quadratic form g with integer coefficients and |∆(g)| the square of an integer. Otherwise,
+we say that f is rationally bad.
+
+Binary quartic forms have a degree 6 covariant given by
+(4.2)     F6 (x, y) = (a33 + 8a24 a1 − 4a4 a3 a2 )x6 + 2(16a24 a0 + 2a4 a3 a1 − 4a4 a22 + a23 a2 )x5 y
+                   + 5(8a4 a3 a0 + a23 a1 − 4a4 a2 a1 )x4 y 2 + 20(a23 a0 − a4 a21 )x3 y 3
+                   − 5(8a4 a1 a0 + a3 a21 − 4a3 a2 a0 )x2 y 4 − 2(16a4 a20 + 2a3 a1 a0 − 4a22 a0 + a2 a21 )xy 5
+                   − (a31 + 8a3 a20 − 4a2 a1 a0 )y 6 .
+We call a quadratic form divisor f of F6 significant if the quartic form G = F6 /f satisfies J(G) = 0.
+
+  It turns out that the covariant F6 and its significant factors controls the behaviour of Aut F . We
+then have the following theorem:
+Theorem 4.1. Let F be a binary quartic form with integer coefficients and non-zero discriminant.
+  (1) Aut F = {±I2×2 } if and only if F6 does not have any real rationally good significant quadratic
+      factors.
+  (2) Aut F is generated by Uf ∈ GL2 (Q) and −I2×2 if and only if F6 has a unique real rationally
+      good significant factor f . In this case Aut F is isomorphic to C2 × C2 or C4 .
+  (3)
+                             Aut F = {±I2×2 , ±Uf1 , ±Uf2 , ±Uf3 } ∼
+                                                                   = D4
+
+
+===== PDF PAGE BREAK =====
+
+8                                              STANLEY YAO XIAO
+
+        if and only if F6 can be written as F6 = f1 f2 f3 where fi is a real rationally good significant
+        factor of F6 for i = 1, 2, 3.
+   We remark that the sextic covariant F6 of a binary quartic form F is always a Klein form; see
+Lemma 4.2. This fact does not appear to be well-known. Given the significance of Klein forms
+in problems involving the super-elliptic equation (see [3]), this phenomenon may be of independent
+interest.
+4.1. Binary sextic Klein forms and significant quadratic factors. There is a simple charac-
+terization of the elements in Aut F in terms of significant quadratic factors of the sextic covariant F6
+given in (4.2).
+
+A degree six binary form
+                  G(x, y) = g6 x6 + g5 x5 y + g4 x4 y 2 + g3 x3 y 3 + g2 x2 y 4 + g1 xy 5 + g0 y 6
+is said to be a Klein form if its coefficients satisfy the following quadratic equations (see [3]):
+(4.3)                                     10g6 g2 − 5g5 g3 + 2g42 = 0
+                                          25g6 g1 − 5g5 g2 + g3 g4 = 0
+                                          50g6 g0 − 2g2 g4 + g32 = 0.
+Moreover it is known that all binary sextic Klein forms with complex coefficients and non-zero dis-
+criminant are GL2 (C)-equivalent to each other, a fact already known to Klein [20].
+
+    We have the following fact, which appears to be new:
+Lemma 4.2. Let F be a binary quartic form with complex coefficients and non-zero discriminant.
+Then its sextic covariant F6 , given in (4.2), is a Klein form with non-zero discriminant.
+Proof. Since all binary quartic forms with non-zero discriminant are equivalent to a form of the
+shape x4 + Ax2 y 2 + y 4 for some complex number A, it suffices to verify that the sextic covariant of
+F (x, y) = x4 + Ax2 y 2 + y 4 is a Klein form. A quick calculation shows that F6 is proportional over C
+to
+                                           G(x, y) = xy(x4 − y 4 ),
+which is independent of A. We then see that ∆(G) 6= 0 and that the coefficients of G satisfy the
+quadratic equations in (4.3).                                                                         
+  By Lemma 4.2, the deduction of Theorem 4.1 from Proposition 4.6 will follow from the following
+lemmas.
+Lemma 4.3. Let G be a sextic Klein form with non-zero discriminant. Then G can be written as
+G = G1 G2 G3 , where each Gi is a significant quadratic factor of G, in only one way up to permutation
+of the factors and up to homothety over C.
+Proof. Since all binary sextic Klein forms with non-zero discriminant lie in a single GL2 (C)-orbit, it
+suffices to prove Lemma 4.3 for just the Klein form G(x, y) = xy(x4 − y 4 ). We see that factoring G
+as G = G1 G2 G3 , with
+                                 G1 = xy, G2 = x2 − y 2 , G3 = x2 + y 2
+that each Gi is a significant factor of G; that is, the quartic form G1 = G/G1 = x4 − y 4 satisfies
+J(G1 ) = 0, and similarly for Gi = G/Gi for i = 2, 3.
+
+Now pick another quadratic factor of G, say V (x, y) = x(x + y). Then V = G/V = y(x − y)(x2 + y 2 )
+has
+           J(V) = 72(0)(−1)(−1) + 9(1)(−1)(1) − 27(0)(1)2 − 27(−1)(1)2 − 2(−1)3 = 20.
+A similar calculation shows that for any other quadratic factor V distinct from G1 , G2 , G3 , that
+J(G/V ) 6= 0, whence V is not a significant factor of G.                                         
+
+
+===== PDF PAGE BREAK =====
+
+                                       ON BINARY CUBIC AND QUARTIC FORMS                                            9
+
+4.2. Aut∗C F for binary quartic forms. In this section we aim to show that Aut∗C (F ) is determined
+explicitly by certain quadratic covariants of a binary quartic form F , called the Cremona covariants,
+which are significant divisors of F6 . Let
+                               F (x, y) = a4 x4 + a3 x3 y + a2 x2 y 2 + a1 xy 3 + a0 y 4
+be a binary quartic form. We shall assume, by applying a GL2 (Z)-action if necessary, that a4 6= 0.
+Unlike the cubic case, there are no rational quadratic covariants for binary quartic forms. However,
+there are three irrational quadratic covariants discovered by Cremona [8]. These covariants can be
+given explicitly in terms of the roots of F (x, 1). Define χ(F ) to be the number of real roots of F (x, 1).
+We will then label the roots θi , i = 1, 2, 3, 4 of F (x, 1) as in [2]:
+                         
+                         
+                         
+                          θ1 > θ2 > θ3 > θ4 ,                          if χ(F ) = 4,
+                         
+                         
+                         
+                         
+(4.4)                      θ1 > θ2 , θ3 = θ4 , ℑ(θ3 ) > 0,              if χ(F ) = 2,
+                         
+                         
+                         
+                         
+                         
+                         
+                         θ = θ , θ = θ , ℑ(θ ) > 0, ℑ(θ ) < 0, if χ(F ) = 0.
+                                1       2     3     4     1           3
+
+Here ℑ(z) refers to the imaginary part of the complex number z. Put
+(4.5)     A1 = a4 (θ1 + θ2 − θ3 − θ4 ), B1 = 2a4 (θ3 θ4 − θ1 θ2 ), C1 = a4 (θ1 θ2 (θ3 + θ4 ) − θ3 θ4 (θ1 + θ2 )),
+        A2 = a4 (θ1 + θ3 − θ2 − θ4 ), B2 = 2a4 (θ2 θ4 − θ1 θ3 ), C2 = a4 (θ1 θ3 (θ2 + θ4 ) − θ2 θ4 (θ1 + θ3 )),
+and
+        A3 = a4 (θ1 + θ4 − θ2 − θ3 ), B3 = 2a4 (θ2 θ3 − θ1 θ4 ), C3 = a4 (θ1 θ4 (θ2 + θ3 ) − θ2 θ3 (θ1 + θ4 ))
+and define the i-th Cremona covariant to be
+(4.6)                                 Ci (x, y) = Ai x2 + Bi xy + Ci y 2 , i = 1, 2, 3.
+Put
+(4.7)                                             Di = ∆(Ci ) for i = 1, 2, 3.
+One checks that the Di ’s satisfy
+(4.8)                               D1 = 4a24 (θ1 − θ3 )(θ1 − θ4 )(θ2 − θ3 )(θ2 − θ4 ),
+                                    D2 = 4a24 (θ1 − θ2 )(θ1 − θ4 )(θ3 − θ2 )(θ3 − θ4 ),
+and
+                                    D3 = 4a24 (θ1 − θ2 )(θ1 − θ3 )(θ4 − θ2 )(θ4 − θ3 ).
+We note that (4.8) implies that Di 6= 0 for i = 1, 2, 3 whenever ∆(F ) 6= 0. In [8], Cremona showed
+that the Cremona covariants Ci satisfies
+(4.9)                                       F6 (x, y) = C1 (x, y)C2 (x, y)C3 (x, y).
+  Put
+                                                        1
+                                                  Ui = √ MCi , i = 1, 2, 3.
+                                                        Di
+We have the following proposition:
+Proposition 4.4. Let F be a binary quartic form with complex coefficients and non-zero discriminant.
+Suppose that the x4 -coefficient of F is non-zero and that I(F )J(F ) 6= 0. Then a set of representatives
+of Aut∗C (F ) in GL2 (C) is given by
+                                            {I2×2 , U1 , U2 , U3 }.
+Moreover, for each i = 1, 2, 3 we have FUi = F with respect to the action (1.2).
+
+
+===== PDF PAGE BREAK =====
+
+10                                             STANLEY YAO XIAO
+
+Proof. By Proposition 2.1 and its proof, it follows that Aut∗C (F ) ∼
+                                                                    = C2 × C2 . Therefore, it suffices to
+                       ∗
+check that MCi ∈ AutC (F ) for each i = 1, 2, 3. Let us consider the action of MC1 on θ1 , via the
+action in (2.1). We have
+                                                  B1 θ1 + 2C1
+                                     U1 : θ1 7→                 .
+                                                 −2A1 θ1 − B1
+Expanding using (4.5), we obtain
+                                B1 θ1 + 2C1   −2θ2 (θ1 − θ3 )(θ1 − θ4 )
+                                            =                           = θ2 .
+                               −2A1 θ1 − B1    −2(θ1 − θ3 )(θ1 − θ4 )
+Next we see that
+                               B1 θ3 + 2C1    2θ4 (θ3 − θ1 )(θ3 − θ2 )
+                                            =                          = θ4 .
+                              −2A1 θ3 − B1     2(θ3 − θ1 )(θ3 − θ2 )
+A similar calculation shows that U1 sends θ2 to θ1 and θ4 to θ3 . This shows that MC1 permutes the
+roots of F . A similar calculation shows that MC2 , MC2 similarly permute the roots of F (x, 1).
+
+To confirm that FU1 = F say, we further need to check that U1 fixes the leading coefficient of F .
+This is equivalent to checking that
+                1
+                    a4 B14 + a3 B13 (−2A1 ) + a2 B12 (−2A1 )2 + a1 B1 (−2A1 )3 + a0 (−2A1 )4 = a4 .
+                                                                                            
+(4.10)           2
+               D1
+Using the fact that a4 6= 0 and the Vieta relations
+                                       a3
+                                          = −(θ1 + θ2 + θ3 + θ4 ),
+                                       a4
+                             a2
+                                = θ1 θ2 + θ1 θ3 + θ1 θ4 + θ2 θ3 + θ2 θ4 + θ3 θ4 ,
+                             a4
+                              a1
+                                 = −(θ1 θ2 θ3 + θ1 θ2 θ4 + θ1 θ3 θ4 + θ2 θ3 θ4 ),
+                              a4
+and
+                                              a0
+                                                 = θ1 θ2 θ3 θ4 ,
+                                              a4
+we see that (4.10) is equivalent to checking that
+                  (θ3 θ4 − θ1 θ2 )4 + (θ1 + θ2 + θ3 + θ4 )(θ3 θ4 − θ1 θ2 )3 (θ1 + θ2 − θ3 − θ4 )
+              +(θ1 θ2 + θ1 θ3 + θ1 θ4 + θ2 θ3 + θ2 θ4 + θ3 θ4 )(θ3 θ4 − θ1 θ2 )2 (θ1 + θ2 − θ3 − θ4 )2
+                 +(θ1 θ2 θ3 + θ1 θ2 θ4 + θ1 θ3 θ4 + θ2 θ3 θ4 )(θ3 θ4 − θ1 θ2 )(θ1 + θ2 − θ3 − θ4 )3
+                                        +θ1 θ2 θ3 θ4 (θ1 + θ2 − θ3 − θ4 )4
+is equal to
+                               (θ1 − θ3 )2 (θ1 − θ4 )2 (θ2 − θ3 )2 (θ2 − θ4 )2 .
+This can be done using any standard computer algebra package (in particular, we used Sage). Thus
+U1 ∈ AutC F . The verification that U2 , U3 ∈ AutC F follows similarly.                       
+  Again we remark that the requirement for the x4 -coefficient to be non-zero is not essential, since
+the Ci ’s are covariants. There is a more intrinsic way to define the Cremona covariants in terms of
+the cubic resolvent of F and the Hessian covariant; see [8].
+
+   The following lemma shows that the Cremona covariants Ci are precisely the significant factors of
+F6 .
+Lemma 4.5. Let F be a binary quartic form with complex coefficients and non-zero discriminant.
+Then for each i = 1, 2, 3, the Cremona covariant Ci of F is a significant factor of the sextic covariant
+F6 .
+
+
+===== PDF PAGE BREAK =====
+
+                                ON BINARY CUBIC AND QUARTIC FORMS                                       11
+
+Proof. Recall that each binary quartic form F with complex coefficients and non-zero discriminant is
+equivalent to FA = x4 + Ax2 y 2 + y 4 for some complex number A, and that the Cremona covariants
+of FA are proportional to xy, x2 − y 2 , x2 + y 2 . Lemma 4.5 then follows from Lemma 4.3.        
+
+4.3. AutR F for real binary quartic forms. Even though we are primarily interested in Aut F ,
+which is defined to be the set of T ∈ GL2 (Q) which fixes F via the action (1.2), it will be convenient
+to first consider the larger group AutR F . It is clear that Aut F ⊂ AutR F . Proposition 4.4 shows
+that the matrices Ui , i = 1, 2, 3 are in AutC F , it thus remains to check that when it is possible that
+Ui ∈ GL2 (R), possibly up to multiplying by a 4-th root of unity. We have the following proposition:
+Proposition 4.6. Let F be a binary quartic form with real coefficients and non-zero discriminant.
+Then AutR F is given by:
+                         
+                         {±I2×2 , ±UC1 , ±UC2 , ±UC3 }
+                                                              if χ(F ) = 4,
+                           {±I2×2 , ±UC1 }                     if χ(F ) = 2,
+                         
+                           {±I2×2 , ±UC1 , ±µ4 UC2 , ±µ4 UC3 } if χ(F ) = 0.
+                         
+
+                                                          p thus Ui is real as long as ∆(Ci ) is positive.
+Proof. When χ(F ) = 4, it is obvious that each Ci is real and
+                                              √
+This holds for i = 1, 3 but D2 < 0, whence D2 = µ4 |D2 |. Therefore µ4 U2 = UC2 ∈ AutR F , as
+desired.
+
+   When χ(F ) = 2, from (4.4) and (4.5) we see that C1 is real with positive discriminant, while C2 , C3
+are neither real nor purely imaginary. Moreover, neither can be proportional over C to a real form. To
+see this, observe that from an examination of (4.4) we see that C2 , C3 have coefficients which are con-
+jugate in C. Thus, C2 is proportional to a real form if and only if C3 is proportional to a real form; and
+moreover, they must be proportional to each other. This implies that F6 = C1 C2 C3 is a singular form,
+which by Lemma 2.3 and the proof of Lemma 4.2 shows that F itself must have vanishing discriminant.
+
+  When χ(F ) = 0, we see that C1 is real with positive discriminant while C2 , C3 have coefficients
+which are purely imaginary, and thus multiplying by i = µ4 turns them into real quadratic forms. It
+thus follows that in each case, AutR F contains the sets given in the proposition.
+
+It remains to check that AutR F cannot be any larger in the cases when I(F ) or J(F ) vanishes.
+When I(F ) = 0 this easily follows since AutR F , being a finite subgroup of GL2 (R), cannot contain a
+copy of A4 . When J(F ) = 0 we see that the preimage of an order 4 element in Aut∗C (F ) is necessarily
+an element T of order 8 in GL2 (R). Since all elements of order 8 in GL2 (R) are conjugate, we may
+then assume T ∈ SO2 (R). But then by letting T permute the roots of a binary quartic form we see
+that T necessarily sends F to −F , hence T 6∈ AutR F .                                               
+  We may now give a proof of Theorem 4.1.
+Proof of Theorem 4.1. By Proposition 4.6, the potential non-trivial elements of Aut F are given ex-
+plicitly in terms of the Cremona covariants. For each εUCi ∈ AutR F , where ε ∈ {1, µ4 }, we have that
+εUCi ∈ Aut F only if Ci is proportional over C to an integral binary quadratic form fi . In this case
+we have                                                         
+                                               1       f1    2f0
+                                  εUCi = p                         .
+                                             |∆(fi )| −2f2 −f1
+Then we see that εUCi ∈ Aut F only if |∆(fi )| is a square; that is, Ci is rationally good. We then see
+that these conditions are also sufficient for εUCi ∈ GL2 (Q).
+
+Therefore, when F6 has no real quadratic rationally good significant factors, AutR F = {±I2×2 }.
+When F6 has exactly one real quadratic rationally good significant factor f , it can have positive or
+negative discriminant, which will determine the order of Uf in GL2 (R). If the ∆(f ) < 0 then Uf will
+
+
+===== PDF PAGE BREAK =====
+
+12                                           STANLEY YAO XIAO
+
+have order 4 and AutR F ∼  = C4 , and if ∆(f ) > 0 then Uf has order 2 and AutR F ∼     = C2 × C2 . Finally,
+if F6 has three real quadratic rationally good significant factors fi , i = 1, 2, 3 then fi is proportional
+over R to εUCi for i = 1, 2, 3 and so Aut F is as given by Proposition 4.6.                               
+
+          5. Cubic and quartic surfaces defined by binary forms and Theorem 1.2
+  In this section we apply our theorems characterizing the automorphism groups of binary cubic and
+quartic forms F to study lines on the surface XF given in (1.5), and to prove Theorem 1.2.
+
+   For a binary form F , denote by BF the set of projective roots of F in P1 (C). Let F1 , F2 be
+two binary forms with complex coefficients and non-zero discriminant. Put G(F1 , F2 ) for the set of
+elements in PGL2 (C) which map BF1 to BF2 . When deg F1 6= deg F2 , it is obvious that G(F1 , F2 ) is
+empty. When deg F1 = deg F2 = 3, the set G(F1 , F2 ) always consists of six elements since PGL2 (C) is
+3-transitive on P1 (C). When deg F1 = deg F2 = 4, the cardinality of G(F1 , F2 ) can be 0, 4, 8, 12. Put
+(5.1)                                       υF1 ,F2 = #G(F1 , F2 )
+and
+                                                  υF = υF,F .
+     Consider the surface XF1 ,F2 defined by
+                                        F1 (x1 , x2 ) − F2 (x3 , x4 ) = 0.
+We then have the following, which is Theorem 3.1 in [6]:
+Proposition 5.1 (Theorem 3.1 in [6]). Let F1 , F2 be two binary forms with non-zero discriminant
+and equal degree d. Then the number of lines on the surface XF1 ,F2 is equal to d(d + υF1 ,F2 ).
+   By Proposition 5.1, the number of lines on a surface XF with F a binary form with non-zero
+discriminant is completely determined by Aut∗C F . To prove Theorem 1.2, however, we shall need the
+following refinement of Proposition 5.1, which is contained in the proof of Theorem 3.1 in [6].
+
+We shall denote a projective point in P3 by [x1 : x2 : x3 : x4 ]. Let F be a binary form of de-
+gree d with complex coefficients and non-zero discriminant. By applying a GL2 (C) transformation,
+we may assume that the leading coefficient of F is non-zero.
+Lemma 5.2. Let ψ1 , · · · , ψd denote the roots of F (x, 1). Then all lines on the surface XF are in
+exactly one of the following two categories:
+   (a) (Root lines) L = {[sψj : s : tψk : t] ∈ P3 : s, t ∈ C} for some 1 ≤ j, k ≤ d, or
+   (b) (Automorphism lines) There exists an automorphism
+                                                     
+                                               t1 t2
+                                       T =               ∈ AutC F
+                                               t3 t4
+          such that
+                           L = {[u : v : t1 u + t2 v : t3 u + t4 v] ∈ P3 : u, v ∈ C}.
+Proof. The proof of Lemma 5.2 follows from the proof of Theorem 3.1 in [6]. The second part of
+Lemma 5.2 was done by Heath-Brown in [13].                                                  
+5.1. Cubic surfaces. We shall state a more precise version of part (a) of Theorem 1.2. For a given
+binary form F with integer coefficients and non-zero discriminant, write K for the field of smallest
+degree for which all lines contained in the surface XF defined by (1.5) is defined over K. We put F
+for the splitting field of F , and we shall denote by µ3 for a primitive third root of unity. We will
+prove the following for cubic surfaces XF defined (1.5) and a binary cubic form F (x, y):
+Proposition 5.3. Let F be a binary cubic form with integer coefficients and non-zero discriminant.
+Then K = F(µ3 ).
+
+
+===== PDF PAGE BREAK =====
+
+                                     ON BINARY CUBIC AND QUARTIC FORMS                                               13
+
+Proof. From Proposition 5.1 we see that the root lines of XF are defined over F. For the automorphism
+lines, we see that qF , and hence MqF , is defined over Q whenever F has integer coefficients, and that
+MJθ is defined over F. Hence, Tθ is defined over F. Note that the definition NqF and Nq2F involves
+           p                                                             √                   p
+the term −3∆(F ), which may not lie in F. We note however that −3 ∈ Q(µ3 ) and ∆(F ) ∈ F,
+since it is the product of the differences of the roots of F (x, 1). Therefore, all of the automorphisms
+of F are defined over F(µ3 ) and hence all of the automorphism lines are defined over F(µ3 ).          
+   Finally, it is clear that Proposition 5.3 implies the cubic case of Theorem 1.2, since [F(µ3 ) : Q] ≤ 12.
+5.2. Quartic surfaces. Let F be a binary quartic form with integer coefficients and non-zero dis-
+criminant. By Propositions 2.1 and 5.1, the surface XF contains either 32, 48, or 64 lines depending
+on whether I, J vanish. Put σF for the number of lines contained in the surface XF given in (1.5).
+We then have the following proposition:
+Proposition 5.4. Let F be a binary quartic form with integer coefficients and non-zero discriminant.
+   (1) If I(F ), J(F ) are both non-zero, then σF = 32. Moreover, [K : Q] ≤ 48 with equality holding
+       whenever Gal F ∼  = S4 and ∆(F ) is not the negative of a square integer.
+   (2) If I(F ) = 0, then σF = 64.
+   (3) If J(F ) = 0, then σF = 48.
+Proof. By Propositions 2.1, the size of Aut∗C F is 4, 8, 12 respectively when I(F ), J(F ) are both non-
+zero, when J(F ) = 0 and I(F ) 6= 0, and I(F ) = 0 with J(F ) 6= 0. Thus, by Proposition 5.1, we
+have                             
+                                 4(4 + 4) = 32
+                                                     if I(F )J(F ) 6= 0,
+                          σF = 4(4 + 8) = 48          if J(F ) = 0, I(F ) 6= 0,
+                                 
+                                   4(4 + 12) = 64 if I(F ) = 0, J(F ) 6= 0.
+                                 
+
+We now prove part (1) of the proposition. The treatment of the root lines is the same as the cubic
+case, and it is clear that the root lines are defined over F. For the automorphism lines, the lines
+corresponding to MC1 , MC2 , MC3 are defined over F by (4.5). The remaining automorphism lines
+are defined after adjoining µ4 to F, whence K = F(µ4 ). Moreover F is at most a degree 24 extension
+over Q, thus [K : Q] ≤ 48. Observe that equality holds only when [F : Q] = 24, which implies that
+Gal F ∼= S4 , and that F(µ4 ) 6= F. This condition is equivalent to µ4 6∈ F, and an elementary exercise in
+Galois theory yields that this happens if and only if ∆(F ) is not the negative of a square integer. 
+
+                                                    References
+ [1] M. A. Bean, An isoperimetric inequality for the area of plane regions defined by binary forms, Compositio Mathe-
+     matica, (2) 92 (1994), 115-131.
+ [2] M. A. Bean, The practical computation of areas associated with binary quartic forms, Mathematics of Computation,
+     (66) 219 (1997), 1269-1293.
+ [3] M. A. Bennett, S. R. Dahmen, Klein forms and the generalized superelliptic equation, Annals of Mathematics (1)
+     177 (2013), 177-239.
+ [4] M. Bhargava, A. Shankar, Binary quartic forms having bounded invariants, and the boundedness of the average
+     rank of elliptic curves, Annals of Mathematics 181 (2015), 191-242.
+ [5] M. Bhargava, A. Yang, On the number of binary n-ic forms with bounded Julia invariant, arXiv:1312.7339
+     [math.NT], http://arxiv.org/abs/1312.7339
+ [6] S. Boissire, A. Sarti, Counting lines on surfaces, Ann. Scuola Norm. Sup. Pisa Cl. Sci. (5) 6 (2007), 39-52.
+ [7] K.     Conrad,        Galois     groups    of     cubics      and     quartics   (not     in    characteristic   2)
+     http://www.math.uconn.edu/~ kconrad/blurbs/galoistheory/cubicquartic.pdf, retrieved 30 Oct 2015.
+ [8] J. E. Cremona, Reduction of binary cubic and quartic forms, LMS J. Comput. Math. 2 (1999), 64-94.
+ [9] J. E. Cremona, T. A. Fisher, On the equivalence of binary quartics, Journal of Symbolic Computation, 44 (2009),
+     673–682
+[10] B. N. Delone, D. K. Faddeev, The Theory of Irrationalities of the Third Degree, Transl. Math. Monogr. 10, Amer.
+     Math. Soc., 1964.
+[11] T. Ekedahl, An effective version of Hilbert’s irreducibility theorem, Seminaire de Theorie des Nombres, Paris 1988-
+     1989, 241-249, Progr. Math., 91, Birkhauser Boston, Boston, MA, 1990.
+
+
+===== PDF PAGE BREAK =====
+
+14                                             STANLEY YAO XIAO
+
+[12] P. Erdős, K. Mahler, On the number of integers which can be represented by a binary form, J. London Math. Soc.
+     13 (1938), 134-139.
+[13] D. R. Heath-Brown, The density of rational points on curves and surfaces, Annals of Mathematics (2) 155 (2002),
+     553-598.
+[14] C. Hooley, On binary cubic forms, J. reine angew. Math. 226 (1967), 30-87.
+[15] C. Hooley, On the numbers that are representable as the sum of two cubes, J. reine angew. Math. 314 (1980),
+     146-173.
+[16] C. Hooley, On binary quartic forms, J. reine angew. Math. 366 (1986), 32-52.
+[17] C. Hooley, On binary cubic forms: II, J. reine angew. Math. 521 (2000), 185-240.
+[18] S.    Janson,      Invariants    of    polynomials     and     binary    forms,   arXiv:1102.3568     [math.HO],
+     http://arxiv.org/abs/1102.3568
+[19] G. Julia, Etude sur les formes binaires non quadratiques a indeterminees reelles ou complexes,
+     Mem. Acad. Scin. l’Inst. France 55 (1917), 1-293.
+[20] F. Klein, Lectures on the Icosahedron and the Solution of Equations of the Fifth Degree, Dover, New York, 1956
+     (revised edition).
+[21] P. J. Olver, Classical Invariant Theory, London Mathematical Society Student Texts 44, Cambridge University
+     Press (1999).
+[22] K. Mahler, Zur Approximation algebraischer Zahlen. I. (Uber den grossten Primteiler binarer Formen), Math. Ann.
+     107 (1933), 691-730.
+[23] P. Salberger, Counting rational points on projective varieties, Preprint 2009.
+[24] B. Segre, On arithmetical properties of quartic surfaces, Proc. London Math. Soc. (2) 49 (1946), 353-395.
+[25] C. L. Stewart, On the number of solutions to polynomial congruences and Thue equations, Journal of the American
+     Mathematical Society, (4) 4 (1991), 793-835.
+[26] C. L. Stewart, S. Y. Xiao, On the representation of integers by binary forms, arXiv:1605.03427 [math.NT]
+     http://arxiv.org/abs/1605.03427
+[27] T. Wooley, Sums of two cubes, Int. Math. Res. Notices. 4 (1995), 181-185.
+
+  University of Oxford, Mathematical Institute, Andrew Wiles Building, Radcliffe Observatory Quar-
+ter, Woodstock Road, Oxford, UK OX2 6GG
+  E-mail address: stanley.xiao@maths.ox.ac.uk
+
+
+===== PDF PAGE BREAK =====
+

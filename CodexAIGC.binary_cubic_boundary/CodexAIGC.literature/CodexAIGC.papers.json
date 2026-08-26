@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-08-26T04:27:39+08:00",
+  "primary_key": "title",
+  "scope": {
+    "topic": "rank(W)=0 binary cubic boundary under diagonal GL2 x Gm",
+    "included": 6,
+    "downloaded": 6,
+    "pdf_versions_downloaded": 7,
+    "read": 6,
+    "download_failed": 0,
+    "queued": 0,
+    "stop_reason": "bounded proof routes exhausted: orbit geometry, Delone--Faddeev arithmetic, covariants/automorphisms, and action-convention audit"
+  },
+  "search_queries": [
+    "arXiv 2212.02120 binary cubic equivalence Cremona",
+    "binary cubic GL2 orbit closure four orbits stabilizer",
+    "Delone Faddeev twisted GL2 cubic algebra stabilizer discriminant",
+    "binary cubic fixed discriminant Hessian syzygy",
+    "binary cubic rational automorphism group",
+    "untwisted binary cubic GL2 moduli",
+    "binary cubic characteristic 2 characteristic 3 divided powers"
+  ],
+  "papers_by_title": {
+    "On the equivalence of binary cubic forms": {
+      "title": "On the equivalence of binary cubic forms",
+      "status": "already_read",
+      "authors": [
+        "J. E. Cremona"
+      ],
+      "arxiv": "2212.02120v4",
+      "arxiv_id": "2212.02120v4",
+      "year_or_version_date": "2026-07-07",
+      "subject_area": "math.NT; binary cubic forms; equivalence and automorphisms",
+      "source": "https://arxiv.org/abs/2212.02120v4",
+      "source_url": "https://arxiv.org/abs/2212.02120v4",
+      "local_path": "CodexAIGC.papers/CodexAIGC.2212.02120v4.pdf",
+      "source_local_path": "CodexAIGC.sources/CodexAIGC.2212.02120v4.tar",
+      "sha256": "b81d996a25567f33d13e855ab77e13c2e4d7c3815800b86ab14638b9bc169ed4",
+      "download_attempts": {
+        "count": 2,
+        "result": "success",
+        "urls": [
+          "https://arxiv.org/pdf/2212.02120v4",
+          "https://arxiv.org/e-print/2212.02120v4"
+        ]
+      },
+      "historical_versions": [
+        {
+          "arxiv_id": "2212.02120v1",
+          "version_date": "2022-12-05",
+          "pages": 13,
+          "local_path": "CodexAIGC.papers/CodexAIGC.2212.02120v1.pdf",
+          "source_local_path": "CodexAIGC.sources/CodexAIGC.2212.02120v1.tar",
+          "sha256": "e63e815323693db678ba75ea306cdfd3264d183347c003eac2438fc1724a0890"
+        }
+      ],
+      "found_from": "required target; official arXiv metadata and exact ID",
+      "cited_by_read_papers": [],
+      "related": "v4 pp. 2,4,11-12: char != 2,3 scope, twisted action, Cardano criterion and Theorem 18 automorphism table. v1/v4 source and rendered-page audit found the Hessian covariance correction and the resultant constant 8."
+    },
+    "On the Davenport-Heilbronn theorems and second order terms": {
+      "title": "On the Davenport-Heilbronn theorems and second order terms",
+      "status": "already_read",
+      "authors": [
+        "Manjul Bhargava",
+        "Arul Shankar",
+        "Jacob Tsimerman"
+      ],
+      "arxiv": "1005.0672v3",
+      "arxiv_id": "1005.0672v3",
+      "year_or_version_date": "2012-06-20",
+      "subject_area": "math.NT; cubic rings; Delone--Faddeev correspondence",
+      "source": "https://arxiv.org/abs/1005.0672v3",
+      "source_url": "https://arxiv.org/abs/1005.0672v3",
+      "local_path": "CodexAIGC.papers/CodexAIGC.1005.0672v3.pdf",
+      "source_local_path": "CodexAIGC.sources/CodexAIGC.1005.0672v3.tar",
+      "sha256": "d45b16cdb6b34655634f4305416ad68083d6e6e5674907aefc85a30ac8937f74",
+      "download_attempts": {
+        "count": 2,
+        "result": "success",
+        "urls": [
+          "https://arxiv.org/pdf/1005.0672v3",
+          "https://arxiv.org/e-print/1005.0672v3"
+        ]
+      },
+      "found_from": "query: Delone Faddeev twisted GL2 cubic algebra stabilizer discriminant",
+      "cited_by_read_papers": [
+        "On the equivalence of binary cubic forms"
+      ],
+      "related": "pp. 4-6, Theorem 9 and Propositions 10/12 give twisted GL2 orbits versus cubic algebras, discriminant equality, and stabilizer equals algebra automorphism; the following paragraph explicitly extends the statements to fields."
+    },
+    "Equivariant D-modules on binary cubic forms": {
+      "title": "Equivariant D-modules on binary cubic forms",
+      "status": "already_read",
+      "authors": [
+        "András C. Lőrincz",
+        "Claudiu Raicu",
+        "Jerzy Weyman"
+      ],
+      "arxiv": "1712.09932v1",
+      "arxiv_id": "1712.09932v1",
+      "year_or_version_date": "2017-12-28",
+      "subject_area": "math.AC; math.AG; math.RT; binary cubic orbit closures",
+      "source": "https://arxiv.org/abs/1712.09932v1",
+      "source_url": "https://arxiv.org/abs/1712.09932v1",
+      "local_path": "CodexAIGC.papers/CodexAIGC.1712.09932v1.pdf",
+      "source_local_path": "CodexAIGC.sources/CodexAIGC.1712.09932v1.tar",
+      "sha256": "7ec87da1c13ad0c2332b1826c589370a24c5d3289066f5bb379a8cd6d86a0f48",
+      "download_attempts": {
+        "count": 2,
+        "result": "success",
+        "urls": [
+          "https://arxiv.org/pdf/1712.09932v1",
+          "https://arxiv.org/e-print/1712.09932v1"
+        ]
+      },
+      "found_from": "query: binary cubic GL2 orbit closure four orbits stabilizer",
+      "cited_by_read_papers": [],
+      "related": "p. 1 gives the four complex natural-GL2 orbits and closures; p. 14 gives representatives/stabilizers. Only orbit geometry is transferred; stabilizers are recomputed for diagonal GL2 x Gm."
+    },
+    "The average size of the 3-isogeny Selmer groups of elliptic curves y^2 = x^3 + k": {
+      "title": "The average size of the 3-isogeny Selmer groups of elliptic curves y^2 = x^3 + k",
+      "status": "already_read",
+      "authors": [
+        "Manjul Bhargava",
+        "Noam Elkies",
+        "Ari Shnidman"
+      ],
+      "arxiv": "1610.05759v1",
+      "arxiv_id": "1610.05759v1",
+      "year_or_version_date": "2016-10-18",
+      "subject_area": "math.NT; binary cubic invariants; 3-isogeny Selmer groups",
+      "source": "https://arxiv.org/abs/1610.05759v1",
+      "source_url": "https://arxiv.org/abs/1610.05759v1",
+      "local_path": "CodexAIGC.papers/CodexAIGC.1610.05759v1.pdf",
+      "source_local_path": "CodexAIGC.sources/CodexAIGC.1610.05759v1.tar",
+      "sha256": "283e922c7def3b282ede0298d6f0ec9ff91cc8c6a2ee23b9e4383c77d2080590",
+      "download_attempts": {
+        "count": 2,
+        "result": "success",
+        "urls": [
+          "https://arxiv.org/pdf/1610.05759v1",
+          "https://arxiv.org/e-print/1610.05759v1"
+        ]
+      },
+      "found_from": "Cremona citation chain and query: binary cubic fixed discriminant Hessian syzygy",
+      "cited_by_read_papers": [
+        "On the equivalence of binary cubic forms"
+      ],
+      "related": "pp. 7-11 give fixed-discriminant SL2 orbits, Hessian/Jacobian covariants and their classical syzygy; p. 11 records Hilbert/Schur provenance."
+    },
+    "On binary cubic and quartic forms": {
+      "title": "On binary cubic and quartic forms",
+      "status": "already_read",
+      "authors": [
+        "Stanley Yao Xiao"
+      ],
+      "arxiv": "1610.09208v2",
+      "arxiv_id": "1610.09208v2",
+      "year_or_version_date": "2018-01-23",
+      "subject_area": "math.NT; rational automorphisms of binary forms",
+      "source": "https://arxiv.org/abs/1610.09208v2",
+      "source_url": "https://arxiv.org/abs/1610.09208v2",
+      "local_path": "CodexAIGC.papers/CodexAIGC.1610.09208v2.pdf",
+      "source_local_path": "CodexAIGC.sources/CodexAIGC.1610.09208v2.tar",
+      "sha256": "457c77e54a82f0783ee9389a2dee4f046356f57f54e59adf6d63eceb4209d150",
+      "download_attempts": {
+        "count": 2,
+        "result": "success",
+        "urls": [
+          "https://arxiv.org/pdf/1610.09208v2",
+          "https://arxiv.org/e-print/1610.09208v2"
+        ]
+      },
+      "found_from": "query: binary cubic rational automorphism group; cited by Cremona",
+      "cited_by_read_papers": [
+        "On the equivalence of binary cubic forms"
+      ],
+      "related": "p. 3 and Theorem 3.1 on pp. 6-7 provide an independent primary-source check of geometric and rational automorphism groups for nonzero-discriminant cubics."
+    },
+    "A moduli interpretation of untwisted binary cubic forms": {
+      "title": "A moduli interpretation of untwisted binary cubic forms",
+      "status": "already_read",
+      "authors": [
+        "Rajesh S. Kulkarni",
+        "Charlotte Ure"
+      ],
+      "arxiv": "2103.16691v1",
+      "arxiv_id": "2103.16691v1",
+      "year_or_version_date": "2021-03-30",
+      "subject_area": "math.AG; math.RA; untwisted binary cubic moduli",
+      "source": "https://arxiv.org/abs/2103.16691v1",
+      "source_url": "https://arxiv.org/abs/2103.16691v1",
+      "local_path": "CodexAIGC.papers/CodexAIGC.2103.16691v1.pdf",
+      "source_local_path": "CodexAIGC.sources/CodexAIGC.2103.16691v1.tar",
+      "sha256": "5a97a097cfbf0ee1dfe102bc5c854e0aeb0f0a4bb74748b6548304cc9740e428",
+      "download_attempts": {
+        "count": 2,
+        "result": "success",
+        "urls": [
+          "https://arxiv.org/pdf/2103.16691v1",
+          "https://arxiv.org/e-print/2103.16691v1"
+        ]
+      },
+      "found_from": "query: untwisted binary cubic GL2 moduli",
+      "cited_by_read_papers": [
+        "On the equivalence of binary cubic forms"
+      ],
+      "related": "p. 1 and pp. 15-16 show that natural untwisted GL2 orbits encode richer elliptic/Brauer data. It is retained as an action-convention exclusion source, not as the classification theorem for the present quotient."
+    }
+  }
+}

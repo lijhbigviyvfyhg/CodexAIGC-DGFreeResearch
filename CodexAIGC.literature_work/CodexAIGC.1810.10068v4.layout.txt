@@ -1,0 +1,2150 @@
+                                                   ENHANCED FINITE TRIANGULATED CATEGORIES
+
+
+                                                                               FERNANDO MURO
+arXiv:1810.10068v4 [math.KT] 11 May 2020
+
+
+
+
+                                                    Abstract. We give a necessary and sufficient condition for the existence of
+                                                    an enhancement of a finite triangulated category. Moreover, we show that
+                                                    enhancements are unique when they exist, up to Morita equivalence.
+
+
+
+
+                                                                                   Contents
+                                              Introduction                                                                           1
+                                              Standing assumptions and notation                                                      4
+                                              Acknowledgements                                                                       5
+                                              1. Hochschild cohomology                                                               5
+                                              2. The Gerstenhaber square in the kernel                                               8
+                                              3. The Euler derivation                                                                8
+                                              4. Hochschild cohomology of weakly stable graded categories                           11
+                                              5. Hochschild–Tate cohomology                                                         13
+                                              6. Edge units                                                                         18
+                                              7. Lifting edge units                                                                 20
+                                              8. Enhancements                                                                       24
+                                              9. Enhanced triangulated structures and edge units                                    29
+                                              References                                                                            38
+
+
+
+                                                                                Introduction
+                                               Let us fix a perfect ground field k. Recall that a field k is perfect if char(k) = 0 or
+                                           if char(k) = p and any element in k has a pth root, e.g. finite and algebraically closed
+                                           fields, but not function fields in positive characteristic. A (linear) additive category
+                                           T is finite if it is idempotent complete, dim T (X, Y ) < ∞ for any pair of objects
+                                           X, Y ∈ T , and there are finitely many indecomposables up to isomorphism. Such
+                                           a category is essentially small and satisfies the Krull–Remak–Schmidt property,
+                                           i.e. any object decomposes as a finite direct sum of indecomposables with local
+                                           endomorphism algebra in an essentially unique way. If X ∈ T is a basic additive
+                                           generator, consisting of a direct sum of one indecomposable for each isomorphism
+                                           class, then T (X, −) : T → proj(Λ) is an equivalence onto the category of finitely
+                                           generated projective right Λ-modules for Λ = T (X, X), which is a basic algebra.
+
+                                              2010 Mathematics Subject Classification. 18E30, 16E40, 18G40, 55S35.
+                                              Key words and phrases. Triangulated category, A-infinity category, Hochschild cohomology,
+                                           spectral sequence, obstruction theory.
+                                              The author was partially supported by the Spanish Ministry of Economy under the grant
+                                           MTM2016-76453-C2-1-P (AEI/FEDER, UE) and by the Andalusian Ministry of Economy and
+                                           Knowledge and the Operational Program FEDER 2014–2020 under the grant US-1263032.
+                                                                                        1
+2                                 FERNANDO MURO
+
+
+Conversely, proj(Λ) is finite for any finite-dimensional basic algebra Λ. Here, basic
+means that, as a right module, Λ decomposes as Λ = P1 ⊕ · · · ⊕ Pn were each Pi
+is indecomposable and Pi  Pj for i 6= j. Any finite-dimensional algebra is Morita
+equivalent to a basic one, which is unique up to isomorphism.
+    Finite triangulated categories arise commonly in representation theory, and have
+been thoroughly studied from that viewpoint [62, 1, 29]. If T admits a triangulated
+structure, then Λ is a Frobenius algebra. Indeed, Freyd [21] showed that projective
+objects in the category mod(Λ) of finitely presented right Λ-modules are injective.
+Therefore, the Baer criterion [30, Lemma 3.7] proves that Λ is self-injective, so it
+is Frobenius since it is basic [54, Proposition 3.9].
+    In this paper, we care about enhancements. An enhanced triangulated category is
+just a DG-category A . Its underlying triangulated category is Dc (A ), the derived
+category of compact objects. An enhanced triangulated structure on T consists of a
+DG-category A and an equivalence Dc (A ) ≃ T . We may want to incorporate the
+suspension functor Σ : T → T to the picture. The pair (T , Σ) has an enhanced
+triangulated structure if there is an equivalence Dc (A ) ≃ T which commutes
+with the suspension functors up to natural isomorphism. Recall that two DG-
+categories A and B are Morita equivalent if there is a DG-functor A → B such
+that the induced functor Dc (A ) → Dc (B) is an equivalence, or a zig-zag of such
+DG-functors connecting both.
+    Our main result is the following theorem, where Λe denotes the enveloping alge-
+bra of Λ.
+Theorem. Let T ≃ proj(Λ) be a finite category over a perfect field k with Λ a
+basic Frobenius algebra:
+    (1) T has an enhanced triangulated structure if and only if the third syzygy
+        Ω3Λe (Λ) is stably isomorphic to an invertible Λ-bimodule.
+    (2) The possible suspension functors Σ : T → T such that (T , Σ) admits an
+        enhanced triangulated structure are Σ ∼ = − ⊗Λ I, where I is an invertible
+        Λ-bimodule whose inverse is stably isomorphic to Ω3Λe (Λ).
+    (3) If Σ is as above, any two enhancements of (T , Σ) are Morita equivalent.
+   Most triangulated categories appearing in the literature are born with an en-
+hancement. This theorem is still interesting for finite triangulated categories for
+which an enhancement is known, since it shows uniqueness up to Morita equiv-
+alence. The stable category mod(A) of finite-dimensional modules over a self-
+injective finite-dimensional algebra A of finite representation type fits in this frame-
+work, e.g. A = k[x]/(xn ). Over an algebraically closed field, these algebras where
+classified by Riedtmann [44, 45, 46]. Over an arbitrary field, there are even more
+examples and the general picture is yet unknown, see e.g. [10]. Also the stable
+category MCM(A) of maximal Cohen–Macaulay modules over a commutative com-
+plete local algebra A of finite Cohen–Macaulay representation type fits here [29,
+§2], e.g. A = k[[x, y]]/(y 2 + xn ) when n is odd and k is algebraically closed [63,
+Proposition 5.11].
+   This theorem also applies to the non-standard finite 1-Calabi-Yau categories
+defined in [1] from deformed preprojective algebras of generalized Dynkin type over
+an algebraically closed field of characteristic 2 [7, Theorem 1.3], [6, Corollary]. So
+far, these categories were only known to be triangulated in the ordinary sense, no
+enhancements were known (except for those of type Ln [8, Theorems 2 and 3]) but
+(1) shows that an enhancement indeed exists. The simplest of these examples, of
+                        ENHANCED FINITE TRIANGULATED CATEGORIES                                                   3
+
+
+Dynkin type D4 , is the algebra Λ obtained as the quotient of the path algebra of
+the quiver
+                                            0
+                                                      a0
+                                                ā0             a2
+                                                            2         3
+                                                a1              ā2
+
+                                                      ā1
+                                  1
+over an algebraically closed field of characteristic 2 by the two-sided ideal generated
+by the following five elements
+  ā0 a0 ,   ā1 a1 ,   a2 ā2 ,   a0 ā0 + a1 ā1 + ā2 a2 + a1 ā1 a0 ā0 ,   a0 ā0 a1 ā1 + a1 ā1 a0 ā0 .
+There are infinitely many known examples of this kind associated to the Dynkin
+quivers Dn , n ≥ 4, E7 , and E8 . There may actually be many more, even in charac-
+teristic 6= 2, since deformed preprojective algebras associated to these quivers are
+not yet classified.
+   If Λ is connected, in the sense that it is not a product of two non-trivial algebras,
+and not separable, we prove that, if T has an enhanced triangulated structure, then
+there is an essentially unique suspension functor in (2) so, by (3), the enhancement
+of T is unique up to Morita equivalence (Proposition 9.8). Deformed preprojective
+algebras of generalized Dynkin type fit in this family, e.g. the example above.
+   If k is algebraically closed, Λ is connected, T is standard, i.e. equivalent to the
+mesh category of its Auslander–Reiten quiver, and we know that an enhancement
+exists, then (3) was established in [28], and was already implicit in [1], where all
+possible such Λ are classified. The simplest of these examples is the algebra of dual
+numbers Λ = k[x]/(x2 ), and more generally, the algebra whose representations are
+periodic chain complexes of any fixed period.
+   Non-standard examples are not classified, even over algebraically closed fields.
+Apart from the aforementioned ones, we have the deformed mesh algebras of type
+Bn , n ≥ 3, also in characteristic 2, see [18, Example 9.1]. We do not know any
+examples in characteristic 6= 2. The claimed examples in characteristic 3 in [9]
+are flawed, since the deformations do not satisfy the admissibility condition for
+the quivers En , n = 6, 7, 8, described in [18]. Nevertheless, there are non-standard
+Frobenius algebras in arbitrary characteristic [53, §4.12], so there may be many
+non-standard examples yet to be discovered.
+   Disconnected examples are also interesting, because we can play with different
+suspension functors. For instance, Λ = k n satisfies (1) for all n ≥ 1 because it
+is separable. In this case T is the n-fold power of the category mod(k) of finite-
+dimensional vector spaces. Moreover, the enveloping algebra of Λ is k 2n , which
+is semi-simple, hence Σ can be the tensor product with an arbitrary invertible
+Λ-bimodule, by (2). In this case this is the same as saying that Σ can be any
+permutation of n elements, regarded as an automorphism of T = mod(k)n in the
+obvious way, see [11, Proposition 3.8]. By (3), the pair (T , Σ) has a unique k-linear
+enhancement up to Morita equivalence. If Σ is the cyclic permutation then (T , Σ)
+cannot be decomposed as a non-trivial product, i.e. it is connected as a pair. This
+is actually the triangulated category considered in [47, Example] when n > 0 is
+even and k = `(x1 , . . . , xn+1 ) is a function field on n + 1 variables (which is perfect
+in characteristic 0). In that paper the authors show that this particular (T , Σ) has
+4                                 FERNANDO MURO
+
+
+non-Morita equivalent enhancements over `. We deduce that only one of them can
+be defined over k as per (3).
+    Hanihara [22, Theorem 1.2] proved recently that, under the assumptions of the
+previous theorem, T admits an ordinary triangulated structure if and only if Ω3Λe (Λ)
+is stably isomorphic to an invertible Λ-bimodule, see also [11, Proposition 3.8]. He
+actually did not use the octahedral axiom at all. Hence, we deduce that T ad-
+mits an ordinary triangulated structure in the sense of Puppe [43] if and only if it
+admits an enhanced triangulated structure. Beware that the underlying ordinary
+triangulated structure of the latter need not coincide with the former, therefore
+there may be finite triangulated categories over a perfect field without enhance-
+ments (there may even be finite Puppe triangulated categories not satisfying the
+octahedral axiom!). It would be interesting to know whether this can really happen.
+    There are many Frobenius algebras which do not satisfy (1) in the previous
+theorem. Nakayama algebras yield a whole family of examples (Proposition 9.9).
+Among these, the simplest are Λ = k[x]/(xn ), n > 2.
+    Theorems on uniqueness of enhancements exist in the literature for triangulated
+categories coming from algebraic geometry [32, 14] or algebraic topology [49, 52, 50].
+Nevertheless, enhancements are in general not unique when they exist, see [48, 26,
+47] for some algebraic examples and [20], [49, §2.1], [41], [42] for topologically
+flavored examples.
+    Despite our main result looks very algebraic, some crucial proofs in this paper
+use homotopy theory. Sets of enhancements appear as connected components of
+homotopical moduli spaces of enhancements. Some of our papers on the homotopy
+theory of operads from the last years were developed with this paper’s main result in
+mind. Here we use them together with some Hochschild cohomology computations.
+    The main theorem is proved at the end, as Corollary 9.6. The claim in the
+connected but not separable case is Proposition 9.8.
+
+
+Standing assumptions and notation. Throughout this paper, we will work
+over a fixed ground field k, which acts everywhere. In particular, all categories are
+assumed to be k-linear, except for few clear exceptions. The tensor product over
+k will simply be denoted by ⊗, unless otherwise indicated. In our main results,
+we need k to be perfect. We will make explicit this assumption when needed.
+It will be a standing assumption in Sections 6, 7, and 9. Whenever we have a
+finite category T , Λ will denote the endomorphism algebra of a basic additive
+generator, as above. We will often work with graded objects, such as graded vector
+spaces, graded algebras, graded categories, etc. This means Z-graded, and the
+Koszul sign rule will be in place. We will also work with bigraded and, occasionally,
+trigraded objects. Algebras will be regarded as categories with only one object. We
+will often work with modules over small categories C , rather than just algebras.
+We refer to [55, 2] for basic homological algebra in this context. We will denote
+the Grothendieck abelian category of right C -modules by Mod(C ), and mod(C )
+will be the full subcategory of finitely presented objects. If C is graded, then we
+will actually consider the graded categories of graded modules. For C ungraded,
+modules will also be ungraded, except when explicitly stated otherwise. For a
+Frobenius algebra Λ, we will also consider the stable module categories Mod(Λ) and
+mod(Λ), obtained by quotienting out maps factoring through a projective-injective
+object. Left modules are the same as right modules over the opposite category
+                      ENHANCED FINITE TRIANGULATED CATEGORIES                                                  5
+
+
+C op , and bimodules are right modules over the enveloping category C e = C ⊗ C op .
+Further notation and conventions will be introduced the first time we use them.
+Acknowledgements. This paper has benefited from valuable conversations, email
+exchange, and MathOverflow interaction with many colleagues, including Jerzy
+Bialkowski, Marco Farinati, Ramón Flores, Norihiro Hanihara, Dolors Herbera,
+Bernhard Keller, Henning Krause, Georges Maltsiniotis, Victor Ostrik, Jeremy
+Rickard, Antonio Rojas, Manuel Saorı́n, Stefan Schwede, and Mariano Suárez-
+Álvarez (in surname alphabetical order). The author wishes to express his gratitude
+to all of them and to an anonymous referee.
+
+                                1. Hochschild cohomology
+   The Hochschild cohomology of a graded category C with coefficients in a C -
+bimodule M is
+                           HH?,∗ (C , M ) = Ext?,∗
+                                                C e (C , M ).
+Here ? is the Hochschild or horizontal degree, the length of the extension, and ∗
+is the internal or vertical degree, coming from the fact that the category of C -
+bimodules is graded. The total degree is the sum of both. We will denote by |x| the
+degree of an element x in a singly graded object, or the total degree of an element
+in a bigraded object; horizontal and vertical degrees will be denoted by |x|h and
+|x|v , respectively.
+   Hochschild cohomology can be computed as the cohomology of the Hochschild
+cochain complex C?,∗ (C , M ), given by
+                     Y
+  Cn,∗ (C , M ) =           Hom∗k (C (X1 , X0 ) ⊗ · · · ⊗ C (Xn , Xn−1 ), M (Xn , X0 )),
+                     X0 ,...,Xn ∈C
+
+with bidegree (1, 0) differential
+
+  d(ϕ)(f1 , . . . , fn+1 ) = (−1)|ϕ|v |f1 | f1 · ϕ(f2 , . . . , fn+1 )
+                              n
+                              X
+                          +         (−1)i ϕ(. . . , fi fi+1 , . . . ) + (−1)n+1 ϕ(f1 , . . . , fn ) · fn+1 .
+                              i=1
+
+This complex arises from the bar projective resolution B? (C ) of C as a C -bimodule,
+called standard complex in [33, §17]. It is given by
+               M
+  Bn (C ) =            C (X0 , −) ⊗ C (X1 , X0 ) ⊗ · · · ⊗ C (Xn , Xn−1 ) ⊗ C (−, Xn ),
+              X0 ,...,Xn ∈C
+
+with differential
+                                                    n
+                                                    X
+                      d(f0 ⊗ · · · ⊗ fn+1 ) =             (−1)i · · · ⊗ fi fi+1 ⊗ · · ·
+                                                    i=0
+and augmentation
+                    ε : B? (C ) −→ C ,                            ε(f0 ⊗ f1 ) = f0 f1 .
+   We will now describe the algebraic structure on Hochschild cohomology, following
+the sign conventions in [39, §1]. Therein, we define the Hochschild complex of C
+by using the endomorphism operad of the suspension of the graded vector space
+(with several objects) underlying C . In this section, we do not suspend (nor we
+use the language of operads, although it is implicit). Therefore, some formulas here
+6                                            FERNANDO MURO
+
+
+have extra signs coming from the well known operadic suspension as recalled in [36,
+Definition 2.4 and Remark 2.5].
+  Given two C -bimodules M and N , we have the cup-product operation,
+                ^ : Cp,q (C , M ) ⊗ Cs,t (C , N ) −→ Cp+s,q+t (C , M ⊗C N ),
+which is a map of bigraded complexes defined by the following formula,
+                                                Pp
+        (ϕ ^ ψ)(f1 , . . . , fp+s ) = (−1)t       i=1 |fi |   ϕ(f1 , . . . , fp ) ⊗ ψ(fp+1 , . . . , fp+s ).
+This operation comes from the differential graded comonoid structure of B? (C ) in
+the category of C -bimodules defined by the comultiplication
+                               ∆ : B? (C ) −→ B? (C ) ⊗C B? (C ),
+                                 n
+                                 X
+      ∆(f0 ⊗ · · · ⊗ fn+1 ) =      (f0 ⊗ · · · ⊗ fi ⊗ 1Xi ) ⊗ (1Xi ⊗ fi+1 ⊗ · · · ⊗ fn+1 ).
+                                 i=0
+
+The counit is the augmentation ε. The induced cup-product on Hochschild co-
+homology will be denoted in the same way. If M is a monoid in the category of
+C -bimodules then the cup-product induces a differential bigraded algebra structure
+on C?,∗ (C , M ) and a bigraded algebra structure on HH?,∗ (C , M ). The main exam-
+ple is M = C itself, the tensor unit in C -bimodules. The cup-product is bigraded
+commutative in HH?,∗ (C , C ), satisfying the Koszul sign rule with respect to both
+degrees separately. If we tweak the differential and the cup product in the following
+way
+                                       d0 (ϕ) = (−1)|ϕ|v d(ϕ),
+                                        ϕ · ψ = (−1)tp ϕ ^ ψ,
+then the product becomes a map of complexes at the cochain level, and graded
+commutative in HH?,∗ (C , C ), all with respect to the total degree. Actually, this
+dot product and d0 correspond to the cup product and the differential used in
+[39]. Therefore, the bigraded commutativity of the cup product in HH?,∗ (C , C ), as
+defined here, follows formally from the graded commutativity of the dot product
+with respect to the total degree, checked in [39], by purely formal reasons, compare
+[40, Remark 2.8].
+   The Gerstenhaber bracket endows C?,∗ (C , C ) with a DG-Lie algebra structure
+of degree −1 for the differential d0 ,
+                  [−, −] : Cp,q (C , C ) ⊗ Cs,t (C , C ) −→ Cp+s−1,q+t (C , C ).
+It is defined as the commutator
+                           [ϕ, ψ] = ϕ • ψ − (−1)(p+q−1)(s+t−1) ψ • ϕ
+of the pre-Lie product
+(1.1)                • : Cp,q (C , C ) ⊗ Cs,t (C , C ) −→ Cp+s−1,q+t (C , C )
+given by
+                                      p                                   Pi−1
+                                            (−1)(s−1)(p−i)+t(p−1+                    ) ϕ(f , . . . , f
+                                      X
+    (ϕ • ψ)(f1 , . . . , fp+s−1 ) =                                          j=1 |fj |
+                                                                                           1             i−1 ,
+                                      i=1
+                                                               ψ(fi , . . . , fi+s−1 ), fi+s , . . . , fp+s−1 ).
+                    ENHANCED FINITE TRIANGULATED CATEGORIES                                             7
+
+
+   If m2 ∈ C2,0 (C , C ) denotes the composition in C , then d0 = [m2 , −]. This
+pre-Lie product corresponds to the brace operation ϕ{ψ} in [39].
+   The square of the pre-Lie product
+                                        Sq(ϕ) = ϕ • ϕ
+induces in cohomology an operation, called Gerstenhaber square,
+                         Sq : HHp,q (C , C ) −→ HH2p−1,2q (C , C )
+whenever p + q is even or char k = 2.
+  The relations satisfied by the product, the Lie bracket, and the Gerstenhaber
+square in HH?,∗ (C , C ) are:
+          (x · y) · z = x · (y · z),
+               x · y = (−1)|x||y| y · x,
+              [x, y] = −(−1)(|x|−1)(|y|−1) [y, x],
+              [x, x] = 0,       |x| odd,
+          [x, [y, z]] = [[x, y], z] + (−1)(|x|−1)(|y|−1) [y, [x, z]],
+          [x, [x, x]] = 0,      |x| even,
+           [x, y · z] = [x, y] · z + (−1)(|x|−1)|y| y · [x, z],
+         Sq(x + y) = Sq(x) + Sq(y) + [x, y],             |x|, |y| even or char k = 2,
+                                  2                      2
+          Sq(x · y) = Sq(x) · y + x · [x, y] · y + x · Sq(y),                idem,
+         [Sq(x), y] = [x, [x, y]],         |x| even or char k = 2.
+We call this algebraic structure a Gerstenhaber algebra (usually only the product,
+the Lie bracket, and a subset of relations are required). The relations show that
+                                       2 · Sq(x) = [x, x]
+whenever the Gerstenhaber square is defined. The Gerstenhaber square and the
+relations where it appears are redundant if char k 6= 2.
+   The bivariant functoriality of Hochschild cohomology can be described as in
+[34]. A graded functor F : D → C and a C -bimodule morphism τ : N → M induce
+morphisms on Hochschild cochain complexes that we denote by
+F ∗ : C?,∗ (C , M ) −→ C?,∗ (D, M (F, F )),      F ∗ (ϕ)(g1 , . . . , gn ) = ϕ(F (g1 ), . . . , F (gn ));
+ τ∗ : C?,∗ (C , N ) −→ C?,∗+|τ | (C , M ),        τ∗ (ϕ)(f1 , . . . , fn ) = τ (ϕ(f1 , . . . , fn )).
+The induced morphisms on Hochschild cohomology, denoted in the same way,
+                      F ∗ : HH?,∗ (C , M ) −→ HH?,∗ (D, M (F, F )),
+                        τ∗ : HH?,∗ (C , N ) −→ HH?,∗+|τ | (C , M ),
+satisfy F ∗ τ∗ = τ (F, F )∗ F ∗ . These induced morphisms are compatible with the cup-
+product in the obvious way, actually at the cochain level. Hochschild cohomology
+is Morita invariant, i.e. F ∗ is an isomorphism for any coefficient bimodule provided
+F induces an equivalence of categories Mod(C ) ≃ Mod(D).
+   Ungraded objects are graded objects concentrated in degree 0. An ungraded
+category C has graded and ungraded modules and bimodules. If C is an ungraded
+8                                           FERNANDO MURO
+
+
+category and M is a graded C -bimodule, then graded and ungraded Hochschild
+cohomology are related by the following obvious formula,
+                                HHp,q (C , M ) = HHp (C , M q ).
+
+                    2. The Gerstenhaber square in the kernel
+   In this short section we prove that the Gerstenhaber square operation restricts
+to the kernel of any morphism induced by a graded functor.
+Proposition 2.1. Let F : D → C be a graded functor. If x ∈ HH?,∗ (C , C ) is in
+the kernel of F ∗ : HH?,∗ (C , C ) → HH?,∗ (D, C (F, F )) and |x| is even or char k = 2,
+then F ∗ (Sq(x)) = 0 too.
+    Given a graded functor F : D → C , we can define an operation
+             • : Cp,q (C , C ) ⊗ Cs,t (D, C (F, F )) −→ Cp+s−1,q+t (D, C (F, F ))
+by essentially the same formula as the pre-Lie product in (1.1),
+                                    p                               Pi−1
+                                          (−1)(s−1)(p−i)+t(p−1+               ) ϕ(F (g ), . . . , F (g
+                                    X
+    (ϕ•ψ)(g1 , . . . , gp+s−1 ) =                                     j=1 |gj |
+                                                                                        1             i−1 ),
+                                    i=1
+                                                 ψ(gi , . . . , gi+s−1 ), F (gi+s ), . . . , F (gp+s−1 )).
+We recover (1.1) for F the identity. This new operation and the pre-Lie product
+are clearly related by the formula
+                                     F ∗ (ϕ • ϕ0 ) = ϕ • F ∗ (ϕ0 ).
+   The proof of the previous proposition is based on the following formula, which
+is a slight generalization of [39, (1.4)].
+Lemma 2.2. Given ϕ ∈ C?,∗ (C , C ) and ψ ∈ C?,∗ (D, C (F, F )), the following for-
+mula holds,
+F ∗ (ϕ) · ψ − (−1)|ϕ||ψ| ψ · F ∗ (ϕ) = (−1)|ϕ| (d0 (ϕ • ψ) − d0 (ϕ) • ψ + (−1)|ϕ| ϕ • d0 (ψ)).
+    The proof of this lemma is straightforward but rather tedious, hence we omit it.
+Proof of Proposition 2.1. Let ϕ ∈ C?,∗ (C , C ) be a representative of x, so d0 (ϕ) = 0.
+Since F ∗ (x) = 0, there exists ψ ∈ C?,∗ (D, C (F, F )) with F ∗ (ϕ) = d0 (ψ). If x has
+even total degree, so does ϕ. Therefore |ψ| is odd and the Leibniz rule for d0
+together with the formula in Lemma 2.2 yield,
+                              d0 (ψ · ψ) = F ∗ (ϕ) · ψ − ψ · F ∗ (ϕ)
+                                            = d0 (ϕ • ψ) + ϕ • F ∗ (ϕ).
+Hence, the cohomology class of ϕ • F ∗ (ϕ) = F ∗ (ϕ • ϕ) is trivial. The same formula
+proves the result in char k = 2, where signs do not matter.                        
+
+                                    3. The Euler derivation
+   In this section we recall the Euler class in Hochschild cohomology and we study
+its interaction with the Gerstenhaber algebra structure.
+Definition 3.1. Given a graded category C , the Euler derivation δ ∈ C1,0 (C , C )
+is the cochain defined as
+                              δ(f ) = |f | · f,        f ∈ C (X1 , X0 ).
+                    ENHANCED FINITE TRIANGULATED CATEGORIES                                         9
+
+
+   If C is ungraded then δ = 0, so everything in this section pertains to the graded
+setting.
+Proposition 3.2. Given a Hochschild cochain ϕ ∈ Cp,q (C , C ),
+                                           [δ, ϕ] = q · ϕ.
+Proof. The result is a consequence of the following equations,
+                              [δ, ϕ] = δ • ϕ − ϕ • δ,
+             (δ • ϕ)(f1 , . . . , fp ) = δ(ϕ(f1 , . . . , fp ))
+                                                 p
+                                                           !
+                                              X
+                                       = q+           |fi | · ϕ(f1 , . . . , fp )
+                                                   i=1
+                                          p
+                                          X
+                              ϕ•δ =             ϕ(f1 , . . . , fi−1 , δ(fi ), fi+1 , . . . , fp )
+                                          i=1
+                                          Xp
+                                      =         |fi |ϕ(f1 , . . . , fp ).
+                                          i=1
+                                                                                                    
+Corollary 3.3. The Euler derivation δ is a Hochschild cocycle.
+Proof. Simply note that [m2 , δ] = −[δ, m2 ] = 0 · m2 = 0 since m2 ∈ C2,0 (C , C ).                 
+  The Euler class is the Hochschild cohomology class of the Euler derivation
+                                       {δ} ∈ HH1,0 (C , C ).
+Corollary 3.4. Given x ∈ HH∗,q (C , C ), [{δ}, x] = q · x.
+Proposition 3.5. If char k = 2, then Sq(δ) = δ • δ = δ, hence Sq({δ}) = {δ}.
+  It suffices to notice that any integer is congruent to its square modulo 2.
+Proposition 3.6. Given y ∈ HHn,−1 (C , C ) with n odd, and x ∈ HHp,q (C , C ),
+then
+                      y · x = [y, {δ} · x] + {δ} · [y, x].
+Proof. Using Proposition 3.2 and the laws of a Gerstenhaber algebra,
+          [y, {δ}] = −[{δ}, y]                  [y, {δ} · x] = [y, {δ}] · x − {δ} · [y, x]
+                   = y,                                         = y · x − {δ} · [y, x].
+                                                                                                    
+Remark 3.7. The formula in the previous proposition shows that {δ} · − is a chain
+null-homotopy for y · −, if we think of [y, −] as a differential. If Sq(y) = 0, then
+[y, −] is a differential and multiplication by y is a chain map since
+        [y, [y, x]] = [Sq(y), x] = 0,
+         [y, y · x] = [y, y] · x + y · [y, x] = 2 · Sq(y) · x + y · [y, x] = y · [y, x].
+This observation is crucial for the proof of Theorem 9.1.
+Proposition 3.8. The square of the Euler class vanishes,
+                                   {δ}2 = 0 ∈ HH2,0 (C , C ).
+10                                       FERNANDO MURO
+
+
+Proof. Consider the cochain β ∈ C1,0 (C , C ) defined by
+                                   |f |(1 − |f |)
+                         β(f ) =                  · f,     f ∈ C (X1 , X0 ).
+                                         2
+On the one hand,
+
+                                 (δ · δ)(f1 , f2 ) = δ(f1 ) · δ(f2 )
+                                                  = |f1 ||f2 |f1 · f2 .
+
+On the other hand,
+
+     d(β)(f1 , f2 ) = f1 · β(f2 ) − β(f1 · f2 ) + β(f1 ) · f2
+                                                                                  
+            |f1 |(1 − |f1 |) (|f1 | + |f2 |)(1 − (|f1 | + |f2 |)) |f2 |(1 − |f2 |)
+       =                     −                                   +                   f1 · f2
+                    2                           2                         2
+                                                                            = |f1 ||f2 |f1 · f2 .
+
+Hence, d(β) = δ 2 .                                                                                 
+
+Proposition 3.9. Given x ∈ HHp,q (C , C ) and y ∈ HHs,t (C , C ),
+
+                             [{δ} · x, {δ} · y] = (t − q) · {δ} · x · y.
+
+In particular, if char k 6= 2 and p + q is odd then
+
+                                          Sq({δ} · x) = 0.
+
+Proof. The following equations, which are consequences of the laws of a Gersten-
+haber algebra and Propositions 3.2 and 3.8, prove the claim,
+
+                [{δ} · x, {δ} · y] = [{δ} · x, {δ}] · y + (−1)p+q {δ} · [{δ} · x, y]
+                                   = − q{δ} · x · y + (−1)p+q {δ} · {δ} · [x, y]
+                                      + (−1)p+q+(p+q)(s+t−1) {δ} · [{δ}, y] · x
+                                   = − q{δ} · x · y + (−1)(p+q)(s+t) t{δ} · y · x
+                                   = − q{δ} · x · y + t{δ} · x · y.
+
+                                                                                                    
+
+Proposition 3.10. If char k = 2 and x ∈ HH?,q (C , C ) then
+
+                                 Sq({δ} · x) = (q + 1) · {δ} · x2 .
+
+Proof. Using the Gerstenhaber algebra relations together with Propositions 3.5 and
+3.8 and Corollary 3.4 we obtain
+
+                Sq({δ} · x) = Sq({δ}) · x2 + {δ} · [{δ}, x] · x + {δ}2 · Sq(x)
+                              = {δ} · x2 + {δ} · (q · x) · x
+                              = (q + 1) · {δ} · x2 .
+
+                                                                                                    
+                  ENHANCED FINITE TRIANGULATED CATEGORIES                          11
+
+
+   4. Hochschild cohomology of weakly stable graded categories
+   Given an ungraded category T equipped with an automorphism Σ : T → T , we
+can form a graded category TΣ with the same object set, morphism objects given
+by
+                      TΣn (X, Y ) = T (X, Σn Y ), n ∈ Z,
+and composition
+                     TΣp (Y, Z) ⊗ TΣq (X, Y ) −→ TΣp+q (X, Z),
+                                       f ⊗ g 7→ (Σq f )g.
+Here, on the right, we have a composition in T . The degree 0 part of TΣ is precisely
+T , and we denote the inclusion by i : T ⊂ TΣ . This can also be done if Σ is just
+a self equivalence, after choosing an adjoint inverse.
+   We can extend Σ to an automorphism Σ : TΣ → TΣ , defined as in T on objects,
+and on morphisms as (−1)n Σ in each degree n ∈ Z. In this way, the graded Σ is
+equipped with a natural isomorphism
+(4.1)                               ıX : X ∼
+                                           = ΣX
+of degree −1 given by the identity in X. The sign in the extension of Σ is necessary
+for graded naturality, because of Koszul’s sign rule. Graded categories equivalent
+to some TΣ are called weakly stable [55]. They are characterized by the fact that
+shifts of representable functors are representable, or equivalently, each object has
+an isomorphism of any given degree, i.e. for any object X and any n ∈ Z there
+exists an object Y and an isomorphism X → Y of degree n.
+    In the special case of an ungraded algebra Λ equipped with an automorphism
+σ : Λ → Λ, the graded algebra given by the previous construction will rather be
+denoted by Λ(σ), so as not to confuse it with a twisted bimodule. It can be
+described as
+                                    Λhı±1 i
+                        Λ(σ) =                 ,     |ı| = −1.
+                               (ıx − σ(x)ı)x∈Λ
+The extension of σ to Λ(σ) is given by σ(ı) = −ı. The degree 0 part of Λ(σ) is
+Λ, and the degree n part is isomorphic to the twisted Λ-bimodule σn Λ1 . Recall
+that, given two automorphisms φ, ψ : Λ → Λ and a Λ-bimodule M , the twisted
+Λ-bimodule φ Mψ has underlying k-vector space M and bimodule structure · given
+by a · x · b = φ(a)xψ(b). Here, a, b ∈ Λ, x ∈ M , and the product on the right of
+the equation is given by the Λ-bimodule structure of M . Up to isomorphism, Λ(σ)
+only depends on the class of σ in the outer automorphism group Out(Λ) of Λ. It is
+worth to notice that the twisted Λ-bimodule φ Λψ is isomorphic to Λ both as a left
+and as a right Λ-module, but in general not as a bimodule.
+Remark 4.2. The isomorphism between the degree n part of Λ(σ) and σn Λ1 is given
+by the generator ı−n . Therefore, σ : Λ(σ) → Λ(σ) in degree n corresponds to the
+Λ-bimodule isomorphism (−1)n σ : σn Λ1 → σn+1 Λσ .
+   If T is finite and Λ is the endomorphism algebra of a basic additive generator
+X ∈ T , then Λ(σ) is the endomorphism algebra of X in TΣ for σ an automorphism
+induced by Σ. Here we use that Σ preserves the basic additive generator up to
+isomorphism since Σ is an equivalence and the basic additive generator is a direct
+sum of one representative for each isomorphism class of indecomposables in T . The
+class of the automorphism σ in the outer automorphism group is well defined.
+12                                             FERNANDO MURO
+
+
+   In the following statement we use shifted modules over a graded algebra. If A∗
+is a graded algebra and M ∗ is a left A∗ -module, then the shifted object M ∗−1 is
+a left A∗ -module, and the product am in M ∗−1 is defined as (−1)|a| am in M ∗ . If
+M ∗ is a right A∗ -module, then there is no sign twisting in the definition of the right
+action of A∗ on M ∗−1 .
+Proposition 4.3. Let i : T ⊂ TΣ be the inclusion of the degree 0 part. Then there
+is a long exact sequence
+                                              i∗                               id −Σ−1
+                                                                                    ∗ Σ
+                                                                                       ∗
+     ···           HHn,∗ (TΣ , TΣ )                  HHn,∗ (T , TΣ )                       HHn,∗ (T , TΣ )
+                                                                       ∂
+                 HHn+1,∗ (TΣ , TΣ )                          ···
+where i∗ and Σ−1    ∗
+               ∗ Σ are graded algebra morphisms, the map ∂ : HH
+                                                                 ?−1,∗
+                                                                       (T , TΣ ) →
+HH (TΣ , TΣ ) is an HH (TΣ , TΣ )-bimodule morphism whose image is a square-
+    ?,∗                  ?,∗
+
+zero ideal, and the composite ∂i∗ is left multiplication by {δ}.
+Proof. The maps i∗ , Σ∗ , and Σ∗ are graded algebra morphisms by functoriality, ac-
+tually differential graded algebra morphisms on cochains. The long exact sequence
+was constructed in [38, Proposition 2.3], where we show that
+
+                                         i∗                           id −Σ−1
+                                                                           ∗ Σ
+                                                                              ∗
+               C?,∗ (TΣ , TΣ )                     C?,∗ (T , TΣ )                    C?,∗ (T , TΣ )
+
+can be extended to an exact triangle of complexes. An explicit null-homotopy for
+(id −Σ−1  ∗ ∗
+      ∗ Σ )i is given by
+
+                              h : Cn,∗ (TΣ , TΣ ) −→ Cn−1,∗ (T , TΣ ),
+
+                                        n−1
+                                        X
+           h(ϕ)(f1 , . . . , fn−1 ) =         (−1)i ı−1
+                                                     X0 ϕ(Σf1 , . . . , Σfi , ıXi , fi+1 , . . . , fn−1 ).
+                                        i=0
+
+The equation
+                                        (id − Σ−1 ∗ ∗    0
+                                               ∗ Σ )i = d h + hd
+                                                                 0
+
+follows easily from the definitions and the naturality of ı.
+   The standard exact triangle completion of id −Σ−1         ∗
+                                                        ∗ Σ , that we will denote by
+  ?,∗
+C (T , Σ), is
+                           C?,∗ (T , TΣ ) ⊕ C?−1,∗ (T , TΣ )
+endowed with the differential
+                                                   d0
+                                                                      
+                                                                 0
+                                                                           .
+                                               id −Σ−1
+                                                    ∗ Σ
+                                                        ∗
+                                                                −d0
+This is the desuspension of the mapping cone of id −Σ−1 ∗
+                                                     ∗ Σ . The previous null-
+homotopy defines an explicit quasi-isomorphism
+                                  C?,∗ (TΣ , TΣ ) −→ C?,∗ (T , Σ),
+(4.4)
+                                                     ϕ 7→ (i∗ (ϕ), h(ϕ)).
+Indeed, C?,∗ (T , Σ) can be obtained by applying Hom∗TΣe (−, TΣ ) to the resolu-
+tion of TΣ constructed in the proof of [38, Proposition 2.3], in the same way as
+C?,∗ (TΣ , TΣ ) is built from the bar resolution, and (4.4) is defined by a map of
+resolutions.
+                    ENHANCED FINITE TRIANGULATED CATEGORIES                                13
+
+
+   The complex C?,∗ (T , Σ) has a semi-direct product differential graded algebra
+structure given by
+               (ϕ, ϕ0 ) · (ψ, ψ 0 ) = (ϕ · ψ, ϕ0 · ψ + (−1)|ϕ| Σ−1 ∗       0
+                                                                ∗ Σ (ϕ) · ψ ).
+This is indeed the very definition of the semi-direct product of the graded algebra
+C?,∗ (T , TΣ ) and the twisted and then shifted C?,∗ (T , TΣ )-bimodule
+                                  Σ−1
+                                   ∗ Σ
+                                      ∗ C
+                                            ?−1,∗
+                                                    (T , TΣ )1 .
+It is straightforward to check that the differential of C?,∗ (T , Σ) satisfies the Leibniz
+rule with respect to this product.
+    The quasi-isomorphism (4.4) is also a differential graded algebra map since the
+null-homotopy h satisfies the following kind of Leibniz rule twisted by Σ−1         ∗
+                                                                                ∗ Σ ,
+
+                  h(ϕ · ψ) = h(ϕ) · i∗ ψ + (−1)|ϕ| Σ−1 ∗ ∗
+                                                    ∗ Σ i (ϕ) · h(ψ).
+This is a tedious but straightforward checking.
+  The long exact sequence in the statement is therefore also defined by the following
+short exact sequence of complexes
+                    C?−1,∗ (T , TΣ ) ,→ C?,∗ (T , Σ)  C?,∗ (T , TΣ ).
+Here, the map on the right is the projection onto the first coordinate, which is a
+differential graded algebra morphism. The map on the left is the inclusion of the sec-
+ond factor, which is a C?,∗ (T , Σ)-bimodule morphism if we first regard the source as
+the twisted and then shifted C?,∗ (T , TΣ )-bimodule Σ−1  ∗ Σ
+                                                               ∗ C
+                                                                   ?−1,∗
+                                                                         (T , TΣ )1 and then
+we pull it back along the second map. The cohomology of Σ−1         ∗ Σ
+                                                                       ∗ C
+                                                                           ?−1,∗
+                                                                                 (T , TΣ )1 is
+the HH (T , TΣ )-bimodule Σ−1
+        ?,∗
+                                 ∗ Σ
+                                     ∗ HH
+                                           ?−1,∗
+                                                 (T , TΣ )1 . If we restrict coefficients to
+HH (TΣ , TΣ ) along i , then Σ−1
+    ?,∗                 ∗
+                                  ∗ Σ
+                                      ∗ HH
+                                            ?−1,∗
+                                                  (T , TΣ )1 coincides with the bimodule
+HH?−1,∗ (T , TΣ ), with no twisting, because i∗ maps HH?,∗ (TΣ , TΣ ) to the equalizer
+of Σ−1   ∗
+     ∗ Σ and the identity in HH
+                                     ?,∗
+                                         (T , TΣ ). Therefore, ∂ is an HH?,∗ (TΣ , TΣ )-
+bimodule morphism. Moreover, the second direct summand in C?,∗ (T , Σ) is a
+square-zero two-sided ideal by definition, hence the image of ∂ is a square-zero
+ideal in HH?,∗ (TΣ , TΣ ).
+   In order to conclude this proof, we must check that the map in cohomology
+induced by the endomorphism of C?,∗ (T , Σ) given by (ϕ, ψ) 7→ (0, −ϕ) coincides
+with left multiplication by {δ}. The image of the Euler derivation in C?,∗ (T , Σ)
+along (4.4) is (0, −1) since
+                                      i∗ (δ) = 0,
+                                  h(δ)(X) = ı−1
+                                             X · δ(ıX )
+                                             = |ıX |ı−1
+                                                     X · ıX
+                                             = −1,
+and (0, −1) · (ϕ, ψ) = (0, −ϕ), hence we are done.                                         
+
+                         5. Hochschild–Tate cohomology
+   In this section we recall stable Hochschild cohomology, as introduced in [19].
+We emphasize some explicit constructions and perform computations which will be
+useful for our purposes.
+   The stable module category Mod(Λ) of a Frobenius algebra Λ is the quotient of
+Mod(Λ) by the ideal of maps which factor through a projective-injective object.
+14                                 FERNANDO MURO
+
+
+The syzygy functor Ω : Mod(Λ) → Mod(Λ), which is an equivalence, is defined by
+the choice of short exact sequences
+                                  Ω(M ) ,→ P  M
+with projective-injective middle term. Moreover, Mod(Λ) is triangulated with sus-
+pension functor Ω−1 , the cosyzygy functor, an inverse equivalence of Ω which is
+similarly defined by the choice of short exact sequences
+                                 M ,→ P 0  Ω−1 (M )
+with projective-injective middle term. Graded morphisms in Mod(Λ)Ω−1 are called
+Tate or stable Ext functors, n ∈ Z,
+
+     ExtnΛ (M, N ) = Mod(Λ)nΩ−1 (M, N ) = HomΛ (M, Ω−n (N ))
+                                         = Hom (Ωn (M ), N ) ∼
+                                         ∼                   = H n HomΛ (P? , N ).
+                                                Λ
+
+Here, HomΛ denotes morphism vector spaces in Mod(Λ) and P? is a complete
+or two-sided resolution of M . The obvious projection P?  P≥0 defines natural
+comparison maps, n ≥ 0,
+                            ExtnΛ (M, N ) −→ ExtnΛ (M, N )
+which are isomorphisms for n > 0 and onto for n = 0. Composition in Mod(Λ)Ω−1
+extends the Yoneda product.
+   The Hochschild–Tate or stable Hochschild cohomology of Λ with coefficients in a
+Λ-bimodule M is defined as
+                             HH? (Λ, M ) = Ext?Λe (Λ, M ).
+In particular, we have comparison maps
+                             HH? (Λ, M ) −→ HH? (Λ, M )
+which are isomorphisms for n > 0 and onto for n = 0. Hochschild–Tate cohomology,
+as a functor on the coefficients, is functorial in Mod(Λe ).
+   The category Mod(Λe ) is monoidal for the tensor product ⊗Λ and Λe is Frobe-
+nius [5, Lemmas 3.1 and 3.2], but Mod(Λe ) does not inherit the monoidal structure
+because the functor M ⊗Λ − is not exact and it does not preserve projective-injective
+objects in general. Nevertheless, the full subcategory Modp (Λe ) ⊂ Mod(Λe ) spanned
+by those Λ-bimodules which are left and right projective is a Frobenius exact cate-
+gory containing all projective-injective Λ-bimodules. Moreover, the tensor product
+⊗Λ restricts to Modp (Λe ) and the functors M ⊗Λ − and − ⊗Λ M are exact and
+preserve projective-injective objects for M in Modp (Λe ). Therefore, the stable cat-
+egory Modp (Λe ), which is a full triangulated subcategory of Mod(Λe ), inherits the
+monoidal structure ⊗Λ .
+   From now on, in this and in the following two sections, we exceptionally use the
+symbol ⊗ to denote ⊗Λ . The k-linear tensor product will therefore be denoted by
+⊗k here.
+   The tensor product functor in Modp (Λe ) is triangulated in both variables, so
+there are natural isomorphisms in Modp (Λe )
+(5.1)                             = Ω(M ⊗ N ) ∼
+                        Ω(M ) ⊗ N ∼           = M ⊗ Ω(N ).
+                    ENHANCED FINITE TRIANGULATED CATEGORIES                        15
+
+
+These isomorphisms satisfy coherence conditions that can be easily deduced from
+the explicit construction below. Moreover, the square
+                        Ω(M ) ⊗ Ω(N )         Ω(M ⊗ Ω(N ))
+(5.2)
+
+                        Ω(Ω(M ) ⊗ N )          Ω2 (M ⊗ N )
+commutes up to a −1 sign. This follows from Lemma 5.4 below. In particular,
+Modp (Λe ) fits in the general framework described in [56].
+   In order to fix a syzygy functor Ω in Modp (Λe ), we first define Ω(Λ) via any
+short exact sequence in Modp (Λe )
+                                          j   p
+                                   Ω(Λ) ,→ P  Λ
+with P projective-injective, and then Ω(M ) via
+                       Ω(Λ) ⊗ M ,→ P ⊗ M  Λ ⊗ M ∼
+                                                 = M.
+For M = Λ, both definitions are equivalent via the canonical isomorphism Ω(Λ) ⊗
+Λ ∼= Ω(Λ). With this choice, Ω = Ω(Λ) ⊗ −, the first isomorphism in (5.1) is
+the identity, and the second one is given by a coherent natural isomorphism in
+Modp (Λe )
+(5.3)                     ζM : Ω(Λ) ⊗ M ∼= M ⊗ Ω(Λ)
+defined by any choice of map of extensions in Modp (Λe ) of the following form
+                                j⊗1           p⊗1
+                    Ω(Λ) ⊗ M          P ⊗M             Λ⊗M ∼
+                                                           =M
+
+                                1⊗j           1⊗p
+                    M ⊗ Ω(Λ)          M ⊗P             M ⊗Λ∼
+                                                           =M
+Coherence here means that the following diagrams commute
+                                                                  ζΛ
+                    Ω(Λ) ⊗ M ⊗ N                      Ω(Λ) ⊗ Λ          Λ ⊗ Ω(Λ)
+              ζM ⊗1               ζM ⊗N
+                                                            ∼
+                                                            =           ∼
+                                                                        =
+                        1⊗ζN
+        M ⊗ Ω(Λ) ⊗ N            M ⊗ N ⊗ Ω(Λ)                     Ω(Λ)
+Here, and elsewhere, we omit associativity constraints.
+Lemma 5.4. The automorphism ζΩ(Λ) : Ω(Λ) ⊗ Ω(Λ) ∼
+                                                = Ω(Λ) ⊗ Ω(Λ) in Modp (Λe )
+                       −1
+is −1. In particular, ζΩ(Λ) = ζΩ(Λ) .
+Proof. This result does not depend on the short exact sequence chosen to define
+Ω(Λ). Therefore, we can take the following one,
+                                      j           µ
+                                Ω(Λ) ,→ Λ ⊗k Λ  Λ,
+where µ : Λ ⊗k Λ → Λ is the product in Λ and j is the inclusion of Ω(Λ) = Ker µ.
+With these choices, we have the following commutative diagram
+                          j⊗1                     µ⊗1
+            Ω(Λ) ⊗ Ω(Λ)         Λ ⊗k Λ ⊗ Ω(Λ)             Λ ⊗ Ω(Λ) ∼
+                                                                   = Ω(Λ)
+               −1                         f
+                          1⊗j                     1⊗µ
+            Ω(Λ) ⊗ Ω(Λ)         Ω(Λ) ⊗ Λ ⊗k Λ             Ω(Λ) ⊗ Λ ∼
+                                                                   = Ω(Λ)
+16                                   FERNANDO MURO
+
+
+where f is defined as
+                         P              P
+             f (a ⊗ b ⊗ ( i ci ⊗ di )) = i (abci ⊗ 1 − a ⊗ bci ) ⊗ 1 ⊗ di .
+This proves the claim.                                                              
+  We can similarly choose an adjoint inverse cosyzygy functor by taking a short
+exact sequence in Modp (Λe )
+                                       j0        p0
+                                     Λ ,→ P 0  Ω−1 (Λ)
+with P 0 projective-injective and setting Ω−1 (M ) = Ω−1 (Λ) ⊗ M . The counit is
+determined by an isomorphism in Modp (Λe )
+                                  ξ : Ω(Λ) ⊗ Ω−1 (Λ) ∼
+                                                     =Λ
+given by any choice of map of extensions in Modp (Λe ) as follows
+                            j⊗1                       p⊗1
+          Ω(Λ) ⊗ Ω−1 (Λ)             P ⊗ Ω−1 (Λ)            Λ ⊗ Ω−1 (Λ) ∼
+                                                                        = Ω−1 (Λ)
+
+                            j0                              p0
+                 Λ                          P0                           Ω−1 (Λ)
+Once ξ is chosen, there is only one possible isomorphism in Modp (Λe )
+                                 ξ0 : Λ ∼
+                                        = Ω−1 (Λ) ⊗ Ω(Λ)
+defining the unit. It is easy to check, using the coherence of ζ and Lemma 5.4, that
+ξ 0 = −ζΩ−1 (Λ) ξ −1 . There are also coherent isomorphisms in Modp (Λe )
+(5.5)                       0
+                           ζM : M ⊗ Ω−1 (Λ) ∼
+                                            = Ω−1 (Λ) ⊗ M,
+                                                  0
+like those in (5.3). The isomorphisms ζM and ζM      are compatible in the sense that
+                                     −1      ∼
+the two isomorphisms Ω(Λ) ⊗ M ⊗ Ω (Λ) = M which can be constructed by using
+these isomorphisms and ξ coincide.
+   Now, if we define Ωn (Λ), n ∈ Z, as a tensor power of Ω(Λ) or Ω−1 (Λ), according
+to the sign of n, the isomorphisms ξ and ξ 0 define associative isomorphisms Ωp (Λ)⊗
+Ωq (Λ) ∼
+       = Ωp+q (Λ), p, q ∈ Z.
+   Given two objects M and N in Modp (Λe ), there is a natural associative cup-
+product operation
+                 HHp (Λ, M ) ⊗k HHq (Λ, N ) −→ HHp+q (Λ, M ⊗ N )
+defined by
+             f                   g                                       f ⊗g
+     (Ωp (Λ) → M ) ^ (Ωq (Λ) → N ) = (Ωp+q (Λ) ∼
+                                               = Ωp (Λ) ⊗ Ωq (Λ) −→ M ⊗ N ).
+In particular, HH? (Λ, M ) is a graded algebra if M is a monoid in Modp (Λe ), even a
+bigraded algebra if M is graded. The comparison maps from Hochschild to stable
+Hochschild cohomology preserve the cup-product.
+   Let σ : Λ → Λ be an algebra automorphism. We will need some knowledge on
+units in the bigraded algebra HH?,∗ (Λ, Λ(σ)).
+Proposition 5.6. The comparison map HH0 (Λ, Λ)  HH0 (Λ, Λ) (co)restricts to
+a surjection between groups of units HH0 (Λ, Λ)×  HH0 (Λ, Λ)× .
+  This follows from [15, Corollary 2.3] since HH0 (Λ, Λ) is the center of Λ, and
+hence a finite-dimensional commutative algebra.
+                   ENHANCED FINITE TRIANGULATED CATEGORIES                             17
+
+
+Proposition 5.7. An element f ∈ HHp,q (Λ, Λ(σ)) = HHp (Λ, σq Λ1 ) is a unit in
+HH?,∗ (Λ, Λ(σ)) if and only if f : Ωp (Λ) → σq Λ1 is an isomorphism in Modp (Λe ).
+                      0                                                         0
+Proof. Given g : Ωp (Λ) → σq0 Λ1 , if we use the isomorphisms Ωp (Λ) ⊗ Ωp (Λ) ∼     =
+       0
+Ωp+p (Λ) as identifications, the cup-product f ^ g above coincides with (f ⊗
+           p                             p0
+σ q0 Λ1 )(Ω (Λ) ⊗ g) = (σ q Λ1 ⊗ g)(f ⊗ Ω (Λ)).
+     Assume f is invertible. Then 1Λ = f ^ f −1 = (f ⊗ σ−q Λ1 )(Ωp (Λ) ⊗ f −1 ) =
+(σq Λ1 ⊗ f −1 )(f ⊗ Ω−p (Λ)). The functor Ωp = Ωp (Λ) ⊗ − is an equivalence, and so is
+−⊗Ω−p (Λ), which is naturally isomorphic to Ω−p via ζ or ζ 0 . Moreover, σq Λ1 ⊗− is
+also an equivalence of categories since σq Λ1 is an invertible Λ-bimodule with inverse
+σ −q Λ1 , and similarly − ⊗ σ −q Λ1 . Therefore, f is both a split epimorphism and a
+split monomorphism in Modp (Λe ), and hence an isomorphism.
+     Conversely, if f is an isomorphism in Modp (Λe ), then so is f ⊗ σ−q Λ1 , and the
+inverse isomorphism Ω−p (f ⊗ σ−q Λ1 )−1 is a cup-product inverse for f .            
+Remark 5.8. For any p > 0 and f ∈ HHp,q (Λ, Λ(σ)) = ExtpΛ (Λ, σq Λ1 ), we can take
+a representing extension
+                              σ q Λ1 ,→ Pp−1 → · · · → P0  Λ
+
+with Pp−2 , . . . , P0 projective-injective. Using Proposition 5.7, we see that f is a
+unit in HH?,∗ (Λ, Λ(σ)) if and only if Pp−1 is also projective-injective.
+   We can also use the previous choice of Ω(Λ) to fix a syzygy functor in the stable
+category of right modules Mod(Λ), namely Ω(M ) = M ⊗ Ω(Λ), and similarly for
+the cosyzygy functor Ω−1 . The extended Yoneda product in Mod(Λ),
+                                                        p+q
+                   ExtpΛ (M, N ) ⊗k ExtqΛ (L, M ) −→ ExtΛ   (L, N ),
+can be computed as follows,
+  HomΛ (Ωp (M ), N ) ⊗k HomΛ (Ωq (L), M ) −→ HomΛ (Ωp+q (L), N ),
+                          f                      g
+             (M ⊗ Ωp (Λ) → N ) ⊗ (L ⊗ Ωq (Λ) → M ) 7→
+                                                          g⊗1           f
+                      (L ⊗ Ωp+q (Λ) ∼
+                                    = L ⊗ Ωq (Λ) ⊗ Ωp (Λ) −→ M ⊗ Ωp (Λ) → N ).
+Remark 5.9. As above, f ∈ ExtpΛ (M, N ) is a Yoneda unit if and only if f : Ωp (M ) →
+N is an isomorphism in Mod(Λ). For p > 0, ExtpΛ (M, N ) = ExtpΛ (M, N ) so we can
+take an extension
+                             N → Pp−1 → · · · → P0  M
+representing f with Pp−2 , . . . , P0 projective-injective, and f is a Yoneda unit if and
+only if Pp−1 is also projective-injective.
+  For any Λ-bimodule M , there is a natural map
+                   HHn (Λ, M ) −→ HH0 (mod(Λ), ExtnΛ (−, − ⊗ M ))
+defined as
+                     f
+                                                     L⊗f
+                                                               
+             (Ωn (Λ) → M ) 7→ L 7→ Ωn (L) = L ⊗ Ωn (Λ) −→ L ⊗ M .
+Let σ : Λ → Λ be an automorphism. These maps assemble to a map
+(5.10)          ε : HH?,∗ (Λ, Λ(σ)) −→ HH0,∗ (mod(Λ), Ext?,∗
+                                                         Λ (−, − ⊗ Λ(σ))).
+The coefficient mod(Λ)-bimodule on the right is a monoid for the Yoneda compo-
+sition. Indeed, since each σq Λ1 is left and right projective, the functor − ⊗ σq Λ1
+18                                 FERNANDO MURO
+
+
+is exact (actually, an exact equivalence since σq Λ1 is invertible) and the product
+of g ∈ Extp,q                       p                             s,t
+           Λ (L, M ⊗ Λ(σ)) = ExtΛ (L, M ⊗ σ q Λ1 ) and f ∈ ExtΛ (M, N ⊗ Λ(σ)) =
+    s
+ExtΛ (M, N ⊗ σt Λ1 ) is the Yoneda product of g and f ⊗ σq Λ1 . In particular, an
+element in the target is a unit if and only if it is pointwise a Yoneda unit.
+Remark 5.11. We can regard mod(Λ) as the degree 0 part of mod(Λ(σ)), compare
+[38, §3]. Therefore, mod(Λ(σ)) is a graded Frobenius abelian category and graded
+Tate Extn,∗
+          Λ(σ) functors are defined for all n ∈ Z (also the extended Yoneda product).
+The inclusion mod(Λ) ⊂ mod(Λ(σ)) corresponds to the extension of scalars along
+Λ ⊂ Λ(σ). Therefore, Extn,∗                                        n,∗
+                            Λ (−, − ⊗ Λ(σ)) coincides with ExtΛ(σ) as a monoid in
+mod(Λ)-bimodules (also in the non-Tate case), and we can exchange them in the
+target of (5.10).
+Proposition 5.12. If k is perfect, then the morphism ε in (5.10) preserves and
+reflects units for ? > 0.
+Proof. Recall from Remark 5.8 that any x ∈ HHn,s (Λ, Λ(σ)) with n > 0 can be
+represented by an extension of finite-dimensional Λ-bimodules
+
+                            σ s Λ1 ,→ Pn−1 → · · · → P0  Λ
+
+with P0 , . . . , Pn−2 projective. Moreover, x is a unit if and only if Pn−1 is also
+projective. All bimodules in this sequence are projective as left or right Λ-modules.
+   For each finitely presented right Λ-module M , ε(x)(M ) ∈ ExtnΛ (M, M ⊗ σs Λ1 )
+is represented by the extension
+              M ⊗ σs Λ1 ,→ M ⊗ Pn−1 → · · · → M ⊗ P0  M ⊗ Λ ∼
+                                                             =M
+obtained by applying M ⊗− to the bimodule extension. All right Λ-modules M ⊗Pi
+are projective for 0 ≤ i ≤ n−2. Moreover, ε(x) is a unit if and only if each ε(x)(M )
+is a Yoneda unit, and this happens if and only if M ⊗ Pn−1 is also a projective right
+Λ-module for all M , see Remark 5.9. This clearly holds if Pn−1 is projective. The
+converse is also true when k is perfect by [3, Theorem 3.1].                       
+
+                                   6. Edge units
+   Throughout this section, we will assume that the ground field k is a perfect field,
+since we will derive consequences of Proposition 5.12. Moreover, Λ is a Frobenius
+algebra and σ : Λ → Λ is an algebra automorphism. Recall also that, in this section,
+like in the previous one, ⊗ stands for ⊗Λ .
+   We defined in [38, Proposition 5.1] a first quadrant spectral sequence
+(6.1)        E2p,q = HHp,∗ (mod(Λ(σ)), Extq,∗
+                                          Λ(σ) ) =⇒ HH
+                                                       p+q,∗
+                                                             (Λ(σ), Λ(σ)).
+
+It has edge morphisms
+                 HH?,∗ (Λ(σ), Λ(σ)) −→ HH0,∗ (mod(Λ(σ)), Ext?,∗
+                                                            Λ(σ) ).
+
+Definition 6.2. An element in HH?,∗ (Λ(σ), Λ(σ)) is an edge unit if its image along
+                     edge                           comp.
+HH?,∗ (Λ(σ), Λ(σ)) −→ HH0,∗ (mod(Λ(σ)), Ext?,∗
+                                           Λ(σ) ) −→ HH
+                                                        0,∗
+                                                            (mod(Λ(σ)), Ext?,∗
+                                                                           Λ(σ) )
+
+is a unit.
+                    ENHANCED FINITE TRIANGULATED CATEGORIES                             19
+
+
+  Note that it is really crucial to get to Tate Ext coefficients. Otherwise, there
+would only be edge units in horizontal degree ? = 0.
+  There is another spectral sequence
+(6.3)         E2p,q = HHp,∗ (mod(Λ), Extq,∗
+                                        Λ(σ) ) =⇒ HH
+                                                     p+q,∗
+                                                           (Λ, Λ(σ))
+with ungraded first variables, see [38, Remark 5.4]. It has edge morphisms
+                    HH?,∗ (Λ, Λ(σ)) −→ HH0,∗ (mod(Λ), Ext?,∗
+                                                         Λ(σ) ).
+
+Definition 6.4. An element in HH?,∗ (Λ, Λ(σ)) is an edge unit if its image along
+                      edge                            comp.
+    HH?,∗ (Λ, Λ(σ)) −→ HH0,∗ (mod(Λ), Ext?,∗
+                                         Λ(σ) ) −→ HH
+                                                      0,∗
+                                                          (mod(Λ), Ext?,∗
+                                                                      Λ(σ) )
+is a unit.
+  These edge units have the following smarter characterization in positive Hochschild
+degree.
+Proposition 6.5. For n > 0, an element in HHn,∗ (Λ, Λ(σ)) is an edge unit if and
+only if its image along the comparison morphism
+                             HHn,∗ (Λ, Λ(σ)) −→ HHn,∗ (Λ, Λ(σ))
+is a unit in HH?,∗ (Λ, Λ(σ)).
+Proof. By [38, Remark 5.7], the following square commutes,
+                                        edge
+                    HHn,∗ (Λ, Λ(σ))            HH0,∗ (mod(Λ), Extn,∗
+                                                                 Λ(σ) )
+
+                 comparison                                   comparison
+
+                                          ε
+                    HHn,∗ (Λ, Λ(σ))            HH0,∗ (mod(Λ), Extn,∗
+                                                                 Λ(σ) )
+
+Here, the bottom horizontal arrow is the horizontal degree n part of (5.10) (see
+Remark 5.11), which preserves and reflects units for n > 0 by Proposition 5.12.
+Hence, we are done.                                                           
+Proposition 6.6. The morphism induced by the inclusion i : Λ ⊂ Λ(σ),
+                      i∗ : HHn,∗ (Λ(σ), Λ(σ)) −→ HHn,∗ (Λ, Λ(σ)),
+preserves and reflects edge units.
+Proof. By [38, Remark 7.4], there is a morphism of spectral sequences from (6.1)
+to (6.3) induced by the inclusion of the degree 0 part Λ ⊂ Λ(σ), hence we have a
+commutative diagram
+
+                      edge                               comp.
+ HH?,∗ (Λ(σ), Λ(σ))          HH0,∗ (mod(Λ(σ)), Ext?,∗
+                                                  Λ(σ) )       HH0,∗ (mod(Λ(σ)), Ext?,∗
+                                                                                    Λ(σ) )
+
+
+
+                      edge                               comp.
+  HH?,∗ (Λ, Λ(σ))             HH0,∗ (mod(Λ), Ext?,∗
+                                                Λ(σ) )           HH0,∗ (mod(Λ), Ext?,∗
+                                                                                   Λ(σ) )
+
+whose vertical arrows are induced by Λ ⊂ Λ(σ). The two last vertical arrows are
+injective because they are in Hochschild degree 0, see Proposition 4.3. Moreover,
+the last one preserves and reflects units by the first paragraph of the proof of [38,
+Corollary 3.4]. This suffices.                                                     
+20                                          FERNANDO MURO
+
+
+Corollary 6.7. For n > 0, an element in HHn,∗ (Λ(σ), Λ(σ)) is an edge unit if and
+only if its image along
+                                          i∗                     comp.
+           HHn,∗ (Λ(σ), Λ(σ)) −→ HHn,∗ (Λ, Λ(σ)) −→ HHn,∗ (Λ, Λ(σ))
+is a unit in HH?,∗ (Λ, Λ(σ)).
+   In order to conclude this section, we record a property of edge units which is
+crucial for later computations.
+Lemma 6.8. If x ∈ HH3,−1 (Λ(σ), Λ(σ)) is an edge unit, then the map
+               x · − : HHp,q (Λ(σ), Λ(σ)) −→ HHp+3,q−1 (Λ(σ), Λ(σ))
+given by left multiplication by x is an isomorphism for all p ≥ 2 and q ∈ Z and an
+epimorphism for p = 1 and all q ∈ Z.
+Proof. By the previous corollary i∗ (x) ∈ HH3,−1 (Λ, Λ(σ)) = HH3,−1 (Λ, Λ(σ)) is
+a unit in HH?,∗ (Λ, Λ(σ)). Since the Hochschild–Tate cohomology coincides with
+Hochschild’s in positive Hochschild degrees, and the latter surjects onto the former
+in Hochschild degree 0, the map
+                i∗ (x) · − : HHp,q (Λ, Λ(σ)) −→ HHp+3,q−1 (Λ, Λ(σ))
+is an isomorphism for all p ≥ 1 and q ∈ Z and an epimorphism for p = 0 and all
+q ∈ Z.
+   By Proposition 4.3, we have a map of long exact sequences
+                            ..                                            ..
+                             .                                             .
+
+                                                    x·−
+               HHp,q (Λ(σ), Λ(σ))                          HHp+3,q−1 (Λ(σ), Λ(σ))
+                                 i∗                                            i∗
+                                                i∗ (x)·−
+                 HHp,q (Λ, Λ(σ))                            HHp+3,q−1 (Λ, Λ(σ))
+                                 id −σ∗−1 σ ∗                                  id −σ∗−1 σ ∗
+                                                ∗
+                                                i (x)·−
+                 HHp,q (Λ, Λ(σ))                            HHp+3,q−1 (Λ, Λ(σ))
+                                 ∂                                             ∂
+                   p+1,q                            x·−         p+4,q−1
+              HH           (Λ(σ), Λ(σ))                    HH             (Λ(σ), Λ(σ))
+
+
+                            ..                                            ..
+                             .                                             .
+Hence, the proposition follows from the previous paragraph and the five lemma.                
+
+                                       7. Lifting edge units
+    The goal of this section is to lift edge units along the morphism in Proposition
+6.6, mainly in bidegree (3, −1). We will use the characterization of edge units in
+Proposition 6.5, as well as other consequences of Proposition 5.12. Therefore, in this
+section the ground field k will be a perfect field. We start with some consequences
+of results from Section 5.
+    Let Λ be a Frobenius algebra and σ : Λ → Λ an automorphism. Recall that
+i : Λ ⊂ Λ(σ) denotes the inclusion of the degree 0 part. In the rest of this section,
+                  ENHANCED FINITE TRIANGULATED CATEGORIES                                                          21
+
+
+we will work in the monoidal triangulated category Modp (Λe ) introduced in Section
+5, and ⊗ will exceptionally stand for ⊗Λ .
+   Recall the natural isomorphism ζM from (5.3). The following result is an imme-
+diate consequence of Lemma 5.4.
+                                                                                             n+1
+Corollary 7.1. For n ≥ 1, the automorphism ζΩn (Λ) of Ω(Λ)⊗                                           is (−1)n .
+Corollary 7.2. If f : Ωn (Λ) → M is a map, n ≥ 1, then the following diagram
+commutes,
+                                              n    (−1)n                n
+                         Ω(Λ) ⊗ Ω(Λ)⊗                          Ω(Λ)⊗ ⊗ Ω(Λ)
+                                     1⊗f                                    f ⊗1
+                                                    ζM
+                                 Ω(Λ) ⊗ M                        M ⊗ Ω(Λ)
+
+  This follows by naturality.
+Corollary 7.3. If f : Ωn (Λ) → M is a map, n ≥ 1, then the following diagram
+commutes in Modp (Λe ),
+                                                           2
+                    n                n             (−1)n                           n                   n
+               Ω(Λ)⊗ ⊗ Ω(Λ)⊗                                            Ω(Λ)⊗ ⊗ Ω(Λ)⊗
+                         1⊗f                                                            f ⊗1
+                                               ⊗  i−1             n−i
+                                                        ⊗ζM ⊗1⊗
+                                         Qn
+                         n                i=1 1                                                   n
+                 Ω(Λ)⊗ ⊗ M                                                   M ⊗ Ω(Λ)⊗
+
+  We use again naturality here.
+Corollary 7.4. If f : Ωn (Λ) → M is an isomorphism in Modp (Λe ), n ≥ 1, then
+the following diagram commutes in this category,
+                                               ⊗i−1        n−i
+                                                    ⊗ζM ⊗1⊗
+                                         Qn
+                             n            i=1 1                                               n
+                  Ω(Λ)⊗ ⊗ M                                                 M ⊗ Ω(Λ)⊗
+                             f ⊗1                                                      1⊗f
+                                                           2
+                                                   (−1)n
+                    M ⊗M                                                      M ⊗M
+Proof. It suffices to consider the following commutative diagram of isomorphisms,
+                                                           2
+                    n                n             (−1)n                           n                   n
+               Ω(Λ)⊗ ⊗ Ω(Λ)⊗                                            Ω(Λ)⊗ ⊗ Ω(Λ)⊗
+                  1⊗f                                                                   f ⊗1
+                                         Qn   ⊗i−1               ⊗n−i
+                         n                i=1 1         ⊗ζM ⊗1                                    n
+                 Ω(Λ)⊗ ⊗ M                                                   M ⊗ Ω(Λ)⊗
+        f ⊗f                                                                                               f ⊗f
+                  f ⊗1                                                                  1⊗f
+
+                   M ⊗M                                                        M ⊗M
+
+                                                                                                                   
+
+  The functor
+                     σ Λ1 ⊗ − ⊗ 1 Λσ :            Modp (Λe ) −→ Modp (Λe )
+is an exact equivalence, so it gives rise to a triangulated equivalence
+                    σ Λ1 ⊗ − ⊗ 1 Λσ :             Modp (Λe ) −→ Modp (Λe ).
+22                                          FERNANDO MURO
+
+
+Part of this triangulated equivalence is a natural isomorphism in Modp (Λe ), which
+shows that this functor commutes with the syzygy functor,
+                   ωM : Ω(σ Λ1 ⊗ M ⊗ 1 Λσ ) ∼
+                                            = σ Λ1 ⊗ Ω(M ) ⊗ 1 Λσ .
+It is simply given by
+      ωM = ζσ Λ1 ⊗ 1M ⊗1 Λσ : Ω(Λ) ⊗ σ Λ1 ⊗ M ⊗ 1 Λσ ∼
+                                                     = σ Λ1 ⊗ Ω(Λ) ⊗ M ⊗ 1 Λσ .
+     We also have an exact equivalence
+                             Modp (Λe ) −→ Modp (Λe ) : M 7→ σ Mσ ,
+which is exactly the same thing as the restriction of scalars along σ : Λ → Λ. It is
+naturally isomorphic to the previous one via the map
+              ρM : σ Λ1 ⊗ M ⊗ 1 Λσ ∼
+                                   = σ Mσ ,     ρM (a ⊗ x ⊗ b) = axb.
+In addition, we obtain an induced triangulated equivalence
+                             Modp (Λe ) −→ Modp (Λe ) : M 7→ σ Mσ ,
+also naturally isomorphic to the previous one in the same way, as triangulated
+functors. Again, part of this triangulated equivalence is a natural isomorphism in
+Modp (Λe ), which shows that this functor commutes with the syzygy functor,
+                             ω̄M : Ω(σ Mσ ) ∼
+                                            = σ Ω(M )σ .
+The natural isomorphism of triangulated equivalences is compatible with the nat-
+ural isomorphisms ω and ω̄, in the sense that the following square of natural iso-
+morphisms commutes,
+                                                   ωM
+                      Ω(σ Λ1 ⊗ M ⊗ 1 Λσ )                   σ Λ1 ⊗ Ω(M ) ⊗ 1 Λσ
+
+                             Ω(ρM )                                          ρΩ(M )
+
+                                                   ω̄M
+                               Ω(σ Mσ )                             σ Ω(M )σ
+
+     Let us denote
+                     n                                                n
+            (n)                                               (n)
+                     Y                                                Y
+           ωM =            Ωi−1 (ωΩn−i (M ) ),               ω̄M =               Ωi−1 (ω̄Ωn−i (M ) ).
+                     i=1                                              i=1
+These are isomorphisms fitting in a similar diagram,
+                                                    (n)
+                                                   ωM
+                     Ωn (σ Λ1 ⊗ M ⊗ 1 Λσ )                  σ Λ1 ⊗ Ω
+                                                                         n
+                                                                             (M ) ⊗ 1 Λσ
+(7.5)                      Ωn (ρM )                                           ρΩn (M )
+                                                    (n)
+                                                   ω̄M
+                             Ωn (σ Mσ )                             σΩ
+                                                                         n
+                                                                             (M )σ
+                                        n
+Proposition 7.6. If f : Ω(Λ)⊗ = Ωn (Λ) → σ Λ1 is an isomorphism in Modp (Λe ),
+n ≥ 1, then the following diagram commutes in this category,
+                                                                n
+                                      Ωn (σ)                  ω̄Λ
+                            Ωn (Λ)             Ωn (σ Λσ )            σΩ
+                                                                             n
+                                                                                 (Λ)σ
+                              f                                                  σ fσ
+                                                     2
+                                                 (−1)n σ
+                              σ Λ1                                       σ 2 Λσ
+
+Proof. By the previous corollaries and various naturality properties, we have the
+following commutative diagram of isomorphisms,
+                  ENHANCED FINITE TRIANGULATED CATEGORIES                              23
+
+
+
+
+                                                                        2
+It therefore suffices to check that the bottom composite is (−1)n σ. This is very
+easy to check. Actually, if we recall that ρ is defined by multiplication, we readily
+see that, starting with a ∈ σ Λ1 in the bottom left corner,
+                                                                            2
+                              1 ⊗ σ(a) ⊗ 1                        (−1)n 1 ⊗ σ(a) ⊗ 1
+
+                                                      2
+ a     1⊗a       1 ⊗ σ(a)                       (−1)n σ(a)
+
+                                                                                       
+Corollary 7.7. For n > 0, if n is odd or char k = 2, then
+                    i∗ : HHn,1 (Λ(σ), Λ(σ)) −→ HHn,1 (Λ, Λ(σ))
+induces a surjection on edge units.
+Proof. This morphism induces a map on edge units by Proposition 6.6. Consider
+the long exact sequence in Proposition 4.3 for TΣ = Λ(σ) and ∗ = 1. Proposition
+7.6 shows that any edge unit in the target is in the kernel of id − σ∗−1 σ ∗ . Here we
+use that n2 is odd and that the graded σ is defined on the degree 1 part of Λ(σ),
+which is σ Λ1 , as the ungraded −σ, see Remark 4.2. Therefore, any edge unit in the
+target has a preimage, which must also be an edge unit by Proposition 6.6.           
+   Since Λ(σ) is the same as Λ(σ −1 ) reversing the degrees, we also deduce the
+following result.
+Corollary 7.8. For n > 0, if n is odd or char k = 2, then
+                   i∗ : HHn,−1 (Λ(σ), Λ(σ)) −→ HHn,−1 (Λ, Λ(σ))
+induces a surjection on edge units.
+Proposition 7.9. Given an edge unit u ∈ HH3,−1 (Λ(σ), Λ(σ)), there exists y ∈
+HH2,−1 (Λ(σ), Λ(σ)) such that Sq(u + {δ} · y) = 0.
+Proof. For any y we have
+                 Sq(u + {δ} · y) = Sq(u) + Sq({δ} · y) + [u, {δ} · y]
+                                 = Sq(u) + u · y − {δ} · [u, y]
+Here we use the Gerstenhaber algebra laws and Propositions 3.9, 3.10 and 3.6. Since
+u · − : HH2,−1 (Λ(σ), Λ(σ)) → HH5,−2 (Λ(σ), Λ(σ)) is an isomorphism by Lemma
+24                                   FERNANDO MURO
+
+
+6.8, there exists a unique y such that Sq(u) + u · y = 0. Let us fix this y. If we
+prove that [u, y] = 0, then we will be done. Again, u · − : HH4,−2 (Λ(σ), Λ(σ)) →
+HH7,−3 (Λ(σ), Λ(σ)) is an isomorphism, so it is enough to check that u · [u, y] =
+0. We have that [Sq(u), u] = [u, [u, u]] = 0 and u · y = − Sq(u), therefore 0 =
+[u, u · y] = [u, u] · y + u · [u, y]. Once again, since u · − : HH7,−3 (Λ(σ), Λ(σ)) →
+HH10,−4 (Λ(σ), Λ(σ)) is an isomorphism, it suffices to prove that u · [u, u] · y = 0.
+This follows from
+                           u · [u, u] · y = [u, u] · (u · y)
+                                         = 2 · Sq(u) · (− Sq(u))
+                                         = −2 · Sq(u)2
+                                         = 0.
+Here we use that | Sq(u)| = 5 − 2 = 3 is odd, so its square is 2-torsion by graded
+commutativity.                                                                  
+
+Proposition 7.10. The map
+                    i∗ : HH3,−1 (Λ(σ), Λ(σ)) −→ HH3,−1 (Λ, Λ(σ))
+induces a bijection between the set of edge units u in the source satisfying Sq(u) = 0
+and the set of edge units in the target with no extra condition.
+Proof. The map i∗ restricts to edge units by Proposition 6.6. Let us first check
+surjectivity. Any edge unit in HH3,−1 (Λ, Λ(σ)) has a preimage u by Corollary 7.8.
+The element u + {δ} · y in Proposition 7.9 is another preimage since Λ is ungraded
+so i∗ ({δ}) = 0 and therefore i∗ (u + {δ} · y) = i∗ (u). Moreover, u + {δ} · y is also an
+edge unit by Proposition 6.6.
+    We now check injectivity. Let u, u0 ∈ HH3,−1 (Λ(σ), Λ(σ)) be edge units with
+Sq(u) = Sq(u0 ) = 0 and i∗ (u) = i∗ (u0 ). The element z = u0 − u is in the kernel of
+i∗ , hence Sq(z) too by Proposition 2.1. Using the Gerstenhaber algebra laws and
+Proposition 3.6 we obtain
+           0 = Sq(u0 )                                 uz = [u, {δ}z] + {δ}[u, z]
+             = Sq(u + z)                                   = {δ}[u, z]
+             = Sq(u) + [u, z] + Sq(z)                      = −{δ}Sq(z)
+             = [u, z] + Sq(z),                             = 0.
+On the right, we use twice that the kernel of i∗ is a square zero ideal, see Proposition
+4.3, and i∗ ({δ}) = 0. By Lemma 6.8, uz = 0 implies that z = 0, so u = u0 .            
+
+                                   8. Enhancements
+    Recall that a DG-functor between DG-categories A → B is a Morita equivalence
+if it induces an equivalence between their derived categories D(A ) → D(B), or
+equivalently between their full subcategories of compact objects.
+Definition 8.1. Let T be a finite category and Σ : T → T an automorphism.
+The set of enhanced triangulated categories with underlying suspended category
+(T , Σ), denoted by
+                                 ETC(T , Σ),
+                  ENHANCED FINITE TRIANGULATED CATEGORIES                            25
+
+
+is the set of Morita equivalence classes of DG-categories A such that the derived
+category of compact objects Dc (A ) is equivalent to (T , Σ) as a suspended cate-
+gory. A suspended category is a category equipped with a self-equivalence, and two
+suspended categories (T , Σ), (T 0 , Σ0 ) are equivalent if there is an equivalence of
+categories F : T → T 0 such that F Σ ∼  = Σ0 F . This is equivalent to the existence of
+a graded category equivalence TΣ ≃ TΣ0 0 .
+   The aim of this paper is to show that, under mild conditions, ETC(T , Σ) is
+either empty or a singleton. In this section, we give alternative descriptions of this
+set which will help in proving that.
+   Let DGCatMor be the category of DG-categories endowed with Tabuada’s Morita
+model structure [57, 59, 60]. Let DGCatMor (T , Σ) be the full subcategory of DG-
+categories A with Dc (A ) equivalent to (T , Σ). The set ETC(T , Σ) has been
+implicitly defined as the set of connected components of the classification space
+| DGCatMor (T , Σ)| in the sense of [16]. This space is the nerve of the category
+of Morita weak equivalences between DG-categories A with Dc (A ) equivalent to
+(T , Σ). This space contains much more information than its mere set of connected
+components. In a sense, it knows about the homotopy symmetries of each DG-
+category in the Morita model structure [61, Corollary A.0.4].
+   Let DGCatEq be the category of DG-categories endowed with the model struc-
+ture in [58], whose weak equivalences are quasi-equivalences. Let us denote by
+DGCatEq (T , Σ) be the full subcategory of pre-triangulated DG-categories A , in
+the sense of [12], such that H 0 (A ) is equivalent to (T , Σ) as a suspended cat-
+egory. A DG-category A is pre-triangulated if the canonical inclusion functor
+H 0 (A ) ,→ D(A ) identifies H 0 (A ) with a triangulated subcategory of the tar-
+get. A DG-category A is fibrant in DGCatMor precisely if it is pre-triangulated
+and H 0 (A ) is idempotent complete. This is equivalent to saying that the previous
+canonical inclusion induces an equivalence H 0 (A ) ≃ Dc (A ) with the full sub-
+category of compact objects in D(A ). In particular, objects in DGCatEq (T , Σ)
+are Morita fibrant. Since DGCatMor is a left Bousfield localization of DGCatEq ,
+Morita equivalences between Morita fibrant DG-categories are the same as quasi-
+equivalences.
+Proposition 8.2. There is a homotopy equivalence
+                     | DGCatEq (T , Σ)| ≃ | DGCatMor (T , Σ)|.
+Proof. We have an inclusion functor j : DGCatEq (T , Σ) ⊂ DGCatMor (T , Σ). A fi-
+brant replacement functor R on DGCatMor (co)restricts to R : DGCatMor (T , Σ) →
+DGCatEq (T , Σ). Both functors j and R preserve weak equivalences. Moreover,
+both composites jR and Rj are equipped with natural weak equivalences to the
+corresponding identity functor. Hence, we are done.                           
+   Let Λ be the endomorphism algebra of a basic additive generator of T , that
+we assume to be Frobenius as a necessary condition for ETC(T , Σ) to be non-
+empty, σ : Λ → Λ an automorphism induced by Σ, and DGCatEq (Λ(σ)) the full
+subcategory of DGCatEq spanned by the DG-categories B satisfying the following
+properties:
+    (1) The category H 0 (B) has a unique object up to isomorphism.
+    (2) The graded endomorphism algebra of some (and hence any) object in
+        H ∗ (B) is isomorphic to Λ(σ).
+26                                FERNANDO MURO
+
+
+      (3) The functor Dc (B) → Mod(Λ) defined by evaluating at an object induces
+           an equivalence onto the full subcategory of finitely presented projective
+           Λ-modules.
+Clearly, (3) is equivalent to the following condition:
+     (30 ) The functor H 0 (B) ,→ Dc (B) induces an equivalence from the completion
+           of the source by direct sums and idempotents.
+This completion, which will also be used below, consists of first formally adding all
+finite direct sums of objects and then all retracts of idempotents. By the Morita
+invariance of the derived category, (30 ) is equivalent to:
+    (300 ) The completion of B by direct sums and idempotents in H 0 (B) is pre-
+           triangulated.
+Moreover, after (2), (3) is also equivalent to
+   (3000 ) The functor Dc (B)Σ → Mod(Λ(σ)) defined by evaluating at an object
+           induces an equivalence onto the full graded subcategory of finitely presented
+           projective Λ(σ)-modules.
+This is because the source and target of the functor in (3000 ) are weakly stable, and
+its degree 0 part is the functor in (3).
+Definition 8.3. A minimal A-infinity algebra structure (A, m3 , . . . , mn , . . . ) on
+a graded algebra A consists of Hochschild cochains mn ∈ Cn,2−n (A, A), n ≥ 3,
+satisfying some well-known equations [27]. These equations imply that m3 is a
+cocycle, whose cohomology class is called universal Massey product,
+                                {m3 } ∈ HH3,−1 (A, A).
+Remark 8.4. Actually, the universal Massey product is well defined for any minimal
+A3 -algebra structure on A which admits an A4 -extension. Using Kadeishvili’s the-
+orem [24, 31], we can also define the universal Massey product of a DG-algebra as
+the universal Massey product of any minimal model. The universal Massey product
+has been previously studied in e.g. [25, 4].
+   By [38, Corollary 6.2] and the Morita invariance of Hochschild cohomology (i.e. it
+does not change if we complete by direct sums and idempotents), we can also replace
+(3) in the previous list with:
+  (30000 ) The universal Massey product of B is an edge unit.
+Proposition 8.5. There is a homotopy equivalence
+                      | DGCatEq (Λ(σ))| ≃ | DGCatEq (T , Σ)|.
+Proof. We define functors
+                                           R
+                         DGCatEq (Λ(σ))  DGCatEq (T , Σ)
+                                           j
+
+in the following way. The functor j takes A to the full sub-DG-category j(A )
+spanned by the objects which become basic additive generators in H 0 (A ). There-
+fore j(A ) satisfies (1), (2), and (300 ), since the completion of j(A ) mentioned
+therein is quasi-equivalent to A . In particular, the full inclusion j(A ) ⊂ A is a
+Morita equivalence. The functor R is the (co)restriction of a fibrant replacement
+functor in DGCatMor .
+                  ENHANCED FINITE TRIANGULATED CATEGORIES                         27
+
+
+   In order for R to be well defined we must check that, for each B in the source,
+Dc (R(B)) is equivalent to (T , Σ). The natural cofibration B  R(B) is a Morita
+equivalence, so it induces a suspended equivalence Dc (B) ≃ Dc (R(B)), and Dc (B)
+is equivalent to (T , Σ) by (3000 ).
+   Both j and R preserve quasi-equivalences. There is an obvious natural quasi-
+equivalence from the identity in DGCatEq (Λ(σ)) to jR. Hence, both functors induce
+homotopic maps on the classification space.
+   We will finish the proof as soon as we show that the functor Rj induces a map
+homotopic to the identity in the classification space of DGCatEq (T , Σ). For this,
+we choose a functorial factorization in DGCatMor , which functorially sends each
+DG-functor f : A → B to a factorization
+                                     ∼
+                                  A  R0 (f )  B
+of f consisting of a trivial cofibration followed by a fibration. Therefore, here,
+and also below in this proof, ∼ stands for weak equivalence in the Morita model
+structure. We can suppose that R(A ) = R0 (A → e), where e is the terminal DG-
+category. Given A in DGCatEq (T , Σ), we can apply the functorial factorization
+to the commutative square
+                                             f
+                                   j(A )     ∼       A
+
+
+                                   j(A )             e
+
+where the top arrow is the inclusion which, as we pointed out above, is a Morita
+equivalence. This yields
+                                    ∼
+                          j(A )            R0 (f )       A
+
+
+                                   ∼
+                          j(A )            Rj(A )        e
+
+Here, the top right horizontal arrow and the middle vertical arrow are Morita
+equivalences between fibrant objects in DGCatMor . Here we use the 2-out-of-3
+property and the fact that f is a Morita equivalence. Therefore, those two maps
+are quasi-equivalences. This shows that the maps induced by the functors Rj and
+A 7→ R0 (j(A ) → A ) are homotopic to the identity map in | DGCatEq (T , Σ)|. 
+   Let DGAlg be the usual model category of (unital) DG-algebras [51, §5]. Weak
+equivalences are quasi-isomorphisms and fibrations are surjections. Let DGAlg(Λ(σ))
+the full subcategory of DG-algebras A with H ∗ (A) ∼= Λ(σ) whose universal Massey
+product is an edge unit.
+Proposition 8.6. There is a bijection
+                    π0 | DGAlg(Λ(σ))| ≃ π0 | DGCatEq (Λ(σ))|.
+Proof. We can regard any DG-algebra as a DG-category with only one object. This
+defines an inclusion DGAlg ⊂ DGCatEq preserving weak equivalences. Using the
+characterization of DGCatEq (Λ(σ)) in terms of universal Massey products, given
+by (1), (2), and (30000 ) above, we see that the previous inclusion (co)restricts to
+28                                       FERNANDO MURO
+
+
+DGAlg(Λ(σ)) ⊂ DGCatEq (Λ(σ)). This is where the universal Massey product
+comes into play.
+   Using [61, Corollary A.0.5], and arguing as in the proof of [61, Proposition
+2.3.3.5], it is easy to see that the homotopy fiber of the map
+                           | DGAlg(Λ(σ))| −→ | DGCatEq (Λ(σ))|
+induced by the previous inclusion at a DG-category B in the target category is the
+mapping space
+                                MapDGCatEq (k, B),
+where k is the ground field regarded as a DG-category with only one object with
+endomorphism algebra k. In general, π0 of such mapping space is the set of iso-
+morphism classes of objects in H 0 (B). In our case, this is a singleton, hence the
+statement follows.                                                               
+Definition 8.7. An enhanced triangulated structure on (T , Σ) is a minimal A-
+infinity algebra structure on Λ(σ) whose universal Massey product is an edge unit.
+Two enhanced triangulated structures are gauge equivalent if there is an A-infinity
+morphism with identity linear part between them.
+   The gauge equivalence relation is an honest equivalence relation by well-known
+properties of A-infinity morphisms. The quotient set will be denoted by
+                                            ETS(T , Σ).
+   Definition 8.7 is explained by the characterization of pre-triangulated DG- and
+A-infinity categories, in the sense of Bondal-Kapranov [12], in terms of edge units,
+used above, compare [38, Corollary 6.2].
+   We now relate the sets ETC(T , Σ) and ETS(T , Σ).
+Remark 8.8. Notice that the automorphism group Aut(Λ(σ)) of the graded algebra
+Λ(σ) acts by conjugation on the right of the set of minimal A-infinity algebra
+structures (Λ(σ), m3 , . . . , mn , . . . ) on Λ(σ). More precisely, given g ∈ Aut(Λ(σ)),
+                                                                  3                   n
+         (Λ(σ), m3 , . . . , mn , . . . )g = (Λ(σ), g −1 m3 g ⊗ , . . . , g −1 mn g ⊗ , . . . ).
+This action passes to ETS(T , Σ).
+Theorem 8.9. There is a bijection
+                          ETS(T , Σ)/ Aut(Λ(σ)) ∼
+                                                = ETC(T , Σ).
+Proof. Let Chain be the category of chain complexes with the projective model
+structure. The forgetful functor DGAlg → Chain induces a map
+                                     | DGAlg | −→ | Chain |.
+Forgetting the product, we can regard Λ(σ) as a fibrant-cofibrant object in Chain
+with trivial differential. By [35, Theorem 4.6], [37, Theorem 1.2 and Remark 6.5],
+and [36, Corollary 2.3], the set of connected components π0 F 0 of the homotopy
+fiber F 0 of the previous map at Λ(σ) is a quotient of the set of minimal A-infinity
+algebra structures (Λ(σ), m02 , m3 , . . . , mn , . . . ) with underlying graded vector space
+Λ(σ). Here, m02 endows Λ(σ) with a unital graded associative algebra structure
+which may be different from the given one m2 . The equivalence relation is given by
+the existence of an A-infinity morphism with identity linear part, as in the definition
+of ETS(T , Σ).
+                    ENHANCED FINITE TRIANGULATED CATEGORIES                                29
+
+
+   Let DGAlg(Λ(σ))0 be the full subcategory of DGAlg spanned by all the DG-
+algebras A with such that H ∗ (A) is isomorphic to Λ(σ) as graded vector spaces. The
+set π0 | DGAlg(Λ(σ))0 | is by definition the image of the map π0 F 0 → π0 | DGAlg |,
+hence it is the quotient of π0 F 0 by the action of π1 (| Chain |, Λ(σ)). This group is
+the automorphism group of Λ(σ) as a graded vector space. The action on π0 F 0 ,
+can be described as follows. The automorphism group of Λ(σ) acts on the right
+of the previous set of A-infinity algebra structures (Λ(σ), m02 , m3 , . . . , mn , . . . ) by
+conjugation, and this induces the action on the quotient set π0 F 0 .
+   The category DGAlg(Λ(σ)) is the full subcategory of DGAlg(Λ(σ))0 spanned
+by the objects A with H ∗ (A) ∼  = Λ(σ) as graded algebras whose universal Massey
+product is an edge unit. Let F ⊂ F 0 be the full subspace spanned by the connected
+components such that the graded algebra (Λ(σ), m02 ) is isomorphic to (Λ(σ), m2 )
+and the universal Massey product {m3 } is an edge unit. Note that all these condi-
+tions are preserved by gauge equivalence. Then, we have that π0 | DGAlg(Λ(σ))| ∼             =
+π0 F/π1 (| Chain |, Λ(σ)). Any element in the quotient has a representative with
+m2 = m02 and π0 F can be alternatively described as the quotient of those represen-
+tatives by the subgroup of automorphisms of the graded vector space Λ(σ) which
+fix m2 . This is precisely the automorphism group of Λ(σ) as a graded algebra. This
+theorem now follows from the previous results in this section.                               
+
+           9. Enhanced triangulated structures and edge units
+   In this section, the ground field k is required to be perfect. Consider a fi-
+nite category T equipped with an automorphism Σ : T → T . Let Λ be the
+endomorphism algebra of a basic additive generator. We assume that Λ is Frobe-
+nius, as per Freyd’s necessary condition for the existence of triangulated structures.
+Moreover, let σ : Λ → Λ be an automorphism induced by Σ. Recall from Defini-
+tions 8.3 and 8.7 the notions of universal Massey product, enhanced triangulated
+structure, and gauge equivalence. The group Aut(Λ(σ)) acts on the right of the
+Hochschild cohomology of Λ(σ) by conjugation, more precisely, given g ∈ Aut(Λ(σ))
+and x ∈ HH?,∗ (Λ(σ), Λ(σ)), xg = g ∗ (g −1 )∗ (x). This is action is compatible with
+the Gerstenhaber algebra structure.
+Theorem 9.1. Universal Massey products define a bijection between ETS(T , Σ)
+and the set of edge units u ∈ HH3,−1 (Λ(σ), Λ(σ)) satisfying Sq(u) = 0. This
+bijection is Aut(Λ(σ))-equivariant.
+Proof. The map in the statement is clearly Aut(Λ(σ))-equivariant, see Remark 8.8.
+   The set of gauge equivalence classes of arbitrary minimal A-infinity algebra struc-
+tures is
+                             π0 MapdgOp (A∞ , E(Λ(σ))).
+Here A∞ is the A-infinity operad, E(Λ(σ)) is the endomorphism operad of the graded
+vector space Λ(σ), and MapdgOp stands for the mapping space in the model category
+of differential graded operads. The universal Massey product is invariant by gauge
+equivalences, i.e. if two minimal A-infinity algebra structures on the graded vector
+space Λ(σ) are quasi-isomorphic by an A-infinity quasi-isomorphism with identity
+linear part then they have the same product and the same universal Massey product
+[31, Lemme B.4.2]. Therefore the property of being an enhanced triangulated
+structure on (T , Σ) is also invariant by gauge equivalences.
+30                                 FERNANDO MURO
+
+
+   The cofibrant DG-operad A∞ is the union of a sequence of cofibrations An ⊂ An+1 ,
+n ≥ 2, where An is the An operad. In [39], we extend the Bousfield–Kan spectral
+sequence of the tower of fibrations {Xn }n≥0 , with Xn = MapdgOp (An+2 , E(Λ(σ)))
+and bonding maps defined by restriction, for the computation of the homotopy
+groups of X∞ = limn Xn = MapdgOp (A∞ , E(Λ(σ))). The Bousfield–Kan terms Erp,q
+                                        p,q
+are only defined for q ≥ p ≥ 0 and E∞       contributes to πq−p X∞ . The differentials
+look like
+                             dr : Erp,q −→ Erp+r,q+r−1
+and they are only defined for q > p ≥ 0, so the elements of the so-called fringed
+line, i.e. Erp,p , p ≥ 0, are not defined as the homology of differentials. Actually,
+these terms are plain pointed sets for general towers of spaces, and moreover the
+terms Erp,p+1 , p ≥ 0, are possibly non-abelian groups.
+   We extend the range of definition of the previous spectral sequence to all q ∈ Z
+for p ≥ 2r − 3, p ≥ 0. Most new and old terms are endowed with k-vector space
+structures. The only pointed sets are Erp,p for 0 ≤ p ≤ r − 2, and a finite amount
+of remaining terms are abelian groups (non-abelian groups do not show up for our
+particular tower of spaces). Moreover, on each page Er we define differentials dr like
+above out of all terms except for 0 ≤ p = q ≤ r − 1 (with the exception of d2 , which
+is defined on E21,1 ), and the term Er+1
+                                       p,q
+                                           is given by the homology of dr whenever Erp,q
+has an incoming and an outgoing differential (the incoming differential is taken to
+be dr = 0 if q > p < r). The new terms do not contribute to the homotopy groups
+of X∞ , but they help in the computation of the Bousfield–Kan terms, and they
+also contain obstructions, as we explain below. Moreover, we fully compute the E2
+terms and the differential d2 of our extended spectral sequence, in particular in the
+Bousfield–Kan part, where this was not previously known either.
+   The spectral sequence is defined if a base point in X∞ is given. If we only have
+a base point xn ∈ Xn , then the spectral sequence is defined up to the terms of page
+b n+3
+   2 c, hence we call it truncated. Moreover, there is an obstruction in Er
+                                                                                  n+1,n
+                                                                                        ,
+          n+3
+1 ≤ r ≤ 2 , which vanishes if and only if there exists a vertex xn+1 ∈ Xn+1 which
+has the same image in Xn−r+1 as xn .
+   The universal Massey product {m3 } of an enhanced triangulated structure is an
+edge unit and satisfies Sq({m3 }) = 0 since this is the obstruction for n = r = 2, see
+[39, Proposition 6.7]. Tautologically, any element u ∈ HH3,−1 (Λ(σ), Λ(σ)) is the
+universal Massey product of some minimal A3 -algebra structure x1 ∈ X1 defined
+by a representing cocycle, that we fix, which extends to A4 . Let x02 ∈ X2 be an
+extension. If Sq(u) = 0, the obstruction vanishes and there is some A5 -algebra
+structure x03 ∈ X3 which restricts to x1 ∈ X1 .
+   Since we have x03 ∈ X3 , the truncated spectral sequence is defined up to the E3
+terms, and the obstructions living therein are also defined. We will prove below
+that, if u is an edge unit, then E3p,q = 0 for all p ≥ 2. Hence, the possibly non-trivial
+part of the E3 page looks like
+                                     t
+
+
+
+
+                                                  s
+                  ENHANCED FINITE TRIANGULATED CATEGORIES                            31
+
+
+Let us show now that this implies that the map in the statement is bijective.
+   In order to check surjectivity, we prove that there is an A-infinity algebra struc-
+ture x∞ ∈ X∞ which restricts to x1 ∈ X1 . More precisely, we prove by induction
+that, given elements xi ∈ Xi , 1 ≤ i ≤ n − 2, and x0n ∈ Xn , with x1 the fixed
+element above, compatible by restriction, we can obtain a similar collection of ele-
+ments xi ∈ Xi , 1 ≤ i ≤ n − 1, and x0n+1 ∈ Xn+1 . Here, the only new elements are
+xn−1 and x0n+1 , and we have forgot x0n . The initial case is n = 3, defined above. For
+each n ≥ 3, it suffices to show the existence of some x0n+1 with the same image in
+Xn−2 as x0n , i.e. xn−2 , since we can then take xn−1 as the image of x0n+1 in Xn−1 .
+The obstruction to this lives in E3n+1,n = 0, hence we are done with surjectivity.
+   Let us check injectivity. For this, we fix x∞ ∈ X∞ restricting to x1 ∈ X1 . In
+particular, the whole spectral sequence is defined. We want to prove that any other
+x0∞ ∈ X∞ with universal Massey product u lies in the same connected component
+as x∞ . Since the universal Massey products agree, the restriction of x0∞ to X1 lies
+in the same component as x1 . This implies that the restrictions of x∞ and x0∞ to
+Xn lie in the same connected component for all n ≥ 1, since E3nn is a singleton for
+any n ≥ 2 and
+               E3n,n = Ker[π0 Xn → π0 Xn−1 ] ∩ Im[π0 Xn+2 → π0 Xn ].
+This does not directly imply that x∞ and x0∞ lie in the same component of X∞ .
+For this, we need to know that lim1n π1 Xn = 0, see [13, IX.3.1]. This follows from
+[13, IX.5.4] since the vanishing on E3 implies that E3p,q = Erp,q for all q − p ≥ 1 and
+r ≥ 3.
+   The rest of this proof is devoted to the proof of the vanishing properties of E3
+claimed above. Recall from [39] that the E2 terms (those which are defined) are
+                             HHp+2,−q (Λ(σ), Λ(σ)), p > 0, q ∈ Z;
+                          
+                    p,q
+                  E2 =
+                             Z2,−q (Λ(σ), Λ(σ)),     p = 0, q > 0.
+Here, Z?,∗ (Λ(σ), Λ(σ)) ⊂ C?,∗ (Λ(σ), Λ(σ)) denotes the Hochschild cocycles. There
+is a remaining E2 term, namely E200 , which is the pointed set of graded algebra
+structures with the same underlying graded vector space as Λ(σ), based at Λ(σ).
+   The second differential
+                               d2 : E2p,q −→ E2p+2,q+1 ,
+is defined except for (p, q) = (0, 0). It is given, up to sign, by the Gerstenhaber
+bracket with the universal Massey product,
+                                    d2 = ±[u, −],
+except for (p, q) = (0, 1). For p = 0 and q > 1, we understand that we first project
+the Hochschild cocycles onto the Hochschild cohomology and then apply ±[u, −].
+For (p, q) = (0, 1), the differential is given, up to sign, by this projection composed
+with the map
+                 α : HH2,−1 (Λ(σ), Λ(σ)) −→ HH4,−2 (Λ(σ), Λ(σ)),
+(9.2)
+                                         x 7→ x2 + [u, x].
+The first quadratic summand vanishes if char k 6= 2, since HH?,∗ (Λ(σ), Λ(σ)) is
+graded commutative and x has odd total degree. If char k = 2, the quadratic
+summand is not k-linear unless k = F2 , hence this differential, unlike the rest, is
+not a k-vector space morphism, but a plain abelian group morphism.
+32                                      FERNANDO MURO
+
+
+   Excluding E200 , where d2 is not defined, the second page of the truncated spectral
+sequence splits into two families of cochain complexes Cn∗ and Dn∗ , n ∈ Z,
+
+
+
+
+                                        C3∗    D3∗    C2∗    D2∗
+
+
+                                                               C1∗
+
+                                                               D1∗
+
+                                                               C0∗
+
+                                                               D0∗
+                                                                ∗
+                                                               C−1
+
+                                                                ∗
+                                                               D−1
+
+                                                                ∗
+                                                               C−2
+
+                                                                ∗
+                                                               D−2
+
+                                                                ∗
+                                                               C−3
+
+
+
+
+with the following descriptions,
+
+
+
+                                E22m,n+m , m ≥ 1, or m = 0 and n ≥ 1;
+                            
+                    Cnm =
+                                0,         elsewhere;
+                                E22m+1,n+m , m ≥ 0;
+                            
+                   Dnm =
+                                0,           elsewhere.
+
+
+
+The differential is of course d2 in all cases. The E3p,q terms are defined for q ≥ p ≥ 0,
+and for p ≥ 3 and q ∈ Z. All of them are given by the homology of d2 , except for
+E300 and E311 , i.e.
+
+
+
+           H m Cn∗ = E32m,n+m ,                  m ≥ 2, or m ≥ 0 and n ≥ 1;
+           H   m
+                   Dn∗ = E32m+1,n+m ,            m ≥ 1, or m ≥ 0 and n ≥ 2;
+
+
+
+  In order to compute these groups, we consider new related families of cochain
+complexes, C̄n∗ and D̄n∗ , n ∈ Z, which agree with the former almost everywhere, and
+can be depicted as follows
+                  ENHANCED FINITE TRIANGULATED CATEGORIES                           33
+
+
+                                    C̄3∗      D̄3∗         C̄2∗     D̄2∗
+
+
+                                                                       C̄1∗
+
+                                                                       D̄1∗
+
+                                                                       C̄0∗
+
+                                                                       D̄0∗
+                                                                         ∗
+                                                                       C̄−1
+
+                                                                         ∗
+                                                                       D̄−1
+
+                                                                         ∗
+                                                                       C̄−2
+
+                                                                         ∗
+                                                                       D̄−2
+
+                                                                         ∗
+                                                                       C̄−3
+
+
+
+
+Here, on any coordinate (p, q), p ≥ 0, q ∈ Z, we place the Hochschild cohomology
+group HHp+2,−q (Λ(σ), Λ(σ)). Therefore, for m ≥ 0 and n ∈ Z,
+    C̄nm = HH2m+2,−n−m (Λ(σ), Λ(σ)),             D̄nm = HH2m+3,−n−m (Λ(σ), Λ(σ)),
+
+and C̄nm = D̄nm = 0 for m < 0. The differential is [u, −] in all non-trivial cases.
+  The cup product with the universal Massey product u · − induces cochain maps
+                                                                   ∗+2
+                      f : C̄n∗ −→ D̄n∗+1 ,           g : D̄n∗ −→ C̄n−1 ,
+for n ∈ Z, depicted below in red and blue, respectively,
+
+                                    C̄3∗      D̄3∗         C̄2∗     D̄2∗
+
+
+                                                                       C̄1∗
+
+                                                                       D̄1∗
+
+                                                                       C̄0∗
+
+                                                                       D̄0∗
+                                                                         ∗
+                                                                       C̄−1
+
+                                                                         ∗
+                                                                       D̄−1
+
+                                                                         ∗
+                                                                       C̄−2
+
+                                                                         ∗
+                                                                       D̄−2
+
+                                                                         ∗
+                                                                       C̄−3
+
+
+
+
+   By Lemma 6.8, f and g are injective, the cokernel of f is concentrated in degree
+∗ = −1, and the cokernel of g is concentrated in degrees ∗ = −2, −1. Therefore, the
+associated long exact sequences induce the following isomorphisms in cohomology
+for m ≥ 1 and n ∈ Z,
+               f∗ : H m C̄n∗ ∼
+                             = H m+1 D̄n∗ ,          g∗ : H m D̄n∗ ∼
+                                                                   = H m+2 C̄n∗ .
+34                                     FERNANDO MURO
+
+
+By Proposition 3.6 and Remark 3.7, f and g are null-homotopic, so, for m ≥ 1 and
+n ∈ Z,
+                            H m C̄n∗ = 0 = H m D̄n∗ .
+     Clearly, Dn∗ = D̄n∗ , hence
+                      E32m+1,n+m = H m Dn∗ = 0,             m ≥ 1, n ∈ Z.
+For n ≤ 0, Cn∗ is the naive truncation of C̄n∗ at ∗ ≥ 1, therefore
+                E32m,n+m = H m Cn∗ = H m C̄n∗ = 0,            m ≥ 2 and n ≤ 0.
+For n ≥ 2, there is an obvious surjective cochain map Cn∗  C̄n∗ which is the identity
+in ∗ > 0 and the natural projection of Hochschild cocycles onto Hochschild cochains
+in ∗ = 0, so
+                E32m,n+m = H m Cn∗ = H m C̄n∗ = 0,            m ≥ 1 and n ≥ 2.
+For n = 1 and char k 6= 2, we also have a surjective map C1∗  C̄1∗ for the same
+reason as above, and
+                      E32m,m+1 = H m C1∗ = H m C̄1∗ = 0,            m ≥ 1.
+This completes the proof in case char k 6= 2. The problem in char k = 2 is that the
+differential C10 → C11 depends on the quadratic map (9.2) while C̄10 → C̄11 is just
+given by [u, −], so there is no obvious map C1∗  C̄1∗ .
+   The last equation also holds for char k = 2, although it is more complicated to
+check. It suffices to construct a chain map C1∗  D̄1∗+1 given by u · − for ∗ > 0,
+which is an isomorphism by Lemma 6.8, and which is surjective for ∗ = 0, since
+then
+                   E32m,m+1 = H m C1∗ = H m+1 D̄1∗ = 0,   m ≥ 1.
+we define C10 → D11 as the following composite
+                                                              β
+           Z2,−1 (Λ(σ), Λ(σ))  HH2,−1 (Λ(σ), Λ(σ)) −→ HH5,−2 (Λ(σ), Λ(σ))
+where
+                                    β(x) = u · x + {δ} · x2 .
+We must show that this β is surjective and completes the definition of a chain map
+C1∗  D̄1∗+1 . Let us start with the second property. It suffices to check that
+                                      u · α(x) = [u, β(x)]
+for any x ∈ HH2,−1 (Λ(σ), Λ(σ)), where α is the morphism in (9.2) which defines
+the differential d2 : E20,1 → E22,2 . This follows from Proposition 3.2, char k = 2, and
+the laws of a Gerstenhaber algebra, since we know that [u, u · x] = u · [u, x], and
+                [u, {δ} · x2 ] = [u, {δ}] · x2 + {δ} · [u, x] · x + {δ} · x · [u, x]
+                             = u · x2 + {δ} · [u, x] · x + {δ} · [u, x] · x
+                             = u · x2 .
+We finish by showing the surjectivity of β. Actually, we will see that it is bijective.
+For this, we construct morphisms γ and λ fitting in the following commutative
+diagram,
+                  ENHANCED FINITE TRIANGULATED CATEGORIES                        35
+
+
+                                  HH2,−1 (Λ(σ), Λ(σ))
+                                              β
+
+                                  HH5,−2 (Λ(σ), Λ(σ))        ∼
+                                                             = u3 ·−
+
+                                              γ
+
+                      u6 ·− ∼
+                            =    HH11,−4 (Λ(σ), Λ(σ))
+                                              λ
+
+                                 HH23,−8 (Λ(σ), Λ(σ))
+
+where the curved arrows are isomorphisms by Proposition 6.8. The morphisms γ
+and λ are defined as
+                                γ(x) = u2 · x + {δ} · x2 ,
+                                λ(x) = u4 · x + {δ} · x2 .
+Commutativity follows from
+              γβ(x) = γ(u · x + {δ} · x2 )
+                    = u3 · x + u2 · {δ} · x2 + {δ} · (u · x + {δ} · x2 )2
+                    = u3 · x + u2 · {δ} · x2 + {δ} · u2 · x2
+                    = u3 · x,
+              λγ(x) = λ(u2 · x + {δ} · x2 )
+                    = u6 · x + u4 · {δ} · x2 + {δ} · (u2 · x + {δ} · x2 )2
+                    = u6 · x + u4 · {δ} · x2 + {δ} · u4 · x2
+                    = u6 · x.
+Here we use Proposition 3.8, the commutativity of the cup product, and that
+char k = 2.                                                              
+
+   The group Aut(Λ(σ)) also acts on the right of the graded algebra HH?,∗ (Λ, Λ(σ))
+by conjugation since Λ is the degree 0 part of Λ(σ), so any automorphism of the
+latter (co)restricts to an automorphism of the former. The following corollary is a
+consequence of the previous theorem and Proposition 7.10.
+Corollary 9.3. There is an Aut(Λ(σ))-equivariant bijection between ETS(T , Σ)
+and the set of edge units in HH3,−1 (Λ, Λ(σ)).
+Proposition 9.4. The set ETC(T , Σ) is non-empty if and only if Ω3 (Λ) ∼
+                                                                       = σ−1 Λ1
+in Mod(Λe ). Moreover, in that case it is a singleton.
+Proof. By Theorem 8.9, ETC(T , Σ) is non-empty if and only if ETS(T , Σ) is.
+Therefore, the first part of the statement follows from the previous corollary and
+Propositions 5.7 and 6.5.
+   By those previous results, in order to prove the second part, we must check
+that HH3,−1 (Λ, Λ(σ))× / Aut(Λ(σ)) is a singleton. Let Z(Λ) denote the center of
+Λ. There is a group morphism g : HH0,0 (Λ, Λ(σ))× = HH0,0 (Λ, Λ)× = Z(Λ)× →
+Aut(Λ(σ)) sending x ∈ Z(Λ)× to the automorphism g(x) : Λ(σ) → Λ(σ) defined on
+36                                FERNANDO MURO
+
+
+each degree n ∈ Z by right multiplication by xn . This morphism is obviously injec-
+tive, so we can regard HH0,0 (Λ, Λ(σ))× as a subgroup of Aut(Λ(σ)). Since any g(x)
+is the identity in degree 0, the right action of HH0,0 (Λ, Λ(σ))× on HH3,−1 (Λ, Λ(σ))×
+is given by the comparison morphism HH0,0 (Λ, Λ(σ))×  HH0,0 (Λ, Λ(σ))× , which
+is surjective by Proposition 5.6, and left multiplication by the inverse. The quotient
+                        HH3,−1 (Λ, Λ(σ))× /HH0,0 (Λ, Λ(σ))×
+of the ‘left multiplication by the inverse’ action is a singleton since, given x, y ∈
+HH3,−1 (Λ, Λ(σ))× , xy −1 ∈ HH0,0 (Λ, Λ(σ))× . Therefore, the quotient by the larger
+group HH3,−1 (Λ, Λ(σ))× / Aut(Λ(σ)) is also a singleton.                            
+Definition 9.5. We say that T has an enhanced triangulated structure if (T , Σ)
+does for some automorphism Σ : T → T .
+   Recall from [11, Proposition 3.8] that the Picard group Pic(Λ) of invertible Λ-
+bimodules is isomorphic to the outer automorphism group Out(Λ) via Out(Λ) →
+Pic(Λ) : [σ] 7→ [σ Λ1 ]. Moreover, Pic(Λ) is also the group of natural isomorphism
+classes of self-equivalences of Mod(Λ), and [σ] corresponds to the restriction of
+scalars (σ −1 )∗ : Mod(Λ) → Mod(Λ) along σ −1 : Λ → Λ, which is naturally iso-
+morphic to − ⊗Λ σ Λ1 . The advantage of the equivalence (σ −1 )∗ is that it is an
+automorphism.
+Corollary 9.6. The finite category T ≃ proj(Λ) has an enhanced triangulated
+structure if and only if Ω3 (Λ) is isomorphic in Mod(Λe ) to an invertible Λ-bimodule.
+Up to natural isomorphism, the possible suspension functors are the restrictions
+of scalars σ ∗ : proj(Λ) → proj(Λ), where σ runs over a set of representatives of
+elements in Out(Λ) such that Ω3 (Λ) ∼    = σ−1 Λ1 in Mod(Λe ). Once the suspension
+functor Σ is fixed, ETC(T , Σ) is a singleton.
+Corollary 9.7. If Λ is separable, then T ≃ proj(Λ) has an enhanced triangulated
+structure. Up to natural isomorphism, the possible suspension functors are the
+restrictions of scalars σ ∗ : proj(Λ) → proj(Λ), where σ runs over a set of represen-
+tatives of elements in Out(Λ). Once the suspension functor Σ is fixed, ETC(T , Σ)
+is a singleton.
+  The case analyzed in this corollary is particularly simple, Λ is semisimple, T ≃
+Dc (Λ(σ)), and all exact triangles split here.
+  Recall that the algebra Λ is connected if it cannot be decomposed as a product
+Λ∼
+ = Λ1 × Λ2 , with Λi a non-trivial algebra, i = 1, 2.
+Proposition 9.8. Suppose Λ is connected and not separable. Given any Λ-bimodule
+M , denote by Ω(M ) the syzygy obtained ascovercover the kernel of a projective
+cover,
+                               Ω(M ) ,→ P  M.
+Then, T = proj(Λ) has an enhanced triangulated structure if and only if Ω3 (Λ)
+is an invertible Λ-bimodule. In that case, the suspension functor is necessarily
+Σ = − ⊗Λ Ω3 (Λ)−1 , where Ω3 (Λ)−1 is an inverse of Ω3 (Λ) in Pic(Λ). Moreover,
+ETC(T , Σ) is a singleton.
+Proof. The Λ-bimodule Λ is indecomposable, since Λ is connected as an algebra,
+hence Ω3 (Λ) too, and also any invertible Λ-bimodule σ Λ1 . Moreover, σ Λ1 cannot
+be projective. Otherwise, it would be a direct summand of Λ ⊗ Λ, and then Λ
+                  ENHANCED FINITE TRIANGULATED CATEGORIES                         37
+
+
+would be a direct summand of σ−1 Λ ⊗ Λ ∼     = Λ ⊗ Λ, hence separable. The third
+syzygy Ω3 (Λ) is not projective either since that would also imply that Λ would be
+a projective bimodule.
+   Two Λ-bimodules M and N are isomorphic in Mod(Λe ) if and only if there
+are projective Λ-bimodules P and Q such that M ⊕ P ∼        = N ⊕ Q in Mod(Λe ).
+Hence, M = Ω (Λ) is isomorphic to some N = σ Λ1 in Mod(Λe ) if and only if
+                3
+
+they are isomorphic in Mod(Λe ), because each of them is the only non-projective
+indecomposable factor on each side of an isomorphism M ⊕ P ∼    = N ⊕ Q as above.
+Now, this proposition follows from Corollary 9.6.                               
+
+                                     n
+   Recall that the Nakayama algebra Nm is the quotient of the path algebra of the
+oriented cycle of length m ≥ 1
+                                            αm
+                                       m         1
+                              αm−1                        α1
+
+
+                         m−1                                   2
+                       αm−2                                    α2
+
+                         m−2                                   3
+
+
+
+
+by the two-sided ideal generated by the paths of length n + 1, n ≥ 1. This basic and
+self-injective algebra (hence Frobenius) has dimension m(n + 1) over the ground
+field k and it is connected but not separable, see [23, §3] and [17, §3].
+                                                     n
+Proposition 9.9. If k is algebraically closed, Λ = Nm  , m divides n, and n > 1,
+       3
+then Ω (Λ) is not stably isomorphic to an invertible Λ-bimodule, hence proj(Λ)
+cannot be endowed with a(n enhanced) triangulated category structure.
+
+Proof. In this proof we compute syzygies by using projective covers. By [23, §3],
+Ω2 (Λ) = σ Λ1 for some automorphism σ of Λ. Since Λ is connected and not sepa-
+rable, if Ω3 (Λ) were stably isomorphic to an invertible Λ-bimodule then it would
+actually be isomorphic to it, by the same argument as in the proof of Proposition
+9.8 above. Recall from [11, Proposition 3.8] that any invertible Λ-bimodule is of
+the form µ Λ1 for some automorphism µ. If that happened, the minimal projective
+resolution of Λ as a bimodule would produce a short exact sequence of bimodules
+
+                                 µ Λ1 ,→ P  σ Λ1
+
+with projective middle term. If we twisted by σ −1 from the left we would obtain
+another short exact sequence of bimodules with projective middle term
+
+                              σ −1 µ Λ1 ,→ σ −1 P1  Λ,
+
+hence Ω(Λ) = σ−1 µ Λ1 . We know that dimk σ−1 P1 = dimk P = m(n + 1)2 , see [23,
+§3], and dimk σ−1 µ Λ1 = dimk Λ = m(n + 1), so this can only happen if n = 1.
+   The final conclusion follows from (1) in our main theorem in the enhanced case
+and from [22, Theorem 1.2] in the non-enhanced case.                           
+38                                     FERNANDO MURO
+
+                     1
+  For n = 1, Λ = Nm    satisfies Ω(Λ) = σ Λ1 for some automorphism σ of Λ, see the
+proof of [17, 4.2]. Hence Ω3 (Λ) = σ3 Λ1 , so in this case the Nakayama algebra Λ
+does satisfy the assumptions of Corollary 9.6.
+
+
+                                         References
+ [1] Claire Amiot, On the structure of triangulated categories with finitely many indecomposables,
+     Bull. Soc. Math. France 135 (2007), no. 3, 435–474. MR 2430189
+ [2] Maurice Auslander, Representation Theory of Artin Algebras II, Communications in Algebra
+     1 (1974), no. 4, 269–310 (en).
+ [3] Maurice Auslander and Idun Reiten, On a theorem of E. Green on the dual of the transpose,
+     Representations of finite-dimensional algebras (Tsukuba, 1990), CMS Conf. Proc., vol. 11,
+     Amer. Math. Soc., Providence, RI, 1991, pp. 53–65. MR 1143845
+ [4] David Benson, Henning Krause, and Stefan Schwede, Realizability of modules over Tate
+     cohomology, Trans. Amer. Math. Soc. 356 (2004), no. 9, 3621–3668. MR 2055748
+ [5] Petter Andreas Bergh and David A. Jorgensen, Tate-Hochschild homology and cohomology
+     of Frobenius algebras, J. Noncommut. Geom. 7 (2013), no. 4, 907–937. MR 3148613
+ [6] Jerzy Bialkowski, Deformed preprojective algebras of Dynkin type E6 , Comm. Algebra 47
+     (2019), no. 4, 1568–1577.
+ [7] Jerzy Bialkowski, Karin Erdmann, and Andrzej Skowroński, Deformed preprojective alge-
+     bras of generalized Dynkin type, Trans. Amer. Math. Soc. 359 (2007), no. 6, 2625–2650.
+     MR 2286048
+ [8]         , Deformed preprojective algebras of generalized Dynkin type Ln : classification and
+     symmetricity, J. Algebra 345 (2011), 150–170. MR 2842059
+ [9] Jerzy Bialkowski and Andrzej Skowroński, Nonstandard additively finite triangulated cate-
+     gories of Calabi-Yau dimension one in characteristic 3, Algebra Discrete Math. (2007), no. 3,
+     27–37. MR 2421775
+[10] Marta Blaszkiewicz and Andrzej Skowroński, On self-injective algebras of finite representa-
+     tion type, Colloq. Math. 127 (2012), no. 1, 111–126. MR 2945780
+[11] Michael L. Bolla, Isomorphisms between endomorphism rings of progenerators, J. Algebra
+     87 (1984), no. 1, 261–281. MR 736779
+[12] A. I. Bondal and M. M. Kapranov, Enhanced triangulated categories, Mat. USSR Sb. 70
+     (1991), no. 1, 93–107.
+[13] A. K. Bousfield and D. M. Kan, Homotopy limits, completions and localizations, Lecture
+     Notes in Mathematics, Vol. 304, Springer-Verlag, Berlin-New York, 1972. MR 0365573
+[14] Alberto Canonaco and Paolo Stellari, Uniqueness of dg enhancements for the derived cate-
+     gory of a Grothendieck category, J. Eur. Math. Soc. (JEMS) 20 (2018), no. 11, 2607–2641.
+     MR 3861804
+[15] Justin Chen, Surjections of unit groups and semi-inverses, J. Commut. Algebra (2019),
+     https://projecteuclid.org/euclid.jca/1545015624.
+[16] W. G. Dwyer and D. M. Kan, A classification theorem for diagrams of simplicial sets, Topol-
+     ogy 23 (1984), no. 2, 139–155.
+[17] Karin Erdmann and Thorsten Holm, Twisted bimodules and Hochschild cohomology for self-
+     injective algebras of class An , Forum Math. 11 (1999), no. 2, 177–201. MR 1680594
+[18] Karin Erdmann and Andrzej Skowroński, Periodic algebras, Trends in representation theory
+     of algebras and related topics, EMS Ser. Congr. Rep., Eur. Math. Soc., Zürich, 2008, pp. 201–
+     251. MR 2484727
+[19] Ching-Hwa Eu and Travis Schedler, Calabi-Yau Frobenius algebras, J. Algebra 321 (2009),
+     no. 3, 774–815. MR 2488552
+[20] Jens Franke, Uniqueness theorems for certain triangulated categories possessing an Adams
+     spectral sequence, K-theory Preprint Archives 139 (1996).
+[21] Peter Freyd, Stable homotopy, Proc. Conf. Categorical Algebra (La Jolla, Calif., 1965),
+     Springer, New York, 1966, pp. 121–172. MR 0211399
+[22] Norihiro Hanihara, Auslander Correspondence for Triangulated Categories, arXiv:1805.07585
+     [math] (2018).
+[23] Thorsten Holm, Hochschild cohomology of Brauer tree algebras, Comm. Algebra 26 (1998),
+     no. 11, 3625–3646. MR 1647106
+                      ENHANCED FINITE TRIANGULATED CATEGORIES                                      39
+
+
+[24] T. V. Kadeishvili, On the theory of homology of fiber spaces, Uspekhi Mat. Nauk 35 (1980),
+     no. 3(213), 183–188, International Topology Conference (Moscow State Univ., Moscow, 1979).
+[25] T. V. Kadeishvili, The algebraic structure in the homology of an A(∞)-algebra, Soob-
+     shcheniya Akademii Nauk Gruzinskoı̆ SSR 108 (1982), no. 2, 249–252 (1983), MR 720689
+[26] Hiroshige Kajiura, On A∞ -enhancements for triangulated categories, J. Pure Appl. Algebra
+     217 (2013), no. 8, 1476–1503. MR 3030547
+[27] Bernhard Keller, Introduction to A∞ -infinity algebras and modules, Homology, Homotopy
+     Appl. 3 (2001), no. 1, 1–35.
+[28]         , A remark on a theorem by Claire Amiot, C. R. Math. Acad. Sci. Paris 356 (2018),
+     no. 10, 984–986 (en).
+[29] Henning Krause, Report on locally finite triangulated categories, J. K-Theory 9 (2012), no. 3,
+     421–458. MR 2955969
+[30] T. Y. Lam, Lectures on modules and rings, Graduate Texts in Mathematics, vol. 189,
+     Springer-Verlag, New York, 1999. MR 1653294
+[31] Kenji Lefèvre-Hasegawa, Sur les A∞ -catégories, Ph.D. thesis, Université Paris 7, 2003.
+[32] Valery A. Lunts and Dmitri O. Orlov, Uniqueness of enhancement for triangulated categories,
+     J. Amer. Math. Soc. 23 (2010), no. 3, 853–908. MR 2629991
+[33] Barry Mitchell, Rings with several objects, Advances in Math. 8 (1972), 1–161. MR 0294454
+[34] Fernando Muro, On the functoriality of cohomology of categories, J. Pure Appl. Algebra 204
+     (2006), no. 3, 455–472. MR 2185612
+[35]         , Moduli spaces of algebras over nonsymmetric operads, Algebr. Geom. Topol. 14
+     (2014), no. 3, 1489–1539. MR 3190602
+[36]         , Cylinders for non-symmetric DG-operads via homological perturbation theory, J.
+     Pure Appl. Algebra 220 (2016), no. 9, 3248–3281. MR 3486300
+[37]         , Homotopy units in A-infinity algebras, Trans. Amer. Math. Soc. 368 (2016), no. 3,
+     2145–2184. MR 3449236
+[38]         , The first obstructions to enhancing a triangulated category, Math. Z. (2019),
+     https://doi.org/10.1007/s00209-019-02438-y.
+[39]         , Enhanced A∞ -obstruction theory, J. Homotopy Relat. Struct. 15 (2020), no. 1,
+     61–112 (en).
+[40] Fernando Muro and Constanze Roitzheim, Homotopy theory of bicomplexes, J. Pure Appl.
+     Algebra 223 (2019), no. 5, 1913–1939. MR 3906533
+[41] Irakli Patchkoria, On exotic equivalences and a theorem of Franke, Bulletin of the London
+     Mathematical Society 49 (2017), no. 6, 1085–1099 (en).
+[42] Piotr Pstrągowski, Chromatic homotopy is algebraic when p > n2 + n + 1, arXiv:1810.12250
+     [math] (2018).
+[43] Dieter Puppe, On the formal structure of stable homotopy theory, Colloquium on Algebraic
+     Topology, Matematisk Institut, Aarhus Universitet, Aarhus, 1962, pp. 65–71.
+[44] Christine Riedtmann, Algebren, Darstellungsköcher, überlagerungen und zurück, Comment.
+     Math. Helv. 55 (1980), no. 2, 199–224. MR 576602
+[45]         , Representation-finite self-injective algebras of class An , Representation theory, II
+     (Proc. Second Internat. Conf., Carleton Univ., Ottawa, Ont., 1979), Lecture Notes in Math.,
+     vol. 832, Springer, Berlin, 1980, pp. 449–520. MR 607169
+[46]         , Representation-finite self-injective algebras of class Dn , Compositio Math. 49 (1983),
+     no. 2, 231–282. MR 704393
+[47] Alice Rizzardo and Michel Van den Bergh, A note on non-unique enhancements, Proc. Amer.
+     Math. Soc. 147 (2019), no. 2, 451–453. MR 3894882
+[48] Marco Schlichting, A note on K-theory and triangulated categories, Invent. Math. 150 (2002),
+     no. 1, 111–116. MR 1930883
+[49] Stefan Schwede, The stable homotopy category has a unique model at the prime 2, Adv.
+     Math. 164 (2001), no. 1, 24–40. MR 1870511
+[50]         , The stable homotopy category is rigid, Ann. of Math. (2) 166 (2007), no. 3, 837–863.
+     MR 2373374
+[51] Stefan Schwede and Brooke Shipley, Algebras and modules in monoidal model categories,
+     Proc. London Math. Soc. (3) 80 (2000), no. 2, 491–511. MR 1734325
+[52]         , A uniqueness theorem for stable homotopy theory, Math. Z. 239 (2002), no. 4, 803–
+     828. MR 1902062
+40                                      FERNANDO MURO
+
+
+[53] Andrzej Skowroński, Selfinjective algebras: finite and tame type, Trends in representation
+     theory of algebras and related topics, Contemp. Math., vol. 406, Amer. Math. Soc., Provi-
+     dence, RI, 2006, pp. 169–238. MR 2258046
+[54] Andrzej Skowroński and Kunio Yamagata, Frobenius algebras. I, EMS Textbooks in Mathe-
+     matics, European Mathematical Society (EMS), Zürich, 2011. MR 2894798
+[55] Ross Street, Homotopy classification of filtered complexes, Ph.D. thesis, University of Sydney,
+     1969.
+[56] Mariano Suarez-Alvarez, The Hilton-Heckmann argument for the anti-commutativity of cup
+     products, Proc. Amer. Math. Soc. 132 (2004), no. 8, 2241–2246. MR 2052399
+[57] Gonçalo Tabuada, Invariants additifs de DG-catégories, Int. Math. Res. Not. (2005), no. 53,
+     3309–3339. MR 2196100
+[58]        , Une structure de catégorie de modèles de Quillen sur la catégorie des dg-catégories,
+     C. R. Math. Acad. Sci. Paris 340 (2005), no. 1, 15–19. MR 2112034
+[59]        , Addendum à Invariants Additifs de dg-Catégories, Int. Math. Res. Not. (2006), Art.
+     ID 75853, 3. MR 2276352
+[60]        , Corrections à Invariants Additifs de DG-catégories, Int. Math. Res. Not. IMRN
+     (2007), no. 24, Art. ID rnm149, 17. MR 2377018
+[61] Bertrand Toën and Gabriele Vezzosi, Homotopical algebraic geometry. II. Geometric stacks
+     and applications, Mem. Amer. Math. Soc. 193 (2008), no. 902, x+224. MR 2394633
+[62] Jie Xiao and Bin Zhu, Locally finite triangulated categories, J. Algebra 290 (2005), no. 2,
+     473–490. MR 2153264
+[63] Yuji Yoshino, Cohen-Macaulay modules over Cohen-Macaulay rings, London Mathemati-
+     cal Society Lecture Note Series, vol. 146, Cambridge University Press, Cambridge, 1990.
+     MR 1079937
+
+  Universidad de Sevilla, Facultad de Matemáticas, Departamento de Álgebra, Avda.
+Reina Mercedes s/n, 41012 Sevilla, Spain
+  E-mail address: fmuro@us.es
+  URL: https://personal.us.es/fmuro
+

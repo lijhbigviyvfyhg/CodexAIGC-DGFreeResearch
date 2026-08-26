@@ -1,0 +1,1457 @@
+                                             Contemporary Mathematics
+arXiv:math/0510508v3 [math.RT] 12 Feb 2006
+
+
+
+
+                                                    A-infinity algebras, modules and functor categories
+
+                                                                                   Bernhard Keller
+
+                                                      Abstract. In this survey, we first present basic facts on A-infinity algebras
+                                                      and modules including their use in describing triangulated categories. Then
+                                                      we describe the Quillen model approach to A-infinity structures following
+                                                      K. Lefèvre’s thesis. Finally, starting from an idea of V. Lyubashenko’s, which
+                                                      is being fully developped in [4], we give a conceptual construction of A-infinity
+                                                      functor categories using a suitable closed monoidal category of cocategories.
+                                                      In particular, this yields a natural construction of the bialgebra structure on
+                                                      the bar construction of the Hochschild complex of an associative algebra.
+
+
+
+
+                                                                                   1. Introduction
+                                                   A-infinity spaces and A-infinity algebras were invented at the beginning of the
+                                             sixties by Stasheff [39]. In the seventies and the eighties, they were developped
+                                             further by Smirnov [38], Kadeishvili [19], Prouté [33], Huebschmann [16], [17],
+                                             . . . especially with a view towards applications in topology. At the beginning of
+                                             the nineties, the relevance of A-infinity structures in geometry and physics became
+                                             apparent through the work of Getzler-Jones [13], Stasheff [40], Fukaya [10], Kont-
+                                             sevich [22], . . . , and later Kontsevich-Soibelman [25], Seidel [37], . . . . We refer to
+                                             [20], [21] for a more detailed introduction with numerous references. The present
+                                             survey consists of three parts:
+                                                 1. In sections 1–3, we will define A∞ -algebras and examine their basic prop-
+                                                    erties. Then we will define A∞ -modules, the derived category and conclude
+                                                    with the description of triangulated categories via A∞ -algebras.
+                                                 2. In section 4, we will present the interpretation of A∞ -algebras (resp. A∞ -
+                                                    modules) as the fibrant objects in the model category of certain differential
+                                                    graded coalgebras (resp. comodules) following Lefèvre [26].
+                                                 3. In section 5, starting from an idea of V. Lyubashenko’s [28] we will give
+                                                    a conceptual construction of A∞ -functor categories and use it to construct
+                                                    the canonical bialgebra structure on the cobar construction of the Hochschild
+                                                    complex of an associative algebra.
+
+
+                                                  1991 Mathematics Subject Classification. 18E30, 16D90, 18G40, 18G10, 55U35.
+                                                  Key words and phrases. A-infinity structure, strong homotopy algebra, Quillen model cate-
+                                             gory, triangulated category.
+
+                                                                                                                         c 0000 (copyright holder)
+
+                                                                                             1
+2                                 BERNHARD KELLER
+
+
+Acknowledgments. The first two parts of this survey are based on lectures given
+by the author at the Workshop on Derived Categories, Quivers and Strings (Ed-
+inburgh, August 2004) and at the Conference on Topology (Canberra, July 2003).
+The author is grateful to the organizers of both events and in particular to Alastair
+King and Amnon Neeman for their interest and encouragment. He thanks Vladimir
+Lyubashenko for stimulating discussions on the third part and Pedro Nicolás and
+Oleksandr Manzyuk for carefully reading the manuscript, pointing out and correct-
+ing errors in previous versions of section 5.1. He is grateful to the organizers of the
+ICRA XIII for including this material in the proceedings of the workshop.
+
+
+                              2. A-infinity algebras
+     2.1. Notations. We will follow Fukaya’s sign and degree conventions. For
+this, we need to introduce some notation:
+     Let k be a field. If V is a graded vector space, i. e.
+                                         M
+                                     V =     Vp,
+                                          p∈Z
+
+we denote by SV or V [1] the graded space with (SV )p = V p+1 for all p ∈ Z. We
+call SV the suspension or the shift of V .
+     If f : V → V ′ and g : W → W ′ are homogeneous maps between graded spaces,
+their tensor product
+                             f ⊗ g : V ⊗ W → V ′ ⊗ W′
+is defined by
+                       (f ⊗ g)(v ⊗ w) = (−1)|g| |v| f (v) ⊗ g(w)
+for all homogeneous elements v ∈ V and w ∈ W .
+     If V and V ′ are complexes, i. e. endowed with differentials d homogeneous of
+degree 1 and square 0, we put dSV = −dV and, for a homogeneous map f : V → V ′ ,
+
+                           d(f ) = dV ′ ◦ f − (−1)|f | f ◦ dV .
+
+Thus, f is a morphism of complexes iff d(f ) = 0 and two morphisms of complexes
+f and f ′ are homotopic iff there is a morphism of graded spaces h such that f ′ =
+f +d(h). We will use that homotopic morphisms induce the same map in homology.
+
+   2.2. A-infinity algebras. An A∞ -algebra is a graded space A endowed with
+maps
+                                  bn : (SA)⊗n → SA
+defined for n ≥ 1, homogeneous of degree 1 and such that, for all n ≥ 1, we have
+                        X
+(2.1)                        bi+1+l ◦ (1⊗i ⊗ bj ⊗ 1⊗l ) = 0
+                        i+j+l=n
+
+as maps from (SA)⊗p to SA. Here, the symbol 1 denotes the identity map of SA.
+We visualize bn either as a planar tree with n leaves and one root or as a halfdisk
+whose upper arc is divided into segments, each of which symbolizes an ‘input’, and
+whose base segment symbolizes the ‘output’ of the operation.
+           A-INFINITY ALGEBRAS, MODULES AND FUNCTOR CATEGORIES                        3
+
+
+          a_3                                                a_3
+    a_2                                                a_2
+
+ a_1                                                 a_1
+
+                      b_n                                            b_n
+
+Using this last representation, the defining identity (2.1) is depicted as follows:
+
+
+                                 a_3
+
+
+                          a_2
+          X
+                ±                              b_j                         = 0.
+                    a_1
+
+
+                                               b_(i+1+l)
+
+Let us analyze the defining identity for small values of n: For n = 1, it states that
+b21 = 0, so that (SA, b1 ) is a complex. We also make A into a complex by endowing
+it with the shifted differential
+                                           m1 = −b1 .
+For n = 2, the defining identity becomes
+
+                                b1 b2 + b2 (b1 ⊗ 1 + 1 ⊗ b1 ) = 0.
+
+Note that b1 ⊗ 1 + 1 ⊗ b1 is the differential of SA ⊗ SA so that we obtain d(b2 ) = 0,
+which means that b2 : SA ⊗ SA → SA is a morphism of complexes.
+    For n = 3, the identity (2.1) becomes
+
+    b2 (b2 ⊗ 1 + 1 ⊗ b2 ) + b1 b3 + b3 (b1 ⊗ 1 ⊗ 1 + 1 ⊗ b1 ⊗ 1 + 1 ⊗ 1 ⊗ b1 ) = 0.
+
+Here the second summand is d(b3 ) whereas the first is, up to a sign, the associator
+for the binary operation b2 . If we define m2 : A ⊗ A → A by
+
+                                  m2 (x, y) = (−1)|x|b2 (x, y),
+
+then we obtain that m2 is associative up to a homotopy given by b3 .
+    For each n > 3, the identity (2.1) states that the maps b2 , . . . , bn−1 satisfy a
+certain quadratic identity up to a homotopy given by bn . In this sense, an A∞ -
+algebra is an algebra associative up to a given system of higher homotopies.
+    It is a direct consequence of the definition, that if bn vanishes for each n ≥ 3,
+then (A, m1 , m2 ) is a differential graded (=dg) algebra, i. e. m2 is associative and
+m1 a differential compatible with m2 through the (graded) Leibniz rule. Conversely,
+each dg algebra gives rise to an A∞ -algebra with vanishing bn , n ≥ 3.
+    In particular, each ordinary associative algebra can be viewed as an A∞ -algebra
+concentrated in degree 0, and conversely.
+4                                 BERNHARD KELLER
+
+
+    2.3. Examples via deformations. Following an idea of Penkava-Schwarz
+[32], let us exhibit a large class of easily constructed but non trivial examples of
+A∞ -algebras. Let B be an ordinary algebra and N ≥ 1 an integer. Let ε be an
+indeterminate of degree 2 − N . We first endow the graded space A = B[ε]/(ε2 )
+with the trivial A∞ -structure given by the map b2 induced by the multiplication of
+B and the maps bn = 0 for all n 6= 2. Now let
+                                     c : B ⊗N → B
+be any linear map. Define deformed multiplications
+                                 
+                                   bn       n 6= N
+                           b′n =
+                                   bN + εc n = N.
+Then it is easy to see that A endowed with the b′n is an A∞ -algebra iff c is a
+Hochschild cocycle for B.
+    2.4. Weak A-infinity algebras. A weak A∞ -algebra is a graded space A
+endowed with maps b0 : k → SA and bn , n ≥ 0, such that the identity 2.1 holds
+for all n ≥ 0. The preceding example then naturally extends to the case where
+N = 0, where we start from a Hochschild 0-cocycle, i. e. a central element c of B.
+In general, in a weak A∞ -algebra, we have
+                            b21 = −b2 (b0 ⊗ 1 + 1 ⊗ b0 ) 6= 0
+so that the homology with respect to b1 is no longer defined and the above remarks
+no longer apply. Little is known about weak A∞ -algebras in general, but they do
+appear in nature as deformations.
+    2.5. Morphisms and quasi-isomorphisms. A morphism of A∞ -algebras
+f : A → B is given by maps
+                            fn : (SA)⊗n → SB , n ≥ 1 ,
+homogeneous of degree 0 such that, for all n ≥ 1, we have
+         X                                    X
+               fi+1+l ◦ (1⊗i ⊗ bj ⊗ 1⊗l ) =          bs ◦ (fi1 ⊗ · · · ⊗ fis ).
+         i+j+l=n                                  i1 +···is =n
+
+By looking at this equation for n = 1 and n = 2 we see that f1 then induces a
+morphism of complexes from (A, m1 ) to (B, m1 ) which is compatible with m2 up
+to an homotopy given by f2 . In particular, f1 induces an algebra morphism
+                                    H ∗ A → H ∗ B.
+By definition, f is an A∞ -quasi-isomorphism if f1 is a quasi-isomorphism (i. e.
+induces an isomorphism in homology).
+    The composition f ◦ g of two morphisms is given by
+                                   X
+                     (f ◦ g)n =          fs ◦ (gi1 ⊗ · · · gis ).
+                                  i1 +···+is =n
+
+The identical morphism of SA is given by f1 = 1 and fn = 0 for all n ≥ 2.
+    It is easy to see that we do obtain a category. It contains the category of dg
+algebras and their morphisms as a non-full subcategory.
+    Proposition 2.1. (cf. section 4.8) For each A∞ -algebra A, there is a universal
+A∞ -algebra morphism ϕ : A → U (A) to a dg algebra U (A). Moreover, ϕ is an A∞ -
+quasi-isomorphism.
+           A-INFINITY ALGEBRAS, MODULES AND FUNCTOR CATEGORIES                           5
+
+
+    The universal property means that for each dg algebra B, each A∞ -morphism
+f : A → B factors as f = g ◦ ϕ for a unique morphism of dg algebras g : U (A) → B.
+The proposition tells us that, up to A∞ -quasi-isomorphism, A∞ -algebras are quite
+similar to dg algebras. However, in other respects, they are radically different from
+dg algebras, as the following proposition shows.
+    Proposition 2.2. Let A be an A∞ -algebra, V a complex and f1 : A → V a
+quasi-isomorphism of complexes. Then V admits a structure of A∞ -algebra such
+that f1 extends to an A∞ -quasi-isomorphism f : A → V .
+     The analogous statement for dg algebras and their morphisms is of course
+completely wrong. For our complex V , we can take in particular the graded space
+H ∗ V with the zero differential (since we work over a field, the canonical surjection
+from the cycles to the homology of V splits and we obtain f1 by composing a right
+inverse with the inclusion of the cycles). Then we obtain the first part of the
+    Theorem 2.3. If A is an A∞ -algebra, then H ∗ A admits an A∞ -algebra struc-
+ture such that
+   (1) b1 = 0 and b2 is induced from bA2 , and
+   (2) there is an A∞ -quasi-isomorphism A → H ∗ A inducing the identity in ho-
+       mology.
+Moreover, this structure is unique up to (non unique) A∞ -isomorphism.
+    Note that uniqueness up to A∞ -quasi-isomorphism is trivial. The point is that
+here we can omit ‘quasi’. An A∞ -algebra is minimal if b1 = 0. The minimal model
+of an A∞ -algebra A is the space H ∗ A endowed with ‘the’ structure provided by the
+theorem. This structure can be computed as follows [24]: Choose
+                                                         p
+                                                                /
+                                        h        8Ao                H ∗A
+                                                            i
+
+such that p and i are morphisms of complexes of degree 0 and h is a homogeneous
+map of degree −1 such that
+                             pi = 1 , ip = 1 + d(h) , h2 = 0.
+Then the nth multiplication of the minimal model is constructed as
+                                        X
+                                 bmin
+                                  n   =    bn T
+                                                        T
+
+where T ranges over the planar rooted trees T with n leaves and bTn is given by
+composing the tree-shaped diagram obtained by labelling each leaf by i, each branch
+point with m branches by bm , each internal edge by h and the root by p.
+
+                         i    i i                 i     i                          i
+                                             i                                 i
+                         b_3                      h b_2                  i         b_2
+                                                        i
+                                    h             b_2                          h
+                                             h
+                                                                             b_2
+                                            b_2
+                                                                     h
+                                                       b_3 p
+6                                 BERNHARD KELLER
+
+
+     2.6. Yoneda algebras. Let B be a unital associative algebra, M a (right)
+B-module and P → M a projective resolution. Let A = HomB (P, P ) be the
+differential graded endomorphism algebra of P (its nth component consists of the
+morphisms of graded objects of degree n and its differential is the supercommutator
+with the differential of P ). Then A is in particular an A∞ -algebra and thus has a
+minimal model. Now the homology H ∗ A is isomorphic, as an algebra for m2 , to
+the Yoneda algebra
+                                        Ext∗B (M, M ).
+Thus we obtain higher multiplications on the Yoneda algebra. The simplest case
+where these are non-trivial is that of the algebra B given by the quiver
+                                   γ            β         α
+                              1           /2        /3         /4
+
+with the relation αβγ = 0 and the module M equal to the sum of the four simple
+B-modules. Then the Yoneda algebra is given by the quiver
+                                               e
+
+                              {   c            b         a
+                             1o          2o         3o         4 ,
+where the arrows a, b, c are of degree 1, the arrow e is of degree 2, we have m2 (c, b) =
+0, m2 (b, a) = 0 and b3 (c, b, a) = e.
+     Another example is given by the algebras B = k[x]/(xn ), where n is an integer
+≥ 3, and the simple B-module M = k. In this case, the underlying graded algebra
+of the Yoneda algebra is isomorphic to k[u, v]/(v 2 ), where u is of degree 2 and v
+of degree 1. Note that this is independent of n. In contrast, the A∞ -structure
+depends on n: it is given by the operations bl which vanish for l 6= 2, n such that
+b2 is given by the Yoneda multiplication m2 and bn is the unique k[u]-multilinear
+map which vanishes if one of the arguments is in k[u] and satisfies
+                                      bn (v, . . . , v) = u.
+This example was treated by D. Madsen [29]. More generally, J. Chuang and
+A. King have computed the A∞ -structure on Ext∗B (M, M ) for the sum M of the
+simple modules over an arbitrary monomial algebra B, cf. [7]. Other examples have
+been computed by Lu-Palmieri-Wu-Zhang [27].
+
+     2.7. On the meaning of the higher multiplications. This section should
+be skipped on a first reading. Suppose that A is a minimal A∞ -algebra. Endow
+H ∗ (A) with the associative product obtained from b2 . Then b3 yields a 3-cocycle
+homogeneous of degree −1 for the natural grading on H ∗ A and thus an element in
+Hochschild cohomology
+                              γ ∈ HH 3,−1 (H ∗ A, H ∗ A).
+This class determines the Massey products in H ∗ (A), cf. for example [30]. It also
+controls the realizability (up to direct factors) of graded H ∗ A-modules M as the
+homology H ∗ Mf of an A-module M   f, cf. [3].
+    One can also interpret the ‘higher’ operations bn . To simplify the exposition, let
+us change the setting slightly: Let B be a small k-linear abelian category and con-
+sider its bounded derived category Db (B). Thanks to the shift functor, it becomes
+            A-INFINITY ALGEBRAS, MODULES AND FUNCTOR CATEGORIES                        7
+
+
+a graded category with morphism spaces
+                                    M
+                     Hom• (L, M ) =    HomDb (B) (L, M [n]).
+                                        n∈Z
+
+This category can be completed into a minimal A∞ -category in much the same way
+that a Yoneda algebra can be completed into a minimal A∞ -algebra. In particular,
+the operation b3 determines an element in the Hochschild cohomology
+                             γ ∈ HH 3,−1 (Db (B), Db (B))
+of the graded category Db (B) (defined as in [31]). One can show that this element
+determines the triangulated structure of the k-linear category Db (B). But in fact,
+it determines more, namely it allows one to reconstruct the k-linear category
+                                   Db (fun(· → ·, B))
+from Db (B), where · → · denotes the k-category with 2 objects and one non trivial
+morphism and fun the functor category. For this, one notes that γ corresponds to
+Db (fun(· → ·, B)) considered as an extension of fun(· → ·, Db (B)) by the bimodule
+(in the sense of [31])
+                           (L → M ) 7→ HomDb (B) (L, M [1]).
+In a similar manner, for n ≥ 1, the operations b2 , . . . , bn+2 allow one to reconstruct
+                                 Db (fun((· → ·)n , B))
+from Db (B).
+     2.8. Units. A strict unit for an A∞ -algebra A is an element 1 ∈ A0 which is a
+unit for m2 and such that, for n 6= 2, the map bn takes the value 0 as soon as one of
+its arguments equals 1. Unfortunately, strict unitality is not preserved by A∞ -quasi-
+isomorphisms. A homological unit for A is a unit for the associative algebra H ∗ A
+with the multiplication induced by m2 . Homological unitality is clearly preserved
+under A∞ -quasi-isomorphism but is not easy to handle in practical computations.
+Fortunately, it turns out that the two notions are not very different:
+    Proposition 2.4 ([26, 3.2.1]). Each (resp. minimal) homologically unital A∞ -
+algebra is A∞ -quasi-isomorphic (resp. A∞ -isomorphic) to a strictly unital A∞ -
+algebra.
+
+                               3. A-infinity modules
+    Let A be a homologically unital A∞ -algebra. An A∞ -module is a graded space
+M with maps
+                        bn : SM ⊗ (SA)⊗n−1 → SM , n ≥ 1 ,
+homogeneous of degree 1 such that the identity 2.1 holds for all n ≥ 1 (where we
+have to interpret bn as bA      M
+                          n or bn according to the type of its arguments) and that
+the induced action
+                                H ∗M ⊗ H ∗A → H ∗M
+is unital. For example, the A∞ -algebra A can be viewed as a module over itself:
+the free module of rank one. The notions of morphism and quasi-isomorphism of
+A∞ -modules are defined in the natural way. The derived category D∞ A is defined
+as the localization of the category of A∞ -modules (with degree 0 morphisms) with
+respect to the class of quasi-isomorphisms. Thus, its objects are all A∞ -modules
+8                                BERNHARD KELLER
+
+
+and its morphisms are obtained from morphisms of A∞ -modules by formally in-
+verting all quasi-isomorphisms. It turns out that the derived category is naturally
+a triangulated category. The perfect derived category per A is defined as the closure
+of the free A-module of rank one under shifts in both directions, extensions and
+passage to direct factors.
+     When A is an ordinary unital associative algebra, we have a natural functor
+from the category of complexes over the category Mod A of (right) A-modules to
+the category of A∞ -modules. This functor is faithful but neither full nor essentially
+surjective. Nevertheless, it induces an equivalence
+                                 D(Mod A) → D∞ A.
+Under this equivalence, the perfect derived category corresponds to the full sub-
+category of complexes quasi-isomorphic to bounded complexes of finitely generated
+projective A-modules.
+    Let B be another homologically unital A∞ -algebra. An A∞ -bimodule is given
+by a graded space X with maps
+                 bi,j : (SA)⊗i ⊗ SX ⊗ (SB)⊗j → SX , i + j ≥ 0 ,
+satisfying the identity 2.1 for all i, j ≥ 0 and such that H ∗ X becomes a unital
+H ∗ A-H ∗ B-bimodule. For such a bimodule, one can define the tensor product
+                                                M∞
+                 ∞
+               ? ⊗A X : D∞ A → D∞ B , M 7→         M ⊗ (SA)⊗i ⊗ X
+                                                 i=0
+(we only indicate the underlying graded space). The A∞ -algebras A and B are
+derived equivalent if there is an A∞ -bimodule X such that the associated tensor
+product is an equivalence.
+    This generalizes the now classical notion of derived equivalence for ordinary
+algebras: If A and B are ordinary algebras, then, by J. Rickard’s theorem [35],
+they are derived equivalent iff B admits a tilting complex (e. g. a tilting module)
+with endomorphism ring A.
+    Let us call algebraic a triangulated category which is the homotopy category
+associated with a stable k-linear Quillen model category, cf. section 4.1 and [15]
+(recall that k is the ground field). The class of algebraic triangulated categories
+contains all homotopy categories of complexes over k-linear categories and is stable
+under passage to triangulated subcategories and Verdier localizations. Thus, it
+contains all triangulated categories ‘of algebraic origin’, e. g. derived categories of
+categories of coherent sheaves.
+    Recall that an additive category has split idempotents if every idempotent en-
+domorphism admits a kernel (and thus gives rise to a direct sum decomposition).
+By a generator of a triangulated category T , we mean an object G whose closure
+under shifts in both directions, extensions and passage to direct factors equals T .
+    Theorem 3.1 ([26, 7.6]). Let T be a (k-linear) algebraic triangulated category
+with split idempotents and a generator G. Then there is a structure of A∞ -algebra
+on                                M
+                             A=       HomT (G, G[n])
+                                   n∈Z
+such that m1 = 0, m2 is given by composition and that the functor
+                                            M
+                 T → Grmod(A, m2 ) , U 7→      HomT (G, U [n])
+                                               n∈Z
+            A-INFINITY ALGEBRAS, MODULES AND FUNCTOR CATEGORIES                         9
+
+
+lifts to a triangle equivalence
+                                         T → per(A).
+    Here Grmod denotes the category of graded right modules. For example, sup-
+pose that T is the bounded derived category of the category of coherent sheaves on
+                Ln Then, as Beilinson has shown [5] by ‘resolving the diagonal’,
+projective n-space.
+the object G = i=0 O(−i) generates T . Moreover, the algebra A is concentrated
+in degree 0 and of finite dimension and finite global dimension. Then we obtain
+equivalences
+                       Db (coh Pn ) →
+                                    ∼
+                                      per(A) ←
+                                             ∼
+                                               Db (mod A) ,
+where mod A denotes the category of finite-dimensional A-modules.
+    Beautiful theorems on the existence of generators in triangulated categories of
+geometric origin are due to Bondal-Van den Bergh [6] and to Rouquier [36].
+
+                          4. The bar-cobar equivalence
+    In this section, we present the interpretation of A∞ -algebras as the fibrant
+objects in the model category of certain differential graded coalgebras following
+[26]. For the reader’s convenience we first recall the notion of model category.
+     4.1. Reminder on model categories. Model categories were invented by
+D. Quillen [34]. A good modern introduction can be found in [8]. A model category
+is a category C endowed with three classes of morphisms
+      - the class W whose elements are called weak equivalences and denoted by
+        arrows with tilde →,
+                           ∼
+
+
+      - the class F ib whose elements are called fibrations and denoted by feathered
+        arrows /       / ,
+      - the class Cof whose elements are called cofibrations and denoted by double-
+        headed arrows         // .
+Each of these classes is supposed to be stable under compositions and to contain
+the identities. Moreover, the classes are supposed to satisfy the following axioms
+ MC1 The category C admits all finite limits and colimits (in particular, it admits
+        an initial object ∅ and a terminal object ∗).
+ MC2 The class W is saturated, i. e. if two among f , g, and f g belong to W so
+        does the third.
+ MC3 The three classes W, F ib and Cof are stable under retracts in the category
+        of morphisms of C.
+ MC4 In each commutative square of solid arrows of the following two types
+
+                                    ?/          
+                                                        /?
+                             i e              p   j       e q
+                                                        
+                                     /                    /
+         the dotted arrow exists so as to make the two triangles commutative.
+ MC5 Each morphism f factors as f = pi, where p is a fibration and i a cofibration
+         and a weak equivalence. It also factors as f = qj, where q is a fibration and
+         a weak equivalence and j a cofibration.
+Note that these axioms are selfdual. In the situation of MC4, one says that p has the
+right lifting property with respect to i and i the left lifting propery with respect to p.
+It is not hard to see that if C is a model category, then the class F ib is determined
+by the class of trivial cofibrations W ∩ Cof and the class Cof is determined by the
+10                               BERNHARD KELLER
+
+
+class of trivial fibrations W ∩ Fib. In fact, F ib consists of the morphisms with
+the right lifting property for all trivial cofibrations and Cof of the morphisms with
+the left lifting property with respect to all trivial fibrations. A model category
+is left proper if any pushout of a weak equivalence along a cofibration is a weak
+equivalence.
+     As an example, consider the category C = C + (Mod B) of left bounded complexes
+                        . . . → 0 → . . . → X p → X p+1 → . . .
+of right modules over a ring B. We define W to be the class of quasi-isomorphisms,
+Cof to be the class of morphisms i : X → Y such that each in , n ∈ Z, is injective
+and F ib to be the class of morphisms p : X → Y such that each morphism pn ,
+n ∈ Z, is surjective and has an injective kernel. It is not hard to show, cf. [15], that
+C is a model category. Note that in C the initial and the terminal object coincide
+with the complex of zero modules, that the morphism 0 → X is always a cofibration
+and that the morphism X → 0 is a fibration iff all components X n , n ∈ Z, are
+injective. Therefore, in this example, the first half of axiom MC5 corresponds to
+the existence of injective resolutions for complexes
+                                  X                     / 0.
+                                     ? ?            ? ?
+                                                       
+                                         ??        
+                                           ?
+                                        e ??     
+                                              
+                                              I
+     In an arbitrary model category C, an object X is fibrant if the morphism X → ∗
+is a fibration; an object Y is cofibrant if the morphism ∅ → Y is a cofibration.
+     Thus, in the above example, all complexes X are cofibrant and a complex Y is
+fibrant iff it has injective components.
+     For an arbitrary model category C, the homotopy category Ho(C) is defined as
+the localization C[W −1 ] of the category C with respect to the class W. Thus, it
+has the same objects as C and its morphisms are obtained from the morphisms of
+C by formally inverting all elements of W. In the above example, the homotopy
+category equals the left bounded derived category D+ (Mod B).
+    Theorem 4.1. Let C be a model category and Ccf the full subcategory formed
+by the objects X which are both fibrant and cofibrant. Then, for X, Y ∈ Ccf , the
+canonical map
+                           HomC (X, Y ) → HomHo(C) (X, Y )
+is surjective.
+    The proof of the theorem can be found in [8], for example. With the notations
+of the theorem, define two morphisms f, g from X to Y to be homotopic if their
+images in the homotopy category coincide. Is is then clear that the canonical functor
+                               Ccf /homotopy → Ho(C)
+is an equivalence.
+     In our example, a complex X belongs to Ccf iff it has injective components.
+Two morphisms f, g between such complexes are then homotopic in the sense of the
+model category iff they are homotopic in the classical sense, i. e. there is a B-linear
+morphism r : X → Y homogeneous of degree −1 such that
+                                f − g = d ◦ r + r ◦ d.
+            A-INFINITY ALGEBRAS, MODULES AND FUNCTOR CATEGORIES                    11
+
+
+Finally, the above equivalence specializes to the classical equivalence
+                        C + (Inj B)/homotopy →
+                                             ∼
+                                               D+ (Mod B) ,
+where Inj B denotes the full subcategory of injective B-modules.
+     In a model category C, an object I is minimal if it is fibrant and cofibrant and
+for all endomorphisms f of I in C, we have
+               f is invertible in C ⇔ f becomes invertible in Ho(C).
+A minimal model for X ∈ C is an isomorphism
+                                           X→
+                                            ∼
+                                              I
+of Ho(C) such that I is minimal.
+    In our example, assume that X = M is a B-module, i. e. a complex concen-
+trated in degree 0. Suppose that we have an injective resolution
+                              0 → M → I0 → I1 → . . . .
+Such a resolution gives rise to an isomorphism M →∼
+                                                     I in the derived category, i. e.
+Ho(C). This is a minimal model for M iff the above resolution is a minimal injective
+resolution.
+
+    4.2. Algebras. Let k be a field. Let Alg be the category of augmented dg
+algebras, i. e. unital associative dg algebras A endowed with a morphism
+                                       ε:A→k
+of unital dg algebras. In Alg, define W to be the class of quasi-isomorphisms and
+F ib to be the class of surjective morphisms. Let Cof be the class of morphisms i
+such that in each commutative square of solid arrows in Alg
+
+                                              ?/
+                                       i                e
+                                                   
+                                               /
+there is a dotted arrow which makes the two triangles commutative. Note that the
+algebra k is both the initial and the terminal object of Alg.
+   Theorem 4.2 (Hinich [14]). The category Alg endowed with the above classes
+W, F ib and Cof is a model category. All its objects are fibrant.
+    Below (in Theorem 4.3), we will give a description of the cofibrant objects of
+Alg. We will see that if an object of Alg is cofibrant, then its underlying graded
+algebra is free. However, one can show that this condition is not sufficient. One
+can also show that not all objects A ∈ Alg admit minimal models.
+
+    4.3. Coalgebras and the bar/cobar constructions. Let Cog′ be the cate-
+gory of augmented dg coalgebras. Thus, an object of Cog′ is a complex C endowed
+with a coassociative comultiplication
+                                   ∆:C →C ⊗C
+for which d is a coderivation, i. e.
+                            ∆ ◦ d = (d ⊗ 1 + 1 ⊗ d) ◦ ∆ ,
+12                                   BERNHARD KELLER
+
+
+such that ∆ admits a counit η : C → k and a (co-)augmentation ε : k → C, i. e.
+a counital coalgebra morphism such that ηε = 1k . For example, if V is a complex,
+then we let T c (V ) be the tensor coalgebra on V : Its underlying complex is
+                                       M
+                                           V ⊗n
+                                               n≥0
+
+and its comultiplication ‘separates tensors’:
+                                         n
+                                         X
+                 ∆(v1 , . . . , vn ) =         (v1 , . . . , vi ) ⊗ (vi+1 , . . . , vn ) ,
+                                         i=0
+
+where (v1 , . . . , vn ) stands for v1 ⊗ . . . ⊗ vn and the empty parentheses () are to be
+interpreted as 1. Then T c (V ) is endowed with a canonical projection
+                                           T c (V ) → V
+dual to the inclusion V → T (V ) of V into the tensor algebra, but in the category
+Cog′ , the coalgebra T c (V ) does not have the universal property dual to that of the
+tensor algebra: it is not cofree on V . To resolve this technical problem is one of the
+motivations for replacing Cog′ by a smaller category, namely that of cocomplete
+augmented dg coalgebras. A coalgebra C ∈ Cog′ is cocomplete if it is the union of
+the kernels of the maps
+                            C → C ⊗n → (C/k)⊗n , n ≥ 2 ,
+which are the compositions of the canonical projection with the iterated comul-
+tiplications. Define Cog to be the full subcategory of Cog′ whose objects are the
+cocomplete coalgebras C ∈ Cog′ . Then it is not hard to show that T c (V ) is cocom-
+plete and that it is cofree on V in the category Cog.
+     For a dg coalgebra C and a dg algebra A, consider the complex
+                                          Hom• k (C, A)
+whose nth component is the space of homogeneous k-linear maps f : C → A of
+degree n and whose differential maps f to
+                                     d ◦ f − (−1)n f ◦ d.
+This complex becomes a dg algebra for the convolution defined by
+                                  f ∗ g = µ ◦ (f ⊗ g) ◦ ∆.
+Define a homogeneous k-linear map τ : C → A to be a twisting cochain if it is
+homogeneous of degree 1 and satisfies
+                           d(τ ) + τ ∗ τ = 0 and ε ◦ τ ◦ ε = 0.
+Let Tw(C, A) be the set of twisting cochains. Then it is not hard to show that for
+a given A ∈ Alg, the functor
+                               Cog → Sets , C 7→ Tw(C, A)
+is representable. The bar construction BA is by definition a representative. It is
+endowed with the universal twisting cochain τ0 which corresponds to the identity
+of BA under the bijection
+                            Tw(BA, A) = HomCog (BA, BA).
+           A-INFINITY ALGEBRAS, MODULES AND FUNCTOR CATEGORIES                       13
+
+
+One checks that we have BA = T c (SA) endowed with a differential which takes
+into account the differential of A and its multiplication. The universal twisting
+cochain is the canonical projection BA → A.
+    Dually, one shows that for a coalgebra C, the functor
+                            Alg → Sets , A 7→ Tw(C, A)
+is corepresentable. The cobar construction Ω(C) is a corepresentative. One has
+ΩC = T (S −1 C) and the differential of ΩC takes into account the differential of C
+and the comultiplication. The universal twisting cochain is the canonical inclusion
+C → ΩC.
+     It is clear from these constructions that for A ∈ Alg and C ∈ Cog, we have
+                HomAlg (Ω(C), A) = Tw(C, A) = HomCog (C, B(A))
+so that Ω is left adjoint to B. If A is an ordinary augmented algebra (concentrated
+in degree 0) and C an ordinary augmented coalgebra, one checks that
+                                                        ∗
+                H∗ (BA) = TorA             ∗
+                             ∗ (k, k) and H (ΩC) = CotorC (k, k).
+
+In Cog, we define W to be the class of morphisms f : C → D such that Ω(f ) is a
+quasi-isomorphism; we define Cof to be the class of injective morphisms and F ib to
+be the class of morphisms p such that in each commutative square of solid arrows
+in Cog
+                                           /?
+                                    
+                                     e             p
+                                              
+                                             /
+there is a dotted arrow which makes the two triangles commutative.
+    Theorem 4.3 (Lefèvre [26, 1.3]).    a) The category Cog endowed with the
+      above classes W, Cof and F ib is a model category. The functors B and Ω
+      induce quasi-inverse equivalences
+                                Ho(Alg) →
+                                        ∼
+                                          Ho(Cog).
+      Moreover, B preserves fibrations and trivial fibrations and Ω preserves cofi-
+      brations and trivial cofibrations.
+   b) All objects of Alg are fibrant. An object of Alg is cofibrant iff it is a retract
+      of ΩC for some C in Cog. All objects of Cog are cofibrant. An object is
+      fibrant iff its underlying graded coalgebra is a tensor coalgebra.
+   c) Two morphisms f, g : A → A′ between fibrant-cofibrant objects of Alg are
+      homotopic iff there is a k-linear map h : A → A′ homogeneous of degree −1
+      such that
+     ε ◦ h = 0 and h ◦ mA = mA′ ◦ (f ⊗ h + h ⊗ g) and f − g = d ◦ h + h ◦ d.
+       The dual statement holds for morphisms between fibrant-cofibrant objects of
+       Cog.
+     Notice that Alg and Cog behave similarly in many respects but that the de-
+scriptions of their fibrant-cofibrant objects are quite different. Each cofibrant dg
+algebra has a free underlying graded algebra (since retracts of free algebras are
+free). Below, in section 4.5, we give an example of a non cofibrant object of Alg
+whose underlying graded algebra is free. Hinich [14] describes the cofibrations of
+Alg as ‘transfinite cell attachments’.
+14                                   BERNHARD KELLER
+
+
+    4.4. The link with A∞ -algebras and minimal models. An augmented
+A∞ -algebra is a strictly unital A∞ -algebra endowed with a strict unit-preserving
+morphism ε : A → k. Such an algebra decomposes as A = k ⊕ A and the functor
+A 7→ A yields an equivalence between the category of augmented A∞ -algebras and
+the category of non unital A∞ -algebras.
+    For a coalgebra C ∈ Cog and an augmented A∞ -algebra A, the complex
+Hom• k (C, A) becomes an augmented A∞ -algebra for the convolution operations
+                                                                       (n)
+                    bn (f1 , . . . , fn ) = bA
+                                             n ◦ (f1 ⊗ · · · ⊗ fn ) ◦ ∆    ,
+where ∆(n) is the iterate of ∆ taking values in C ⊗n . Define Tw∞ (C, A) to be the
+set of solutions τ of the ‘Maurer-Cartan equation’
+                               X
+                                   bn (τ, . . . , τ ) = 0 ,
+                                    n≥1
+
+cf. [20]. Note that the sum yields a well-defined map C → A thanks to the fact
+that C is cocomplete. Then the functor
+                             Cog → Sets , C → Tw∞ (C, A)
+is representable and we denote by B∞ A a representative. It is not hard to check
+that B∞ A is T c (SA) endowed with the unique coderivation whose composition
+with the projection BA → SA has the components
+                               bn : (SA)⊗n → SA , n ≥ 1.
+In fact, if V is a graded vector space, then there is a bijection between A∞ -structures
+on V and coalgebra differentials on T SV . Moreover, if A and A′ are A∞ -algebras,
+then the A∞ -morphisms f : A → A′ are in canonical bijection with the morphisms
+B∞ A → B∞ A′ of augmented dg coalgebras.
+     Theorem 4.4 ([26, 1.3]).     a) An object of Cog is fibrant-cofibrant iff it is
+        isomorphic to B∞ A for some A∞ -algebra A.
+     b) Each object C of Cog admits a minimal model and, if A is an A∞ -algebra
+        and Amin its minimal model, then B∞ (Amin ) is the minimal model of B∞ A.
+     It is not hard to see that an A∞ -quasi-isomorphism f : A → A′ between A∞ -
+algebras yields a weak equivalence B∞ A → B∞ A′ . Since both of these coalgebras
+are fibrant-cofibrant, such a weak equivalence has an inverse up to homotopy. This
+yields that f has an inverse up to A∞ -homotopy. The theorem also yields a good
+interpretation of the notion of minimality for A∞ -algebras. The following square
+summarizes the situation. We denote the category of augmented A∞ -algebras by
+Alg∞ .
+                                              / Alg∞
+                                Alg
+                                 O     not full
+
+                                Ω     B                     e B∞
+                                                            
+                                 Cog o                     Cogcf
+                                          fully faithful
+
+If we pass to the homotopy categories (where homotopy means localization for
+Alg and Cog and passage to quotient categories for Alg∞ and Cogcf ), then all the
+arrows of the diagram become equivalences. Thus we obtain four descriptions of the
+localization of the category of dg algebras with respect to all quasi-isomorphisms.
+            A-INFINITY ALGEBRAS, MODULES AND FUNCTOR CATEGORIES                       15
+
+
+In particular, A∞ -algebras do not yield ‘new homotopy types’ of algebras but a
+new description of the existing types.
+
+     4.5. A non cofibrant dg algebra. Here is an example of a dg algebra A ∈
+Alg which is free as a graded algebra but not cofibrant: Take A = T V , where V = k
+is concentrated in degree 1. Endow A with the unique differential whose restriction
+to V ⊂ T V is
+                            V =k→
+                                ∼
+                                  k ⊗ k = V ⊗2 ⊂ T V.
+Then clearly A is quasi-isomorphic to its subalgebra k, which is fibrant-cofibrant.
+If A was fibrant-cofibrant as well, then the inclusion k → T V should admit a left
+inverse up to homotopy in the sense of c) in theorem 4.3. But there are no non-
+zero maps h : A → k of degree −1 such that ε ◦ h = 0. Therefore, A cannot be
+fibrant-cofibrant. Note that A is the cobar construction on a non cocomplete dg
+coalgebra.
+
+    4.6. Modules and comodules. Let A be an augmented dg algebra and C a
+cocomplete augmented dg coalgebra. Let τ : C → A be a twisting cochain. For a
+dg right A-module L, we endow the C-comodule L ⊗ C with the differential defined
+by
+           d = dL ⊗ 1C + 1L ⊗ dC + (µ ⊗ 1C )(1L ⊗ τ ⊗ 1C )(1L ⊗ ∆) ,
+where ∆ : C → C ⊗ C is the comultiplication of C and µ : L ⊗ A → L the
+multiplication of L. We write L ⊗τ C for the resulting dg C-comodule. Similarly,
+if M is a dg right C-comodule, we define a differential on M ⊗ A by
+         d = dM ⊗ 1A + 1M ⊗ dA + (1M ⊗ µA )(1M ⊗ τ ⊗ 1A )(δM ⊗ 1A ).
+We denote the resulting dg A-module by M ⊗τ A.
+    Let us denote by Mod A the category of right dg A-modules and by Comc C
+the category of dg C-comodules M which are cocomplete, i. e. M is the union of
+the kernels of the maps induced by iterated comultiplications
+                                             ⊗n
+                               M →M ⊗C            , n ≥ 2.
+Then the pair
+
+                                         O A
+                                        Mod
+                                     ?⊗τ A   ?⊗τ C
+                                          
+                                       Comc C
+is a pair of adjoint functors (cf. Lemme 2.2.1.2 of [26]). From now on, we suppose
+that τ is acyclic, i. e. that the following equivalent (cf. Proposition 2.2.4.1 of [26])
+conditions hold
+    (i) The adjunction morphism M ⊗τ C ⊗τ A → M is a quasi-isomorphism for
+        each dg A-module M .
+   (ii) The adjunction morphism A ⊗τ C ⊗τ A → A is a quasi-isomorphism.
+  (iii) The morphism BC → A induced by τ is a quasi-isomorphism.
+  (iv) The morphism C → ΩA induced by τ is a weak equivalence.
+16                              BERNHARD KELLER
+
+
+    If follows from [14] that the category Mod A admits a unique structure of model
+category whose weak equivalences are the quasi-isomorphisms and whose fibrations
+are the surjective morphisms. We write D(A) for the localization of Mod A with
+respect to the class of quasi-isomorphisms.
+     Theorem 4.5 (Théorème 2.2.2.2 of [26]).       a) The category Comc C admits
+        a unique structure of model category whose weak equivalences are the mor-
+        phisms f such that f ⊗τ A is a quasi-isomorphism and whose cofibrations
+        are the injetive morphisms. We write D(C) for the localization of Comc C
+        with respect to the class of weak equivalences.
+     b) The functors ? ⊗τ C and ? ⊗τ A induce quasi-inverse equivalences
+                                  D(A) →
+                                       ∼
+                                         D(C).
+    4.7. Example: Koszul algebras. Let V be a vector space and R ⊂ V ⊗ V
+a subspace such that the algebra A = T V /(R) is Koszul [2], i. e. the A-module k
+admits a minimal projective resolution P → k in the category of graded A-modules
+such that Pi is generated in degree i for all i ≥ 0. Let C be the subspace of the
+tensor coalgebra T c(V ) whose nth component is k for n = 0, V for n = 1 and
+                                \
+                                     V ⊗p ⊗ R ⊗ V ⊗q
+                             p+2+q=n
+
+for n ≥ 2. Then clearly C is a subcoalgebra. We endow C with the grading such
+that V is in degree −1 and with the vanishing differential. We consider A as a dg
+algebra concentrated in degree 0. We let τ : A → C be given by the composition
+                                   C→V →A
+of the inclusion with the projection. Clearly, τ is a twisting cochain. Then the
+complex
+                                   A ⊗τ C ⊗τ A
+is the Koszul resolution of the bimodule A. Thus, the twisting cochain τ is acyclic
+and we obtain an equivalence of categories
+                              ? ⊗τ C : D(A) → D(C)
+which takes A to k (weakly equivalent to A ⊗τ C) and k to C. An analogous
+equivalence can be constructed between suitable (Adams-) graded versions of the
+categories D(A) and D(C). We refer to [9] for related developments.
+   4.8. Link with A∞ -modules. Let A be an augmented A∞ -algebra. Let
+C = B∞ A. The adjunction morphism
+                          B∞ A = C → BΩC = B∞ (ΩC)
+corresponds to a canonical A∞ -morphism A → ΩB∞ A, which is a quasi-isomorphism
+and which is universal among the A∞ -morphisms from A to a dg algebra (Lemme
+2.3.4.3 of [26]). Let us put U (A) = ΩB∞ A. Thus we have a canonical acyclic
+twisting cochain τ : B∞ (A) → U (A). By theorem 4.5, we have an equivalence
+                              D(U (A)) →
+                                       ∼
+                                         D(B∞ (A)).
+Both of these categories can be regarded as the (unbounded) derived category of
+the A∞ -algebra A. The link with A∞ -modules is the following: Let Mod∞ A be
+the category of A∞ -modules over A which are strictly unital (i. e. bM
+                                                                     n , n ≥ 2,
+vanishes as soon as one of the arguments is 1) and whose morphisms are strictly
+            A-INFINITY ALGEBRAS, MODULES AND FUNCTOR CATEGORIES                       17
+
+
+unital (i. e. fn , n ≥ 2, vanishes as soon as one of the arguments is 1). This category
+is isomorphic to the category of all A∞ -modules with all A∞ -morphisms over the
+reduction A. By restriction along the A∞ -morphism A → U (A), each dg module
+over U (A) yields an A∞ -module in Mod∞ A. However, the resulting functor
+                                Mod U (A) → Mod∞ A
+is not full (its image only contains strict morphisms).
+    Let M be in Mod∞ A. The datum of its strictly unital A∞ -module structure
+over A is equivalent to the datum of an arbitrary A∞ -module structure over A.
+This in turn is equivalent to giving a comodule differential on the induced comodule
+M ⊗ B∞ A. We write B∞ M for the induced comodule endowed with the differential
+corresponding to a given A∞ -module structure on M . Thus we obtain a functor
+                      Mod∞ A → Comc B∞ (A) , M → B∞ M.
+It is not hard to see that this functor is in fact fully faithful. We define two
+morphisms of Mod∞ A to be homotopic if they become homotopic in Comc B∞ (A).
+   Proposition 4.6.        a) The functor M 7→ B∞ M induces an equivalence
+      onto the full subcategory (Comc B∞ A)cf of fibrant-cofibrant objects of Comc B∞ (A).
+   b) The functor M 7→ B∞ M induces an equivalence
+                           (Mod∞ A)/homotopy →
+                                             ∼
+                                               D(C).
+     Proof. a) In Proposition 2.4.1.3 of [26], it is shown that B∞ M is fibrant (and
+cofibrant) in Comc B∞ A and that each fibrant object is a direct factor of an object
+M ⊗τ B∞ A for some U (A)-module M . It remains to be shown that such a direct
+factor is of the form B∞ M ′ for some M ′ ∈ Mod∞ A. Put C = B∞ A. We will use
+that a morphism g : V ⊗ C → W ⊗ C of induced C-comodules is invertible iff it
+induces an invertible morphism in the spaces of primitive elements
+                                             1V ⊗∆−1V ⊗1V ⊗η
+          V = (V ⊗ C)[1] = ker( V ⊗ C                            / V ⊗ C ⊗ C ).
+
+If f is an idempotent endomorphism of M ⊗τ C, it induces an idempotent endo-
+morphism of graded vector spaces in M = (M ⊗τ C)[1] . Let M = M ′ ⊕ M ′′ be
+the corresponding decomposition in the category of graded vector spaces. Then we
+have M ⊗ C = (M ′ ⊗ C) ⊕ (M ′′ ⊗ C) as C-comodules and in the corresponding
+decomposition
+                                              
+                                      f11 f12
+                               f=
+                                      f21 f22
+the diagonal entries are invertible. It follows that the image I of f is isomorphic to
+M ′ ⊗ C as a C-comodule. The differential of M ⊗τ C yields a comodule differential
+on I →∼
+        M ′ ⊗ C and thus an A∞ -module structure on M ′ . We have I →       ∼
+                                                                              B∞ M√  ′
+                                                                                       .
+Point b) is proved in Lemme 2.4.2.3 of [26].
+
+    To sum up, we have the following diagram
+                                    not full             / Mod∞ A
+                     Mod U (A) 
+                         O
+                    ?⊗τ U(A)   ?⊗τ B∞ A                      e B∞
+                                      fully faithful
+                                                              
+                      Comc B∞ (A) o                     (Comc B∞ A)cf
+18                               BERNHARD KELLER
+
+
+All functors induce equivalences in the localizations (for the two categories on the
+left) respectively the quotients by the homotopy relations (for the two categories
+on the right).
+
+    4.9. The derived category of a non augmented A∞ -algebra. Let A be
+a (non augmented) A∞ -algebra. Let A+ = A ⊕ k be the augmented A∞ -algebra
+obtained by adjoining k. The augmentation A+ → k yields a functor
+                                Mod∞ A+ → Mod∞ k
+which passes to the derived categories, cf. section 4.1.1 of [26]. By definition, the
+(unbounded) derived category D∞ (A) is the kernel of the functor
+                                 D∞ (A+ ) → D∞ (k).
+One can show that a strictly unital A∞ -module M over A+ is in the kernel iff B∞ M
+is acyclic (Remarque 4.1.3.5 of [26]).
+     Now suppose that A is homologically unital, i. e. H ∗ (A) endowed with the
+multiplication induced by m2 is unital. Then M belongs to the kernel iff M is
+homologically unital, i. e. H ∗ (M ) is a unital H ∗ (A)-module, cf. Lemme 4.1.3.7 of
+[26]. Moreover, in this case D∞ (A) is a compactly generated triangulated category
+and has the free A-module of rank one as a compact generator. Indeed, A+ is
+quasi-isomorphic to U (A+ ) and one checks that if B = k ⊕ B is an augmented
+dg algebra with homologically unital augmentation ideal B, then B is a compact
+generator for the kernel of D(B) → D(k).
+
+          5. A conceptual construction of A∞ -functor categories
+    The notion of A∞ -algebra naturally generalizes to that of A∞ -category. It
+has been known for some time, cf. [23], that for two A∞ -categories A, B, there is
+a natural A∞ -category Fun∞ (A, B) and for three A∞ -categories, a natural ‘A∞ -
+bifunctor’
+                     Fun∞ (B, C) × Fun∞ (A, B) → Fun∞ (A, C).
+One can use this composition bifunctor to give a natural construction for the bial-
+gebra structure of [1], [12] on the bar construction BC of the Hochschild complex
+C = C(A, A) of an algebra A, cf. section 5.7.
+     The A∞ -category Fun∞ (A, B) was constructed in [26] using twists of A∞ -
+structures. Here, we further develop an idea of V. Lyubashenko’s [28] and inter-
+pret Fun∞ (A, B) as an internal Hom-object in a tensor category, namely the cat-
+egory of cocomplete augmented dg cocategories. In their work [4], Yu. Bespalov,
+V. Lyubashenko and O. Manzyuk are developing a comprehensive theory based on
+this interpretation. The main difference with V. Lyubashenko’s original approach
+in [28] is that he only considered the tensor subcategory generated by all cofree
+cocategories. The construction of Fun∞ given in [4] agrees with the one below.
+
+    5.1. Augmented k-quivers. Let k be a commutative ring. A k-quiver V
+consists of a set of objects obj(V ) and of k-modules V (x, y), for all objects x, y of
+V . We call the elements of V (x, y) the morphisms from x to y in V . A morphism
+of k-quivers F : V → W consists of a map F : obj(V ) → obj(W ) and of maps
+                           Fx,y : V (x, y) → W (F x, F y) ,
+           A-INFINITY ALGEBRAS, MODULES AND FUNCTOR CATEGORIES                      19
+
+
+for all objects x, y of V . For each set S, we have the discrete k-quiver kS with
+obj(kS) = S, (kS)(x, x) = k1x and (kS)(x, y) = 0 for all objects x 6= y of kS. An
+augmented k-quiver is a k-quiver V endowed with morphisms
+                                            η     ε
+                               k obj(V ) → V → k obj(V )
+whose composition is the identity of k obj(V ). A morphism of augmented k-quivers
+is a morphism of the underlying quivers compatible with the morphisms η and ε.
+The tensor product of two augmented k-quivers V and W is the naturally augmented
+k-quiver V ⊗ W whose set of objects is obj(V ) × obj(W ) and such that
+                  (V ⊗ W ) ((x, x′ ), (y, y ′ )) = V (x, y) ⊗ W (x′ , y ′ ).
+The unit augmented k-quiver E has one object ∗ and E(∗, ∗) = k. It is endowed with
+the identity morphisms η and ε. Clearly, we have natural isomorphisms E ⊗ V →    ∼
+
+
+V ← V ⊗ E for each augmented k-quiver V . For two augmented k-quivers V ,
+   ∼
+
+
+W , we define Homq (V, W ) to be the k-quiver whose objects are the morphisms of
+augmented k-quivers f : V → W and such that for two morphisms of augmented
+k-quivers f and g, the k-module Homq (V, W )(f, g) is formed by the families (ϕx,y )
+of
+                          Y
+                                Homk (V (x, y), W (f x, gy))
+                         x,y∈obj(V )
+
+such that, for f 6= g, we have εf x,gy ϕx,y = 0 for all x, y of V , and for f = g, the
+map ϕx,y takes the kernel of εx,y to the kernel of εf x,f y and the scalar
+                                εf x,f x ◦ ϕx,x ◦ ηx,x (1x )
+is independent of x ∈ obj(V ). We endow Homq (V, W ) with the morphism ε which
+takes a family (ϕx,y ) to this scalar and with the morphism η which takes 1f to the
+family
+                                       ϕx,y : v 7→ f (v).
+Clearly we obtain an augmented k-quiver Homq (V, W ). For example, we have
+Homq (E, W ) →  ∼
+                  W.
+     A graded k-quiver (resp. a differential graded k-quiver) is a k-quiver V such
+that V (x, y) is a Z-graded k-module (resp. a cochain complex of k-modules) for
+all objects x, y of of V . One defines the tensor product and the functor Homq for
+graded and differential graded augmented k-quivers analogously.
+   Lemma 5.1. The category of augmented k-quivers is monoidal with unit object
+E and Homq is an internal Hom-functor, i.e. we have a functorial bijection
+                     Hom(U ⊗ V, W ) →
+                                    ∼
+                                      Hom(U, Homq (V, W ))
+for all augmented k-quivers U, V, W . The same assertions hold for the categories
+of graded and that of differential graded augmented k-quivers.
+    Proof. We define a map
+                   Φ : Hom(U ⊗ V, W ) →
+                                      ∼
+                                        Hom(U, Homq (V, W )).
+Let F : U ⊗ V → W be a morphism of augmented k-quivers. We define
+                                ΦF : U → Homq (V, W )
+as follows: For an object u of U , we define (ΦF )(u) to be the morphism of k-quivers
+V → W which sends an object v of V to F (u, v) and a morphism β : v1 → v2 of
+20                                  BERNHARD KELLER
+
+
+V to F (ηu ⊗ β), where we write ηu for ηu,u . Then (ΦF )(u) is compatible with the
+unit and the augmentation since F (ηu ⊗ ηv ) = ηF (u,v) and
+                  εF (u,v) F (ηu ⊗ β) = (εu ⊗ εv )(ηu ⊗ β) = εv (β) ,
+where we write εu instead of εu,u . Now let u1 , u2 be objects of U and α : u1 → u2 a
+morphism. We define a morphism (ΦF )(α) : (ΦF )(u1 ) → (ΦF )(u2 ) of Homq (V, W )
+by sending a morphism β : v1 → v2 of V to F (α ⊗ β) : F (u1 , v1 ) → F (u2 , v2 ). We
+have
+                  εF (u1 ,v1 ),F (u2 ,v2 ) (F (α ⊗ β)) = εu1 ,u2 (α)εv1 ,v2 (β)
+since F is compatible with the augmentation. This shows that (ΦF )(α) lies indeed
+in Homq (V, W ).
+    We define a map Ψ : Hom(U, Homq (V, W )) → Hom(U ⊗ V, W ). Let G be a
+morphism of augmented quivers from U to Homq (V, W ). We define ΨG as follows:
+For objects u of U and v of V , we put (ΨG)(u, v) = (Gu)(v). For a morphism
+α ⊗ β : (u1 , v1 ) → (u2 , v2 ) of U ⊗ V , we define
+                                (ΨG)(α ⊗ β) = (Gα)(β).
+Let us check that ΨG is a morphism of augmented k-quivers. We have
+                              (ΨG)(ηu ⊗ ηv ) = (Gηu )(ηv ).
+Since G : U → Homq (V, W ) respects η, the morphism Gηu equals ηGu and this is
+given by β 7→ (Gu)(β). Since Gu respects η, we have (Gu)(ηv ) = η(Gu)(v) . Finally,
+we do obtain
+                                (ΨG)(ηu ⊗ ηv ) = η(Gu)(v) .
+Now, for morphisms α : u1 → u2 and β : v1 → v2 , we compute
+             ε((ΨG)(α ⊗ β)) = ε((Gα)(β))
+                                 = ε((Gα)(ηε(β))) = ε((Gα)(η(1)))ε(β) ,
+where the second last equality holds since Gα vanishes on the kernel of ε and we have
+omitted the subscripts for better readability. Note that the scalar ε((Gα)(η(1)))
+is the image of Gα under the augmentation of Homq (V, W ). Since G respects the
+augmentation, this scalar equals ε(α). So we have
+                      ε((ΨG)(α ⊗ β)) = ε(Gα)ε(β) = ε(α)ε(β).
+Thus ΨG respects the augmentation. We have shown that the maps Φ and Ψ are
+                                                                        √
+well-defined. Clearly they are inverse to each other.
+    For an augmented k-quiver V , we denote by V the reduction of V , i.e. the
+k-quiver with the same objects, and with
+                               
+                                 V (x, y)          if x 6= y
+                    V (x, y) =
+                                 V (x, x)/ im ηx,x if x = y.
+The reduction functor is an equivalence from the category of augmented k-quivers
+to that of k-quivers but this equivalence is not monoidal for the naive tensor product
+of k-quivers.
+     The augmented k-quivers with one object form a full monoidal subcategory
+of the category of augmented k-quivers but this subcategory does not admit an
+internal Hom-functor.
+             A-INFINITY ALGEBRAS, MODULES AND FUNCTOR CATEGORIES                               21
+
+
+   5.2. Augmented cocomplete cocategories. A cocategory is a k-quiver C
+endowed with k-linear maps
+                                   M
+                     ∆ : C(x, y) →   C(z, y) ⊗ C(x, z)
+                                             z∈obj(C)
+
+for all objects x, y of C such that the natural coassociativity condition holds. It
+is cocomplete if each f ∈ C(x, y) lies in the kernel of a sufficiently high iterate of
+∆. It is counital if it is endowed with a morphism of k-quivers η : C → k obj C
+such that the two counit equations hold. An augmented cocategory is a counital
+cocategory C endowed with a morphism of counital cocategories ε : k obj(C) → C
+such that the composition of η with ε is the identity of k obj(C). Then it is in
+particular an augmented k-quiver and the reduced quiver C becomes a cocategory.
+The augmented cocategory C is cocomplete if its reduction C is cocomplete. These
+definitions admit obvious graded and differential graded variants.
+     Clearly the unit object E of the category of augmented k-quivers admits a
+unique structure of (cocomplete) augmented cocategory. The tensor product C1 ⊗
+C2 of the k-quivers underlying two cocomplete augmented cocategories admits a
+natural structure of cocomplete augmented cocategory. For this tensor product,
+the category of cocomplete augmented cocategories becomes a monoidal category
+with unit object E.
+     Let V be an augmented k-quiver. The tensor cocategory T V has the same
+objects as V ; and for any two objects x, y of T V , the k-module (T V ) (x, y) is the
+direct sum of V (x, y) with the tensor products
+                         V (zn , y) ⊗ V (zn−1 , zn ) ⊗ · · · ⊗ V (x, z1 )
+where n ≥ 1 and (z1 , . . . , zn ) runs through all sequences of objects of V . For an
+element (fn , . . . , f1 ), n ≥ 1, of T V (x, y), one puts
+                                                       n
+                                                       X
+      ∆(fn , . . . , f1 ) =ηy,y ⊗ (fn , . . . , f1 ) +   (fn , . . . , fi+1 ) ⊗ (fi , . . . , f1 )
+                                                        i=1
+                            + (fn , . . . , f1 ) ⊗ ηx,x .
+The counit (resp. the coaugmentation) of T V are obtained by composing the cor-
+responding morphisms V → k obj(V ) (resp. k obj(V ) → V ) with the projection
+pr1 : T V → V (resp. the inclusion V → T V ). The construction carries over to
+augmented graded quivers and augmented differential graded quivers.
+    Denote by aQu the category of augmented k-quivers and by aCo that of cocom-
+plete augmented k-cocategories. The forgetful functor F : aCo → aQu is monoidal.
+    Lemma 5.2. The forgetful functor admits the right adjoint V 7→ T V . More
+precisely, for each augmented cocategory C and each augmented k-quiver V , the
+map
+                    HomaCo (C, T V ) → HomaQu (F C, V ) , f 7→ pr1 ◦ f
+is bijective. Its inverse takes a morphism g to the unique morphism of augmented
+cocategories G : C → T V whose reduction sends c ∈ C to
+                                   X∞
+                                      g ⊗n ∆(n) (c).
+                                         n=1
+The analogous assertions hold in the graded and in the differential graded setup.
+22                                     BERNHARD KELLER
+
+
+    Theorem 5.3. The monoidal category of cocomplete augmented cocategories
+admits an internal Hom-functor Homc . Moreover, if C is a cocomplete augmented
+cocategory, then Homc (C, T V ) = T Homq (F C, V ) for each augmented dg k-quiver
+V . The analogous assertions hold in the graded and in the differential graded setting.
+    Proof. We have to show that the functor ? ⊗ C admits a right adjoint, i.e.
+that the functor Hom(? ⊗ C, C ′ ) is representable for each C ′ . If C ′ = T V , then
+     Hom(? ⊗ C, C ′ )   = Hom(? ⊗ C, T V ) = Hom(F ? ⊗ F C, V )
+                        = Hom(F ?, Homq (F C, V )) = Hom(?, T Homq (F C, V )).
+If C ′ is arbitrary, we can write it as the equalizer of a pair of morphisms between
+cofree objects:
+                                                  →
+                                            T V1 → T V2 .
+Then we obtain the representing object Homc (C, C ′ ) as the equalizer of the pair
+                                                  →
+                            Homc (?, T V1 ) → Homc (?, T V2 ).
+                                                                                    √
+
+    5.3. Explicit description of Homc (C, T V ) and the action morphism.
+Let C be a cocomplete augmented cocategory and V an augmented k-quiver. For
+D = T V , we will describe Homc (C, D) and the adjunction morphism (=action
+morphism)
+                                  Φ : Homc (C, D) ⊗ C → D.
+These generalize V. Lyubashenko’s constructions [28]. The objects of
+                           Homc (C, T V ) = T Homc (F C, V ).
+are the same as those of Homq (F C, V ). Thus they are in bijection with the mor-
+phisms of augmented k-quivers f from C to V . The morphism η of T Homq (F C, V )
+is obtained by composing that of Homq (F C, V ) with the canonical inclusion and
+dually, the morphism ε by composing that of Homq (F C, V ) with the projection. If
+f and g are two objects, a morphism from f to g in T Homq (F C, V ) is given by a
+tensor product of n ≥ 0 composable morphisms of Homq (F C, V ). For n = 0, this
+means that f = g and that the morphism is a multiple of ηf,f (1) = f ; for n ≥ 1,
+the morphism is a tensor
+                              (ϕn , . . . , ϕ1 ) = ϕn ⊗ · · · ⊗ ϕ1
+of morphisms ϕi from fi−1 to fi in the reduction Homq (F C, V ), where f0 = f and
+fn = g. Thus, ϕi belongs to
+                       Y
+                             Homk (C(x, y), V (fi−1 (x), fi (y))
+                        x,y∈obj(C)
+
+and the composition
+                                      εfi−1 (x),fi (y) ◦ (ϕi )x,y
+vanishes for all x, y. The image under ∆ of such a morphism (ϕn , . . . , ϕ1 ) is
+                            n
+                            X
+                                  (ϕn , . . . , ϕi+1 ) ⊗ (ϕi , . . . , ϕ1 ).
+                            i=0
+              A-INFINITY ALGEBRAS, MODULES AND FUNCTOR CATEGORIES                      23
+
+
+Here, the terms for i = 0 and i = n are respectively
+                        (ϕn , . . . , ϕ1 ) ⊗ f and g ⊗ (ϕn , . . . , ϕ1 ) ,
+by definition of the morphism η for Homq (F C, V ). When we apply an iterate ∆(N )
+of ∆ to (ϕn , . . . , ϕ1 ), we obtain sums of tensor products of N factors each of which
+may be reduced to some fi . For example, we get, among others, the term
+             f7 ⊗ (ϕ7 ) ⊗ f6 ⊗ (ϕ6 , ϕ5 ) ⊗ f4 ⊗ f4 ⊗ (ϕ4 , ϕ3 , ϕ2 ) ⊗ f1 ⊗ (ϕ1 )
+for n = 7 and N = 9.
+    The adjunction morphism Φ : Homc (C, T V )⊗C → T V is the unique morphism
+of cocomplete augmented cocategories whose image under the forgetful functor
+makes the square
+                              T Homq (F C, V ) ⊗ C               / TV
+
+
+                                                                  
+                               Homq (F C, V ) ⊗ C                /V
+
+commutative in the category of augmented k-quivers. Thus, the morphism Φ takes
+an object (f, x) of the tensor product T Homq (F C, V ) ⊗ C to f (x) and a morphism
+                                      L       ⊗N
+(ϕn , . . . , ϕ1 ) ⊗ c to the image in N ≥n V    of the sum of the
+                                 ⊗r
+             (fn⊗rn ⊗ ϕn ⊗ fn−1n−1 ⊗ · · · ⊗ f1⊗r1 ⊗ ϕ1 ⊗ f0⊗r0 ) ◦ ∆(N ) (c)
+                   P
+where N = n +          ri . Note that this sum has indeed only finitely many non
+                                                                   ⊗M
+zero terms: Since C is cocomplete, ∆(M) (c) vanishes in C               for some M ≫
+                  (N )                  ⊗p       ⊗M      ⊗q
+0. Therefore, ∆ (c) vanishes in C ⊗ C                ⊗C      for all N = p + M + q,
+p, q ≥ 0. Now for large enough N , each term of the image of (ϕn , . . . , ϕ1 ) under
+∆(N ) will contain a chain of M consecutive fi ’s and therefore induce a map from
+         ⊗M                       ⊗M
+C ⊗p ⊗ C      ⊗ C ⊗q to V ⊗p ⊗ V     ⊗ V ⊗q . Hence the image of
+                                ∆(N ) (ϕn , . . . , ϕ1 ) ◦ ∆(N ) (c)
+       ⊗N
+in V     vanishes.
+     Note that if C is the unit object E, the action morphism Homc (E, D)⊗E → D
+is the identity. More generally, if C is non empty, then E is a retract of C and
+the action morphism Homc (C, D) ⊗ C → D admits a section. Dually, the coaction
+morphism D → Homc (C, D ⊗ C) admits a retraction in this case.
+
+    5.4. The composition morphism. Let C be a cocomplete augmented co-
+category and V , W augmented k-quivers. Since the functor ? ⊗ C is left adjoint to
+Homc (?, C), there is a unique morphism, the composition morphism,
+               ζ : Homc (T V, T W ) ⊗ Homc (C, T V ) −→ Homc (C, T W )
+which yields a commutative square
+                                                           ζ⊗C
+            Homc (T V, T W ) ⊗ Homc (C, T V ) ⊗ C                / Hom (C, T W ) ⊗ C
+                                                                        c
+
+                           1⊗Φ                                                  Φ
+                                                            Φ                  
+                   Homc (T V, T W ) ⊗ T V                                   / T W.
+24                                 BERNHARD KELLER
+
+
+The composition morphism is constructed as the unique morphism such that the
+following square commutes in the category of augmented k-quivers
+               T Homq (T V, W ) ⊗ T Homq (C, V )          / T Homq (C, W )
+
+
+                                                                  
+                Homq (T V, W ) ⊗ T Homq (C, V )            / Homq (C, W ),
+
+where the bottom arrow is described as follows: a pair (f, f ′ ) of morphisms is sent
+to the composition f ◦ f ′ . A morphism ϕ′ ⊗ (ϕn , . . . , ϕ1 ) is sent to the morphism
+      X                                           ⊗r
+ c 7→    ϕ′ ◦ (fn⊗rn ⊗ ϕn ⊗ · · · ⊗ fi⊗ri ⊗ ϕi ⊗ fi−1i−1 ⊗ · · · ⊗ ϕ1 ⊗ f0⊗r0 ) ◦ ∆(N ) (c)
+                                                        P
+where N is the number of arguments of ϕ′ and n + ri = N .
+
+    5.5. The comparison morphism. Let C be a cocomplete augmented cocat-
+egory and W an augmented k-quiver. The comparison morphism is the composition
+     F Homc (C, T W ) → Homq (F C, F Homc (C, T W ) ⊗ F C) → Homq (F C, F T W )
+of the coaction morphism for ? ⊗ F C with the action morphism for ? ⊗ C. This
+morphism induces the natural injection in the sets of objects. It takes a morphism
+(ϕn , . . . , ϕ1 ), n ≥ 1, of T Homq (C, W ) to the morphism of Homq (F C, F T W ) which
+                                        L         ⊗N
+sends c ∈ C(x, y) to the image in N ≥n W              of the sum of the
+                              ⊗r
+             (fn⊗rn ⊗ ϕn ⊗ fn−1n−1 ⊗ · · · ⊗ f1⊗r1 ⊗ ϕ1 ⊗ f0⊗r0 ) ◦ ∆(N ) (c)
+                  P
+where N = n + ri . We have seen above that this sum has only finitely many
+                                        ⊗n
+non zero terms. If the map C → C            induced by the iterated comultiplication
+is surjective for all n ≥ 2, then the comparison morphism is clearly injective on
+the sets of morphisms. This happens for example if C = T V for some augmented
+k-quiver V . The comparison morphism is compatible with compositions.
+
+    5.6. The differential graded case. Let adgCo denote the category of co-
+complete augmented dg coalgebras and agCo the category of cocomplete augmented
+graded coalgebras. The functor
+                                   For : adgCo → agCo
+which forgets the differentials is monoidal. Thus, if A, B are objects of adgCo, the
+adjunction morphism
+                                 Homq (A, B) ⊗ A → B
+yields a morphism
+                           For Homq (A, B) ⊗ For A → For B
+and hence a morphism
+                       For Homq (A, B) → Homq (For A, For B).
+
+     Lemma 5.4. The above morphism induces isomorphisms in the morphism spaces,
+i. e. For Homq (A, B) is the full subcocategory of Homq (For A, For B) whose objects
+are the morphisms of agCo which commute with the differential.
+           A-INFINITY ALGEBRAS, MODULES AND FUNCTOR CATEGORIES                    25
+
+
+     Proof. It suffices to prove this when B is cofree on some augmented differen-
+tial graded k-quiver V . Then we have
+           For Homq (A, T V ) = For T Homq (A, V ) = T For Homq (A, V )
+where Homq (A, V ) is the internal Homq -object of the category of augmented differ-
+ential graded k-quivers and we have also denoted by For the forgetful functor from
+dg k-quivers to graded k-quivers. Now it is clear that we have a full morphism of
+graded quivers
+                      For Homq (A, V ) → Homq (For A, For V )
+                                                                                  √
+and this implies the assertion.
+
+     5.7. A∞ -functor categories. For an augmented graded k-quiver V , denote
+by SV the augmented graded k-quiver with the same objects whose reduction has
+the shifted k-modules SV (x, y) as morphism spaces. An augmented A∞ -category
+is an augmented graded k-quiver A whose bar construction BA = T SA is endowed
+with a graded coalgebra differential so that it becomes a cocomplete augmented
+dg cocategory. Equivalently, the reduction A is endowed with a structure of A∞ -
+category without units in the sense of Kontsevich-Soibelman [25, 4.1]. For example,
+if A = k ⊕ A is an ordinary augmented associative algebra, then we view it as an
+A∞ -category with one object by endowing
+                                              M
+                           BA = T SA = k ⊕       (SA)⊗n
+                                                n≥1
+
+with the unique coalgebra differential such that d(x ⊗ y) = xy for x, y ∈ A. Then
+the underlying complex of BA is
+                              k ← A ← A ⊗ A ← ···
+and H∗ (BA) = TorA
+                 ∗ (k, k).
+            ′
+    Let A, A be two augmented A∞ -categories. By theorem 5.3, the cocate-
+gory Homc (BA, BA′ ) is (canonically) cofree. We define the A∞ -functor category
+Fun∞ (A, A′ ) by
+                       Homc (BA, BA′ ) = B(Fun∞ (A, A′ )).
+It is an augmented A∞ -category. By definition, its objects are the A∞ -functors
+from A to A′ . According to theorem 5.3 and the above lemma, the underlying
+graded category of Homc (BA, BA′ ) is a full subcategory of
+                     Homc (BA, T SA′ ) = T Homq (BA, SA′ ) ,
+Thus, the underlying graded quiver of S Fun∞ (A, A′ ) is a full subquiver of
+                                   Homq (BA, SA′ ).
+Suppose that A and A′ are ordinary augmented algebras. Then the objects of
+Fun∞ (A, A′ ) identify with the morphisms of augmented dg coalgebras BA → BA′ .
+For any two objects f, g, the morphism space
+                                  S Fun∞ (A, A′ )(f, g)
+is
+                          Hom(k, SA′ ) ⊕ Hom(BA, SA′ )
+26                                 BERNHARD KELLER
+
+
+for f 6= g and
+                           k ⊕ Hom(k, SA′ ) ⊕ Hom(BA, SA′ )
+for f = g. If f 6= g, then the morphisms f → g are in canonical bijection with
+the space of (f, g)-coderivations D : BA → BA′ , i. e. the homogeneous linear maps
+satisfying
+                             ∆ ◦ D = (f ⊗ D + D ⊗ g) ◦ ∆.
+Note that Fun∞ (A, A′ ) has infinitely many objects, in general, even though A and
+A′ only have one. If A = A′ and f = g is the identity functor then
+                                   Fun∞ (A, A)(1, 1)/k
+is the reduced Hochschild complex
+                                                                   ⊗p
+         A → Hom(A, A) → Hom(A ⊗ A, A) → . . . → Hom(A                  , A) → . . .
+where A appears in degree −1.
+   If A, A′ , A′′ are three augmented A∞ -categories, the composition morphism
+            Homc (BA′ , BA′′ ) ⊗ Homc (BA, BA′ ) → Homc (BA, BA′′ )
+yields a morphism
+                 B Fun∞ (A′ , A′′ ) ⊗ B Fun∞ (A, A′ ) → B Fun∞ (A, A′′ ) ,
+which we view as an ‘A∞ -bifunctor’
+                     Fun∞ (A′ , A′′ ) × Fun∞ (A, A′ ) → Fun∞ (A, A′′ ).
+Let us show how this bifunctor yields the bialgebra structure on the bar construction
+of the Hochschild complex.
+    We need the following remark on cocategories: Let C be an augmented k-
+cocategory and x and object of C. Then the endomorphism space C(x, x) is not, in
+general, a coalgebra in a natural way, because the comultiplication
+                                        M
+                         ∆ : C(x, x) →      C(y, x) ⊗ C(x, y)
+                                            y
+
+does not take values in C(x, x) ⊗ C(x, x). However, if we define End(x) as the set
+of all c ∈ C(x, x) such that ∆(N ) (c) lies in C(x, x)⊗N for all N ≥ 2, then End(x)
+becomes an augmented coalgebra, which we call the endomorphism coalgebra of x.
+    Now let A be an ordinary augmented algebra and consider the cocategory
+                         C = Homc (BA, BA) = B Fun∞ (A, A).
+Then the endomorphism coalgebra of the identity functor End(1) is the bar con-
+struction B(C(A, A)), on the reduced Hochschild complex C(A, A), i. e.
+                                                                   ⊗p
+         A → Hom(A, A) → Hom(A ⊗ A, A) → . . . → Hom(A                  , A) → . . .
+with A appearing in degree 0. The composition bifunctor
+                   B Fun∞ (A, A) ⊗ B Fun∞ (A, A) → B Fun∞ (A, A)
+then yields an associative multiplication on the endomorphism coalgebra
+                                  End(1) = B(C(A, A))
+so that it becomes a bialgebra. Using the explicit description of the composition
+morphism in section 5.4 one checks that this bialgebra structure is given by the
+brace operations [1] [18] [11] [12].
+             A-INFINITY ALGEBRAS, MODULES AND FUNCTOR CATEGORIES                               27
+
+
+    5.8. Modules and bimodules. Let C(k) denote the dg category of complexes
+of vector spaces and C(k)+ the augmented dg category whose reduction is C(k). Let
+A be an augmented A∞ -category. By definition, the category of (left) A∞ -modules
+over A is the category
+                                       Fun∞ (A, C(k)+ ).
+It is in fact a dg category (since the target category is a dg category). If A′ is
+another augmented A∞ -category, then we can consider
+                                Fun∞ (A′ , Fun∞ (A, C(k)+ )).
+From the canonical isomorphism
+                      Homc (U, Homc (V, W )) →
+                                             ∼
+                                               Homc (U ⊗ V, W )
+in the category of cocomplete augmented dg cocategories, we obtain
+                Fun∞ (A′ , Fun∞ (A, C(k)+ ) →
+                                            ∼
+                                              Homc (BA′ ⊗ BA, C(k)+ ),
+and the last term is the category of A∞ -bimodules. Equivalences of this type are
+quite unpleasant to prove directly, cf. for example Lemme 5.3.0.1 of [26].
+
+                                         References
+ [1] H. J. Baues, The double bar and cobar constructions, Compositio Math. 43 (1981), no. 3,
+     331–341.
+ [2] Alexander Beilinson, Victor Ginzburg, and Wolfgang Soergel, Koszul duality patterns in
+     representation theory, J. Amer. Math. Soc. 9 (1996), no. 2, 473–527.
+ [3] David Benson, Henning Krause, and Stefan Schwede, Realizability of modules over Tate
+     cohomology, Trans. Amer. Math. Soc. 356 (2004), no. 9, 3621–3668 (electronic).
+ [4] Yuri Bespalov, V. V. Lyubashenko, and Oleksandr Manzyuk, Closed multicategory of (pre-
+     triangulated) A∞ -categories, in progress, 2006.
+ [5] A. A. Beı̆linson, Coherent sheaves on Pn and problems in linear algebra, Funktsional. Anal.
+     i Prilozhen. 12 (1978), no. 3, 68–69.
+ [6] A. Bondal and M. van den Bergh, Generators and representability of functors in commutative
+     and noncommutative geometry, Mosc. Math. J. 3 (2003), no. 1, 1–36, 258.
+ [7] Joseph Chuang and Alastair King, The A∞ -structure on the Yoneda algebra of a monomial
+     algebra, preliminary notes.
+ [8] W. G. Dwyer and J. Spaliński, Homotopy theories and model categories, Handbook of alge-
+     braic topology, North-Holland, Amsterdam, 1995, pp. 73–126.
+ [9] Gunnar Floystad, Koszul duality and equivalences of categories, arXiv:math.RA/0012264.
+[10] Kenji Fukaya, Morse homotopy, A∞ -category, and Floer homologies, Proceedings of GARC
+     Workshop on Geometry and Topology ’93 (Seoul, 1993) (Seoul), Lecture Notes Ser., vol. 18,
+     Seoul Nat. Univ., 1993, pp. 1–102.
+[11] Ezra Getzler, Cartan homotopy formulas and the Gauss-Manin connection in cyclic homol-
+     ogy, Quantum deformations of algebras and their representations (Ramat-Gan, 1991/1992;
+     Rehovot, 1991/1992), Israel Math. Conf. Proc., vol. 7, Bar-Ilan Univ., Ramat Gan, 1993,
+     pp. 65–78.
+[12] Ezra Getzler and J. D. S. Jones, Operads, homotopy algebra, and iterated integrals for double
+     loop spaces, hep-th/9403055.
+[13] Ezra Getzler and John D. S. Jones, A∞ -algebras and the cyclic bar complex, Illinois J. Math.
+     34 (1990), no. 2, 256–283.
+[14] Vladimir Hinich, Homological algebra of homotopy algebras, Comm. Algebra 25 (1997),
+     no. 10, 3291–3323.
+[15] Mark Hovey, Model categories, Mathematical Surveys and Monographs, vol. 63, American
+     Mathematical Society, Providence, RI, 1999.
+[16] Johannes Huebschmann, The homotopy type of F Ψq . The complex and symplectic cases,
+     Applications of algebraic K-theory to algebraic geometry and number theory, Part I, II
+     (Boulder, Colo., 1983), Contemp. Math., vol. 55, Amer. Math. Soc., Providence, RI, 1986,
+     pp. 487–518.
+28                                     BERNHARD KELLER
+
+
+[17]         , The mod-p cohomology rings of metacyclic groups, J. Pure Appl. Algebra 60 (1989),
+     no. 1, 53–103.
+[18] T. V. Kadeishvili, The structure of the A(∞)-algebra, and the Hochschild and Harrison
+     cohomologies, Trudy Tbiliss. Mat. Inst. Razmadze Akad. Nauk Gruzin. SSR 91 (1988), 19–
+     27.
+[19] T. V. Kadeišvili, On the theory of homology of fiber spaces, Uspekhi Mat. Nauk 35 (1980),
+     no. 3(213), 183–188, International Topology Conference (Moscow State Univ., Moscow, 1979).
+[20] Bernhard Keller, Introduction to A-infinity algebras and modules, Homology Homotopy Appl.
+     3 (2001), no. 1, 1–35 (electronic).
+[21]         , Addendum to: “Introduction to A-infinity algebras and modules” [Homology Ho-
+     motopy Appl. 3 (2001), no. 1, 1–35;, Homology Homotopy Appl. 4 (2002), no. 1, 25–28
+     (electronic).
+[22] Maxim Kontsevich, Homological algebra of mirror symmetry, Proceedings of the International
+     Congress of Mathematicians, Vol. 1, 2 (Zürich, 1994) (Basel), Birkhäuser, 1995, pp. 120–139.
+[23]         , Triangulated categories and geometry, Course at the École Normale Supérieure,
+     Paris, Notes taken by J. Bellaı̈che, J.-F. Dat, I. Marin, G. Racinet and H. Randriambololona,
+     1998.
+[24] Maxim Kontsevich and Yan Soibelman, Deformations of algebras over operads and the
+     Deligne conjecture, Conférence Moshé Flato 1999, Vol. I (Dijon), Math. Phys. Stud., vol. 21,
+     Kluwer Acad. Publ., Dordrecht, 2000, pp. 255–307.
+[25]         , Homological mirror symmetry and torus fibrations, Symplectic geometry and mirror
+     symmetry (Seoul, 2000), World Sci. Publishing, River Edge, NJ, 2001, pp. 203–263.
+[26] Kenji Lefèvre-Hasegawa, Sur les A∞ -catégories, Thèse de doctorat, Université Denis Diderot
+     – Paris 7, November 2003, available at B. Keller’s homepage.
+[27] D. M. Lu, J. H. Palmieri, Q. S. Wu, and J. J. Zhang, A∞ -algebras for ring theorists, Pro-
+     ceedings of the International Conference on Algebra, vol. 11, 2004, pp. 91–128.
+[28] Volodymyr Lyubashenko, Category of A∞ -categories, Homology Homotopy Appl. 5 (2003),
+     no. 1, 1–48 (electronic).
+[29] Dag Madsen, Ph. d. thesis, NTNU, Trondheim, 2002.
+[30] J. Peter May, Matric Massey products, J. Algebra 12 (1969), 533–568.
+[31] Barry Mitchell, Rings with several objects, Advances in Math. 8 (1972), 1–161.
+[32] Michael Penkava and Albert Schwarz, A∞ algebras and the cohomology of moduli spaces, Lie
+     groups and Lie algebras: E. B. Dynkin’s Seminar, Amer. Math. Soc. Transl. Ser. 2, vol. 169,
+     Amer. Math. Soc., Providence, RI, 1995, pp. 91–107.
+[33] Alain Prouté, Algèbres différentielles fortement homotopiquement associatives, Thèse d’État,
+     Université Paris VII, 1984.
+[34] Daniel G. Quillen, Homotopical algebra, Lecture Notes in Mathematics, No. 43, Springer-
+     Verlag, Berlin, 1967.
+[35] Jeremy Rickard, Morita theory for derived categories, J. London Math. Soc. 39 (1989), 436–
+     456.
+[36] Raphaël Rouquier, Dimensions of triangulated categories, arXiv:math.CT/0310134.
+[37] Paul Seidel, Fukaya categories and deformations, Proceedings of the International Congress
+     of Mathematicians, Vol. II (Beijing, 2002) (Beijing), Higher Ed. Press, 2002, pp. 351–360.
+[38] V. A. Smirnov, Homology of fiber spaces, Uspekhi Mat. Nauk 35 (1980), no. 3(213), 227–230,
+     International Topology Conference (Moscow State Univ., Moscow, 1979).
+[39] James Dillon Stasheff, Homotopy associativity of H-spaces. I, II, Trans. Amer. Math. Soc.
+     108 (1963), 275-292; ibid. 108 (1963), 293–312.
+[40] Jim Stasheff, Differential graded Lie algebras, quasi-Hopf algebras and higher homotopy alge-
+     bras, Quantum groups (Leningrad, 1990), Lecture Notes in Math., vol. 1510, Springer, Berlin,
+     1992, pp. 120–137.
+
+    UFR de Mathématiques, Université Paris 7, Institut de Mathématiques, UMR 7586
+du CNRS, Case 7012, 2 place Jussieu, 75251 Paris cedex 05, France
+    E-mail address: keller@math.jussieu.fr
+

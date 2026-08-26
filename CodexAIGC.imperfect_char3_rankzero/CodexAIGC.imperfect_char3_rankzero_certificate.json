@@ -1,0 +1,174 @@
+{
+  "classification": {
+    "K": "k^3",
+    "Q_zero": [
+      "zero",
+      "one nonzero orbit"
+    ],
+    "nonrational_Q_fiber": "k^2 with no residual exact GL2(k)-point action after a representative t_L is fixed",
+    "orbit_set": "{0,m,r0,r1} disjoint_union k^*/(k^*)^2 disjoint_union coproduct_{L in I_3(k/K)} k^2",
+    "projective_Q_orbits": "P^1(K), plus one orbit L\\K for every embedded degree-3 intermediate field K subset L subset k",
+    "rational_Q_fiber": [
+      "(B,C)=(0,0)",
+      "C=0 and B!=0",
+      "C!=0 indexed by k^*/(k^*)^2"
+    ]
+  },
+  "finite_field_regression": {
+    "covered_tensors": 81,
+    "field": "F_3 (perfect, so no nonrational projective-Q branch)",
+    "formula_checks": 3888,
+    "group_order": 48,
+    "orbit_sizes": {
+      "Q_zero_nonzero": 8,
+      "rational_Q_B_nonzero_C_zero": 16,
+      "rational_Q_C_nonsquare": 24,
+      "rational_Q_C_square": 24,
+      "rational_Q_zero_fiber": 8,
+      "zero": 1
+    },
+    "slice_checks": 54,
+    "total_orbits": 6
+  },
+  "function_field_regression": {
+    "degree": 3,
+    "field": "k=F_3(t), K=F_3(t^3)=F_3(s)",
+    "mobius_transporter_samples": [
+      {
+        "determinant": "1",
+        "target_coefficients": [
+          "0",
+          "1",
+          "0"
+        ],
+        "verified": true
+      },
+      {
+        "determinant": "2*s",
+        "target_coefficients": [
+          "0",
+          "0",
+          "1"
+        ],
+        "verified": true
+      },
+      {
+        "determinant": "2*s + 1",
+        "target_coefficients": [
+          "1",
+          "1",
+          "1"
+        ],
+        "verified": true
+      },
+      {
+        "determinant": "s**3 + 2*s + 2",
+        "target_coefficients": [
+          "s + 1",
+          "s + 2",
+          "1"
+        ],
+        "verified": true
+      },
+      {
+        "determinant": "(s**9 + 2*s**4 + s**3 + s)/(s**9 + 2*s**6 + s**3 + 2)",
+        "target_coefficients": [
+          "1/(s + 1)",
+          "s/(s + 2)",
+          "1/(s**2 + 1)"
+        ],
+        "verified": true
+      }
+    ],
+    "nonrational_projective_orbits": 1,
+    "two_variable_p_basis": {
+      "K_u_support": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "K_v_support": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "basis_size": 9,
+      "distinct_intermediate_fields": true,
+      "field": "F_3(u,v) over F_3(u^3,v^3)",
+      "intersection_dimension": 1
+    }
+  },
+  "markdown_hygiene": {
+    "disallowed_C0_controls": 0,
+    "display_delimiters": [
+      40,
+      40
+    ],
+    "inline_delimiters": [
+      181,
+      181
+    ],
+    "missing_backslash_sentinel_tokens": [],
+    "tex_commands_outside_math": [],
+    "utf8_bytes": 11882
+  },
+  "proof_boundary": [
+    "The finite and symbolic computations are regression checks; the arbitrary-field proof is in the theorem note.",
+    "The nonrational exact stabilizer is trivial only on twisted-GL2(k) k-points.",
+    "The stabilizer group scheme is not trivial: Q alone has Lie stabilizer sl2, and a full nonrational tensor has Lie stabilizer dimension at least one.",
+    "For the original GL2 x Gm action, the ineffective Gm kernel remains in every stabilizer.",
+    "No full classification of stabilizer group schemes is asserted."
+  ],
+  "schema": "CodexAIGC.imperfect-char3-rankzero.certificate.v1",
+  "scope": "strict twisted-GL2(k) orbits on Gamma^3(k^2), char(k)=3",
+  "symbolic_mobius": {
+    "cross_multiplication_residual_mod_t3_minus_s": "0",
+    "determinant": "-s*u2**3 + u1**3",
+    "determinant_identity_residual": "0",
+    "exact_twisted_GL2_k_point_stabilizer": "identity only",
+    "projective_stabilizer": "scalar matrices only",
+    "projective_stabilizer_coefficient_vector": [
+      "b",
+      "a-d",
+      "-c"
+    ],
+    "relation": "t^3=s",
+    "transporter": {
+      "a": "-u0*u2 + u1**2",
+      "b": "-s*u2**2 + u0*u1",
+      "c": "-u2",
+      "d": "u1"
+    }
+  },
+  "symbolic_slice_and_scheme_boundary": {
+    "Q_lie_fixed_condition": "alpha+zeta=0",
+    "Q_lie_stabilizer": "sl2, dimension 3",
+    "Q_reduced_geometric_stabilizer_after_perfect_base_change": "dimension 2",
+    "full_tensor_lie_dimension_lower_bound": 1,
+    "full_tensor_lie_eliminated_condition": "B**2*alpha - B*C*beta - C*alpha + beta*t",
+    "rational_Q_exact_stabilizer": "[[p,q],[0,p^2]], p!=0",
+    "rational_Q_fiber_action": [
+      "B*p - C*q",
+      "C*p**2"
+    ],
+    "scheme_warning": "trivial exact k-point stabilizer does not imply trivial stabilizer group scheme"
+  }
+}

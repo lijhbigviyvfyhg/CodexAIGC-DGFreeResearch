@@ -1,0 +1,1446 @@
+                                                   TAME STACKS IN POSITIVE CHARACTERISTIC
+arXiv:math/0703310v1 [math.AG] 11 Mar 2007
+
+
+
+
+                                                     DAN ABRAMOVICH, MARTIN OLSSON, AND ANGELO VISTOLI
+
+
+
+
+                                                                             1. Introduction
+                                                Since their introduction in [8, 4], algebraic stacks have been a key tool in
+                                             the algebraic theory of moduli. In characteristic 0, one often is able to work
+                                             with Deligne–Mumford stacks, which, especially in characteristic 0, enjoy a
+                                             number of nice properties making them almost as easy to handle as algebraic
+                                             spaces. In particular, if M is a Deligne–Mumford stack and M its coarse
+                                             moduli space, then étale locally over M we can present M as the quotient
+                                             of a scheme by a finite group action. In characteristic 0 the formation of M
+                                             commutes with arbitrary base change, and if M → S is flat then M → S
+                                             is flat as well. A key property in characteristic 0 is that the pushforward
+                                             functor QCoh(M) → QCoh(M ) is exact.
+                                                In characteristics p > 0 the situation is not as simple. First, in many
+                                             situations one needs to consider algebraic stacks (in the sense of Artin) with
+                                             finite but possibly ramified diagonal. Examples include K3 surfaces, surfaces
+                                             of general type, polarized torsors for abelian varieties, stable maps. Second,
+                                             even Deligne–Mumford stacks may fail to have some desired properties, such
+                                             as flatness of moduli spaces, as soon as the orders of stabilizers are divisible
+                                             by the characteristics.
+                                                In this paper we isolate a class of algebraic stacks in positive and mixed
+                                             characteristics, called tame stacks, which is a good analogue to the class
+                                             of Deligne–Mumford stacks in characteristic 0, and arguably better than
+                                             the class of Deligne–Mumford stacks in positive and mixed characteristics.
+                                             Their defining property is precisely the key property described above: an
+                                             algebraic stack with finite diagonal is tame if and only if the pushforward
+                                             functor QCoh(M) → QCoh(M ) is exact (see Definition 3.1 and discussion
+                                             therein for the precise hypotheses).
+                                                Our main theorem on tame stacks is Theorem 3.2. In particular, we show
+                                             that an algebraic stack M is tame if and only if, locally in the étale topology
+                                             of the coarse moduli space M , it can be presented as the quotient [U/G] of a
+                                             scheme by the action of a finite flat linearly reductive group scheme. Other
+                                             desirable properties, such as flatness of coarse moduli spaces, commutation
+
+                                                Date: March 11, 2007.
+                                                Vistoli supported in part by the PRIN Project “Geometria sulle varietà algebriche”,
+                                             financed by MIUR. Olsson partially supported by NSF grant DMS-0555827 and an Alfred
+                                             P. Sloan fellowship. Abramovich support in part by NSF grants DMS-0301695 and DMS-
+                                             0603284.
+                                                                                       1
+2                      ABRAMOVICH, OLSSON, AND VISTOLI
+
+of the formation of moduli space with arbitrary base change, and stability
+of the tame property under pullbacks follow as corollaries.
+   It should be noted that it is significantly easier to show such a presentation
+as a quotient locally in the fppf topology. But the presentation in the étale
+topology is extremely useful for the applications we envision. This is one of
+the most intricate technical points in the paper.
+   The proofs of our results on tame stacks necessitate a good classification
+and study of finite flat linearly reductive group schemes. To our surprise,
+we have not found a good reference on this subject, and therefore developed
+it here. Our main theorem on linearly reductive group schemes is Theorem
+2.19. In particular it says that a finite flat group scheme G → S is linearly
+reductive if and only if its geometric fibers Gx are extensions 1 → ∆ → Gx →
+Q → 1 with tame and étale quotient Q and diagonalizable kernel ∆. While
+this classification is pleasing in its simplicity, it is also a bit disappointing, as
+it shows that the only finite groups admitting a linearly reductive reduction
+to characteristic p > 0 have a normal and abelian p-Sylow subgroup.
+   Finite flat linearly reductive group schemes and their classification are
+the subject of Section 2.
+   In Section 3 we define the notion of tame stack, and prove the key local
+structure theorem (Theorem 3.2).
+   In a sequel to this paper, we develop the theory of twisted curves and
+twisted stable maps with a tame target, in analogy to [1]. This is for us the
+main motivation for the introduction of tame stacks.
+   In Appendix A we discuss rigidification of stacks. Discussion of rigidifi-
+cation has appeared in several places in the literature already, but unfortu-
+nately not in sufficient generality for the applications we have in mind. So
+we treat the most general case here.
+
+Acknowledgments. We would like to thank Andrew Kresch, Frans Oort
+and René Schoof for useful discussions.
+
+             2. Linearly reductive finite group schemes
+  Throughout the paper all schemes are assumed to be quasi-separated.
+(Recall that a scheme S is quasi-separated when the diagonal S → S × S is
+quasi-compact.)
+  In this section 2 all group schemes will be flat, finite and finitely presented
+over an arbitrary scheme. Such a group scheme G → S will be called
+constant if G is the product of S by a finite group.
+
+2.1. Equivariant sheaves. Let π : G → S be a group scheme. A G-
+equivariant sheaf on S is a sheaf with an action of G. There are (at least)
+four ways of defining an action of G on a quasi-coherent sheaf.
+(a) A quasi-coherent sheaf F on S extends naturally to a functor
+                            F : (Sch/S)op −→ (Grp).
+                 TAME STACKS IN POSITIVE CHARACTERISTIC                         3
+
+    If f : T → S is a morphism of schemes, then we define F (T ) as (f ∗ F )(T );
+    each F (T ) has the structure of an O(T )-module.
+       Then an action of G on F is an O-linear action of the functor
+
+                           G : (Sch/S)op −→ (Grp)
+
+    on F . In other words, for each T → S we have an action of the group
+    G(T ) on the O(T )-module F (T ), and this action is functorial in T → S.
+(b) Same as above, but the action of G(T ) on F (T ) is only defined for flat
+    locally finitely presented morphisms T → S.
+(c) We have a sheaf of commutative Hopf algebras π∗ OG on S. Then an
+    action of G on a quasi-coherent sheaf F is defined as a coaction F →
+    F ⊗OS π∗ OG of this sheaf on F . Equivalently, in terms of the dual Hopf
+    algebra HG = (π∗ OG )∨ , the “convolution hyperalgebra of G”, it is an
+    action F ⊗ HG → F .
+(d) An action of G on F can also be defined as a isomorphism of OG -modules
+    φ : π ∗ F ≃ π ∗ F satisfying the cocycle condition
+
+                      m∗ φ = pr∗1 φ ◦ pr∗2 φ : Π∗ F ≃ Π∗ F,
+
+    where m : G×S G → G is the multiplication morphism and Π : G×S G →
+    S is the structure morphism.
+   The connections among these various definitions are as follows. The equiv-
+alence between (a) and (d) is a particular case of [32, Proposition 3.49]. The
+same Proposition, applied to the fibered category whose object are pairs
+(T → S, F ), where T → S is a flat finitely presented morphism, gives the
+equivalence between (c) and (d). Finally, assigning a homomorphism of
+OG -modules φ : π ∗ F ≃ π ∗ F is equivalent to assigning a homomorphism of
+OS -modules F → π∗ π ∗ F = F ⊗OS π∗ OG ; and using [32, Proposition 3.48
+and Proposition 3.49] it is easy to see that φ satisfies the cocycle condition
+of (d) if and only the corresponding homomorphism F → F ⊗OS π∗ OG is a
+coaction.
+   Using any of the definitions above of a G-action, there is an obvious
+definition of an equivariant homomorphism of quasi-coherent sheaves with a
+G-action. We will denote by QCoh(S) the category of quasi-coherent sheaves
+on S, and by QCohG (S) the category of G-equivariant quasi-coherent sheaves
+over S.
+   When S is locally noetherian, we also denote by Coh(S) and CohG (S) the
+categories of coherent sheaves, respectively without and with a G-action.
+   The category QCohG (S) is also equivalent to the category QCoh(BS G) of
+quasi-coherent sheaves over the classifying stack BS G. We will define this
+in a way that is slightly different from, but equivalent to, the standard one
+([20, Definition 13.2.2]). A quasi-coherent sheaf F on BS G of QCohG (S)
+associates with each G-torsor P → T an O(T )-module F (P → T ); also, for
+4                      ABRAMOVICH, OLSSON, AND VISTOLI
+
+each commutative diagram
+                                                 g
+(2.1.1)                                 P′            /P
+
+                                                f      
+                                         T′           /T
+
+where the columns are G-torsors and g is G-equivariant, we have a homo-
+morphism F (P → T ) → F (P ′ → T ′ ) that is linear with respect to the
+natural ring homomorphism O(T ) → O(T ′ ). These data are required to
+satisfy the following conditions.
+     (i) Suppose that we are given a G-torsor P → T . Then we get a presheaf of
+         OS -modules FP →T defined by sending a Zariski-open subscheme U to
+         the O(U )-module F (P |U → U ). We require this to be a quasi-coherent
+         sheaf on S.
+    (ii) Suppose that we have a commutative diagram like (2.1.1). Then we
+         get a homomorphism of quasi-coherent sheaves
+                              FP →T −→ f∗ FP ′ →T ′ ,
+        defined by the given homomorphism
+
+                                                     FP ′ →T ′ f −1 (U )
+                                                                        
+                    FP →T (U )
+                                              / F P ′ |f −1 (U ) → f −1 (U )
+                                                                            
+                   F (P |U → U )
+
+        for each open subscheme U ⊆ T . Then the corresponding homomor-
+        phism f ∗ FP →T → FP ′ →T ′ is required to be an isomorphism.
+  There is an obvious notion of homomorphism of quasi-coherent sheaves
+on BS G: such a homomorphism φ : F → F ′ assigns to every G-torsor P → T
+a homomorphism of O(T )-modules φP →T F (P → T ) → F ′ (P → T ), in such
+a way that given any commutative diagram (2.1.1), the diagram
+
+                         F (P → T )                  / F (P ′ → T ′ )
+
+                                     φP →T                        φP ′ →T ′
+                                                             
+                         F ′ (P → T )                / F ′ (P ′ → T ′ )
+
+commutes. The category QCoh(BS G) is the category of quasi-coherent
+sheaves on BS G, the arrows being homomorphisms.
+   The equivalence between QCoh(BS G) and QCohG (S) is as follows.
+   Suppose that F is an object of QCohG (S). If T is an S-scheme and P → T
+is a G-torsor, and h : P → S is the composite of the given morphisms P → T
+and T → S, then the pullback h∗ F is a quasi-coherent sheaf over P with
+a G-action. On the other hand, by descent theory we have an equivalence
+between the category of G-equivariant quasi-coherent sheaves on P and the
+category of quasi-coherent sheaves on T ([32, Theorem 4.46]); we define
+                 TAME STACKS IN POSITIVE CHARACTERISTIC                        5
+
+Φ(F )P →T to be a quasi-coherent sheaf on T whose pullback to P is isomor-
+phic to h∗ F a G-equivariant sheaf. It is easy to see the function that sends
+P → T into Φ(F )P →T has a natural structure of a quasi-coherent sheaf on
+BS G, and that a homomorphism f : F → F ′ of G-equivariant quasi-coherent
+sheaves on S induces a homomorphism φ(f ) : ΦF → ΦF ′ of quasi-coherent
+sheaves on BS G. This defines the functor Φ : QCohG (S) → QCoh(BS G).
+    Let us define the inverse functor Ψ : QCoh(BS G) → QCohG (S). Given a
+quasi-coherent sheaf F on BS G, we define the quasi-coherent sheaf ΨF on
+S to be the sheaf FG→S associated with the trivial G-torsor G → S. For
+each morphism f : T → S, the action of G(T ) on f ∗ ΨF is defined as follows:
+an element of G(T ) induces an an automorphism of the G-torsor GT → T ,
+which in turns induces an automorphism of FGT →T ≃ f ∗ ΨF . It is easy to
+see that Ψ extends naturally to a functor Ψ : QCoh(BS G) → QCohG (S).
+    It is easy to see that the composite ΦΨ is isomorphic to idQCohG (S) . It is
+slightly less trivial to show that ΨΦ is isomorphic to idQCoh(BS G) . The point
+is the following. Given a quasi-coherent sheaf F on BS G and a G-torsor
+ρ : P → T on an S-scheme f : T → S, the pullback pr2 : P ×T P → P of
+P → T to P has canonical section: this induces a cartesian diagram
+                               P ×T P             /G
+                                       pr2           π
+                                            fρ      
+                                  P               / S.
+
+Since the pullback ρ∗ FP →T is isomorphic to FP ×T P →P , this diagram induces
+an isomorphism of ρ∗ FP →T with ρ∗ f ∗ FG→S . This isomorphism is easily
+seen to be GT -equivariant; hence it descends to an isomorphism FP →T ≃
+f ∗ FG→S = (ΨΦ)F .
+    Suppose that φ : H → G is a homomorphism of group schemes, there are
+two natural additive functors, the restriction functor
+                       φ∗ : QCohG (S) −→ QCohH (S)
+and the induction functor
+                       φ∗ : QCohH (S) −→ QCohG (S).
+The first is evident. The second, φ∗ can be defined using functorial actions,
+or using the convolution algebras: φ∗ F = F ⊗HH HG . It is also useful to
+think about them as follows: φ induces a morphism of algebraic stacks
+                              Φ : BS H −→ BS G
+defined as usual by sending a principal H-bundle Q → T to the principal
+G-bundle (Q ×T GT )/HT , the quotient taken with HT acting via (q, g) 7→
+(qh, h−1 g). Then φ∗ is pullback of quasi-coherent sheaves along Φ, while φ∗
+is pushforward along Φ.
+Remark 2.2. A few important points about these functors:
+6                    ABRAMOVICH, OLSSON, AND VISTOLI
+
+(1) The functor φ∗ is always exact. Indeed, in terms of actions, φ∗ F is the
+    same sheaf F but with the G action replaced by the action of H through
+    φ, and the action does not intervene in exactness.
+(2) If H is a subgroup scheme of G, then Φ is finite, and in particular affine;
+    hence φ∗ is exact. In this case we denote it by IndG H.
+(3) If we think of the structure morphism π : G → S as a homomorphism to
+    the trivial group scheme and F is a G-equivariant quasi-coherent sheaf
+    on S, then we denote π∗ F by F G . This quasi-coherent sheaf F G is
+    naturally embedded in F (by the adjunction map π ∗ π∗ F → F ), and is
+    called the invariant subsheaf.
+       The invariant subsheaf can also be defined directly from any of the
+    various definition of an action of G on a quasi-coherent sheaf. For exam-
+    ple, if α : F → F ⊗OS π∗ OG is a coaction, then F G is the kernel of α − ι,
+    where ι : F → F ⊗OS π∗ OG is the trivial coaction, given by s 7→ s ⊗ 1.
+(4) Suppose φ : H → G is surjective, with kernel a flat group scheme K.
+    For F ∈ QCohH (S) we have φ∗ F = F K with the induced action of G.
+    On the other hand if F ∈ QCohG (S) then the adjunction morphism
+    F → φ∗ φ∗ F is an isomorphism, since the action of K on φ∗ F is trivial.
+    In other words, we have a canonical isomorphism φ∗ ◦ φ∗ ≃ id.
+2.3. Linearly reductive group schemes.
+Definition 2.4. A group scheme G → S is linearly reductive if the functor
+QCohG (S) → QCoh(S) sending F to F G is exact.
+Proposition 2.5. Assume that S is noetherian. Then G is linearly reductive
+if and only if the functor CohG (S) → Coh(S) defined as F 7→ F G is exact.
+Proof. We need to show that given a surjection F → F ′ of G-equivariant
+quasi-coherent sheaves on S, the induced morphism F G → F ′ G is also sur-
+jective. Since S is noetherian, every quasi-coherent sheaf with an action of G
+is a direct limit of coherent subsheaves with an action of G (see, e.g. Lemma
+2.1 [31] or [29]). By replacing F ′ with an arbitrary coherent subsheaf and
+F with its inverse image in F , we may assume that F ′ is coherent.
+   Let {Fi } the inductive system of coherent G-equivariant subsheaves of
+F : since S is noetherian and F ′ is coherent, there will exists some i such
+that Fi surjects onto F ′ . Then FiG → F ′ G is surjective, so F G → F ′ G is
+surjective.                                                                  ♠
+   In particular, if k is a field, the category of coherent sheaves on Spec k
+with an action of G is equivalent to the category of finite-dimensional repre-
+sentations of G; hence a finite group scheme over a field is linearly reductive
+if and only if the functor V 7→ V G , from finite-dimensional representations
+of G to vector spaces, is exact.
+   Another, perhaps more customary, way to state this condition is to require
+that every finite-dimensional representation of G be a sum of irreducible
+representations.
+                  TAME STACKS IN POSITIVE CHARACTERISTIC                         7
+
+Proposition 2.6. Let S ′ → S be a morphism of schemes, G → S a group
+           def
+scheme, G′ = S ′ ×S G.
+(a) If G → S is linearly reductive, then G′ → S ′ is linearly reductive.
+(b) If G′ → S ′ is linearly reductive and S ′ → S is flat and surjective, then
+    G → S is linearly reductive.
+Proof. Let us prove part (b). There is a cartesian diagram
+                                          g
+                                BS ′ G′       / BS G
+
+                                    π′               π
+                                         f      
+                                  S′           /S
+
+from which we deduce that the two functors f ∗ π∗ and π∗′ g∗ are isomorphic.
+Since f is flat, g is flat as well; also π∗′ is exact by assumption, so π∗′ g∗ is
+exact, hence f ∗ π∗ is exact. But since f is faithfully flat we have that π∗ is
+exact, as required.
+   Now for part (a).
+   First assume that S ′ is an affine open subscheme of S. Then the em-
+bedding j : S ′ ֒→ S is quasi-compact, since S is quasi-separated: hence
+the pushforward j∗ takes quasi-coherent sheaves into quasi-coherent sheaves
+([10, I, Corollaire 9.2.2]). It is easy to see that if F ′ is a GS ′ -equivariant
+quasi-coherent sheaf on S ′ , the action of GS ′ on F ′ extends to an action of
+G on j∗ F ′ : if T → S is a flat morphism and T ′ is the inverse image of S ′ in
+T , then G(T ′ ) acts on F (T ′ ) = j∗ F (T ), and this induces an action of G(T )
+on j∗ F (T ) via the restriction homomorphism G(T ) → G(T ′ ). Then every
+exact sequence
+                         0 −→ F1′ −→ F2′ −→ F3′ −→ 0
+of G-equivariant quasi-coherent sheaves on S ′ extends to an exact sequence
+                         0 −→ F1 −→ F2 −→ F3 −→ 0
+                                                                    def
+of G-equivariant quasi-coherent sheaves on S: we take F1 = j∗ F1′ and
+    def
+F2 = j∗ F2′ , while F3 is defined to be the image of j∗ F2′ in j∗ F3′ .Since taking
+invariants commutes with restriction to open subschemes, the result follows.
+   If {Si } is an open covering of S by affines, and each restriction GSi is
+linearly reductive over Si , then the disjoint union ⊔i GSi is linearly reductive
+over ⊔i Si ; we conclude from part (b) that G is linearly reductive over S.
+Hence being linearly reductive is a local property in the Zariski topology.
+So to prove part (a) it suffices to show that when S and S ′ are both affine
+                     ′
+the functor QCohG (S ′ ) → QCoh(S ′ ) is exact.
+                                                         ′
+   Then g is also affine, so the functor g∗ : QCohG (S ′ ) → QCohG (S) is
+exact. By assumption π∗ is exact, therefore π∗ g∗ = f∗ π∗′ is exact. But the
+functor f∗ has the property that a sequence F1 → F2 → F3 is exact if and
+only if f∗ F1 → f∗ F2 → f∗ F3 is exact. It follows that π∗′ is exact, as required.
+                                                                                  ♠
+8                     ABRAMOVICH, OLSSON, AND VISTOLI
+
+Proposition 2.7. The class of linearly reductive group schemes is closed
+under taking
+(a) subgroup schemes,
+(b) quotients, and
+(c) extensions.
+Proof. For part (a), consider a subgroup scheme G′ ⊂ G and the resulting
+commutative diagram
+                                               i
+                                  BS G′H             / BS G
+                                             HH
+                                               HH       πG
+                                                 H
+                                            πG′ HH
+                                                   H# 
+                                                       S.
+It is enough to observe that i∗ = IndG
+                                     G′ is exact (Remark 2.2 (2)). Since πG ∗
+is exact by assumption, and since πG′ ∗ ≃ πG ∗ ◦ i∗ part (a) follows.
+    For parts (b) and (c), consider an exact sequence
+                              1 → G′ → G → G′′ → 1
+and the corresponding commutative diagram
+                                       i                j
+                           BS G′H           / BS G              / BS G′′
+                                  HH               vv
+                                    HH      πG vvv
+                                      H
+                                 πG′ HH
+                                        H#  zvvv πG′′
+                                                 v
+                                              S
+  To prove part (b), suppose that G is linearly reductive, so πG ∗ is exact.
+Recall that j ∗ is exact and j∗ ◦ j ∗ is isomorphic to the identity, so
+                         πG′′ ∗ ≃ πG′′ ∗ ◦ j∗ ◦ j ∗ ≃ πG ∗ ◦ j ∗
+is exact, as required.
+   For part (c), we have by assumption that πG′ ∗ and πG′′ ∗ are exact. Con-
+sider the cartesian diagram
+                                               i
+                                  BS G′               / BS G
+                                 πG′                        j
+                                                         
+                                       S             / BS G′′ .
+
+The formation of j∗ commutes with flat base change on BS G′′ and S → BS G′′
+is faithfully flat. Thus to verify that j∗ is exact it suffices to show that πG′ ∗
+is exact, which holds since G′ is assumed linearly reductive. Therefore j∗ is
+exact (concretely, taking invariants of a G sheaf by G′ is exact even if when
+consider the induced G′′ -action). So
+                                    πG ∗ = πG′′ ∗ ◦ j∗
+is exact, as required.                                                          ♠
+                 TAME STACKS IN POSITIVE CHARACTERISTIC                        9
+
+2.8. Classifying linearly reductive group schemes. We will say that a
+finite group scheme ∆ → S is diagonalizable if it is abelian and its Cartier
+dual is constant. The standard definition only requires the Cartier dual to
+be constant on the connected components of S, (see [9, Exposé VII]), but
+the distinction is of little importance to us. We say that ∆ → S is locally
+diagonalizable if its Cartier dual is étale.
+   Given a finite group scheme ∆ → S, the following conditions are clearly
+equivalent.
+(a) ∆ is locally diagonalizable.
+(b) Locally in the étale topology, ∆ is diagonalizable.
+(c) Locally in the fppf topology, ∆ is diagonalizable.
+(d) Locally in the fpqc topology, ∆ is diagonalizable.
+   A finite étale group scheme H → S is said to be tame if its degree is
+prime to all residue characteristics.
+Definition 2.9. A group scheme π : G → S is well-split if it is isomorphic
+to a semidirect product H ⋉ ∆, where H is constant and tame and ∆ is
+diagonalizable.
+   It is locally well-split if there is an fpqc cover {Si → S}, such that the
+group scheme Si ×S G → Si is well-split for each i.
+   In characteristic 0 every finite flat group scheme is étale and tame, hence
+locally constant, hence locally well-split.
+Proposition 2.10. Every locally well-split group scheme is linearly reduc-
+tive.
+Proof. By Proposition 2.6 it suffices to consider well-split group schemes.
+   The Proposition holds for such group schemes by Proposition 2.7 (c), as
+it holds for diagonalizable group schemes (see [9, Exposé VII]), and tame
+constant group schemes (by Maschke’s Lemma).                                ♠
+Lemma 2.11. Let G be a locally well-split group scheme over a field k, let
+∆0 be the connected component of the identity, and H = G/∆0 .
+(a) The group scheme ∆0 is locally diagonalizable, and H is étale and tame.
+(b) There exists a finite purely inseparable extension k′ of k, such that Gk′
+    is a semidirect product Hk′ ⋉ ∆0 k′ . In particular, if k is perfect, then G
+    is a semidirect product H ⋉ ∆0 .
+(c) There exists a finite extension k′ of k such that Gk′ is well-split. In
+    particular, if k is algebraically closed, then G is well-split.
+Proof. For part (a), we may prove the statement after extending the base
+field, so we may assume that G is well-split (note that since ∆0 is a connected
+scheme with a k-rational point, ∆0 ⊗k k′ is connected for any field extension
+k → k′ ). Then G contains a locally diagonalizable subgroup ∆ such that
+G/∆ is étale; hence ∆0 coincides with the connected component in ∆; hence
+it is diagonalizable, and the quotient H = G/∆0 is étale and tame.
+10                   ABRAMOVICH, OLSSON, AND VISTOLI
+
+   For part (b), there is a finite purely inseparable extension k′ of k such
+that (Gk′ )red is smooth over k′ . Then (Gk′ )red is a subgroup scheme of G,
+and it maps isomorphically to Hk′ .
+   For part (c), because of part (b) we may assume that G is of the form
+H ⋉ ∆0 , where H is étale and tame and ∆0 is locally diagonalizable. After
+passing to a finite separable extension of k, the group scheme ∆0 becomes
+diagonalizable and H becomes constant.                                    ♠
+Remark 2.12. In general, if k is not perfect a non-trivial extension is
+necessary to obtain the splitting. For example suppose k = k0 (a), where a
+is an indeterminate and k of characteristic p > 2. Consider the semidirect
+           def
+product Γ = C2 ⋉ µp over k, where C2 is a cyclic group of order 2, whose
+generator s acts on µp as s · t = t−1 . Conjugation gives a right action of µp
+on Γ; given the Kummer extension k′ = k[t]/(tp − a), take the quotient G of
+Γ×k Spec k′ by the diagonal action of µp . A simple calculation shows that µp
+acts on the connected component sµp of Γ by the formula y −1 (sx)y = sy 2 x.
+   Note that since the conjugation action of µp on Γ is by group homomor-
+phisms, the diagonal action of µp on Γ×Spec k Spec k′ defines descent data for
+the group scheme Γ ×Spec k Spec k′ over Spec k′ , and therefore the quotient
+G has a group scheme structure. This group scheme G contains µp as the
+connected component of the identity, and G/µp is isomorphic to C2 , but
+the other connected component is a copy of Spec k[t]/(tp − a2 ), whence the
+sequence is not split.
+Proposition 2.13. Let k be a field, G → Spec k a finite group scheme.
+Then G is linearly reductive if and only if it is locally well-split.
+Proof. Let k be the algebraic closure of k; then by Proposition 2.6 the group
+scheme Gk is linearly reductive (respectively locally well-split) if and only
+if G is linearly reductive (respectively locally well-split); so we may assume
+that k is algebraically closed. We know that locally well-split groups are
+linearly reductive, so assume that G is linearly reductive. Denote by p the
+characteristic of k.
+   Let G0 be the connected component of the identity in G. Then G/G0 is
+a linearly reductive constant group. If it were not tame it would contain a
+subgroup of order p, which is not linearly reductive. So we may assume that
+G is connected, and show that it is diagonalizable.
+   The following lemma may be known to the experts, but we have not found
+a reference.
+Lemma 2.14. If a connected finite group scheme G over an algebraically
+closed field contains a diagonalizable normal subgroup H, and G/H is again
+diagonalizable, then G is also diagonalizable.
+Proof. If we show that G is abelian, then it is diagonalizable: its Cartier dual
+is an extension with a constant quotient and a constant subgroup, which is
+therefore a constant group scheme, because the base field is algebraically
+closed.
+                  TAME STACKS IN POSITIVE CHARACTERISTIC                                   11
+
+   The action by conjugation of G on H defines a homomorphism of group
+schemes G → AutGr−Sch/k (H) = AutGr−Sch/k (H C ), where H C is the Cartier
+dual of H; but the domain is local, while the target is constant, so this
+homomorphism is trivial. Equivalently, H is central in G.
+   Let A be a commutative k-algebra. The groups H(A) and G(A)/H(A)
+are commutative, hence, by “calculus of commutators” (see [11], Section 6,
+in particular Lemma 6.1), we have a bilinear map
+                             G(A) × G(A) −→ H(A)
+                                      (x, y) 7→ [x, y]
+This is functorial in A, therefore the commutator gives a bilinear map G ×
+G → H, and since H is central this gives a bilinear map Q × Q → H,
+                       def
+where we have set Q = G/H. In particular we get a map of sheaves Q →
+HomGrp−Sch/k (Q, H), where both source and target are representable. But
+again the domain is local and the target is étale, hence Q is mapped to the
+trivial map, in other words the commutator Q×Q → H maps to the identity
+in H. This means that the commutator is trivial, hence G is abelian.      ♠
+   So we may proceed by induction on the dimension of the vector space
+H0 (G, OG ), and assume that G does not contain any nontrivial normal sub-
+group schemes. In particular, the Frobenius kernel G1 of G is a normal
+subgroup scheme of G, which does not coincide with the identity, unless G
+is trivial: so we have that G = G1 . In [22], p. 139 one says that G has
+height 1. Connected group schemes of height 1 are classified by their p-Lie
+algebras (see, e.g., [22], p. 139).
+Lemma 2.15 (Jacobson [15], Chapter 5, Exercise 14, p. 196). Let G be a
+non-abelian group scheme of height 1. Then G contains αp , and hence is
+not linearly reductive.
+Proof. Considering the p-lie algebra g of G, we need to find an element
+w ∈ g such that wp = 0. Since g is finite dimensional, for each v ∈ g there
+                                      2             n
+is a minimal n such that {v, v p , v p , . . . , v p } is linearly dependent, giving a
+monic p-polynomial
+                                 n     (v)         n−1             (v)
+                     fv (x) = xp + an−1 xp               + · · · + a0 x
+such that fv (v) = 0.
+                 (v)
+  Note that if a0 = 0 then the nonzero element
+                               n−1           (v)            n−2              (v)
+      w = fv1/p (v) = v p            + (an−1 )1/p v p             + · · · + (a1 )1/p v
+          def
+
+
+                                                                                     (v)
+satisfies wp = 0. So, arguing by contradiction, we may assume that a0 6= 0
+for all nonzero v, i.e. fv is separable. Since the minimal polynomial of ad(v)
+divides fv , we have that ad(v) is semisimple for every nonzero v.
+   Since g is assumed non-commutative, there is v with ad(v) 6= 0, hence it
+has a nonzero eigenvector v ′ with nonzero eigenvalue. But then the action of
+12                    ABRAMOVICH, OLSSON, AND VISTOLI
+
+ad(v ′ ) on Span(v, v ′ ) is nonzero and nilpotent, contradicting semisimplicity.
+                                                                               ♠
+
+   Back to the proposition, we deduce that G is abelian. Every subgroup
+scheme is normal, so G cannot contain any proper subgroup scheme. But
+by Cartier duality the only local abelian group schemes with this property
+are αp and µp ; and again αp is not linearly reductive. Hence G = µp , and
+we are done.                                                             ♠
+
+  This completes our analysis for the case of group schemes over fields. To
+handle the general case we need the following fact.
+Lemma 2.16. Let G → S be a finite flat group scheme of finite presentation.
+Assume that there is a point s = Spec k(s) ∈ S such that the fiber Gs →
+Spec k(s) is locally well-split. Then there exists a flat quasi-finite map U →
+S of finite presentation, whose image includes s, such that GU is well-split.
+   In particular, let V be the image of U in S, which is open; then the
+restriction GV → V is locally well-split.
+Proof. By standard arguments, we may assume that S is connected, affine
+and of finite type over Z. By Lemma 2.11 (c), there is a finite extension
+k of k(s) such that Gk is of the form H ⋉ ∆0 , where ∆0 is a connected
+diagonalizable group scheme and H is a constant group scheme, associated
+with a finite group Γ. After base change by a quasi-finite flat morphism over
+S, we may assume that k(s) = k. The group scheme ∆0 extends uniquely to
+a diagonalizable group scheme ∆0 on S, that we still denote by ∆0 . Also, we
+denote again by H the group scheme over S associated with Γ; the action of
+H on ∆0 , which is defined over s, extends uniquely to an action of H on ∆0 .
+Set G′ = H ⋉ ∆0 . We claim that G and G′ become isomorphic after passing
+to a flat morphism of finite type U → S, whose image includes s. We use the
+following lemma, which shows that after passing to an étale neighborhood
+of s in S there exists a (G, G′ )-bitorsor I → S. Given such a bitorsor, we
+have that G is the group scheme of automorphisms of I as a G′ -torsor, and
+is thus the twisted form of G′ coming from I and from the homomorphism
+G′ → Aut(G′ ) given by conjugation; so if I → S has a section, G and G′
+are isomorphic. Hence the pullbacks of G and G′ to I are isomorphic, and
+I → S is flat and quasi-finite. This completes the proof.                  ♠
+Lemma 2.17. Let G → S and G′ → S be two group schemes over S, and
+let s ∈ S be a point such that the fibers Gs and G′s are linearly reductive and
+isomorphic. Then there exists an étale neighborhood s → U → S of s in S
+and a (GU , G′U )-bitorsor I → U .
+Proof. We can pass to the henselization R of the local ring OS,s , and assume
+that S = Spec R and that s is the closed point of S. Call m the maximal
+                        def                    def
+ideal of R and set Rn = R/mn+1 and Sn = Spec Rn . We will show that
+there exist a sequence of (G, G′ )-bitorsors In → Sn , such that the restriction
+                 TAME STACKS IN POSITIVE CHARACTERISTIC                      13
+
+of each In to Sn−1 is isomorphic to In−1 ; then the result follows from Artin’s
+approximation theorem.
+   We present two methods of proof, one abstract and one more explicit.
+Both use deformation theory.
+   Method 1: rigidity using the cotangent complex.
+   By [12, Remarque 1.6.7], a (G, G′ )-bitorsor In → Sn is the same as an
+equivalence of fibered categories ρn : BSn GSn ≃ BSn G′Sn . We inductively
+construct a compatible system of such isomorphisms. So suppose ρn has
+been constructed. We then wish to find a dotted arrow filling in the diagram
+(2.17.1)                  BSn Gn 
+                                      / BSn+1 Gn+1
+
+                                   ρn                       ρn+1
+                                                           
+                           BSn G′n 
+                                                   / BSn+1 G′n+1 .
+
+Note that any such morphism ρn+1 is automatically an isomorphism since
+Gn+1 and G′n+1 are flat over Sn+1 . Let LBGs ∈ Dcoh (OBGs ) denote the
+cotangent complex of BGs over s as defined in [20] (and corrected in [23]).
+                                                [0,1]
+Lemma 2.18. We have LBGs ∈ Dcoh (OBGs )
+Proof. Consider the map p : s → BGs corresponding to the trivial torsor.
+The map p is faithfully flat so it suffices to show that p∗ LBGs has cohomology
+concentrated in degrees 0 and 1. From the distinguished triangle
+                   p∗ LBGs → Ls/s → Ls/BGs → p∗ LBGs [1]
+and the fact that Ls/s = 0, we see that p∗ LBGs ≃ Ls/BGs [−1]. Therefore it
+suffices to show that Ls/BGs is concentrated in degrees −1 and 0. Consider
+the cartesian diagram
+                                      q
+                                 so       Gs
+                                        p
+                                          p    
+                                  BGs o        s.
+Since q is faithfully flat it then suffices to show that
+                                   q ∗ Ls/BGs ≃ LGs /s
+is concentrated in degrees −1 and 0. This follows from the fact that Gs is
+a local complete intersection (this can be seen for example from 2.13), and
+[14, III.3.2.6].                                                          ♠
+   Since s is the spectrum of a field any coherent sheaf on BGs is locally
+free, and therefore for any coherent sheaf F on BGs we have
+                                                         [−1,0]
+                      RHom(LBGs , F) ∈ Dcoh (OBGs ).
+Since the global section functor is exact on the category Coh(OBGs ) (since
+Gs is linearly reductive) we obtain that
+                      Exti (LBGs , F) = 0, for i 6= −1, 0.
+14                     ABRAMOVICH, OLSSON, AND VISTOLI
+
+   By [26, 1.5], the obstruction to finding the arrow ρn+1 filling in 2.17.1, is
+a class in the group
+                      Ext1 (LBGs , mn+1 /mn+2 ⊗k(s) OBGs )
+which by the above is zero. It follows that there exists an arrow ρn+1 filling
+in 2.17.1.
+   Method 2: lifting using Lie algebras.
+           def             def
+   Set Gn = GSn and G′n = G′Sn .
+   Let us start from the tautological G0 -torsor s = S0 → BS0 G0 , which we
+think of as a G′ -torsor via an isomorphism G0 ≃ G′0 . Our aim now is to
+construct a sequence of G′ -torsors Pn → BSn Gn , such that the restriction of
+each Pn to Sn−1 is isomorphic to the G′ -torsor Pn−1 → BSn−1 Gn−1 .
+   The Lie algebra g of G0 = G′0 is a representation of G0 , corresponding
+to a coherent sheaf on BS0 G0 . It is well known that the obstruction to
+extending Pn−1 → BSn−1 Gn−1 to a G′ -torsor lies in the sheaf cohomology
+H2 BS0 G0 , (mn /mn+1 ) ⊗ g ; and this coincides with the cohomology of G0
+in the representation (mn /mn+1 ) ⊗ g, which is 0, because G0 is linearly
+reductive.
+   Each G′ -torsor Pn → BSn Gn yields a (G, G′ )-bitorsor
+                             def
+                          In = Sn ×BSn Gn Pn −→ Sn ,
+where the morphism Sn → BSn Gn is the one given by the trivial torsor
+Gn → Sn . So we obtain the desired sequence of bitorsors.          ♠
+
+     Here is our main result on linearly reductive group schemes.
+Theorem 2.19. Let G → S be a finite flat group scheme of finite presen-
+tation. The following conditions are equivalent.
+(a) G → S is linearly reductive.
+(b) G → S is locally well-split.
+(c) The fibers of G → S are linearly reductive.
+(d) The geometric fibers of G → S are well-split.
+   Furthermore, if S is noetherian these conditions are equivalent to either
+of the following two conditions.
+(e) The closed fibers of G → S are linearly reductive.
+(f) The geometric closed fibers of G → S are well-split.
+Proof. This follows from Proposition 2.13, Lemma 2.11 and Lemma 2.16. ♠
+
+     For later use we prove the following.
+Lemma 2.20. Let G → Spec R be a linearly reductive group scheme, where
+R is a henselian local ring. Then there exists a locally diagonalizable normal
+subgroup ∆ of G such that G/∆ is étale and tame.
+  If R is strictly henselian, then ∆ is diagonalizable and G/∆ is constant.
+                 TAME STACKS IN POSITIVE CHARACTERISTIC                      15
+
+Proof. We may assume that R is the henselization of a scheme of finite type
+over Z at a point. Set S = Spec R, and let m and k be the maximal ideal and
+the residue field of R. Let ∆0 be the connected component of the identity
+in Gk ; by Lemma 2.11 (a), it is locally diagonalizable. Then we claim that
+there exists a unique closed subscheme ∆ ⊆ G, flat over S, whose restriction
+to Gk coincides with ∆0 . If R is artinian then G and Gk are homeomorphic,
+and ∆ is simply the connected component of the identity in G, which is
+automatically flat. In general, call ∆n the connected component of the
+                                def
+identity in GSn , where Sn = Spec R/mn+1 . If ∆ is such a subscheme of G,
+we have ∆ ∩ ∆n = ∆n for each n; hence ∆ is unique. Artin’s approximation
+theorem, applied to the functor that sends each R-algebra A into the set of
+subschemes of GA that are flat over A, ensures the existence of such a ∆.
+   Now we need to show that it is a subgroup scheme, which is equivalent to
+showing that it is closed under multiplication and inverses. Let m : G× G →
+G be the multiplication map; m−1 (∆) ∩ (GSn × GSn ) contains (∆ × ∆) ∩
+(G × G)Sn = ∆n × ∆n for each n, because ∆n is a subgroup scheme of GSn ;
+hence ∆ × ∆ ⊆ m−1 (∆) as required. The argument for inverses is similar.
+   The group scheme of automorphisms of ∆n over Sn is unramified, since
+its closed fiber is étale. It follows that the image of ∆n in its automorphism
+group scheme is trivial, hence ∆n is abelian.
+   It is easy to see that each ∆n is locally diagonalizable, by looking at
+Cartier duals, and that Gn /∆n is tame and étale. From this it follows that
+∆ is locally diagonalizable and G/∆ is tame and étale.
+   The last statement follows from the fact that any étale cover of the spec-
+trum of a strictly henselian ring is trivial.                                 ♠
+
+
+2.21. A remark on group cohomology. The following is a completely
+elementary fact, which we explain for lack of a suitable reference.
+   Let
+                         1 −→ A −→ E −→ G −→ 1
+
+be an extension of groups, with A abelian. Consider the induced action of
+G on A by conjugation. Conjugation by an element of A gives an automor-
+phism of E, which induces the identity on both A and G.
+   If φ : E → E is another such automorphism, we can consider the function
+E → A defined by u 7→ φ(u)u−1 ; this descends to a function ψ : G → A,
+linked with φ by the formula φ(u) = ψ([u])u, where [u] ∈ G denotes the
+image of u. It is easy to see that ψ is a crossed homomorphism, and that
+sending φ into ψ gives an isomorphism of the group of automorphisms of E
+that induce the identity on A and on G with the group Z1 (G, A) of crossed
+homomorphisms. It is also easy to see that φ is given by conjugation by an
+element of A if and only if the crossed homomorphism is a boundary. Hence
+if H1 (G, A) = 0 the only such automorphisms are obtained by conjugating
+by elements of A.
+16                   ABRAMOVICH, OLSSON, AND VISTOLI
+
+
+2.22. Étale local liftings of linearly reductive group schemes. We
+will need the following result.
+Proposition 2.23. Let S be a scheme, p ∈ S a point, G0 → p a linearly
+reductive group scheme. There exists an étale morphism U → S, with a
+point q ∈ U mapping to p, and a linearly reductive group scheme Γ → U
+whose restriction Γq → q is isomorphic to the pullback of G0 to q.
+   Let us start with a lemma. Let k be a field, G → Spec k a well-split group
+scheme. Let ∆ be the connected component of the identity of G, H = G/∆.
+Call Autk (G) the group scheme representing the functor of automorphisms of
+G as a group scheme: there is a homomorphism ∆ → Autk (G) sending each
+section of ∆ into the corresponding inner automorphism of G; this induces
+an embedding ∆/∆H ⊆ Autk (G), where ∆H denotes the H-invariants of ∆.
+Lemma 2.24. The connected component of the identity of Autk (G) is ∆/∆H .
+Proof. Since ∆ is a characteristic subgroup scheme of G, each automorphism
+of GA → Spec A, where A is a k-algebra, preserves ∆A . Hence we get
+homomorphisms
+                 of group schemes Autk (G) → Autk (∆) and Autk (G) →
+Autk H , inducing a homomorphism
+                                                      
+                     Autk (G) −→ Autk (∆) × Autk H ;
+the kernel of this homomorphism contains ∆/∆H . Let us denote by E this
+kernel; since Autk (∆) × Autk H is étale over Spec k, it is enough to prove
+that E coincides with ∆/∆H .
+   To do this, we may pass to the algebraic closure of k, and assume that
+k is algebraically closed; then it is enough to prove that given a k-algebra
+A, for any element α ∈ E(A) there exists a faithfully flat extension A ⊆ A′
+such that the image of α in E(A′ ) comes from (∆/∆H )(A′ ).
+   By passing to a faithfully flat extension, we may assume that G(B) →
+H(B) is surjective for any A-algebra B (because H is constant), so we have
+an exact sequence
+                  1 −→ ∆(B) −→ G(B) −→ H(B) −→ 1.
+Furthermore, again because H is constant, for any A-algebra B we have
+                           ∆H (B) = ∆(B)H(B) ;
+hence for any B we have an injective homomorphism
+                    ∆(B)/∆(B)H(B) −→ (∆/∆H )(B).
+Let us show that α comes from (∆/∆H )(A).
+   Set B = Γ(GA , O), so that GA = Spec B → Spec A. Then it is easy to
+see that the natural restriction homomorphism AutA (GA ) → Aut G(B)
+is injective. The group ∆(B) has an order that is a power of the char-
+acteristic of k, while the order of H(B) is prime to the characteristic; so
+H1 H(B), ∆(B) = 0. By the discussion in 2.21 there exists an element δB
+                 
+                 TAME STACKS IN POSITIVE CHARACTERISTIC                        17
+                                    
+of ∆(B) whose image in Aut G(B) (the automorphism given by conjuga-
+tion by δB ) coincides with the image of α.
+   Call δ B the image of δB in (∆/∆H )(B). We claim that δB is the image
+of an element δ of (∆/∆H )(A); then the image of δ in E(A) must be α,
+because AutA (GA ) injects into Aut G(B) .
+   To prove this, since (∆/∆H )(A) is the equalizer of the two natural maps
+(∆/∆H )(B) ⇒ (∆/∆H )(B⊗A B), it is enough to show that the two images of
+δB in (∆/∆H )(B ⊗A B) coincide. The two images of δB in Aut G(B ×A B)
+are equal; since ∆(B ×A B)/∆(B ×A B)H(B×A B) injects into Aut G(B ×A
+B) , this implies that the two images of δB into ∆(B×A B)H(B×A B) coincide.
+   
+The images of these via the natural injective homomorphism
+          ∆(B ×A B)/∆(B ×A B)H(B×A B) −→ (∆/∆H )(B ×A B)
+are the two images of δ B , and this completes the proof.                      ♠
+Proof of Proposition 2.23. Let k(p) be the algebraic closure of k(p); the pull-
+back Gk(p) is well-split, that is, it is a semi-direct product Hk(p) ⋉ ∆k(p) ,
+where Hk(p) is étale, hence a constant group, and ∆k(p) is connected and di-
+agonalizable. This is the pullback of a group scheme Γ = H ⋉ ∆ → S, where
+H is constant and ∆ is diagonalizable; passing to a Zariski open neighbor-
+hood of the image of p in S, we may assume that H is tame, so Γ is well
+split. The group scheme G0 is a twisted form of the fiber Γp . So we need
+to show that every twisted form of Γp → S on a point p ∈ S extends to an
+étale neighborhood of p. This twisted form is classified by an element of the
+non-abelian cohomology group H1fppf p, Autk (Γ) . Let us set ∆′ = ∆/∆H .
+                                                   
+
+The quotient Autk (Γ)/∆′p is étale, by Lemma 2.24; hence the image of this
+element in
+                 H1fppf p, Autk (Γ)/∆′p = Hét
+                                             1
+                                               p, Autk (Γ)/∆′p
+                                                              
+
+is killed after passing to a finite separable extension of k(p). Any such
+extension is of the form k(q), where U → S is an étale map and q is a point
+on U mapping on p. We can substitute        S with  U , and assume that the
+                                                1
+image of our element of Hfppf p, Autk (Γ) in Hfppf p, Autk (Γ)/∆′p ) is trivial.
+We have an exact sequence of pointed sets
+         H1fppf p, ∆′p → H1fppf p, Autk (Γ) → H1fppf p, Autk (Γ)/∆′p ;
+                                                                  
+
+so our element comes from H1fppf (p, ∆′p ). Since ∆′ is diagonalizable, it is
+enough to prove that every element of H1fppf (p, µn ) comes from H1fppf (S, µn ),
+after restricting S in the Zariski topology.
+   By Kummer theory, every µn -torsor over k(p) is of the form
+                     Spec k(p)[t]/(tn − a) −→ Spec k(p)
+for some a ∈ k(p)∗ , with the obvious action of µn on Spec k(p)[t]/(tn − a).
+After passing to a Zariski neighborhood of p ∈ S, we may assume that a is
+the restriction of a section f ∈ O∗ (S). Then the µn -torsor SpecS OS [t]/(tn −
+18                   ABRAMOVICH, OLSSON, AND VISTOLI
+
+f ) → S restricts to Spec k(p)[t]/(tn − a) → Spec k(p), and this completes
+the proof.                                                              ♠
+
+                              3. Tame stacks
+    Let S be a scheme, M → S a locally finitely presented algebraic stack
+over S. We denote by I → M the inertia group stack; we will always assume
+that I → M is finite (and we say that M has finite inertia). If T → S is a
+morphism, and ξ is an object of M(T ), then the group scheme AutT (ξ) → T
+is the pullback of I along the morphism T → M corresponding to ξ.
+    Under this hypothesis, it follows from [16] that there exists a moduli space
+ρ : M → M ; the morphism ρ is proper.
+Definition 3.1. The stack M is tame if the functor ρ∗ : QCoh M →
+QCoh M is exact.
+  When G → S is a finite flat group scheme, then the moduli space of
+BS G → S is S itself; so BS G is tame if and only if G is linearly reductive.
+Theorem 3.2. The following conditions are equivalent.
+(a) M is tame.
+(b) If k is an algebraically closed field with a morphism Spec k → S and ξ is
+    an object of M(Spec k), then the automorphism group scheme Autk (ξ) →
+    Spec k is linearly reductive.
+(c) There exists an fppf cover M ′ → M , a linearly reductive group scheme
+    G → M ′ acting an a finite and finitely presented scheme U → M ′ ,
+    together with an isomorphism
+                             M ×M M ′ ≃ [U/G]
+    of algebraic stacks over M ′ .
+(d) Same as (c), but M ′ → M is assumed to be étale and surjective.
+Corollary 3.3. Let M be a tame stack over a scheme S and let M → M
+be its moduli space.
+(a) If M ′ → M is a morphism of algebraic spaces, then the moduli space of
+     M ′ ×M M is M ′ .
+(b) If M is flat over S then M is also flat over S.
+Proof. This corollary is proved by standard arguments as follows.
+   Formation of moduli spaces commutes with flat base change; furthermore,
+if M is an algebraic stack locally of finite presentation with finite diagonal,
+M → M is a morphism into an algebraic space, and {Mi → M } is an fppf
+cover, then M is the moduli space of M if and only if for each i the algebraic
+space Mi is the moduli space of Mi ×M M.
+   Hence by Theorem 3.2 we may assume that S = Spec R and M = Spec A
+are affine, and that M is of the form [U/G], where G is a linearly reductive
+group scheme. Then U is finite over M = U/G, so it is affine: write U =
+Spec B. Then the group scheme G acts on the A-algebra B, and A = B G .
+                 TAME STACKS IN POSITIVE CHARACTERISTIC                       19
+
+  Let N be an R-module; then there is a natural action of G on N ⊗R B,
+obtained from the action of G on B. There is a natural homomorphism
+N ⊗R A → N ⊗R B, which is G-equivariant, when letting G act trivially on
+N ⊗R A. We claim that the induced homomorphism
+                          N ⊗R A −→ (N ⊗R B)G
+is an isomorphism. This is obvious when N is free, because in this case
+N ⊗R B is a direct sum of copies of B, with G acting separately on each
+copy. In general, let F1 → F0 → N → 0 be a free presentation of N . We
+have a commutative diagram
+
+            F1 ⊗R A           / F0 ⊗R A              / N ⊗R A      /0
+
+                                                        
+          (F1 ⊗R B)G         / (F0 ⊗R B)G           / (N ⊗R B)G    /0
+
+in which both rows are exact (the second one because G is linearly reductive).
+The first two columns are isomorphisms, hence so is the third.
+   Part (a) follows easily from this. We need to check that if M ′ → M is
+a morphism, the projection M ′ ×M M → M ′ makes M ′ into the moduli
+space or M ′ ×M M. We may assume that M ′ = Spec A′ is affine, and that
+S = M , so that R = M ; then the statement follows from the fact the natural
+homomorphism A′ = A′ ⊗A A → (A′ ⊗A B)G is an isomorphism.
+   Part (b) is also easy. Assume that B is flat over R. The isomorphism
+N ⊗R A ≃ (N ⊗R B)G is functorial in the R-module N , and both tensoring
+with B and taking invariants give exact functors.                           ♠
+Corollary 3.4. If M → S tame and S ′ → S is a morphism of schemes,
+then S ′ ×S M is a tame stack over S ′ .
+Corollary 3.5. The stack M → S tame if and only if for any morphism
+Spec k → S, where k is an algebraically closed field, the geometric fiber
+Spec k ×S M is tame.
+Proof of Theorem 3.2. It is obvious that (d) implies (c). It is straightforward
+to see that (c) implies both (a) and (b).
+   Let us check that (a) implies (b). Let Spec k → M be the morphism
+corresponding to the object ξ of M(Spec k); set G = Autk (ξ). Call M0 the
+pullback Spec k ×M M; this admits a section Spec k → M0 , and the residual
+gerbe of this section, which is a closed substack of M0 , is isomorphic to Bk G.
+So we get a commutative (non cartesian) diagram
+                                          g
+                                Bk G          /M
+
+                                   ρ′           ρ
+                                         f     
+                               Spec k         /M
+20                   ABRAMOVICH, OLSSON, AND VISTOLI
+
+whose rows are affine. Hence we have that g∗ : QCoh(Bk G) → QCoh(M) is
+an exact functor, while ρ∗ : QCoh(M) → QCoh(M ) is exact by definition.
+Also we have an equality of functors f∗ ρ′∗ = ρ∗ g∗ ; hence, if
+
+                       0 −→ V1 −→ V2 −→ V3 −→ 0
+
+is an exact sequence of representations of G, considered as an exact sequence
+of quasi-coherent sheaves on Bk G, we have that the sequence
+
+                0 −→ f∗ V1G −→ f∗ V2G −→ f∗ V3G −→ 0
+                                                     
+
+is exact; and this implies that
+
+                      0 −→ V1G −→ V2G −→ V3G −→ 0
+
+is exact. Hence G is linearly reductive, as claimed.
+   Now let us prove that (b) implies (d). In fact, we will prove a stronger
+version of this implication.
+
+Proposition 3.6. Let M → S be a locally finitely presented algebraic stack
+with finite inertia and moduli space ρ : M → M . Let k be a field with a
+morphism Spec k → S, and let ξ be an object of M(Spec k); assume that the
+automorphism group scheme Autk (ξ) → Spec k is linearly reductive. Denote
+by p ∈ M the image of the composite Spec k → M → M . Then there exists
+an étale morphism U → M having p in its image, a linearly reductive group
+scheme G → U acting on a finite scheme V → U of finite presentation, and
+an isomorphism [V /G] ≃ U ×S M of algebraic stacks over U .
+
+   Thus, if M has an object over a field with linearly reductive automorphism
+group, then there is an open tame substack of M (the image of U ) containing
+this object.
+
+Proof. The proof is divided into three steps.
+   We may assume that M is affine and of finite type over Z.
+   The case k = k(p). We start by assuming that the residue field k(p)
+of p ∈ M equals k. After passing to an étale cover of M , we may also
+assume that Autk (ξ) extends to a linearly reductive group scheme G → M
+(Proposition 2.23).
+   By standard limit arguments we may assume that M is the spectrum of
+a local henselian ring R with residue field k. The result follows once we
+have shown that there is a representable morphism M → BM G of algebraic
+stacks, equivalently, a G-torsor P → M in which the total space is an
+algebraic space.
+   Let us denote by M0 the residual gerbe Bk Autk (ξ) = Bk Gp ; this is a
+closed substack of M, having Spec k as its moduli space. This closed sub-
+stack gives a sheaf of ideals I ⊆ OM ; we denote by Mn the closed substack
+of M whose sheaf of ideals is I n+1 . Denote by g the Lie algebra of Autk (ξ).
+                 TAME STACKS IN POSITIVE CHARACTERISTIC                      21
+
+  The obstruction to extending a G-torsor Pn−1 → Mn−1 to a G-torsor
+Pn → Mn lies in
+
+           H2 M0 , (I n /I n+1 ) ⊗ g = H2 Gp , (I n /I n+1 ) ⊗ g
+                                                                
+
+                                      = 0;
+
+Alternatively, in terms of the cotangent complex, the obstruction lies in
+Ext1 (Lg∗ LBk Gp , I n /I n+1 ) = 0, where g : M0 → BM G is the morphism
+defined by P0 .
+   Hence we can construct a sequence of G-torsors Pn → Mn , such that the
+restriction of Pn to Pn−1 is isomorphic to Pn−1 , and such that the torsor
+P0 → M0 has Spec k as its total space.
+   Let m be the maximal ideal of R, and set Mn = Spec R/mn+1 . The
+systems of ideals {I n } and mn OM are cofinal; hence we get a sequence of
+G-torsors Qn → Mn ×M M, such that the restriction of Qn to Qn−1 is
+isomorphic to Qn−1 , and such that the restriction of Q0 to M0 has Spec k
+as its total space. We can define a functor from R-algebras to sets that
+sends each R-algebra A to the set of isomorphism classes of G-torsors on
+the stack MA . This functor is easily checked to be limit-preserving (for
+example, by using a presentation of M and descent for G-torsors). So we
+can apply Artin’s approximation theorem, and conclude that there exists a
+G-torsor on M, whose restriction to M0 has Spec k as its total space.
+   The total space P is an algebraic stack with finite inertia; furthermore,
+the inverse image of M0 in P is isomorphic to Spec k. The locus where the
+inertia stack IP → P has fiber of length larger than 1 is a closed substack of
+P, whose image in M = Spec R is a closed subscheme that does not contain
+p; hence this locus is empty. So P is an algebraic space (in fact an affine
+scheme); and this concludes the proof of the first case.
+   Obtaining a flat morphism and proof of part (c). Now we prove
+a weaker version of the Proposition, with the same statement, except that
+the morphism U → M is only supposed to be flat and finitely presented,
+instead of étale. This is sufficient to prove that part (c) holds.
+   By passing to the algebraic closure of k we may assume that k is alge-
+braically closed.
+   We claim that there exists a finite extension k′ of the residue field k(p)
+contained in k, such that the object ξ is defined over k′ . In fact, it follows
+from the definition of moduli space that there exists an object η of Spec k(p)
+whose pullback to Spec k is isomorphic to ξ. This η gives an object of the
+algebraic stack Spec k(p) ×M M over Spec k(p), which is finitely presented
+over Spec k(p), and any such object is defined over a finite extension k′ of
+k(p). Hence we may assume that k is a finite extension of k(p).
+   There is a flat morphism of finite presentation M ′ → M , with a point
+q ∈ U mapping to p, such that k(q) = k [10, 0III .10.3]; hence, by applying
+the first step to M ′ ×M M, there is an étale morphism U → M ′ containing
+q in its image, such that U ×M M has the required quotient form.
+22                   ABRAMOVICH, OLSSON, AND VISTOLI
+
+  The conclusion. The argument of the proof of the previous case shows
+that to conclude we only need the following fact.
+Proposition 3.7. Let M → S be a tame stack with moduli space ρ : M →
+M , k a field. Given a morphism Spec k → M , there exists a finite separable
+extension k ⊆ k′ and a lifting Spec k′ → M of the composite Spec k′ →
+Spec k → M .
+Proof. We are going to need some preliminaries.
+   Suppose that X and Y are algebraic stacks over a scheme S; consider
+the stack HomS (X , Y) whose sections over an S-scheme T are morphisms of
+T -stacks XT → YT (see [24]). We will denote by Homrep
+                                                    S (X , Y) the substack
+whose sections are representable morphisms XT → YT .
+Lemma 3.8. Let G and H be finite and finitely presented flat group schemes
+over a locally noetherian scheme S. Then the stacks HomS (BS G, BS H) and
+Homrep
+     S (BS G, BS H) are finitely presented over S.
+Proof. By standard arguments, we may assume that S is affine and finitely
+generated over Z.
+   Consider the fppf sheaf HomS (G, H) whose sections over an S-scheme T
+are homomorphism of group schemes GT → HT . This is a locally closed
+subscheme of the Hilbert scheme of G ×S H over S, hence it is of finite type.
+Furthermore, consider the subsheaf Hominj  S (G, H) consisting of universally
+injective homomorphisms GT → HT (a homomorphism is universally injec-
+tive if it is injective as a homomorphism of sheaves in the fppf topology, and
+it stays such after arbitrary base change on T ). We claim that the embed-
+ding Hominj   S (G, H) ⊆ HomS (G, H) is represented by an open subscheme of
+HomS (G, H).
+   To see this, consider the universal object φ : GT → HT , where we have
+         def
+set T = HomS (G, H), and its kernel K ⊆ GT . The sheaf K is a (not
+necessarily flat) finite group scheme on T . Formation of K commutes with
+base change on T ; hence the fiber product Hominj S (G, H) is represented by
+the open subscheme of T consisting of point t ∈ T such that Kt has length 1.
+   There is a natural action by conjugation of H on HomS (G, H), preserv-
+ing Hominj   S (G, H). We claim that HomS (BS G, BS H) is isomorphic to the
+quotient stack [ HomS (G, H)/H], and that Homrep  S (BS G, BS H) is the open
+                   inj
+substack [ HomS (G, H)/H]. This is obviously enough to prove the state-
+ment.
+   Let us start by producing a functor
+               Φ : HomS (BS G, BS H) −→ [ HomS (G, H)/H].
+For each S-scheme T and each base-preserving functor F : BT GT → BT HT
+we need to exhibit an H-torsor Q → T and an H-equivariant morphism
+Q → HomS (G, H). The torsor Q → T is simply the image via F of the trivial
+G-torsor GT → T . Furthermore, the functor F induces a homomorphism
+from AutS (GQ → Q) = GQ to the automorphism group scheme of the
+                TAME STACKS IN POSITIVE CHARACTERISTIC                      23
+
+image of GQ → Q in BQ HQ . Since this image is the pullback of Q to
+Q, which is canonically a trivial torsor, its automorphism group scheme is
+HQ . This defines an object of HomS (G, H)(Q), hence a morphism Q →
+HomS (G, H); this is easily seen to be H-equivariant. This gives an object
+of [ HomS (G, H)/H](Q): the functor Φ will send F to this object. We leave
+it to the reader to complete the definition of Φ by defining its action on
+arrows.
+   The functor
+                Ψ : [ HomS (G, H)/H] −→ HomS (BS G, BS H)
+is defined as follows. Take an object of HomS (G, H)/H](T ), that is, a
+principal H-bundle Q → T , with an H-equivariant morphism φ : Q →
+HomS (G, H). We need to define a base-preserving functor BT GT → BT HT .
+Suppose that T ′ is a T -scheme and P → T ′ is a G-torsor. We can define an
+action of G on P ×T Q by the formula
+                                                 
+                           (p, q)g = pg, qφ(q)(g) .
+Using the formula
+                             φ(qh) = h−1 φ(q)h
+which expresses the fact that φ is H-equivariant, we check that this action
+of G commutes with the obvious action of H defined by (p, q)h = (p, qh).
+The resulting action of G × H is free and (P ×T Q)/(G ×S H) = T ′ , so
+(P ×T Q)/G → P/G = T ′ is an H-torsor.
+    We set Ψ(Q, φ)(P → T ′ ) = (P ×T Q)/G → T ′ . This defines the action of
+Ψ on objects; the definition of the action of Ψ on arrows is straightforward.
+    Let us verify that ΦΨ is isomorphic to id[ HomS (G,H)/H] . Let T be an S-
+scheme, Q → T an H-torsor, φ : Q → HomS (G, H) an H-equivariant maps.
+Set ΦΨ(Q, φ) = (Q′ , φ′ ); we need to produce an isomorphism between (Q, φ)
+and (Q′ , φ′ ).
+    By definition, Q′ is the quotient (G ×S Q)/G, where the    action of G on
+G ×S Q is defined by the formula (g, q)g1 = gg1 , qφ(q)(g1 ) . It is immediate
+to verify that the morphism G ×S Q → Q is G-invariant and H-equivariant;
+hence the induced morphism Q′ = (G ×S Q)/G → Q is an isomorphism
+of H-torsors. We leave it to the reader to check that the homomorphism
+φ′ : Q′ → HomS (G, H) induced by Ψ(Q, φ) corresponds to φ; this gives the
+natural isomorphism (Q, φ) ≃ (Q′ , φ′ ).
+    Next we need to check that ΨΦ is isomorphic to idHomS (BS G,BS H) . Let
+F : BT G → BT H be a base-preserving functor. Set ΦF = (Q → T, φ);
+by definition, Q → T = F (GT → T ). We need to produce a canonical
+isomorphism between F and Ψ(Q → T, φ). Let T ′ be a T -scheme, P → T ′ a
+                                                                     def
+G-torsor; we need an isomorphism of H-torsors between Q′ → T = F (P →
+T ′ ) and Ψ(Q → T )(P → T ′ ). By definition, Ψ(Q → T )(P → T ′ ) is the
+H-torsor (P ×T Q)/G → T ′ . There is a morphism P ×T Q → Q′ which is
+defined as follows. If T ′′ is a T ′ -scheme, a morphism T ′′ → P corresponds
+24                   ABRAMOVICH, OLSSON, AND VISTOLI
+
+to a morphism GT ′′ → P of G-torsors over T ′′ . This in turn induces a
+morphism of H-torsors
+                 T ′′ ×T Q = F (GT ′′ → T ′′ ) −→ T ′′ ×T ′ Q′ .
+This construction defines a morphism P ×T Q → Q′ . This is easily checked to
+be G-invariant and H-equivariant: hence it defines the desired isomorphism
+of H-torsors (P ×T Q)/G ≃ Q′ .
+   We have left to prove that HomrepS (BS G, BS H) is isomorphic to the quo-
+            inj
+tient [ HomS (G, H)/H], or, equivalently, that the inverse image of the
+substack Homrep S (BS G, BS H) ⊆ HomS (BS G, BS H) into HomS (G, H) equals
+     inj
+HomS (G, H). But this follows immediately from the well known fact that
+a morphism F : BT GT → BT HT is representable if and only if for any
+T ′ → T and any object ξ of BS G(T ′ ), the induced homomorphism from
+AutT ′ (ξ) → AutT ′ F (ξ) is injective.                                   ♠
+   Let k be a field, R be an artinian local k-algebra with residue field k,
+G a linearly reductive group scheme acting on R. Set M = [Spec R/G],
+and assume that the moduli space of M is Spec k (this is equivalent to
+assuming that RG = k). We have a natural embedding Bk G = [Spec k/G] ⊆
+[Spec R/G] = M.
+Lemma 3.9. If T is a k-scheme, any representable morphism of k-stacks
+ρ : Bk G ×Spec k T → M factors through Bk G ⊆ M.
+Proof. Let P be the pullback of Spec R → M to Bk G ×Spec k T ; then P is
+an algebraic space (since ρ is representable) with an action of G, such that
+the morphism P → Spec R is G-equivariant. We claim that the composite
+P → Bk G × T → T is an isomorphism.
+   Since it is finite and flat it enough to prove that is an isomorphism when
+pulled back to a geometric point Spec Ω → T , were Ω is an algebraically
+closed field; so we may assume that T = Spec Ω. Choose a section Spec Ω →
+P : since there is a unique morphism Spec Ω → BΩ GΩ over Ω, we get a
+commutative diagram
+                        Spec ΩJ                        /P
+                                JJ                    yy
+                                  JJ
+                                    JJ             yyy
+                                      JJ         yy
+                                        %    y| y
+                                        BΩ GΩ
+Since both Spec Ω → BΩ GΩ and P → BΩ GΩ are G-torsors, the degrees of
+both over BΩ GΩ equal the order of G; hence Spec Ω → P is an isomorphism,
+and P → Spec Ω is its inverse.
+  Thus, since the composite P → Bk G ×Spec k T → T is G-equivariant, this
+means that the action of G on P is trivial. The morphism P → Spec R
+corresponds to a ring homomorphism R → O(P ), which is G-equivariant,
+and the action of G on O(P ) is trivial. But if m is the maximal ideal of
+R, there is a splitting of G-modules R ≃ m ⊕ k; and mG = 0, because
+                 TAME STACKS IN POSITIVE CHARACTERISTIC                        25
+
+RG = k. So m is a sum of non-trivial irreducible representations, since G is
+linearly reductive, and any G-equivariant linear map m → O(P ) is trivial.
+So P → Spec R factors through Spec k, so ρ : Bk G ×Spec k T → M factors
+through [Spec k/G] = Bk G, as claimed.                                    ♠
+
+    Let us prove Proposition 3.7. Since M is limit-preserving, it is sufficient
+to show that any morphism Spec k → M , where k is a separably closed field,
+lifts to Spec k → M.
+    Notice that Corollary 3.3 (b) can now be applied, since its proof only
+requires part (c) of the theorem, which we have just verified. Hence the
+moduli space of Spec k ×M M is Spec k, and we can base change to Spec k,
+and assume that M = Spec k.
+    Let k ⊆ k′ be a finite field extension such that M(k′ ) is non-empty. Pick
+an object ξ ∈ M(k′ ), and set Gk′ = Autk′ (ξ). After extending k′ , we may
+assume that Gk′ is of the form Hk′ ⋉ ∆k′ , where ∆k′ is a diagonalizable
+group scheme whose order is a power of the characteristic of k and Hk′ is a
+constant tame group scheme. There exist unique group schemes ∆ and H,
+respectively diagonalizable and constant, whose pullbacks to Spec k′ coincide
+with ∆k′ and Hk′ ; furthermore, the action of Hk′ on ∆k′ comes from a unique
+action of H on ∆. We set G = H ⋉ ∆: this G is a group scheme on Spec k
+inducing Gk′ by base change.
+Lemma 3.10. The stack Homrep
+                         k (Bk G, M) is of finite type over k.
+
+Proof. It is enough to prove the result after base changing to k′ ; we can there-
+fore assume that M = [Spec R/G], where R is an artinian k-algebra with
+residue field k, because of the first part of the proof. Then by Lemma 3.9
+the stack Homrepk (Bk G, M) is isomorphic to
+
+                             Homrep
+                                k (Bk G, Bk G),
+
+which is of finite type by Lemma 3.8.                                          ♠
+
+  The morphism t : Spec k → Bk G corresponding to the trivial torsor in-
+duces a morphism
+                        F : Homrep
+                               k (Bk G, M) −→ M
+by composition with t.
+   Consider the scheme-theoretic image M ⊆ M of the morphism F : this
+is the smallest closed substack of M with the property that F −1 (M) =
+Homrep
+     k (Bk G, M). Its sheaf of ideals is the kernel of the homomorphism
+OM → F∗ OHomrep (Bk G,M) .
+                k
+
+Lemma 3.11. We have
+                     Spec k′ ×Spec k M = Bk Gk′ ⊆ Mk′ ,
+where Bk′ Gk′ is embedded in Mk′ as the residual gerbe of ξ.
+26                   ABRAMOVICH, OLSSON, AND VISTOLI
+
+Proof. By the first part of the proof, we can write Mk′ in the form [Spec R/Gk′ ],
+where R is an artinian k-algebra with residue field k′ . Formation of scheme-
+theoretic images commutes with flat base change, hence we need to show
+that the scheme-theoretic image of the morphism
+                    Fk′ : Homrep
+                             k ′ (Bk ′ Gk ′ , Mk ′ ) −→ Mk ′
+is equal to Bk′ Gk′ ; or, equivalently, that for any morphism
+                       g : T −→ Homrep
+                                   k ′ (Bk Gk , Mk )
+                                          ′  ′    ′
+
+
+the composite Fk′ ◦ g : T → Mk′ factors through [Spec k′ /Gk′ ]. This follows
+from Lemma 3.9.                                                            ♠
+   Now we can replace M with M, and assume that Mk′ is Bk′ Gk′ . It
+follows that M is a gerbe in the fppf topology over Spec k.
+   Next we define an étale gerbe N , with a morphism G → N .
+   For any k-scheme T and any object ξ ∈ M(T ), the automorphism group
+scheme Gξ → T is linearly reductive; let
+                       1 −→ ∆ξ −→ Gξ −→ Hξ −→ 1
+be the connected étale sequence of Gξ . More concretely, ∆ξ is the subfunctor
+of Gξ of automorphisms whose order is a power of the characteristic of k.
+If f : T1 → T is a morphism of schemes, then Gf ∗ ξ = T1 ×T Gξ (this is a
+general property of fibered categories), and ∆f ∗ ξ = T1 ×T ∆ξ . We define
+N to be the stack M(    ( ∆, whose existence is assured by Theorem A.1. We
+claim that N is a Deligne–Mumford stack. It is enough to check that for any
+algebraically closed field k and any object ξ of N (Spec k), the automorphism
+group scheme Autk (ξ) is reduced. However, since the morphism M → N
+is of finite type, the object ξ comes from an object ξ of M(Spec k), and we
+have
+                               Autk (ξ) = Gξ /∆ξ ;
+this is reduced by definition.
+   The pullback of N to Spec k′ is Bk′ (Gk′ /∆k′ ) (recall that ∆k′ is the con-
+nected component of the identity in Gk′ ); so N is an étale gerbe over Spec k.
+Since k is separably closed, there is a k-morphism Spec k → N . We can re-
+place M by M ×N Spec k, so that Mk′ = Bk′ ∆k′ .
+   In this case, we claim that M is banded by the diagonalizable group
+∆ → Spec k (recall that we have defined this as the diagonalizable group
+scheme whose pullback to Spec k′ is ∆k′ ). In fact, since M is a gerbe, and
+all of its objects have abelian automorphism groups, then the automorphism
+group schemes descend to a group scheme over Spec k, whose pullback to
+Spec k′ is ∆k′ . So this group scheme is a form of ∆ in the fppf topology; but
+the automorphism group scheme of ∆ is constant, so this form is in fact a
+form in the étale topology, and it is trivial.
+   The class of the gerbe M banded by ∆ is classified by the cohomology
+group H2fppf (Spec k, ∆).
+                 TAME STACKS IN POSITIVE CHARACTERISTIC                        27
+
+Lemma 3.12. If ∆ is a diagonalizable group scheme over a separably closed
+field k, we have H2fppf (Spec k, ∆) = 0.
+Proof. The group scheme ∆ is a product of groups of the form µn , so it
+is enough to consider the case ∆ = µn . Then the result follows from the
+Kummer exact sequence of fppf sheaves
+                                           ×n
+                       0 −→ µn −→ Gm −→ Gm −→ 0
+                                          i
+and the fact that Hifppf (Spec k, Gm ) = Hét (Spec k, Gm ) = 0 for i > 0 (see
+[21, III, Theorem 3.9]).                                                    ♠
+  This concludes the proofs of Propositions 3.7 and 3.6 and of Theorem 3.2.
+                                                                         ♠
+
+                       Appendix A. Rigidification
+   In this section we discuss the notion of rigidification, where a subgroup
+G of inertia is “removed”. This was studied in [2, 28, 5] when G is in the
+center of inertia, the general case briefly mentioned in [17].
+   In what follows, when we refer to a sheaf on a scheme T this will be a
+sheaf on the fppf site of T .
+   Let S be a scheme, or an algebraic space, and let X → S be a locally
+finitely presented algebraic stack. We will denote by IX → X the inertia
+stack.
+   Suppose that G ⊆ IX is a flat finitely presented subgroup stack. This
+means that it is closed substack, the neutral element section X → IX factors
+through G, the inverse morphism IX → IX carries G into itself, and the
+composition morphism IX ×X IX → IX carries G ×X G into G. Let ξ
+be an object of X over some S-scheme T ; this corresponds to a morphism
+T → X . The pullback T ×X IX is, canonically, the group scheme AutT (ξ);
+the pullback of G to T gives a flat group subscheme Gξ ⊆ AutT (ξ). If
+ξ → ξ ′ is an arrow in X mapping a morphism of S-schemes T → T ′ , we
+have a canonical isomorphism AutT ′ (ξ ′ ) ≃ T ′ ×T AutT (ξ); this restricts to
+an isomorphism Gξ ′ ≃ T ′ ×T Gξ .
+   Conversely, assume that for each object ξ of X we have a subgroup scheme
+Gξ ⊆ AutT (ξ) which is flat and finitely presented over T , such that for each
+arrow ξ → ξ ′ mapping to a morphism T → T ′ the canonical isomorphism
+AutT ′ (ξ ′ ) ≃ T ′ ×T AutT (ξ) carries Gξ ′ isomorphically onto T ′ ×T Gξ . Then
+there is a unique flat finitely presented subgroup stack G ⊆ IX such that
+for any object ξ of X (T ) the pullback of G to T coincides with Gξ .
+   Notice that this condition implies that each Gξ is normal in AutT (ξ). In
+fact, if ξ is an object of X (T ) and u is in AutT (ξ), the automorphism of
+AutT (ξ) induced by the arrow u : ξ → ξ is conjugation by u, and carries Gξ
+into itself.
+                                                                        (G
+Theorem A.1. There exists a locally finitely presented algebraic stack X(
+                                ( G with the following properties.
+over S with a morphism ρ : X → X(
+28                          ABRAMOVICH, OLSSON, AND VISTOLI
+
+(a) X is an fppf gerbe over X( ( G.
+(b) For each object ξ of X (T ), the homomorphism of group schemes
+                                                
+                         AutT (ξ) −→ AutT ρ(ξ)
+    is surjective with kernel Gξ .
+   Furthermore, if G is finite over X then ρ is proper; while if G is étale
+then ρ is also étale.
+Remark A.2. It is not hard to show that these properties characterize X(  (G
+uniquely up to equivalence.
+   Furthermore, the sheaf of groups G on X descends to a band G over
+X(( G, and X is banded by G over X(  ( G. Using this one can give a modular
+                   ( G in a spirit similar to that of [3, Proposition C.2.1].
+interpretation of X(
+Example A.3. Suppose that S is a locally noetherian scheme, X → S a
+regular Deligne–Mumford stack with finite inertia, locally of finite type over
+S. We can take as G the closure of the fibers of IX over the generic points of
+the irreducible components of the moduli space of X . The morphism G → X
+is easily seen to be étale; hence we can construct a rigidification X(  ( G,
+which is a regular Deligne–Mumford stack with trivial generic stabilizers.
+Therefore every regular Deligne–Mumford is an étale gerbe over a regular
+Deligne–Mumford stack with trivial generic stabilizers.
+   This fact was used, for example, in [18], without adequate justification.
+Proof. Let us define a fibered category X over S in the following fashion.
+   The objects of X are the objects of X .
+   Let f : T → T ′ be a morphism of S-schemes, ξ and ξ ′ be objects of X
+mapping to T and T ′ respectively. The set of arrows ξ → ξ ′ mapping to f is
+in a canonical bijective correspondence with the global sections of the sheaf
+IsomT (ξ, f ∗ ξ ′ ). There is a faithful right action of Gξ on the algebraic space
+IsomT (ξ, f ∗ ξ ′ )
+   Notice the following fact. There is also a left action of T ×T ′ Gξ ′ on
+IsomT (ξ, f ∗ ξ ′ ) by composition. This commutes with the action of Gξ . Fur-
+thermore, it is easy to see that the induced action of T ×T ′ Gξ ′ on the
+quotient IsomT (ξ, f ∗ ξ ′ )/Gξ is trivial; hence the quotient IsomT (ξ, f ∗ ξ ′ )/Gξ
+coincides with the double quotient Gξ ′ \ IsomT (ξ, f ∗ ξ ′ )/Gξ .
+   We define an arrow ξ → ξ ′ in X mapping to f as the set of global sections
+of the quotient sheaf IsomT (ξ, f ∗ ξ ′ )/Gξ .
+   Let g : T ′ → T ′′ be a morphism of S-schemes, and let ξ ′′ be an object of
+X mapping to T ′′ . Composition defines a morphism of algebraic spaces
+             IsomT (ξ, f ∗ ξ ′ ) ×T ′ IsomT ′ (ξ ′ , g∗ ξ ′′ ) −→ IsomT (ξ, (gf )∗ ξ ′′ )
+which descends to a morphism
+     IsomT (ξ, f ∗ ξ ′ )/Gξ ×T ′ IsomT ′ (ξ ′ , g∗ ξ ′′ )/Gξ ′ −→ IsomT (ξ, (gf )∗ ξ ′′ )/Gξ ;
+this defines the composition in X .
+                  TAME STACKS IN POSITIVE CHARACTERISTIC                          29
+
+    The fibered category X is a prestack, but not a stack. We define X(       (G
+to be the stack over S associated with X . The morphism ρ : X → X(         ( G is
+the composite of the two obvious morphisms X → X and X → X(             ( G.
+    Let T be and S-scheme, ξ and η two objects in (X(     ( G)(T ). We claim
+that the sheaf IsomT (ξ, η) is an algebraic space. This is a local problem in
+the fppf topology, by a result of Artin ([20, Corollaire 10.4.1]), so we may
+assume that ξ and η are the images of two objects ξ and η of X (T ). In this
+case IsomT (ξ, η) coincides with the quotient IsomT (ξ, f ∗ ξ ′ )/Gξ , which is an
+algebraic space, again by Artin’s result ([20, Corollaire 10.4]).
+    Now we check that the morphism ρ : X → X(   ( G is represented by smooth
+algebraic stacks which are fppf gerbe. More precisely, we now show that,
+given a morphism T → X(    ( G, where T is a scheme, the pullback T ×X( G X
+is fppf locally isomorphic to a stack of the form BT Gξ . This implies the
+statement of the theorem. If U → X is a smooth morphism, then the
+composition U → X ( G is also smooth, which shows that X ( G is an
+algebraic stack. Furthermore BT Gξ is proper over T when Gξ is finite, and
+étale when Gξ is étale.
+    We may assume that the object ξ of (X(    ( G)(T ) corresponding to the
+morphism T → X(     ( G comes from an object ξ of X (T ). An object of the
+fiber product T ×X( G X consist of the following data:
+(a) A morphism of schemes f : T ′ → T ;
+(b) An object η of X (T ′ );
+(c) A section
+                T ′ −→ IsomT ′ ρ(h), ξ = IsomT ′ (η, ξ)/Gξ .
+                                      
+
+  From this data we obtain a Gξ -torsor P → T ′ , where
+                      P = T ′ ×IsomT ′ (η,ξ)/Gξ IsomT ′ (η, ξ).
+                         def
+
+
+
+By examining what happens to arrows it is easy to show that this construc-
+tion extends naturally to a functor T ×X( G X → BT Gξ . We will show that
+this is an equivalence. The inverse BT Gξ → T → X(  ( G is defined as follows.
+       ′                                    ′
+Let T be a scheme over T and φ : P → T be a Gξ -torsor. The action of Gξ
+on ξ gives to an action of Gξ on the pullback ξT ; by [32, Theorem 4.46] we
+obtain an object η of X (T ′ ). The functor BT Gξ → T → X( ( G sends P → T ′
+into η. We leave it to the reader to check that this gives an inverse to the
+functor above. This concludes the proof.
+                                                                            ♠
+
+                                  References
+  1. D. Abramovich and A. Vistoli, Compactifying the space of stable maps, J. Amer.
+     Math. Soc 15 (2002), 27–75.
+  2. D. Abramovich, A. Corti, and A. Vistoli, Twisted bundles and admissible covers,
+     Comm. Algebra 31 (2003), 3547-3618.
+  3. D. Abramovich, T. Graber and A. Vistoli, Gromov–Witten theory of Deligne–
+     Mumford stacks, preprint, http://www.arxiv.org/abs/math.AG/0603151.
+30                       ABRAMOVICH, OLSSON, AND VISTOLI
+
+  4. M. Artin, Versal deformations and algebraic stacks, Invent. Math. 27 (1974), 165–
+     189.
+  5. K. Behrend and B. Noohi, Uniformization of Deligne–Mumford curves, J. Reine
+     Angew. Math., to appear.
+  6. P. Berthelot, A. Grothendieck, and L. Illusie, Théorie des Intersections et Théorème
+     de Riemann-Roch (SGA 6), Springer Lecture Notes in Math 225 (1971).
+  7. B. Conrad,         Keel-Mori theorem via stacks,             preprint available      at
+     http://www.math.lsa.umich.edu/~ bdconrad.
+  8. P. Deligne and D. Mumford, The irreducibility of the space of curves of given genus,
+     Inst. Hautes Études Sci. Publ. Math. 36 (1969), 75–109.
+  9. M. Demazure et al., Schémas en groupes, Lecture Notes in Mathematics 151, 152
+     and 153, Springer-Verlag (1970).
+ 10. J. Dieudonné and A. Grothendieck, Éléments de géométrie algébrique, Inst. Hautes
+     Études Sci. Publ. Math. 4, 8, 11, 17, 20, 24, 28, 32 (1961–1967).
+ 11. D. Gorenstein, Finite groups. Chelsea Publishing Co., New York, 1980. xvii+519 pp.
+ 12. Jean Giraud, Cohomologie non abélienne, Springer-Verlag, Berlin, 1971, Die
+     Grundlehren der mathematischen Wissenschaften, Band 179.
+ 13. L. Gruson and M. Raynaud, Critères de platitude et de projectivité. Techniques de
+     “platification” d’un module, Invent. Math. 13 (1971), 1–89.
+ 14. L. Illusie, Complexe cotangent et déformations. I, Lecture Notes in Mathematics,
+     Vol. 239 Springer, Berlin, 1971.
+ 15. N. Jacobson, Lie algebras. Republication of the 1962 original. Dover Publications,
+     Inc., New York, 1979. ix+331 pp. ISBN: 0-486-63832-4
+ 16. S. Keel and S. Mori, Quotients by groupoids, Ann. of Math. (2) 145 (1997), no. 1,
+     193–213.
+ 17. A. Kresch, Geometry of Deligne–Mumford stacks, preprint.
+ 18. A. Kresch, A. Vistoli: On coverings of Deligne–Mumford stacks and surjectivity of
+     the Brauer map. Bull. London Math. Soc. 36 (2004), 188–192.
+ 19. S. Kleiman, The Picard scheme, preprint (2005).
+ 20. G. Laumon and L. Moret-Bailly, Champs Algébriques. Ergebnisse der Mathematik
+     un ihrer Grenzgebiete 39, Springer-Verlag, 2000.
+ 21. J.S. Milne, Étale cohomology, Princeton University Press (1980).
+ 22. D. Mumford Abelian varieties. Tata Institute of Fundamental Research Studies in
+     Mathematics, No. 5. Published for the Tata Institute of Fundamental Research, Bom-
+     bay; Oxford University Press, London 1970 viii+242 pp.
+ 23. M. Olsson, Sheaves on Artin stacks, J. Reine Angew. Math., to appear.
+     http://www.math.berkeley.edu/~ molsson/qcohrevised.pdf.
+ 24.         , Hom-stacks and restriction of scalars, to appear in Duke Math. J.
+ 25.         , On proper coverings of Artin stacks, Advances in Mathematics 198 (2005),
+     93-106.
+ 26.         , Deformation theory of representable morphisms of algebraic stacks, to appear
+     in Math. Zeit.
+ 27.         , A boundedness theorem for Hom-stacks, preprint 2005.
+ 28. M. Romagny, Group actions on stacks and applications. Michigan Math. J. 53 (2005),
+     no. 1, 209–236.
+ 29. N. Saavedra Rivano, Catégories Tannakiennes. Lecture Notes in Mathematics, Vol.
+     265. Springer-Verlag, Berlin-New York, 1972.
+ 30. N. Saavedra Rivano, Catégories Tannakiennes. Lecture Notes in Mathematics, Vol.
+     265. Springer-Verlag, Berlin-New York, 1972.
+ 31. R. W. Thomason, Algebraic K-theory of group scheme actions, in Algebraic Topology
+     and Algebraic K-theory, Annals of Mathematical Studies 113, Princeton University
+     Press, Princeton (1987)
+                  TAME STACKS IN POSITIVE CHARACTERISTIC                              31
+
+32. A. Vistoli, Grothendieck topologies, fibered categories and descent theory, in Funda-
+    mental algebraic geometry, 1–104, Math. Surveys Monogr., 123, Amer. Math. Soc.,
+    Providence, RI, 2005.
+
+
+   (Abramovich) Department of Mathematics, Brown University, Box 1917, Prov-
+idence, RI 02912, U.S.A.
+   E-mail address: abrmovic@math.brown.edu
+
+  (Olsson) Department of Mathematics #3840, University of California, Berke-
+ley, CA 94720-3840, U.S.A.
+  E-mail address: molsson@math.berkeley.edu
+
+  (Vistoli) Scuola Normale Superiore, Piazza dei Cavalieri 7, 56126 Pisa, Italy
+  E-mail address: angelo.vistoli@sns.it

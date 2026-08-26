@@ -1,0 +1,98 @@
+{
+  "field": "F5",
+  "weights": [
+    1,
+    1,
+    2
+  ],
+  "based_product_search_space": 390625,
+  "literal_5_power_22_search_used": false,
+  "based_associative_nonunital_products": 793,
+  "two_dimensional_associative_nonunital_algebra_isomorphism_classes": 8,
+  "coassociativity_equals_dual_associativity_on_all_based_products": true,
+  "GL2_order": 480,
+  "GL2_generator_closure_order": 480,
+  "raw_minimal_square_zero_parameter_points": 732025,
+  "parameter_points_after_translation_only": 395257,
+  "minimal_DG_isomorphism_classes": 903,
+  "nonminimal_DG_isomorphism_classes_from_general_field_theorem": 2,
+  "all_DG_isomorphism_classes": 905,
+  "block_HH_quotient_matches_direct_raw_orbit_closure": true,
+  "zero_product_block_Burnside_matches_explicit_HH_orbits": true,
+  "contribution_by_algebra": {
+    "B00": 877,
+    "B01": 5,
+    "B02": 2,
+    "B03": 4,
+    "B04": 4,
+    "B05": 5,
+    "B06": 5,
+    "B07": 1
+  },
+  "zero_product_block_burnside": {
+    "acting_group_order": 1920,
+    "fixed_point_sum": 1683840,
+    "orbit_count": 877,
+    "kernel_nullity_histogram": {
+      "0": 1140,
+      "1": 240,
+      "2": 80,
+      "3": 336,
+      "4": 120,
+      "8": 4
+    },
+    "fixed_space_size_histogram": {
+      "1": 1140,
+      "5": 240,
+      "25": 80,
+      "125": 336,
+      "625": 120,
+      "390625": 4
+    }
+  },
+  "direct_orbit_size_histogram": {
+    "1": 1,
+    "24": 7,
+    "80": 1,
+    "96": 6,
+    "120": 25,
+    "160": 1,
+    "240": 61,
+    "480": 775,
+    "600": 5,
+    "2400": 1,
+    "3000": 6,
+    "6000": 2,
+    "12000": 3,
+    "15000": 6,
+    "60000": 3
+  },
+  "nonminimal_corollary": {
+    "theorem_input": "the general-field rank-one theorem gives exactly two nonminimal normal forms",
+    "normal_forms": [
+      {
+        "differential": {
+          "dx": "z",
+          "dy": "0",
+          "dz": "0"
+        },
+        "orbit_size": 15000,
+        "stabilizer_order": 80
+      },
+      {
+        "differential": {
+          "dx": "z",
+          "dy": "yy",
+          "dz": "0"
+        },
+        "orbit_size": 60000,
+        "stabilizer_order": 20
+      }
+    ],
+    "raw_nonminimal_square_zero_points": 75000,
+    "orbits_disjoint": true,
+    "full_group_elements_applied_to_each_normal_form": 1200000,
+    "all_raw_square_zero_points": 807025,
+    "all_DG_isomorphism_classes": 905
+  }
+}

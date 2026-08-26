@@ -1,0 +1,67 @@
+{
+  "excluded_local_artifacts": [
+    "__pycache__/"
+  ],
+  "files": {
+    "CodexAIGC.smallchar_rankzero_inertia_certificate.json": {
+      "bytes": 13141,
+      "sha256": "011b0cdcc1eac0bc1a3d68009f4822f60b199cc452ee4ac57fb6aa352c041f81"
+    },
+    "CodexAIGC.smallchar_rankzero_inertia_theorem.zh-CN.md": {
+      "bytes": 19954,
+      "sha256": "bcd59eb251260847bcb84dc7b3f8fbca7c1c687f5bed910e901d824216afc883"
+    },
+    "CodexAIGC.verify_smallchar_rankzero_inertia.py": {
+      "bytes": 28482,
+      "sha256": "bf534448cbc7df6dbc46d900c9bc01e816c42929d6cb9513152cc898fb5dc1bc"
+    },
+    "CodexAIGC.verify_smallchar_rankzero_inertia_independent.py": {
+      "bytes": 20922,
+      "sha256": "fb25c7581cbb5a43b8957dee3933bb49f3b122c694ac6071d41e3c7f8c6670c8"
+    }
+  },
+  "generated_at": "2026-08-26T10:05:59+08:00",
+  "parent_files_modified": [],
+  "replay_commands": [
+    "python -B CodexAIGC.verify_smallchar_rankzero_inertia.py --check-only",
+    "python -B CodexAIGC.verify_smallchar_rankzero_inertia_independent.py --check-only"
+  ],
+  "revision": {
+    "post_audit_clarification": {
+      "reason": "replace the abbreviated G_a^4 stabilizer argument by the normal-unipotent-radical classification argument",
+      "severity": "P3"
+    },
+    "prior_manifest_sha256": "144cb4da9239137d2616fdfaba703f318f7ee50e5f126269d53429f3a9b7ea04",
+    "reason": "restore the quadratic-translation subgroup in the full DG automorphism group",
+    "severity": "P1"
+  },
+  "schema": "CodexAIGC.smallchar-rankzero-inertia.manifest.v2",
+  "scope": "isolated P1-corrected theorem for effective, rigidified-linear, and full-DG rank-zero inertia in small characteristics",
+  "source_inputs": {
+    "CodexAIGC.arbitrary_char2_rankzero/CodexAIGC.arbitrary_char2_rankzero_certificate.json": {
+      "bytes": 6178,
+      "sha256": "99b7ce95456b33a68d8e289c7979f65ffb7f38ad76f4d6b2330686f7f078f7da"
+    },
+    "CodexAIGC.arbitrary_char2_rankzero/CodexAIGC.arbitrary_char2_rankzero_theorem.tex": {
+      "bytes": 14696,
+      "sha256": "38904e16973b626bc9762269d56542ab6caef3bccab4d303b464703e4b2692fa"
+    },
+    "CodexAIGC.binary_cubic_boundary/CodexAIGC.binary_cubic_boundary_certificate.json": {
+      "bytes": 4334,
+      "sha256": "b095221128826b248a4b8b50de5705ded5fd4277339d4cc2074d926153a6f4e7"
+    },
+    "CodexAIGC.binary_cubic_boundary/CodexAIGC.binary_cubic_boundary_theorem.zh-CN.md": {
+      "bytes": 15975,
+      "sha256": "d8210cfea797d86ae8924c771d142e761a86eda3f9410baa58a02719e5d2dce1"
+    },
+    "CodexAIGC.imperfect_char3_rankzero/CodexAIGC.imperfect_char3_rankzero_certificate.json": {
+      "bytes": 4674,
+      "sha256": "69e64b1d0ae03ce3b6bd3abb951f9038c4672f38407b73c57bf9294f4b0702cf"
+    },
+    "CodexAIGC.imperfect_char3_rankzero/CodexAIGC.imperfect_char3_rankzero_theorem.zh-CN.md": {
+      "bytes": 11882,
+      "sha256": "fe246a80ea03d5f6482e5389d8b4b3808568191a526fa186fb0f8c6a5df2bc2e"
+    }
+  },
+  "status": "frozen-corrected"
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "frozen_at": "2026-08-26T00:00:00+08:00",
+  "scope": {
+    "field": "F2",
+    "selected_target_profiles": [
+      "(1,3)",
+      "(2,3)",
+      "(2,2,3)",
+      "(2,3,3)",
+      "(1,3,3)",
+      "(1,2,3)",
+      "(2,3,3,3)"
+    ],
+    "cancellation_stabilization_maps": 57,
+    "cancellation_counterexamples": 0,
+    "logical_limit": "The zero count is only for the explicitly listed finite target-profile window."
+  },
+  "core_results": {
+    "(1,3)": {"square_zero": 8, "group_order": 2, "orbits": 6, "decomposable": 2, "atoms": 4},
+    "(2,3)": {"square_zero": 3, "group_order": 1, "orbits": 3, "decomposable": 1, "atoms": 2},
+    "(2,2,3)": {"square_zero": 19, "group_order": 6, "orbits": 7, "decomposable": 3, "atoms": 4},
+    "(2,3,3)": {"square_zero": 7, "group_order": 6, "orbits": 3, "decomposable": 3, "atoms": 0},
+    "(1,3,3)": {"square_zero": 116, "group_order": 24, "orbits": 17, "decomposable": 6, "atoms": 11},
+    "(1,2,3)": {"square_zero": 168, "group_order": 16, "orbits": 45, "decomposable": 15, "atoms": 30},
+    "(2,3,3,3)": {"square_zero": 15, "group_order": 168, "orbits": 3, "decomposable": 3, "atoms": 0}
+  },
+  "verification": {
+    "primary_command": "python \"D:\\CS rival\\CodexAIGC.DGFreeResearch\\CodexAIGC.f2_next_coproduct_search\\CodexAIGC.enumerate_f2_next_profiles.py\" --check-only",
+    "independent_command": "python \"D:\\CS rival\\CodexAIGC.DGFreeResearch\\CodexAIGC.f2_next_coproduct_search\\CodexAIGC.verify_f2_next_profiles_independent.py\" --check-only",
+    "primary_expected_global_certificate_sha256": "68a33589f89d25fc4e4e6f04762e297c30746d4ed0cf03cda3cd2065623e56f2",
+    "independent_expected_status": "PASS",
+    "independent_expected_certificate_sha256": "c9da79c7e99cc5d000aa5c8cf59cbbc558a0ab821ac94a6e5986a0e715c03d64",
+    "implementation_independence": "primary uses integer bit masks; verifier does not import primary and uses literal-word frozensets"
+  },
+  "files": {
+    "CodexAIGC.enumerate_f2_next_profiles.py": {
+      "bytes": 35049,
+      "sha256": "16805e9824700eb64d18af0c85b8d5db38bea3ee8858b2befb00be34b6807fa0"
+    },
+    "CodexAIGC.f2_next_profiles_equations.json": {
+      "bytes": 37195,
+      "sha256": "d9d9f9f081c33dd0cbad43125a4e8551eeaf84d2974504087703ebea49901187"
+    },
+    "CodexAIGC.f2_next_profiles_orbits.json": {
+      "bytes": 219026,
+      "sha256": "722102a5d2b394282a3f396ea98ed4270f59aad0c25cfb30daa87bde2afd2452"
+    },
+    "CodexAIGC.f2_next_profiles_summary.zh-CN.md": {
+      "bytes": 1185,
+      "sha256": "18817627b5029a71e9f0ccbcb354a8106a286010af13e8245b498504e25ebb67"
+    },
+    "CodexAIGC.f2_next_profiles_theorems.zh-CN.md": {
+      "bytes": 12493,
+      "sha256": "85f8e84d8eb4008c134319a97218d0c7ea6332c61436229090b289b47f546b3b"
+    },
+    "CodexAIGC.independent_verification.json": {
+      "bytes": 4937,
+      "sha256": "95ea1ef8db17d48bb7e63a509163568436fa0f24097a52a58f316d65ff14635e"
+    },
+    "CodexAIGC.verify_f2_next_profiles_independent.py": {
+      "bytes": 20013,
+      "sha256": "c8ed54737db3424a87c94c4171a4d6478c8dc74c962fcbfd161b536a0908e259"
+    }
+  }
+}

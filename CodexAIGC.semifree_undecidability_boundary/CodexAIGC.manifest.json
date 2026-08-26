@@ -1,0 +1,127 @@
+{
+  "boundaries": [
+    "Anick 1985 full text was not obtained or read",
+    "the official Annals page for Anick 1985 contains metadata but no abstract; the theorem description remains secondary-source only",
+    "1612.04801v5 and 1910.08455v4 were downloaded but not read page by page",
+    "the 1612.04801v5 and 1910.08455v4 source downloads are gzip-compressed single TeX files despite their historical .tar.gz filenames",
+    "no claim about connected quasi-isomorphism or derived Morita decidability is closed",
+    "Rivera's connected nonnegative homological open problem is not identified with the project's positive cochain class",
+    "the positive result concerns strict graded DG isomorphism over finite fields only",
+    "raw pdftotext layouts are isolated artifacts; exact form-feed and U+0003 counts are verified separately from authored UTF-8 text"
+  ],
+  "entries": [
+    {
+      "bytes": 45593,
+      "path": "CodexAIGC.1512.03570v1.layout.txt",
+      "sha256": "0791cc0c58b8fa25061c327c1cb31db48947f0dd043d1bbd2f7a3dbcf39579ad"
+    },
+    {
+      "bytes": 4226,
+      "path": "CodexAIGC.1512.03570v1.page_by_page.zh-CN.md",
+      "sha256": "36915630d3a919fe72574f59cb226d07d4a38f7d953db6471cb99324dd06db3a"
+    },
+    {
+      "bytes": 22352,
+      "path": "CodexAIGC.2605.08122v1.layout.txt",
+      "sha256": "249fef7fc761614fbf726e8addbd291a603b8ec526c521cb34437a7cdd5b02f2"
+    },
+    {
+      "bytes": 3269,
+      "path": "CodexAIGC.2605.08122v1.page_by_page.zh-CN.md",
+      "sha256": "0ef4049734428559c6f5e9e5eaaa2f705e848b4d67b35c8f93341eda0d5f712b"
+    },
+    {
+      "bytes": 12717,
+      "path": "CodexAIGC.2607.09667v3.layout.txt",
+      "sha256": "1d124eeeaa3c7a6d1cde1e03915b1e537c6064061898fb5a646b618580c42f99"
+    },
+    {
+      "bytes": 1994,
+      "path": "CodexAIGC.2607.09667v3.page_by_page.zh-CN.md",
+      "sha256": "15ec97d7dec8546ba4956b4d616285acde6f60cc7a6bc8ada6181a1fe7500bc5"
+    },
+    {
+      "bytes": 1469,
+      "path": "CodexAIGC.certificate.json",
+      "sha256": "0c31951738a7f8a89d905d21d1770eb8d513f28ac86c651483b30b675ebea3ef"
+    },
+    {
+      "bytes": 10149,
+      "path": "CodexAIGC.decidability_boundary.zh-CN.md",
+      "sha256": "2c1a068be5551cb76f38c97dca6790087fe48f170aeb38f91297d0624b963bb3"
+    },
+    {
+      "bytes": 6456,
+      "path": "CodexAIGC.papers.json",
+      "sha256": "baeeb73f5e75b2aea17b7834c6dc5bc7f45bd6dd6364fea5bcaf2d33c132c1b7"
+    },
+    {
+      "bytes": 205354,
+      "path": "CodexAIGC.papers/CodexAIGC.1512.03570v1.pdf",
+      "sha256": "9ed3ba4d69d558fd900feb5c952617ae7b8ac1f806f0326347204734ab6fea33"
+    },
+    {
+      "bytes": 325987,
+      "path": "CodexAIGC.papers/CodexAIGC.1612.04801v5.pdf",
+      "sha256": "b5956803d1c2943cef7bacf80f291f5ac96264fe8e5113877b80e37c4da777a7"
+    },
+    {
+      "bytes": 158740,
+      "path": "CodexAIGC.papers/CodexAIGC.1910.08455v4.pdf",
+      "sha256": "6ed879a3349a8ea7ea33a3c6d2297706b973acca25c3b3acbc60d02eea4c04e1"
+    },
+    {
+      "bytes": 307662,
+      "path": "CodexAIGC.papers/CodexAIGC.2605.08122v1.pdf",
+      "sha256": "39ea869bc4fcc1b7e22732fb56f2839119a4b532d669909475492127b92203f9"
+    },
+    {
+      "bytes": 218003,
+      "path": "CodexAIGC.papers/CodexAIGC.2607.09667v3.pdf",
+      "sha256": "dbb98e7f1acdd41033b6ea3b4c8dd40739e74f3999de36ba8445529456cdcef8"
+    },
+    {
+      "bytes": 1839,
+      "path": "CodexAIGC.search_log.md",
+      "sha256": "943e85ed75e0ffeb4502d713a6769d506e7173defcec179d809f85236c7f344f"
+    },
+    {
+      "bytes": 1578,
+      "path": "CodexAIGC.session.summary.zh-CN.md",
+      "sha256": "d1f2a79261fd784ac91cec81be25321e08b215ef3d537c129ab00b24dff10461"
+    },
+    {
+      "bytes": 14751,
+      "path": "CodexAIGC.sources/CodexAIGC.1512.03570v1.tar.gz",
+      "sha256": "81a4add4c13261ec0277a6e21502543fcc1d86ecc8eaaa605e30ff00ff36c86f"
+    },
+    {
+      "bytes": 26133,
+      "path": "CodexAIGC.sources/CodexAIGC.1612.04801v5.tar.gz",
+      "sha256": "3c52730cf22aae76f1f1262dc2ec2eae34a796a2d2b7a6e37bace04db2e22a20"
+    },
+    {
+      "bytes": 13013,
+      "path": "CodexAIGC.sources/CodexAIGC.1910.08455v4.tar.gz",
+      "sha256": "5fb395bc2878f9922f084a380565eb4e97864a29afacd65a258d3f15460464de"
+    },
+    {
+      "bytes": 14121,
+      "path": "CodexAIGC.sources/CodexAIGC.2605.08122v1.tar.gz",
+      "sha256": "50e869a82463edf1029ecbd91b48fe2cdeef9ce4633f25fb407564105c919465"
+    },
+    {
+      "bytes": 5066,
+      "path": "CodexAIGC.sources/CodexAIGC.2607.09667v3.tar.gz",
+      "sha256": "a6e86a340c29cd3bd042a00bd2ff09d637ba3c6f6c131b641fd45918d36546c2"
+    },
+    {
+      "bytes": 10556,
+      "path": "CodexAIGC.verify_decidability_boundary.py",
+      "sha256": "2f5eee9cfedb889192ccdb4d2230be4860e51c3276d124db23bf89bb8b67469a"
+    }
+  ],
+  "package": "CodexAIGC.semifree_undecidability_boundary",
+  "schema_version": 1,
+  "scope": "bounded literature audit of decidability boundaries"
+}

@@ -1,0 +1,165 @@
+{
+  "closure_boundary_checks": {
+    "characteristic_2": {
+      "E0_points_on_S0": 6,
+      "equals_BC0_points": true,
+      "saturated_equation": "S=A*E+B*C",
+      "warning": "R=E*S in characteristic 2, so V(R) has an extraneous E=0 component"
+    },
+    "odd_characteristic": {
+      "11": {
+        "E0_points_on_R0": 121,
+        "equals_C0_points": true
+      },
+      "5": {
+        "E0_points_on_R0": 25,
+        "equals_C0_points": true
+      },
+      "7": {
+        "E0_points_on_R0": 49,
+        "equals_C0_points": true
+      }
+    }
+  },
+  "complete_orbit_enumerations": {
+    "2": {
+      "P_k_points": 2,
+      "all_P_orbits": 10,
+      "classifier_fibers_equal_orbits": true,
+      "degenerate_boundary_orbits": 8,
+      "field": "F_2",
+      "forms": 16,
+      "normal_forms_checked": 10,
+      "orbit_counts_by_stratum": {
+        "A": 1,
+        "B": 1,
+        "C-char2": 3,
+        "K0": 2,
+        "generic": 2,
+        "zero": 1
+      },
+      "stabilizer_k_point_histograms": {
+        "A": {
+          "2": 1
+        },
+        "B": {
+          "1": 1
+        },
+        "C-char2": {
+          "1": 1,
+          "2": 2
+        },
+        "K0": {
+          "1": 2
+        },
+        "generic": {
+          "1": 2
+        },
+        "zero": {
+          "2": 1
+        }
+      }
+    },
+    "5": {
+      "P_k_points": 20,
+      "all_P_orbits": 41,
+      "classifier_fibers_equal_orbits": true,
+      "degenerate_boundary_orbits": 21,
+      "field": "F_5",
+      "forms": 625,
+      "normal_forms_checked": 41,
+      "orbit_counts_by_stratum": {
+        "A": 1,
+        "B": 4,
+        "C-odd": 5,
+        "K0": 10,
+        "generic": 20,
+        "zero": 1
+      },
+      "stabilizer_k_point_histograms": {
+        "A": {
+          "5": 1
+        },
+        "B": {
+          "4": 4
+        },
+        "C-odd": {
+          "1": 5
+        },
+        "K0": {
+          "2": 10
+        },
+        "generic": {
+          "1": 20
+        },
+        "zero": {
+          "20": 1
+        }
+      }
+    }
+  },
+  "exact_fraction_checks": {
+    "E_chart_invariant_checks": 300,
+    "odd_C_stratum_normal_form_checks": 300,
+    "trials": 300
+  },
+  "fixed_row_action": {
+    "formula": [
+      "A'=b^-1(A+3aB+3a^2C+a^3E)",
+      "B'=B+2aC+a^2E",
+      "C'=b(C+aE)",
+      "E'=b^2E"
+    ],
+    "group": "P={(a,b): a in k, b in k^*}"
+  },
+  "k_point_vs_geometric_quotient": {
+    "E_nonzero_K_zero": "k-orbits have the extra class E in k^*/(k^*)^2; coarse geometric quotient retains only I",
+    "char2_E_zero_C_nonzero": "k-orbits have delta in k/{u^2+B*u}; coarse geometric quotient retains only B",
+    "odd_E_zero_C_nonzero": "H=A*C-(3/4)B^2 classifies both k-orbits and geometric fibers"
+  },
+  "prime_field_formula_checks": {
+    "11": {
+      "E_chart_law_checks": 1093,
+      "action_law_checks": 1200,
+      "normal_form_checks": 1200,
+      "relative_closure_checks": 1200,
+      "row_chart_transition_checks": 1200,
+      "trials": 1200
+    },
+    "2": {
+      "E_chart_law_checks": 628,
+      "action_law_checks": 1200,
+      "normal_form_checks": 1118,
+      "relative_closure_checks": 1200,
+      "row_chart_transition_checks": 1200,
+      "trials": 1200
+    },
+    "5": {
+      "E_chart_law_checks": 974,
+      "action_law_checks": 1200,
+      "normal_form_checks": 1199,
+      "relative_closure_checks": 1200,
+      "row_chart_transition_checks": 1200,
+      "trials": 1200
+    },
+    "7": {
+      "E_chart_law_checks": 1047,
+      "action_law_checks": 1200,
+      "normal_form_checks": 1200,
+      "relative_closure_checks": 1200,
+      "row_chart_transition_checks": 1200,
+      "trials": 1200
+    }
+  },
+  "schema_version": "1.0.0",
+  "scope": "char(k) != 3, fixed rank-one row direction, degenerate union E=0 or (E!=0 and K=0)",
+  "stabilizer_group_schemes": {
+    "E_C_B_zero_A_nonzero": "G_a",
+    "E_C_zero_B_nonzero": "G_m",
+    "E_nonzero_K_zero": "mu_2 (nonreduced in characteristic 2)",
+    "char2_E_zero_C_nonzero": "ker(u^2+B*u): Z/2 for B!=0 and alpha_2 for B=0",
+    "odd_E_zero_C_nonzero": "trivial",
+    "zero_form": "P"
+  },
+  "status": "PASS"
+}

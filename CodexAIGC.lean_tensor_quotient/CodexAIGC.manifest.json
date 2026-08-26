@@ -1,0 +1,78 @@
+{
+  "package": "CodexAIGC.lean_tensor_quotient",
+  "frozen_at": "2026-08-26T12:06:25.8927815+08:00",
+  "toolchain": "leanprover/lean4:v4.31.0",
+  "mathlib": false,
+  "files": [
+    {
+      "name": "CodexAIGC.TensorQuotient.lean",
+      "bytes": 41020,
+      "sha256": "7a44f4b6957bec54fcd40af1c10c7b6dea0114cab2534918e1490681cd64637d"
+    },
+    {
+      "name": "CodexAIGC.TensorQuotientAudit.lean",
+      "bytes": 917,
+      "sha256": "cce85e5b66bd2c6d37893f8bf242991c0a3df53cac5dcfac0803d0dea18aba72"
+    },
+    {
+      "name": "CodexAIGC.README.md",
+      "bytes": 4924,
+      "sha256": "0b1ab8acbc663b3a07037f6f8f3805745c3f6d10c69903a3b3e6094677994a8e"
+    },
+    {
+      "name": "CodexAIGC.replay.ps1",
+      "bytes": 1761,
+      "sha256": "f85eb1d3434c3212138c2eb2f7445d5a5f696dda911d8b0dd574a6550efc5860"
+    },
+    {
+      "name": "CodexAIGC.qa.py",
+      "bytes": 5225,
+      "sha256": "f2c78a07cdbd10c5687e2222d139d43d105e95543ac6170d4d43558604f6ecee"
+    }
+  ],
+  "dependency": {
+    "package": "CodexAIGC.lean_koszul_arbitrary",
+    "source_relative_path": "../CodexAIGC.lean_koszul_arbitrary/CodexAIGC.KoszulSparseDerivation.lean",
+    "source_sha256": "315216a9cf408658e513869a899b1b9716fd91265f9734b2ca95dc9089afe971",
+    "manifest_relative_path": "../CodexAIGC.lean_koszul_arbitrary/CodexAIGC.manifest.json",
+    "manifest_sha256": "f2c5ce1feef2ef76968bd2c51ba661ced8bcd866d8ffaa55d168b96fdcb4f5a4",
+    "mode": "read-only quoted-import dependency"
+  },
+  "validation": {
+    "status": "PASS",
+    "compiled_package_sources": 2,
+    "frozen_dependency_compiled": true,
+    "two_stage_quoted_import": "PASS",
+    "replay_runs": 2,
+    "sorry": 0,
+    "admit": 0,
+    "custom_axiom_declarations": 0,
+    "unsafe_declarations": 0,
+    "explicit_opaque_declarations": 0,
+    "print_axioms": {
+      "polyEq_mulPoly": ["propext", "Classical.choice", "Quot.sound"],
+      "quotient_mul_assoc": ["propext", "Classical.choice", "Quot.sound"],
+      "quotient_left_distrib": ["propext", "Classical.choice", "Quot.sound"],
+      "linearEval_respects_polyEq": ["propext"],
+      "tensorQuot_universal_property": ["propext", "Classical.choice", "Quot.sound"],
+      "dPoly_respects_polyEq": ["propext"],
+      "quotientD_leibniz": ["propext", "Classical.choice", "Quot.sound"],
+      "quotientSquareZeroOnGenerators_iff": ["propext", "Quot.sound"],
+      "quotientD_square_zero_of_generators": ["propext", "Classical.choice", "Quot.sound"]
+    }
+  },
+  "theorem_surface": [
+    "coefficientSetoid",
+    "polyEq_mulPoly",
+    "quotient_mul_assoc",
+    "quotient_left_distrib",
+    "linearEval_respects_polyEq",
+    "tensorQuot_universal_property",
+    "dPoly_respects_polyEq",
+    "quotientD_leibniz",
+    "quotientSquareZeroOnGenerators_iff",
+    "quotientD_square_zero_of_generators"
+  ],
+  "hypotheses": "Arbitrary explicit CoeffRing R; arbitrary Letter with an explicit DecidableEq instance; arbitrary explicit unital noncommutative NCAlgebra R A with central scalar image; arbitrary generator map; and, for quotient square-zero propagation, OddGeneratorMap plus intrinsic quotient generatorwise square-zero.",
+  "boundary": "Finite coefficientwise quotient of sparse free words and an explicit Mathlib-free universal-property interface. No Mathlib FreeAlgebra/TensorAlgebra comparison, no DG category or coproduct object, no completion or infinite series, no integer-graded category beyond the imported parity interface, and no (1,1,2) 80-orbit classification. Standard Lean logical dependencies are recorded exactly; there are no project-defined axiom declarations."
+}

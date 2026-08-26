@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "material_passport": {
+    "origin_skill": "experiment-agent",
+    "origin_mode": "validate",
+    "origin_date": "2026-08-26",
+    "verification_status": "VERIFIED",
+    "version_label": "validation_v1",
+    "reproducibility_verdict": "REPRODUCIBLE"
+  },
+  "independence": "does not import the conjugacy-class implementation",
+  "method": "explicit scan of every (g,c), construction and row reduction of c*g^tensor4-I over the actual finite field",
+  "tensor_enumeration_used": false,
+  "records": [
+    {
+      "q": 2,
+      "characteristic": 2,
+      "extension_degree": 1,
+      "modulus_low_to_high": [
+        0,
+        1
+      ],
+      "GL2_matrices_scanned": 6,
+      "group_pairs_scanned": 6,
+      "explicit_matrix_size": 16,
+      "fixed_kernel_nullity_histogram": {
+        "6": 2,
+        "8": 3,
+        "16": 1
+      },
+      "Burnside_fixed_point_sum": 66432,
+      "zero_block_orbits_including_zero": 11072
+    },
+    {
+      "q": 3,
+      "characteristic": 3,
+      "extension_degree": 1,
+      "modulus_low_to_high": [
+        0,
+        1
+      ],
+      "GL2_matrices_scanned": 48,
+      "group_pairs_scanned": 96,
+      "explicit_matrix_size": 16,
+      "fixed_kernel_nullity_histogram": {
+        "0": 18,
+        "2": 12,
+        "6": 28,
+        "8": 36,
+        "16": 2
+      },
+      "Burnside_fixed_point_sum": 86350176,
+      "zero_block_orbits_including_zero": 899481
+    },
+    {
+      "q": 4,
+      "characteristic": 2,
+      "extension_degree": 2,
+      "modulus_low_to_high": [
+        1,
+        1,
+        1
+      ],
+      "GL2_matrices_scanned": 180,
+      "group_pairs_scanned": 540,
+      "explicit_matrix_size": 16,
+      "fixed_kernel_nullity_histogram": {
+        "0": 240,
+        "5": 120,
+        "6": 132,
+        "8": 45,
+        "16": 3
+      },
+      "Burnside_fixed_point_sum": 12888514800,
+      "zero_block_orbits_including_zero": 23867620
+    },
+    {
+      "q": 5,
+      "characteristic": 5,
+      "extension_degree": 1,
+      "modulus_low_to_high": [
+        0,
+        1
+      ],
+      "GL2_matrices_scanned": 480,
+      "group_pairs_scanned": 1920,
+      "explicit_matrix_size": 16,
+      "fixed_kernel_nullity_histogram": {
+        "0": 980,
+        "2": 120,
+        "4": 240,
+        "6": 376,
+        "8": 200,
+        "16": 4
+      },
+      "Burnside_fixed_point_sum": 610435716480,
+      "zero_block_orbits_including_zero": 317935269
+    },
+    {
+      "q": 7,
+      "characteristic": 7,
+      "extension_degree": 1,
+      "modulus_low_to_high": [
+        0,
+        1
+      ],
+      "GL2_matrices_scanned": 2016,
+      "group_pairs_scanned": 12096,
+      "explicit_matrix_size": 16,
+      "fixed_kernel_nullity_histogram": {
+        "0": 7518,
+        "1": 672,
+        "2": 252,
+        "4": 672,
+        "5": 672,
+        "6": 1716,
+        "8": 588,
+        "16": 6
+      },
+      "Burnside_fixed_point_sum": 199401187938624,
+      "zero_block_orbits_including_zero": 16484886569
+    },
+    {
+      "q": 8,
+      "characteristic": 2,
+      "extension_degree": 3,
+      "modulus_low_to_high": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "GL2_matrices_scanned": 3528,
+      "group_pairs_scanned": 24696,
+      "explicit_matrix_size": 16,
+      "fixed_kernel_nullity_histogram": {
+        "0": 15120,
+        "1": 3024,
+        "4": 3024,
+        "6": 3080,
+        "8": 441,
+        "16": 7
+      },
+      "Burnside_fixed_point_sum": 1970333055555984,
+      "zero_block_orbits_including_zero": 79783489454
+    },
+    {
+      "q": 9,
+      "characteristic": 3,
+      "extension_degree": 2,
+      "modulus_low_to_high": [
+        1,
+        0,
+        1
+      ],
+      "GL2_matrices_scanned": 5760,
+      "group_pairs_scanned": 46080,
+      "explicit_matrix_size": 16,
+      "fixed_kernel_nullity_histogram": {
+        "0": 31752,
+        "1": 2880,
+        "2": 720,
+        "4": 4320,
+        "6": 5104,
+        "8": 1296,
+        "16": 8
+      },
+      "Burnside_fixed_point_sum": 14824220040299520,
+      "zero_block_orbits_including_zero": 321706164069
+    }
+  ]
+}

@@ -1,0 +1,377 @@
+{
+  "finite_projective_regression": {
+    "F2": {
+      "group_order_GL2": 6,
+      "orbit_sizes": [
+        1,
+        2,
+        3,
+        3,
+        6
+      ],
+      "orbits": 5,
+      "projective_points": 15,
+      "representatives": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "semistable_orbit_sizes": [
+        1,
+        2,
+        3
+      ],
+      "semistable_orbits": 3,
+      "semistable_points": 6,
+      "semistable_representatives": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    "F3_divided": {
+      "group_order_GL2": 48,
+      "orbit_sizes": [
+        4,
+        4,
+        8,
+        12,
+        12
+      ],
+      "orbits": 5,
+      "projective_points": 40,
+      "representatives": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          2
+        ]
+      ],
+      "semistable_orbit_sizes": [
+        12,
+        12
+      ],
+      "semistable_orbits": 2,
+      "semistable_points": 24,
+      "semistable_representatives": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          2
+        ]
+      ]
+    },
+    "boundary": "rational projective orbits can split although the geometric GIT quotient is one point"
+  },
+  "invariant_space_regression": {
+    "boundary": "finite-degree regression supports but does not replace the determinant-adjusted homogeneous generic-fiber plus faithfully-flat ideal-contraction/equalizer-descent proof of the full invariant rings",
+    "char2_degrees_0_to_12": {
+      "0": 1,
+      "1": 0,
+      "10": 1,
+      "11": 0,
+      "12": 1,
+      "2": 1,
+      "3": 0,
+      "4": 1,
+      "5": 0,
+      "6": 1,
+      "7": 0,
+      "8": 1,
+      "9": 0
+    },
+    "char3_degrees_0_to_16": {
+      "0": 1,
+      "1": 0,
+      "10": 0,
+      "11": 0,
+      "12": 1,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 1,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 1,
+      "9": 0
+    },
+    "method": "exact torus weight zero plus polynomial U+ and U- group-scheme identities"
+  },
+  "limitations": [
+    "No unrestricted non-locally-separated coarse-moduli nonexistence theorem is claimed.",
+    "No global adequate/good gluing of all unstable projective strata is claimed.",
+    "The finite-degree invariant regressions are certificates, not proofs of the all-degree invariant-ring theorem.",
+    "Proj being one point records the GIT base only; it does not erase stack inertia or arithmetic splitting of strict rational orbits."
+  ],
+  "literature": {
+    "database": {
+      "foreign_key_check": "empty",
+      "integrity_check": "ok",
+      "q005_arxiv_ids": [
+        "0804.2242v3",
+        "1005.2398v3",
+        "math/0703310v1"
+      ],
+      "q005_paper_count": 4,
+      "q005_titles": [
+        "Adequate moduli spaces and geometrically reductive group schemes",
+        "Corrigendum to Tame stacks in positive characteristic",
+        "Good moduli spaces for Artin stacks",
+        "Tame stacks in positive characteristic"
+      ],
+      "snapshot_paper_count": 26
+    },
+    "files": {
+      "CodexAIGC.AOV_corrigendum_10.5802_aif.2869.pdf": {
+        "bytes": 392724,
+        "sha256": "5493ab94b2061f97b39e42fdbe5bb4e90b6ff9dc460349d26fd55326b03a9f46"
+      },
+      "CodexAIGC.AOV_tame_stacks_math.0703310v1.pdf": {
+        "bytes": 349886,
+        "sha256": "081c9b056b9bd60c87393529793bdc7796134056064f79a8d7ba7b31f7b36462"
+      },
+      "CodexAIGC.Alper_adequate_moduli_1005.2398v3.pdf": {
+        "bytes": 689544,
+        "sha256": "ce851a09e2f7e571239b96e5431f5e7661bcfe45c77d6d46ef50bc69a19282d1"
+      },
+      "CodexAIGC.Alper_good_moduli_0804.2242v3.pdf": {
+        "bytes": 512749,
+        "sha256": "43a920b0af82ebdf9950bc3bdddef02454945592d1d64b7adbdf1bae7a72cc0c"
+      }
+    },
+    "primary_source_sections": {
+      "0804.2242v3": [
+        "Definition 4.1",
+        "Theorem 4.16",
+        "Theorem 6.6",
+        "Definition 12.1",
+        "Theorem 12.15",
+        "Theorem 13.2"
+      ],
+      "1005.2398v3": [
+        "Definition 5.1.1",
+        "Theorem 5.3.1",
+        "Theorem 7.2.1",
+        "Section 9.1 (Nagata classification)",
+        "Theorem 9.1.4",
+        "Theorem 9.4.1",
+        "Theorem 9.7.6"
+      ],
+      "doi:10.5802/aif.2869": [
+        "discarded Lie-algebra second proof of Lemma 2.14",
+        "replacement paragraph in Proposition 3.6",
+        "no change to Definition 2.9, Proposition 2.10, or Theorem 2.19"
+      ],
+      "math/0703310v1": [
+        "Definition 2.9",
+        "Proposition 2.10",
+        "Theorem 2.19"
+      ]
+    },
+    "raw_and_clean_extracted_texts": {
+      "CodexAIGC.AOV_corrigendum_10.5802_aif.2869.raw.txt": {
+        "clean_bytes": 4246,
+        "clean_file": "CodexAIGC.AOV_corrigendum_10.5802_aif.2869.clean.txt",
+        "clean_sha256": "5609d499e10049b0be41bc99ba1881405d5a2dff25c8cbdf1fb9a3b7a2b9422c",
+        "raw_bytes": 4365,
+        "raw_sha256": "405920ef6b692bcffd342c6beb8d90bea90e5b2a5c9fe3b9c28b0fda5778c031",
+        "removed_or_normalized_C0_codepoints": [
+          "U+000C"
+        ],
+        "removed_or_normalized_C0_count": 3
+      },
+      "CodexAIGC.AOV_tame_stacks_math.0703310v1.txt": {
+        "clean_bytes": 90604,
+        "clean_file": "CodexAIGC.AOV_tame_stacks_math.0703310v1.clean.txt",
+        "clean_sha256": "8630693732bbd742a2f57fd4fa00f058ffef655563368cf268bd1ba36d0914a3",
+        "raw_bytes": 92102,
+        "raw_sha256": "6960eedc877e6348398f349bea20b189fea7ed61ffa32e7d189bc36cc14db12d",
+        "removed_or_normalized_C0_codepoints": [
+          "U+0001",
+          "U+000C",
+          "U+000F",
+          "U+001F"
+        ],
+        "removed_or_normalized_C0_count": 83
+      },
+      "CodexAIGC.Alper_adequate_moduli_1005.2398v3.txt": {
+        "clean_bytes": 149804,
+        "clean_file": "CodexAIGC.Alper_adequate_moduli_1005.2398v3.clean.txt",
+        "clean_sha256": "04f2435b861e902e99b50db230aa4bb404643a8bcb50357526f721e76c938e1f",
+        "raw_bytes": 152263,
+        "raw_sha256": "8370cfc77dc946259e7e3823ff870a92712065927cbf508aeb13813f9c63a956",
+        "removed_or_normalized_C0_codepoints": [
+          "U+0001",
+          "U+000C",
+          "U+000F",
+          "U+0012",
+          "U+0013",
+          "U+001A",
+          "U+001F"
+        ],
+        "removed_or_normalized_C0_count": 136
+      },
+      "CodexAIGC.Alper_good_moduli_0804.2242v3.txt": {
+        "clean_bytes": 142414,
+        "clean_file": "CodexAIGC.Alper_good_moduli_0804.2242v3.clean.txt",
+        "clean_sha256": "e6ba33e2879dbcb68fb52c6568e578a41318e59769c0d00ac230ef8283f26acf",
+        "raw_bytes": 144853,
+        "raw_sha256": "edcbcfa820403ed8d874138529710347bbfcf1b857c650c3a30dc5f3ce1d8dfd",
+        "removed_or_normalized_C0_codepoints": [
+          "U+0001",
+          "U+0003",
+          "U+000C",
+          "U+000E",
+          "U+000F",
+          "U+001F"
+        ],
+        "removed_or_normalized_C0_count": 199
+      }
+    }
+  },
+  "quality_assurance": {
+    "bad_C0_in_checked_texts": 0,
+    "tabs_in_checked_texts": 0,
+    "tex": {
+      "CodexAIGC.q005_affine_moduli_theorem.zh-CN.md": {
+        "display_open_close": [
+          43,
+          43
+        ],
+        "fence_markers": 2,
+        "inline_open_close": [
+          215,
+          215
+        ]
+      },
+      "CodexAIGC.q005_literature_notes.zh-CN.md": {
+        "display_open_close": [
+          0,
+          0
+        ],
+        "fence_markers": 0,
+        "inline_open_close": [
+          53,
+          53
+        ]
+      }
+    },
+    "utf8_strict": true
+  },
+  "schema": "CodexAIGC.q005-affine-moduli.certificate.v2",
+  "scope": "rank-zero X=Gamma^3(k^2): effective, translation-rigidified, and full-DG affine/projective quotients",
+  "semistable_stack": {
+    "char3_tangent": "at kappa=1 the tangent generator M=[[0,1],[1,0]] has M^2=I and M^[3]=M",
+    "effective_char2": "geometrically B(S3), adequate but not good",
+    "effective_char3": "geometrically B(S_1), with S_1=mu_3 semidirect mu_2 locally well-split and linearly reductive; good",
+    "effective_char_not_2_or_3": "geometrically B(S3), good when char does not divide 6",
+    "full_dg": "the preimage stabilizer has geometric reduced identity component containing the normal unipotent radical W=Ga4; by Theorems 9.4.1 and 9.7.6 the full stack is neither good nor adequate in any characteristic",
+    "homogeneous_space": "fppf sheaf D_+(invariant)=PGL2/S, hence [D_+/PGL2]=B(S)",
+    "linear_rigidified": "the G0 stack has the additional central BK factor and the same good/adequate status"
+  },
+  "small_characteristic_invariants": {
+    "char2": {
+      "cleared_denominator_identity": "J(numerators)=det(h)^3 J(T)",
+      "generator": "J=AD+BC",
+      "identity": "J(h star T)=det(h) J(T)",
+      "symbolic_zero": true
+    },
+    "char3": {
+      "cleared_denominator_identity": "F(numerators)=det(h)^6 F(T)",
+      "generator": "F=AC^3+B^3D+A^2D^2",
+      "identity": "F(h star T)=det(h)^2 F(T)",
+      "symbolic_zero": true
+    }
+  },
+  "theorems": {
+    "affine_invariants": "k[X]^GL2_twisted = k over every field, by G_m-comodule grading",
+    "coarse": "effective, rigidified, and full-DG stacks have no locally separated coarse moduli space; unrestricted non-locally-separated targets are not excluded",
+    "effective_scalar_weight": "rho(t I_2) acts on X with weight +1",
+    "full_dg_gerbe": "N=W semidirect K acts trivially; 1->N->Gtilde->H->1 is split and [X/Gtilde] is the relative BN-gerbe over [X/H], not a product with BGa4",
+    "full_dg_group": "Gtilde=W semidirect G0 with W=(V tensor 2,+)=Ga^4 and (P,s).h=s P^(tensor 2)h",
+    "full_dg_moduli": "the full-DG affine and semistable stacks are never good or adequate: the geometric reduced identity components of their stabilizers have the normal unipotent radical W=Ga4 and are nonreductive",
+    "linear_rigidification": "G0=GL2 x Gm maps split-surjectively to H=GL2_twisted with central kernel K={(tI,t^-3)}; [X/G0]=[X/H] x B(K)",
+    "projective_git": "Proj of the relevant SL2 invariant ring is Spec(k)",
+    "projectivization": "[X^times/GL2] = [P(X)/PGL2]",
+    "rigidified_adequate": "the H and G0 affine quotients are adequate in every characteristic",
+    "rigidified_good": "the H and G0 affine quotients are good iff char(k)=0"
+  }
+}

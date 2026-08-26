@@ -1,0 +1,95 @@
+{
+  "field": "F7",
+  "weights": [
+    1,
+    1,
+    2
+  ],
+  "based_product_search_space": 5764801,
+  "literal_7_power_22_search_used": false,
+  "based_associative_nonunital_products": 2833,
+  "two_dimensional_associative_nonunital_algebra_isomorphism_classes": 8,
+  "coassociativity_equals_dual_associativity_on_all_based_products": true,
+  "GL2_order": 2016,
+  "GL2_generator_closure_order": 2016,
+  "raw_minimal_square_zero_parameter_points": 9050545,
+  "parameter_points_after_translation_only": 5782321,
+  "minimal_DG_isomorphism_classes": 3001,
+  "nonminimal_DG_isomorphism_classes_from_general_field_theorem": 2,
+  "all_DG_isomorphism_classes": 3003,
+  "full_raw_legal_point_orbit_closure_used": false,
+  "zero_product_block_classified_by_exact_Burnside_rank_sum": true,
+  "nonzero_blocks_classified_by_explicit_HH3_orbits": true,
+  "explicit_minimal_representatives_stored": 26,
+  "implicit_zero_block_representatives_not_materialized": 2975,
+  "contribution_by_algebra": {
+    "B00": 2975,
+    "B01": 5,
+    "B02": 2,
+    "B03": 4,
+    "B04": 4,
+    "B05": 5,
+    "B06": 5,
+    "B07": 1
+  },
+  "zero_product_block_burnside": {
+    "acting_group_order": 12096,
+    "fixed_point_sum": 35985600,
+    "orbit_count": 2975,
+    "kernel_nullity_histogram": {
+      "0": 9114,
+      "1": 672,
+      "2": 336,
+      "3": 1632,
+      "4": 336,
+      "8": 6
+    },
+    "fixed_space_size_histogram": {
+      "1": 9114,
+      "7": 672,
+      "49": 336,
+      "343": 1632,
+      "2401": 336,
+      "5764801": 6
+    }
+  },
+  "direct_raw_orbit_verification": {
+    "raw_legal_point_count": 9050545,
+    "direct_orbit_count": null,
+    "skipped": true,
+    "reason": "9,050,545 legal points and a 29,042,496-element group make a literal full raw-point closure disproportionate; exact block quotients and Burnside replace it"
+  },
+  "nonminimal_corollary": {
+    "theorem_input": "the general-field rank-one theorem gives exactly two nonminimal normal forms",
+    "normal_forms": [
+      {
+        "differential": {
+          "dx": "z",
+          "dy": "0",
+          "dz": "0"
+        },
+        "orbit_size": 115248,
+        "stabilizer_order": 252
+      },
+      {
+        "differential": {
+          "dx": "z",
+          "dy": "yy",
+          "dz": "0"
+        },
+        "orbit_size": 691488,
+        "stabilizer_order": 42
+      }
+    ],
+    "raw_nonminimal_square_zero_points": 806736,
+    "orbits_disjoint_by_general_field_normal_form_theorem": true,
+    "full_group_order": 29042496,
+    "candidate_action_checks": [
+      12096,
+      252
+    ],
+    "certificate_boundary": "stabilizers computed exactly; orbit sizes use orbit-stabilizer; no full image sets were materialized",
+    "all_raw_square_zero_points": 9857281,
+    "all_DG_isomorphism_classes": 3003
+  }
+}

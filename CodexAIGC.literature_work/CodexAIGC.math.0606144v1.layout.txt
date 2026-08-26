@@ -1,0 +1,1223 @@
+                                                       A-INFINITY STRUCTURE ON EXT-ALGEBRAS
+arXiv:math/0606144v1 [math.KT] 6 Jun 2006
+
+
+
+
+                                                             D.-M. LU, J. H. PALMIERI, Q.-S. WU AND J. J. ZHANG
+
+
+                                                            L Let A be a connected graded algebra and let E denote its Ext-
+                                                    Abstract.
+                                                    algebra i ExtiA (kA , kA ). There is a natural A∞ -structure on E, and we prove
+                                                    that this structure is mainly determined by the relations of A. In particular,
+                                                    the coefficients of the A∞ -products mn restricted to the tensor powers of
+                                                    Ext1A (kA , kA ) give the coefficients of the relations of A. We also relate the
+                                                    mn ’s to Massey products.
+
+
+
+
+                                                                                  Introduction
+                                               The notions of A∞ -algebra and A∞ -space were introduced by Stasheff in the
+                                            1960s [St1]. Since then, more and more theories involving A∞ -structures (and its
+                                            cousins, E∞ , L∞ , and B∞ ) have been discovered in several areas of mathematics
+                                            and physics. Kontsevich’s talk [Ko] at the ICM 1994 on categorical mirror symme-
+                                            try has had an influence in developing this subject. The use of A∞ -algebras in non-
+                                            commutative algebra and the representation theory of algebras was introduced by
+                                            Keller [Ke1, Ke2, Ke3]. Recently the authors of this paper used the A∞ -structure on
+                                            the Ext-algebra Ext∗A (k, k) to study the non-Koszul Artin-Schelter regular algebras
+                                            A of global dimension four [LP3]. The information about the higher multiplications
+                                            on Ext∗A (k, k) is essential and very effective for the work [LP3].
+                                               Throughout let k be a commutative base field. The definition of an A∞ -algebra
+                                            will be given in Section 1. Roughly speaking, an A∞ -algebra is a graded vector
+                                            space E equipped with a sequence of “multiplications” (m1 , m2 , m3 , · · · ): m1 is a
+                                            differential, m2 is the usual product, and the higher mn ’s are homotopies which
+                                            measure the degree of associativity of m2 . An associative algebra E (concentrated
+                                            in degree 0) is an A∞ -algebra with multiplications mn = 0 for all n 6= 2, so
+                                            sometimes we write an associative algebra as (E, m2 ). A differential graded (DG)
+                                            algebra (E, d) has multiplication m2 and derivation m1 = d; this makes it into an
+                                            A∞ -algebra with mn = 0 for n ≥ 3 and so it could be written as (E, m1 , m2 ).
+                                               Let A be a connected graded       algebra, and let kA be the right trivial A-module
+                                            A/A≥1 . The Ext-algebra i≥0 ExtiA (kA , kA ) of A is the homology of a DG algebra,
+                                                                        L
+                                            and hence by a theorem of Kadeishvili, it is equipped with an A∞ -algebra structure.
+                                            We use Ext∗A (kA , kA ) to denote both the usual associative Ext-algebra and the Ext-
+                                            algebra with its A∞ -structure. By [LP1, Ex. 13.4] there is a graded algebra A such
+                                            that the associative algebra Ext∗A (kA , kA ) does not contain enough information to
+                                            recover the original algebra A; on the other hand, the information from the A∞ -
+                                            algebra Ext∗A (kA , kA ) is sufficient to recover A. This is the point of Theorem A
+                                            below, and this process of recovering the algebra from its Ext-algebra is one of the
+                                            main tools used in [LP3].
+
+                                              2000 Mathematics Subject Classification. 16W50, 16E45, 18G15.
+                                              Key words and phrases. Ext-algebra, A∞ -algebra, higher multiplication.
+                                                                                           1
+2                 D.-M. LU, J. H. PALMIERI, Q.-S. WU AND J. J. ZHANG
+
+                                                                      L
+   We need some notation in order to state the theorem. Let m = i≥1 Ai be the
+                                                                       L
+augmentation ideal of A. We say that a graded vector space V =            Vi is locally
+finite if each Vi is finite-dimensional. We write the graded k-linear dual of V as
+V # . As our notation has so far indicated, we use subscripts to indicate the grading
+on A and related vector spaces. For example,
+                       (m⊗m )s = i1 +···+im =s Ai1 ⊗ · · · ⊗ Aim .
+                                  L
+
+Also, the grading on A induces a bigrading on Ext. We write the usual, homological,
+grading with superscripts, and the second, induced, grading with subscripts.
+   Let Q = m/m2 be the graded vector space of generators of A. The relations in A
+naturally sit inside the tensor algebra on Q. In Section 4 we choose a vector space
+embedding of each graded piece As into the tensor algebra on Q: a map
+                                As ֒→ ( m≥1 Q⊗m )s ,
+                                       L
+
+which splits the multiplication map, and this choice affects how we choose the
+minimal generating set of relations. See Lemma 5.2 and the surrounding discussion
+for more details.
+Theorem A. Let A be a connected graded locally finite algebra, and let E be the
+               ∗                        2
+A∞ -algebra Ext
+              LA (kA , kA ). Let Q = m/m be the graded vector space of generators
+of A. Let R = s≥2 Rs be a minimal graded space of relations of A, with Rs chosen
+so that Rs ⊂ 1≤i≤s−1 Qi ⊗ As−i ⊂ ( m≥2 Q⊗m )s . For each n ≥ 2 and s ≥ 2, let
+             L                        L
+
+is : Rs → ( m≥2 Q⊗m )s be the inclusion map and let ins be the composite
+           L
+
+                              is
+                                 ( m≥2 Q⊗m )s → (Q⊗n )s .
+                                  L
+                          Rs −→
+Then in any degree −s, the multiplication mn of E restricted to (E 1 )⊗n
+                                                                      s  is equal to
+the map
+                                              #
+               (ins )# : (E 1 )⊗n −s = (Q⊗n )s −→ Rs# ⊂ E−s    2
+                                 
+                                                                 .
+
+   In plain English, the multiplication maps mn on classes in Ext1A (kA , kA ) are
+determined by the relations in the algebra A.
+   Note that the space Q of generators need not be finite-dimensional – it only has
+to be finite-dimensional in each grading. Thus it applies to infinitely generated
+algebras like the Steenrod algebra.
+   The authors originally announced the result in the following special case; this
+was used heavily in [LP3].
+Corollary B (Keller’s higher-multiplication theorem in the connected graded case).
+Let A be a graded algebra,Lfinitely generated in degree 1, and let E be the A∞ -algebra
+Ext∗A (kA , kA ). Let R = n≥2 Rn be a minimal graded space of relations of A, cho-
+sen so that Rn ⊂ A1 ⊗ An−1 ⊂ A⊗n      1 . For each n ≥ 2, let in : Rn → A1
+                                                                             ⊗n
+                                                                                 be the
+                           #
+inclusion map and let in be its k-linear dual. Then the multiplication mn of E
+restricted to (E 1 )⊗n is equal to the map
+                       i#     1 ⊗n
+                        n : (E )   = (A#
+                                       1 )
+                                          ⊗n
+                                             −→ Rn# ⊂ E 2 .
+   Keller has the same result for a different class of algebras; indeed, his result was
+the inspiration for Theorem A. His result applies to algebras the form k∆/I where
+∆ is a finite quiver and I is an admissible ideal of k∆; this was stated in [Ke4,
+Proposition 2] without proof. This class of algebras includes those in Corollary B,
+but since the algebra A in Theorem A need not be finitely generated, that theorem
+                      A-INFINITY STRUCTURE ON EXT-ALGEBRAS                               3
+
+
+is not a special case of Keller’s result. A version of Corollary B was also proved in
+a recent paper by He and Lu [HL] for N-graded algebras A = A0 ⊕ A1 ⊕ · · · with
+A0 = k ⊕n for some n ≥ 1, and which are finitely generated by A0 ⊕ A1 . Their proof
+was based on the one here (see [HL, page 356]).
+   Here is an outline of the paper. We review the definitions of A∞ -algebras and
+Adams grading in Section 1. In Section 2 we discuss Kadeishvili’s and Merkulov’s
+results about the A∞ -structure on the homology of a DG algebra. In Section 3 we
+use Merkulov’s construction to show that the A∞ -multiplication maps mn compute
+Massey products, up to a sign – see Theorem 3.1 for details. In Section 4 the bar
+construction is described: this is a DG algebra whose homology is Ext, and so leads
+to an A∞ -structure on Ext algebras. Then we give a proof of Theorem A in Section
+5, and in Section 6 we give a few examples.
+   This paper began as an appendix in [LP3].
+
+                                    1. Definitions
+   In this section we review the definition of an A∞ -algebra and discuss grading
+systems. Other basic material about A∞ -algebras can be found in Keller’s paper
+[Ke3]. Some examples of A∞ -algebras related to ring theory were given in [LP1].
+Here is Stasheff’s definition.
+Definition 1.1. [St1] An A∞ -algebra over a base field k is a Z-graded vector space
+                                 A = p∈Z Ap
+                                      L
+
+endowed with a family of graded k-linear maps
+                                mn : A⊗n → A,       n ≥ 1,
+of degree 2 − n satisfying the following Stasheff identities:
+                       X
+SI(n)                     (−1)r+st mu (id⊗r ⊗ ms ⊗ id⊗t ) = 0
+for all n ≥ 1, where the sum runs over all decompositions n = r + s + t (r, t ≥ 0
+and s ≥ 1), and where u = r + 1 + t. Here, id denotes the identity map of A.
+Note that when these formulas are applied to elements, additional signs appear due
+to the Koszul sign rule. Some authors also use the terminology strongly homotopy
+associative algebra (or sha algebra) for A∞ -algebra.
+   The degree of m1 is 1 and the identity SI(1) is m1 m1 = 0. This says that m1 is
+a differential of A. The identity SI(2) is
+                           m1 m2 = m2 (m1 ⊗ id + id ⊗ m1 )
+as maps A⊗2 → A. So the differential m1 is a graded derivation with respect to m2 .
+Note that m2 plays the role of multiplication although it may not be associative.
+The degree of m2 is zero. The identity SI(3) is
+m2 (id ⊗ m2 − m2 ⊗ id) = m1 m3 + m3 (m1 ⊗ id ⊗ id + id ⊗ m1 ⊗ id + id ⊗ id ⊗ m1 )
+as maps A⊗3 → A. If either m1 or m3 is zero, then m2 is associative. In general,
+m2 is associative up to a chain homotopy given by m3 .
+   When n ≥ 3, the map mn is called a higher multiplication. We write an A∞ -
+algebra A as (A, m1 , m2 , m3 , · · · ) to indicate the multiplications mi . We also assume
+that every A∞ -algebra in this paper contains an identity element 1 with respect to
+the multiplication m2 that satisfies the following strictly unital condition:
+4                   D.-M. LU, J. H. PALMIERI, Q.-S. WU AND J. J. ZHANG
+
+
+    If n 6= 2 and ai = 1 for some i, then mn (a1 , · · · , an ) = 0.
+
+In this case, 1 is called the strict unit or identity of A.
+   We are mainly interested in graded algebras and their Ext-algebras. The grading
+appearing in a graded algebra may be different from the grading appearing in the
+definition of the A∞ -algebra. We introduce the Adams grading for an A∞ -algebra,
+as follows. Let G be an abelian group. (In this paper, G will always be free abelian
+of finite rank.) Consider a bigraded vector space
+                                    A = p∈Z,i∈G Api
+                                         L
+
+where the upper index p is the grading appearing in Definition 1.1, and the lower
+index i is an extra grading, called the G-Adams grading, or Adams grading if G is
+understood. We also write
+                       Ap = i∈G Api and Ai = p∈Z Api .
+                            L                     L
+
+The degree of a nonzero element in Api is (p, i), and the second degree is called
+the Adams degree. For an A∞ -algebra A to have an Adams grading, the map mn
+                                                        L preserve the Adams
+in Definition 1.1 must be of degree (2 − n, 0): each mn must
+grading. When A is an associative G-graded algebra A = i∈G Ai , we view A as an
+A∞ -algebra (or a DG algebra) concentrated in degree 0, viewing the given grading
+on A as the Adams grading. The Ext-algebra of a graded algebra is bigraded; the
+grading inherited from the graded algebra is the Adams grading, and we keep using
+the lower index to denote the Adams degree.
+   Assume now that G = Z, since we are mainly interested in this case. Write
+                     A≥n = p≥n Ap and A≥n = i≥n Ai ,
+                            L                        L
+
+and similarly for A≤n and A≤n . An A∞ -algebra A with a Z-Adams grading is
+called Adams connected if (a) A0 = k, (b) A = A≥0 or A = A≤0 , and (c) Ai is
+finite-dimensional for all i. When G = Z × G0 , we define Adams connected in the
+same way after omitting the G0 -grading. If A is a connected graded algebra which
+is finite-dimensional in each degree, then it is Adams connected when viewed as an
+A∞ -algebra concentrated in degree 0.
+    The following result is a consequence of Theorem A, and it will be proved
+at the end. There might be several quasi-isomorphic A∞ -structures on E :=
+Ext∗A (kA , kA ); we call these different structures models for the quasi-isomorphism
+class of E.
+Proposition 1.2. Let A be a Z ⊕ G-Adams graded algebra, such that with respect
+to the Z-grading, A is locally finitely generated. Then there is an A∞ -model for E
+such that the multiplications mn in Theorem A preserve the Z ⊕ G grading.
+
+           2. Kadeishvili’s theorem and Merkulov’s construction
+  Let A and B be two A∞ -algebras. A morphism of A∞ -algebras f : A → B is a
+family of k-linear graded maps
+                                       fn : A⊗n → B
+of degree 1 − n satisfying the following Stasheff morphism identities:
+          X                                    X
+MI(n)        (−1)r+st fu (id⊗r ⊗ ms ⊗ id⊗t ) =     (−1)w mq (fi1 ⊗ fi2 ⊗ · · · ⊗ fiq )
+                        A-INFINITY STRUCTURE ON EXT-ALGEBRAS                          5
+
+
+for all n ≥ 1, where the first sum runs over all decompositions n = r + s + t with
+s ≥ 1 and r, t ≥ 0, where u = r + 1 + t, and the second sum runs over all 1 ≤ q ≤ n
+and all decompositions n = i1 + · · · + iq with all is ≥ 1. The sign on the right-hand
+side is given by
+          w = (q − 1)(i1 − 1) + (q − 2)(i2 − 1) + · · · + 2(iq−2 − 1) + (iq−1 − 1).
+   When A and B have a strict unit (as we always assume), an A∞ -morphism is
+also required to satisfy the following extra unital morphism conditions:
+                                        f1 (1A ) = 1B
+where 1A and 1B are the strict units of A and B respectively, and
+                                   fn (a1 ⊗ · · · ⊗ an ) = 0
+if n ≥ 2 and ai = 1A for some i.
+   If A and B have Adams gradings indexed by the same group, then the maps fi
+are required to preserve the Adams degree.
+   A morphism f is called a quasi-isomorphism if f1 is a quasi-isomorphism. A
+morphism is strict if fi = 0 for all i 6= 1. The identity morphism is the strict
+morphism f such that f1 is the identity of A. When f is a strict morphism from A
+to B, then the identity MI(n) becomes
+                                f1 mn = mn (f1 ⊗ · · · ⊗ f1 ).
+A morphism f = (fi ) is called a strict isomorphism if it is strict with f1 a vector
+space isomorphism.
+  Let A be an A∞ -algebra. Its cohomology ring is defined to be
+                                  HA := ker m1 / im m1 .
+The following result, due to Kadeishvili [Ka], is a basic and important property of
+A∞ -algebras.
+Theorem 2.1. [Ka] Let A be an A∞ -algebra and let HA be the cohomology ring
+of A. There is an A∞ -algebra structure on HA with m1 = 0 and m2 induced by
+the multiplication on A, constructed from the A∞ -structure of A, such that there
+is a quasi-isomorphism of A∞ -algebras HA → A lifting the identity of HA. This
+A∞ -algebra structure on HA is unique up to quasi-isomorphism.
+   Kadeishvili’s construction is very general. We would like to describe some specific
+A∞ -structures that we can work with. Merkulov constructed a special class of
+higher multiplications for HA in [Me], in which the higher multiplications can be
+defined inductively; this way, the A∞ -structure can be described more explicitly,
+and hence used more effectively. For our purposes we will describe a special case
+of Merkulov’s construction, assuming that A is a DG algebra.
+   Let A be a DG algebra with differential ∂ and multiplication ·. Denote by B n
+and Z n the coboundaries and cocycles of An , respectively. Then there are subspaces
+H n and Ln such that
+                                    Z n = Bn ⊕ H n
+and
+(2.1.1)                 An = Z n ⊕ Ln = B n ⊕ H n ⊕ Ln .
+We will identify HA with n H n , or embed HA into A by cocycle-sections H n ⊂
+                          L
+An . There are many different choices of H n and Ln .
+6                 D.-M. LU, J. H. PALMIERI, Q.-S. WU AND J. J. ZHANG
+
+
+   Note that if A has an Adams grading, then the decompositions above will be
+chosen to respect the Adams grading, and all maps constructed below will preserve
+the Adams grading.
+   Let p = P rH : A → A be a projection to H := n H n , and let G : A → A be a
+                                                    L
+homotopy from idA to p. Hence we have idA − p = ∂G + G∂. The map G is not
+unique, and we want to choose G carefully, so we define it as follows: for every n,
+Gn : An → An−1 is the map which satisfies
+      • Gn = 0 when restricted to Ln and H n , and
+      • Gn = (∂ n−1 |Ln−1 )−1 when restricted to B n .
+So the image of Gn is Ln−1 . It follows that Gn+1 ∂ n = P rLn and ∂ n−1 Gn = P rB n .
+   Define a sequence of linear maps λn : A⊗n → A of degree 2 − n as follows. There
+is no map λ1 , but we formally define the “composite” Gλ1 by Gλ1 = −idA . λ2 is
+the multiplication of A, namely, λ2 (a1 ⊗ a2 ) = a1 · a2 . For n ≥ 3, λn is defined by
+the recursive formula
+                                X
+(2.1.2)                  λn =        (−1)s+1 λ2 [Gλs ⊗ Gλt ].
+                               s+t=n,
+                                s,t≥1
+
+   We abuse notation slightly, and use p to denote both the map A → A and also
+(since the image of p is HA) the map A → HA; we also use λi both for the map
+A⊗i → A and for its restriction (HA)⊗i → A to HA⊗i .
+   Merkulov reproved Kadeishvili’s result in [Me].
+Theorem 2.2. [Me] Let mi = pλi . Then (HA, m2 , m3 , · · · ) is an A∞ -algebra.
+    We can also display the quasi-isomorphism between HA and A directly.
+Proposition 2.3. Let {λn } be defined as above. For i ≥ 1 let fi = −Gλi :
+(HA)⊗i → A, and for i ≥ 2 let mi = pλi : (HA)⊗i → HA. Then (HA, m2 , m3 , · · · )
+is an A∞ -algebra and f := {fi } is a quasi-isomorphism of A∞ -algebras.
+Proof. This construction of {mi } and {fi } is a special case of Kadeishvili’s con-
+struction.                                                                       
+   Any A∞ -algebra constructed as in Theorem 2.2 and Proposition 2.3 is called a
+Merkulov model of A, denoted by HMer A. The particular model depends on the
+decomposition (2.1.1), but all Merkulov models of A are quasi-isomorphic to each
+other. If A has an Adams grading, then by construction all maps mi and fi preserve
+the Adams degree.
+   Next we consider the unital condition.
+Lemma 2.4. Suppose H 0 is chosen to contain the unit element of A. Then HMer A
+satisfies the strictly unital condition, and the morphism f = {fi } satisfies the unital
+morphism conditions.
+Proof. First of all, 1 ∈ H 0 is a unit with respect to m2 . We use induction on n to
+show the following, for n ≥ 3:
+  (a)n : fn−1 (a1 ⊗ · · · ⊗ an−1 ) = 0Lif ai = 1 for some i.
+   (b)n : λn (a1 ⊗ · · · ⊗ an ) ∈ L := n Ln if ai = 1 for some i.
+   (c)n : mn (a1 ⊗ · · · ⊗ an ) = 0 if ai = 1 for some i.
+The strictly unital condition is (c)n . The unital morphism condition is (a)n .
+   We first prove (a)3 . For a ∈ H,
+                      f2 (1 ⊗ a) = −Gλ2 (1 ⊗ a) = −G(a) = 0,
+                      A-INFINITY STRUCTURE ON EXT-ALGEBRAS                            7
+
+
+since G|H = 0. Similarly, f2 (a ⊗ 1) = 0. This proves (a)3 . Now suppose for some
+n ≥ 3 that (a)i holds for all 3 ≤ i ≤ n. By definition,
+                                   n−1
+                                   X
+                            λn =         (−1)s+1 λ2 (fs ⊗ fn−s ).
+                                   s=1
+If a1 = 1, (a)n implies that
+                     λn (a1 ⊗ · · · ⊗ an ) = fn−1 (a2 ⊗ · · · ⊗ an ) ∈ L.
+Similarly, if an = 1, we have λn (a1 ⊗ · · · ⊗ an ) ∈ L. If ai = 1 for 1 < i < n, then
+λn (a1 ⊗ · · · ⊗ an ) = 0. Therefore (a)i for i ≤ n implies (b)n . Since p(L) = 0, (c)n
+follows from (b)n . Since G(L) = 0, (a)n+1 follows from (b)n . Induction completes
+the proof.                                                                           
+Lemma 2.5. Let (A, ∂) be a DG algebra and let e ∈ A0 be an idempotent such that
+∂(e) = 0. Let D = eAe and C = (1 − e)A + A(1 − e).
+   (a) If HC = 0, then we can choose Merkulov models so that HMer A is strictly
+       isomorphic to HMer D. As a consequence A and D are quasi-isomorphic as
+       A∞ -algebras.
+                                                  0           0
+   (b) If moreover HA is Adams connected, then HMer  A and HMer  D in part (a)
+       can be chosen to contain the unit element.
+Proof. First of all, D is a sub-DG algebra of A with identity e. Since A = D ⊕ C
+as chain complexes, the group of coboundaries B n decomposes as B n = BD  n    n
+                                                                            ⊕ BC ,
+         n
+where BD   = B n ∩ D and BC   n
+                                = B n ∩ C. Since HC = 0, we can choose H and L
+so that they decompose similarly (with HC = 0), giving the following direct sum
+decompositions:
+                                     n
+                   An = Dn ⊕ C n = (BD    n
+                                       ⊕ HD             n
+                                            ⊕ LnD ) ⊕ (BC ⊕ LnC ),
+               n                     n
+              A = B n ⊕ H n ⊕ Ln = (BD    n
+                                       ⊕ BC      n
+                                            ) ⊕ HD ⊕ (LnD ⊕ LnC ).
+It follows from the construction before Theorem 2.2 that HMer A = HMer D. We
+          0
+choose HD    to contain e. By Lemma 2.4, e is the strict unit of HMer D; hence e is
+the strict unit of HMer A, but note that the unit 1 of A may not be in HA.
+   Now suppose HA is Adams connected with unit u. Let H 0 = ku ⊕ H≥1         0
+                                                                                (or
+  0            0                                                0           0
+H = ku ⊕ H≤−1 if negatively connected graded). Replace H by k1 ⊕ H≥1 and
+keep the other subspaces B n , H n , and Ln the same. Let HMer A denote the new
+Merkulov model with the new choice of H 0 . Then by Lemma 2.4, 1 is the strict
+unit of HMer A. By construction, we have (HMer A)≥1 = (HMer A)≥1 as A∞ -algebras
+without unit. By the unital condition, we see that HMer A is strictly isomorphic to
+HMer A.                                                                          
+
+                                 3. Massey products
+    It is common to view A∞ -algebras as algebras which are strongly homotopy
+associative: not associative on the nose, but associative up to all higher homotopies,
+as given by the mn ’s. Any A∞ -algebra in which the differential m1 is zero, such as
+the cohomology of a DG algebra, is strictly associative, though, and in such a case,
+it is natural to wonder about the role of the higher multiplications. On the other
+hand, the cohomology of a DG algebra is the natural setting for Massey products.
+With Merkulov’s construction in hand, we give a proof of a folk theorem which
+connects the higher multiplication maps with Massey products: we prove that they
+8                  D.-M. LU, J. H. PALMIERI, Q.-S. WU AND J. J. ZHANG
+
+
+are essentially the same, up to a sign. We start by reviewing Massey products. We
+use the sign conventions from May [Ma]; see also Ravenel [Ra, A1.4].
+    If a is an element of a DG algebra A, we write a for (−1)1+deg a a. (This notation
+helps to keep some formulas simple.)
+    The length two Massey product hα1 , α2 i is the ordinary product: hα1 , α2 i =
+α1 α2 . (For consistency with the higher products, one could also define hα1 , α2 i as
+being the set {α1 , α2 }, but we do not take this point of view.).
+    The Massey triple product is defined as follows: suppose given classes α1 , α2 , α3 ∈
+HA which are represented by cocycles a01 , a12 , a23 ∈ A, respectively, and suppose
+that α1 α2 = 0 = α2 α3 . Then there are cochains a02 and a13 so that ∂(a02 ) = a01 a12
+and ∂(a13 ) = a12 a23 . Then
+                                      a02 a23 + a01 a13
+is a cocycle, and so represents a cohomology class. One can choose different cochains
+for a02 and a13 : one can replace a02 with a02 + z for any cocycle z, for instance,
+and this can produce a different cohomology class. The length 3 Massey product
+hα1 , α2 , α3 i is the set of cohomology classes which arise from all such choices of a02
+and a13 .
+    More generally, for any n ≥ 3, the length n Massey product is defined as follows.
+Suppose that we have cohomology classes αi for 1 ≤ i ≤ n. Suppose that whenever
+i < j and j − i < n − 1, each length j − i + 1 Massey product hαi , . . . , αj i is defined
+and contains zero. Then the length n Massey product hα1 , . . . , αn i exists and is
+defined as follows: using induction on j − i + 1, one defines cochains aij as follows:
+ai−1,i is a cocycle representing the cohomology class αi . Given akm for all k < m
+with m − k + 1 < j − i + 1, choose aij so that
+                                              X
+                                   ∂(aij ) =      aik akj .
+                                             i<k<j
+
+Then hα1 , . . . , αn i is the set of cohomology classes represented by cocycles of the
+form                                      X
+                                              a0i ain .
+                                       0<i<n
+(It is tedious but straightforward to check that each such sum is a cocycle.) One
+can see that hα1 , . . . , αn i ⊂ H s−(n−2) A, where s is the sum of the degrees of the
+αi ’s, which means that hα1 , . . . , αn i is in the same degree as mn (α1 ⊗ · · · ⊗ αn ).
+This is not a coincidence.
+Theorem 3.1. Let A be a DG algebra. Up to a sign, the higher A∞ -multiplications
+on HA give Massey products. More precisely, if HA is given an A∞ -algebra struc-
+ture by Merkulov’s construction, then for any n ≥ 3, if α1 , . . . , αn ∈ HA are
+elements such that the Massey product hα1 , . . . , αn i is defined, then
+                       (−1)b mn (α1 ⊗ · · · ⊗ αn ) ∈ hα1 , . . . , αn i,
+where
+                   b = 1 + deg αn−1 + deg αn−3 + deg αn−5 + · · · .
+   The authors have been unable to find an account of this theorem in its full
+generality, but for some related results, see [Ka, p. 233], [St2, Chapter 12], and [JL,
+6.3–6.4].
+   Now, there are choices made in Merkulov’s construction – the choices of the split-
+tings (2.1.1) – and different choices can (depending on A) lead to different elements
+                     A-INFINITY STRUCTURE ON EXT-ALGEBRAS                                9
+
+
+in the Massey products, as well as different (but quasi-isomorphic) A∞ -algebra
+structures. In any case, any choice of A∞ -structure via Merkulov’s construction
+gives a “coherent” set of choices for an element of each Massey product. Of course,
+the A∞ -multiplications are also universally defined, not just when certain products
+are zero.
+Proof. The proof is by induction on n.
+  The theorem discusses the situation when n ≥ 3, but we will also use the formula
+when n = 2 in the induction: when n = 2, we have
+               m2 (α1 ⊗ α2 ) = α1 α2 = hα1 , α2 i = (−1)1+deg α1 α1 α2 .
+   Now let n = 3. We use Merkulov’s construction for the A∞ -algebra structure
+on HA, so we choose splittings as in (2.1.1), and we define the multiplication
+maps mn as in Theorem 2.2. We use a little care when choosing the elements
+aij ∈ A: we define a02 by G(a01 a12 ) = a02 , so ∂(a02 ) = a01 a12 and Gλ2 (α1 ⊗ α2 ) =
+(−1)1+deg α1 a02 . We define a13 similarly. Then we have
+  m3 (α1 ⊗ α2 ⊗ α3 ) = pλ2 (Gλ1 ⊗ Gλ2 − Gλ2 ⊗ Gλ1 )(α1 ⊗ α2 ⊗ α3 )
+                     = p (−1)1+deg α1 +1+deg α2 a01 a13 + (−1)1+1+1+deg α1 a02 a23
+                                                                                     
+
+                     = p (−1)1+deg α2 a01 a13 + (−1)1+deg α2 a02 a23
+                                                                     
+
+                     = (−1)1+deg α2 p (a01 a13 + a02 a23 ) .
+(Some signs here are due to the Koszul sign convention; for example, the map Gλ2
+has degree 1, so (Gλ1 ⊗Gλ2 )(a01 ⊗a12 ⊗a23 ) = (−1)deg α1 Gλ1 (a01 )⊗Gλ2 (a12 ⊗a23 ).)
+   The map p is the projection map from A to its summand H. Loosely, for any
+cocycle z, p(z) is the cohomology class represented by z; more precisely, p(z) is the
+unique class in H ⊂ A which is cohomologous to z. In the situation here, the term
+in parentheses is a cocycle whose cohomology class is in hα1 , α2 , α3 i, so we get the
+desired result.
+   Assume that the result is true for mi with i < n. Therefore for all i < j with
+j − i < n − 1, we may choose elements ai−1,j by the formula
+            Gλj−i+1 (αi ⊗ · · · ⊗ αj ) = (−1)1+deg αj−1 +deg αj−3 +··· ai−1,j .
+We write bij for the exponent of −1 here:
+                        bij = 1 + deg αj−1 + deg αj−3 + · · · .
+The last term in this sum is deg αj−(2k+1) , where k is the maximum such that
+j − (2k + 1) ≥ i. Note also for use with the Koszul sign convention that Gλi has
+degree 1 − i. Then
+10                 D.-M. LU, J. H. PALMIERI, Q.-S. WU AND J. J. ZHANG
+
+
+
+
+                               n−1
+                                                                   !
+                               X
+                                               s+1
+ mn (α1 ⊗ · · · ⊗ αn ) = pλ2         (−1)            Gλs ⊗ Gλn−s       (a01 ⊗ · · · an−1,n )
+                               s=1
+                            n−1
+                            X
+                      =p          (−1)s+1+(1−n+s)(deg α1 +···+deg αs )
+                            s=1
+                                                                                           !
+                                  Gλs (α1 ⊗ · · · ⊗ αs )Gλn−s (αs+1 ⊗ · · · ⊗ αn )
+
+                            n−1
+                                                                                                         !
+                            X
+                                         s+1+(1−n+s)(deg α1 +···+deg αs )+b1s +bs+1,n
+                      =p          (−1)                                                         a0s asn
+                            s=1
+                            n−1
+                            X
+                      =p          (−1)s+1+(1−n+s)(deg α1 +···+deg αs )+b1s +bs+1,n
+                            s=1
+                                                                                 !
+                                       1−s+1+deg α1 +···+deg αs
+                                  (−1)                                 a0s asn
+
+                            n−1
+                                                                                                  !
+                            X
+                      =p          (−1)1+(−n+s)(deg α1 +···+deg αs )+b1s +bs+1,n a0s asn
+                            s=1
+                            n−1
+                                                        !
+                            X
+                                         b1n
+                      =p          (−1)         a0s asn ,
+                            s=1
+
+where b1n = b is the sign as in the theorem: if n − s is even, then the sign is
+(−1)1+b1s +bs+1,n , and with n − s even, we have b1,n = 1 + b1s + bs+1,n . If n − s is
+odd, then the sign is
+                     (−1)1+bs+1,n +1+deg αs +deg αs−2 +deg αs−4 = (−1)b1n ,
+                                                            P
+as claimed. As with the n = 3 case, since the sum              a0s asn is a cocycle, p sends
+it to the cohomology class that it represents, which is an element of the Massey
+product hα1 , . . . , αn i. This finishes the proof.                                      
+
+     See Section 6 for some examples.
+
+                        4. The bar construction and Ext
+   The bar/cobar construction is one of the basic tools in homological algebra.
+Everything in this section is well-known – see [FHT], for example – but we need
+the details for the proof in the next section.
+   Let A be a connected graded algebra and let k be the trivial A-module. Of
+course, the i-th Ext-group ExtiA (kA , kA ) can be computed by the i-th cohomology
+of the complex HomA (PA , kA ) where PA is any projective (or free) resolution of
+kA . Since PA is projective, HomA (PA , kA ) is quasi-isomorphic to HomA (PA , PA ) =
+EndA (PA ); hence ExtiA (kA , kA ) ∼
+                                   = H i (EndA (PAL )). Since EndA (PA ) is a DG al-
+gebra, the graded vector space Ext∗A (kA , kA ) := i∈Z ExtiA (kA , kA ) has a natural
+algebra structure, and it also has an A∞ -structure by Kadeishvili’s result Theorem
+2.1. By [Ad, Chap.2], the Ext-algebra of a graded algebra A can also be computed
+by using the bar construction on A, which will be explained below.
+                          A-INFINITY STRUCTURE ON EXT-ALGEBRAS                                   11
+
+
+   First we review the shift functor. Let (M, ∂) be a complex with differential ∂
+of degree 1, and let n be an integer. The nth shift of M , denoted by S n (M ), is
+defined by
+                                    S n (M )i = M i+n
+and the differential of S n (M ) is
+                                     ∂S n (M) (m) = (−1)n ∂(m)
+for all m ∈ M . If f : M → N is a homomorphism of degree p, then S n (f ) :
+S n (M ) → S n (N ) is defined by the formula
+                                     S n (f )(m) = (−1)pn f (m)
+for all m ∈ S n (M ). The functor S n is an automorphism of the category of com-
+plexes.
+   The following definition is essentially standard, although sign conventions may
+vary; we use the conventions from [FHT, Sect.19]. Let A be an augmented DG
+algebra with augmentation ǫ : A → k, viewing k as a trivial DG algebra. Let I be
+the kernel of ǫ and SI be the shift of I. The tensor coalgebra on SI is
+                         T (SI) = k ⊕ SI ⊕ (SI)⊗2 ⊕ (SI)⊗3 ⊕ · · · ,
+where an element Sa1 ⊗ Sa2 ⊗ · · · ⊗ San in (SI)⊗n is written as
+                                               [a1 |a2 | · · · |an ]
+for ai ∈ I, together with the comultiplication
+                                         n
+                                         X
+                  ∆([a1 | · · · |an ]) =   [a1 | · · · |ai ] ⊗ [ai+1 | · · · |an ].
+                                                i=0
+                                     Pn
+The degree of [a1 | · · · |an ] is     i=1 (deg ai − 1).
+
+Definition 4.1. Let (A, ∂A ) be an augmented DG algebra and let I denote the
+augmentation ideal ker(A → k). The bar construction on A is the coaugmented
+differential graded coalgebra (DG coalgebra, for short) BA defined as follows:
+   • As a coaugmented graded coalgebra, BA is the tensor coalgebra T (SI).
+   • The differential in BA is the sum d = d0 + d1 of the coderivations given by
+                                           m
+                                           X
+                d0 ([a1 | · · · |am ]) = −   (−1)ni [a1 | · · · |∂A (ai )| · · · |am ]
+                                                i=1
+and
+                                                d1 ([a1 ]) = 0
+                                               m
+                                               X
+                    d1 ([a1 | · · · |am ]) =         (−1)ni [a1 | · · · |ai−1 ai | · · · |am ]
+                                               i=2
+               P                               P
+where ni =        j<i (−1 + deg aj ) =             j<i deg[aj ].
+
+   The cobar construction ΩC on a coaugmented DG coalgebra C is defined dually
+[FHT, Sect.19]. We omit the definition since it is used only in two places, one of
+which is between Lemma 5.3 and Lemma 5.4, and the other is in Lemma 5.5.
+   In the rest of this section we assume that A is an augmented associative algebra.
+In this case SI is concentrated in degree −1; hence the degree of [a1 | · · · |am ] is
+−m. This means that the bar construction BA is graded by the negative of tensor
+length. The degree of the differential d is 1. We may think of BA as a complex
+12                   D.-M. LU, J. H. PALMIERI, Q.-S. WU AND J. J. ZHANG
+
+
+with (−i)th term equal to I ⊗i , the differential d mapping I ⊗i to I ⊗i−1 . If A has
+an Adams grading, denoted adeg, then BA has a bigrading that is defined by
+                                                  X
+                     deg [a1 | · · · |am ] = (−m,    adeg ai ).
+                                                                 i
+
+The second component is the Adams degree of [a1 | · · · |am ].
+   The bar construction on the left A-module A, denoted by B(A, A), is constructed
+as follows. As a complex B(A, A) = BA ⊗ A with (−i)th term equal to I ⊗i ⊗ A.
+We use
+                                    [a1 | · · · |am ]x
+                         ⊗i
+to denote an element in I ⊗A where x ∈ A and ai ∈ I. The degree of [a1 | · · · |am ]x
+is −m. The differential on B(A, A) is defined by
+                                        d(x) = 0 (m = 0 case),
+and
+                          m
+                          X
+d([a1 | · · · |am ]x) =         (−1)i−1 [a1 | · · · |ai−1 ai | · · · |am ]x + (−1)m [a1 | · · · |am−1 ]am x.
+                          i=2
+
+Then B(A, A) is a complex of free right A-modules. One basic property is that the
+augmentations of BA and A make it into a free resolution of kA ,
+(4.1.1)                                    B(A, A) → kA → 0
+(see [FHT, 19.2] and [Ad, Chap.2]).
+Remark 4.2. In the next section we use the tensor ⊗ notation instead of the bar
+| notation, which seems more natural when we concentrate on each term of the bar
+construction.
+   We now assume that with respect to the Adams grading, A is connected graded
+and finite-dimensional in each degree. Then B(A, A) is bigraded with Adams grad-
+ing on the second component, and the differential of B(A, A) preserves the Adams
+grading. Let B # A be the graded k-linear dual of the coalgebra BA. Since BA is
+locally finite, B # A is a locally finite bigraded algebra. With respect to the Adams
+grading, B # A is negatively connected graded. The DG algebra EndA (B(A, A)A )
+is bigraded too, but not Adams connected. Since B(A, A) is a left differential
+graded comodule over BA, it has a left differential graded module structure over
+B # A, which is compatible with the right A-module structure. By an idea simi-
+lar to [FHT, Ex. 4, p. 272] (also see [LP2]) one can show that the natural map
+B # A → EndA (B(A, A)A ) is a quasi-isomorphism of DG algebras.
+   Define the Koszul dual of a connected graded ring A to be the DG algebra
+EndA (PA ), where PA is any free resolution of kA . By the following lemma, this
+definition makes sense up to quasi-isomorphism in the category of A∞ -algebras.
+Lemma 4.3. Let A be a connected graded algebra which is finite-dimensional in
+each degree, and let PA and QA be two free resolutions of kA .
+   (a) EndA (PA ) is quasi-isomorphic to EndA (QA ) as A∞ -algebras.
+   (b) EndA (PA ) is quasi-isomorphic to B # A as A∞ -algebras.
+Proof. (a) We may assume that QA is a minimal free resolution of kA . Then
+PA = QA ⊕ IA where IA is another complex of free modules such that HIA = 0
+[AFH, 10.1.3 and 10.3.4]. In this case D := EndA (QA ) is a sub-DG algebra of
+                     A-INFINITY STRUCTURE ON EXT-ALGEBRAS                           13
+
+
+E := EndA (PA ) such that D = eEe where e is the projection onto QA . Let
+C = (1 − e)E + E(1 − e). Then
+               C = HomA (IA , QA ) + HomA (QA , IA ) + HomA (IA , IA ),
+and HC = 0. By Lemma 2.5, D and E are quasi-isomorphic.
+   (b) Since B(A, A) is a free resolution of kA , then part (a) says that EndA (PA )
+is quasi-isomorphic to EndA (B(A, A)A ). The assertion follows from the fact that
+EndA (B(A, A)) is quasi-isomorphic to B # A [FHT, Ex. 4, p. 272].                
+   So we may think of the bigraded DG algebra B # A as the Koszul dual of A. This
+viewpoint of Koszul duality is also taken by Keller in [Ke1]. By results in [LP2], we
+can define the Koszul dual of any connected graded (or augmented) A∞ -algebra,
+and the double Koszul dual is quasi-isomorphic to the original A∞ -algebra.
+   The classical Ext-algebra Ext∗A (kA , kA ) is the cohomology ring of EndA (PA ),
+where PA is any free resolution of kA . The above lemma demonstrates the familiar
+fact that this is independent of the choice of PA . Since E := EndA (PA ) is a
+DG algebra, by Proposition 2.3, Ext∗A (kA , kA ) = HE has a natural A∞ -structure,
+which is called an A∞ -Ext-algebra of A. By abuse of notation we use Ext∗A (kA , kA )
+to denote an A∞ -Ext-algebra.
+
+                      5. A∞ -structure on Ext-algebras
+  In this section we consider the multiplications on an A∞ -Ext-algebra of a con-
+nected graded algebra, and finally give proofs of Theorem A and Proposition 1.2.
+Consider a connected graded algebra
+                              A = k ⊕ A1 ⊕ A2 ⊕ · · · ,
+which is viewed as an A∞ -algebra concentrated in degree 0, with the grading on
+A being the Adams grading. Let Q ⊂ A be a minimal graded vector space which
+generates A. Then Q ∼= m/m2 where m := A≥1 is the unique maximal graded ideal
+of A. Following Milnor and Moore [MM, 3.7], we call the elements of m/m2 the
+indecomposables of A, and by abuse of notation, we also call the elements of Q
+indecomposables. Let R ⊂ T hQi be a minimal graded vector space which generates
+the relations of A (R is not unique). Then A ∼ = T hQi/(R) where (R) is the ideal
+generated by R, and the start of a minimal graded free resolution of the trivial right
+A-module kA is
+(5.0.1)                · · · → R ⊗ A → Q ⊗ A → A → k → 0.
+Lemma 5.1. Let A be a connected graded algebra. Then there are natural isomor-
+phisms of graded vector spaces
+       Ext1 (kA , kA ) ∼
+                       = Q# =      and Ext2 (kA , kA ) ∼
+                              L #
+                                                       = R# =
+                                                                L #
+           A                   Q    s              A               R .     s
+
+Proof. This follows from the minimal free resolution (5.0.1).                       
+   In the rest of the section, we assume that A is Adams locally finite: each Ai is
+finite-dimensional. Let E be the A∞ -Ext-algebra Ext∗A (kA , kA ). We would like to
+describe the A∞ -structure on E by using Merkulov’s construction.
+   We first fix some notation. For each Adams degree s, we choose a vector space
+splitting As = Qs ⊕ Ds ; the elements in Qs are indecomposable, while those in Ds
+are “decomposable” in terms of the indecomposables of degree less than s. More
+precisely, we define Qs and Ds inductively: we start by setting Q1 = A1 and
+14                       D.-M. LU, J. H. PALMIERI, Q.-S. WU AND J. J. ZHANG
+
+
+D1 = 0. Now assume that Qi and Di have been defined for i < s; then we set Ds
+to be the image in As of the multiplication map
+                             L
+                         µs : 1≤i≤s−1 Qi ⊗ As−i → As .
+We choose Qs to be a vector space complement of Ds .
+   Now for each s ≥ 2, the multiplication map
+                                L
+                            µs : 1≤i≤s Qi ⊗ As−i → As
+                                          L
+is onto. Define the k-linear map ξs : As → 1≤i≤s Qi ⊗ As−i so that the composi-
+tion
+                             ξs L                −µs
+(5.1.1)                  As −→ 1≤i≤s Qi ⊗ As−i −−−→ As
+is the identity map of As . Further, we choose ξs so that with respect to the direct
+sum decomposition As = Qs ⊕ Ds , we have
+                                                     L
+(5.1.2)         im(ξs |Qs ) = Qs ⊗ A0 , im(ξs |Ds ) ⊂ 1≤i≤s−1 Qi ⊗ As−i .
+
+                               P choice of ξs ; the first need not.) Define ξ1 = θ1 =
+(The second of these holds for any
+idA1 , and inductively set θs = i+j=s (idQi ⊗ θj ) ◦ ξs ; that is, θs is the composition
+                                  P                                    P
+        ξs                     idQ ⊗ξj L                          idQi ⊗idQ ⊗ξl
+                              −−−−i−−→ i+k+l=s Qi ⊗ Qk ⊗ Al −−−−−−−−−k−−→ · · ·
+             L
+     As −→     i+j=s Qi ⊗ Aj −
+                             L     L
+                         −→ n≥1 i1 +···+in =s Qi1 ⊗ · · · ⊗ Qin .
+Here, the subscripts
+             L       on the Q’s are positive, while those on the A’s are non-negative.
+   Let R =     s≥2 Rs ⊂ T hQi be a minimal graded vector space of the relations
+of A. Note that with respect to tensor length, the elements of R need not be
+homogeneous, but they are homogeneous with respect to the Adams grading – the
+grading induced by that on Q.
+   Let T hQis denote the part of T hQi in Adams degree s; thus
+                             L      L
+                   T hQis = n≥1 i1 +···+in =s Qi1 ⊗ · · · ⊗ Qin .
+We write µ for the map µ : T hQi → A ∼   = T hQi/(R).
+Lemma 5.2. For each s, Rs may be chosen so that
+                         L
+                   Rs ⊂ 1≤i≤s−1 Qi ⊗ θs−i (As−i ) ⊂ T hQis .
+                                            L
+Hence Rs may also be viewed as a subspace of 1≤i≤s−1 Qi ⊗As−i , via the composite
+                                                   P
+                     L                                i
+                                                       idQ ⊗µ   L
+             Rs ֒→      1≤i≤s−1 Qi ⊗ θs−i (As−i ) −−−−−−→       1≤i≤s−1 Qi ⊗ As−i .
+
+Proof. Let (R)s−i be the degree s − i part of the ideal (R). Then it is generated
+by the relations of degree at most s − i, and we have a decomposition
+                     T hQis−i = θs−i (As−i ) ⊕ ker µ = θs−i (As−i ) ⊕ (R)s−i ,
+where µ : T hQis−i → As−i is multiplication. Hence we have
+                       L                                     
+          T hQis = Qs ⊕ 1≤i≤s−1 Qi ⊗ θs−i (As−i ) ⊕ Qi ⊗ (R)s−i .
+                          no summands in Qs , and hence is a sum of r′ ∈
+                                                                           L
+Any relation r ∈ Rs has                                                      Qi ⊗
+θs−i (As−i ) and r′′ ∈
+                       L
+                         Qi ⊗ (R)s−i . Modulo the relations of degree less than n,
+we may assume r′′ = 0. Hence the first part of the lemma is proved.
+   The map θs−i : As−i → T hQis−i is an inclusion, and up to a sign its left
+inverse is the multiplication map µ : T hQis−i → As−i . Once Rs has been chosen
+                     A-INFINITY STRUCTURE ON EXT-ALGEBRAS                            15
+
+                     L
+L be a subspace of
+to                       Qi ⊗ θs−i (As−i ), composing with µ takes it injectively to
+   Qi ⊗ As−i .                                                                    
+   The minimal resolution (5.0.1) is a direct summand of any other resolution, and
+in particular it is a summand of the bar resolution (4.1.1)
+                      · · · → m⊗2 ⊗ A → m ⊗ A → A → k → 0.
+We have made several choices up to this point: choosing L the splittings As = Qs ⊕Ds ,
+and now choosing Rs as in the lemma, so that Rs ⊂ 1≤i≤s−1 Qi ⊗ As−i ⊂ m ⊗ m.
+These choices give a choice for this splitting of resolutions, at least in low degrees.
+   Since A is concentrated in degree 0, the grading on the differential graded coal-
+gebra T (Sm) is by the negative of the wordlength, namely, (T (Sm))−i = m⊗i . The
+differential d = (di ) of the bar construction T (Sm) is induced by the multiplication
+m ⊗ m → m in A. For example,
+                 d−1 ([a1 ]) = 0   and d−2 ([a1 |a2 ]) = (−1)−1 [a1 a2 ]
+for all a1 , a2 ∈ m. There is a natural decomposition of m with respect to the Adams
+grading,
+                                m = A1 ⊕ A2 ⊕ A3 ⊕ · · · ,
+which gives rise to a decomposition of m ⊗ m with respect to the Adams grading:
+              m ⊗ m = (A1 ⊗ A1 ) ⊕ (A1 ⊗ A2 ⊕ A2 ⊗ A1 ) ⊕ · · · .
+                                                             L
+As mentioned above, we are viewing Rs as being a subspace of      Qi ⊗ As−i .
+Lemma 5.3. Let Ws be the Adams degree s part of m ⊗ m; that is, let
+                            L
+                       Ws = 1≤i≤s−1 Ai ⊗ As−i .
+Then there are decompositions of vector spaces
+                            Ws = im(d−3
+                                     s ) ⊕ Rs ⊕ ξs (Ds ),
+
+                              ker(d−2        −3
+                                   s ) = im(ds ) ⊕ Rs ,
+
+where Rs and ξs (Ds ) are subspaces of
+              L                        L
+                 1≤i≤s−1 Qi ⊗ As−i ⊂    1≤i≤s−1 Ai ⊗ As−i = Ws .
+
+Proof. It is clear that the injection
+                             ξs L
+                         Ds −→ 1≤i≤s−1 Qi ⊗ As−i −→ Ws
+defines a projection from Ws to Ds . Since d−2
+                                            s : Ws → Ds is a surjection, we have
+a decomposition
+                            Ws = ker(d−2s ) ⊕ ξs (Ds ).
+        # ∼      2             2
+Since R = ExtA (kA , kA ) = H ((T (Sm))# ) by Lemma 5.1, there is a decomposi-
+tion ker(d−2          −3
+          s ) = im(ds ) ⊕ Rs . Hence the assertion follows.                   
+  Since A is Adams locally finite, (m⊗n )# ∼= (m# )⊗n for all n. Let ΩA# be the
+                                          #
+cobar construction on the DG coalgebra A . Via the isomorphisms
+             B # A = (T (Sm))# ∼= T ((Sm)# ) ∼
+                                             = T (S −1 m# ) = ΩA# ,
+we identify B # A = (T (Sm))# with ΩA# = T (S −1 m# ). The differential ∂ on B # A
+is defined by
+                             ∂(f ) = −(−1)deg f f ◦ d
+for all f ∈ T (S −1 m# ) .
+16                 D.-M. LU, J. H. PALMIERI, Q.-S. WU AND J. J. ZHANG
+
+
+     We now study the first two nonzero differential maps of ΩA# ,
+               ∂ 1 : m# → (m# )⊗2        and       ∂ 2 : (m# )⊗2 → (m# )⊗3 .
+For all s and n, let
+                                      T n = (m# )⊗n
+and
+                          n      L                 #             #
+                         T−s =      i1 +···+in =s Ai1 ⊗ · · · ⊗ Ain .
+
+Since we are working with m# , all subscripts here and in what follows are positive.
+Fix Adams degree −s, and consider
+                          1                        #      #
+                             : A#
+                                      L
+                         ∂−s     s →     i+j=s Ai ⊗ Aj ,
+              2
+                 : i+j=s A#        #                      #     #     #
+                  L                     L
+             ∂−s            i ⊗ Aj →       i1 +i2 +i3 =s Ai1 ⊗ Ai2 ⊗ Ai3 .
+                               1
+The decomposition (2.1.1) for T−s is
+                         1             1
+                        B−s = 0,      H−s = Q#
+                                             s ,       L1−s = Ds# .
+                                              2
+for all s ≥ 1. The decomposition (2.1.1) for T−s is given in the following lemma.
+Lemma 5.4. Fix s ≥ 2. With notation as above, we have the following.
+  (a) Define the duals of subspaces by using the decompositions given in Lemma
+                     1
+      5.3. Then im ∂−s                         2
+                        = (ξs (As ))# and ker ∂−s = (ξs (As ))# ⊕ Rs# .
+                                       2
+  (b) The decomposition (2.1.1) for T−s can be chosen to be
+                2      2     2
+              T−s  = B−s ⊕ H−s  ⊕ L2−s = (ξs (As ))# ⊕ Rs# ⊕ (im d−3  #
+                                                                  s ) .
+
+         The projections onto Rs# and (ξs (As ))# kill 2≤i≤s−1 Di# ⊗ A#
+                                                      L
+                                                                         s−i .
+     (c) Let G be the homotopy defined in Merkulov’s construction for the DG algebra
+                                                                                  2
+         T (m# ). Then we may choose G2−s to be equal to −(ξs )# , restricted to T−s .
+Proof. (a) This follows from Lemma 5.3 and a linear algebra argument.
+   (b) This follows
+              L     from Lemma 5.3, part (a), and the fact that Rs and ξs (As ) are
+subspaces of 1≤i≤s−1 Qi ⊗ As−i .
+   (c) Let ξs also denote the map Ds → 1≤i≤s−1 Qi ⊗ As−i → Ws . Since d−2
+                                         L
+                                                                             s =
+−µs , the composite d−2s  ◦ ξs : D s → Ws →  D s is the identity map (see (5.1.1)).
+                 #       #     −2 #
+Since (d−2
+        s ◦ ξs ) = (ξs ) ◦ (ds ) ,
+
+                         (ξs )# ◦ (d−2 #   #    2     #
+                                    s ) : Ds → T−s → Ds
+
+is the identity map of Ds# , which is the summand L1−s of T 1 . Since (d−2  #    1
+                                                                         s ) = −∂−s ,
+we may choose the homotopy G to be −(ξs )# when restricted to T−s      2
+                                                                          .        
+
+   Now we start to construct the higher A∞ -multiplication maps on Ext∗A (kA , kA ),
+using Merkulov’s construction from Section 2. Lemma 5.4 tells us what the homo-
+topy G is. The maps λn : (T (S −1 m# ))⊗n → T (S −1 m# ) are defined as in Section 2;
+in particular, recall that we formally set Gλ1 = −idT , and λ2 is the multiplication
+of T (S −1 m# ).
+   Recall that T (S −1 m# ) is a free (or tensor) DG algebra generated by N S −1 m# .
+To distinguish among the various tensor products occurring here, we use        when
+tensoring factors of T (S −1 m# ) together; in particular, we write λ2 as
+                 λ2 : (S −1 m# )⊗n (S −1 m# )⊗m → (S −1 m# )⊗(n+m) .
+                                  N
+                     A-INFINITY STRUCTURE ON EXT-ALGEBRAS                              17
+
+
+Then for a1 ⊗ · · · ⊗ an ∈ (S −1 m# )⊗n and b1 ⊗ · · · ⊗ bm ∈ (S −1 m# )⊗m we have
+                              N
+(5.4.1) λ2 ((a1 ⊗ · · · ⊗ an ) (b1 ⊗ · · · ⊗ bm )) = a1 ⊗ · · · ⊗ an ⊗ b1 ⊗ · · · ⊗ bm .
+                                                    N
+By the above formula, we see that λ2 changes            to ⊗, so it is like the identity
+map.
+Lemma 5.5. Let E 1 = Ext1A (kA , kA ) = Q# . Fix n ≥ 2 and s ≥ 2.
+   (a) When restricted to (E 1 )⊗n in Adams degree s, the map λn has image in
+                              2
+                                 = q+r=s A#       #
+                                   L
+                           T−s              q ⊗ Ar .
+
+        Hence the image of Gλn is in Ds# .
+   (b) When restricted to (E 1 )⊗n in Adams degree s, the map −Gλn is the k-linear
+        dual of the composite
+       θs L       L                                    L
+   As −→     m≥1     i1 +···+im =s Qi1 ⊗ · · · ⊗ Qim →  i1 +···+in =s Qi1 ⊗ · · · ⊗ Qin .
+
+   (c) When restricted to (E 1 )⊗n in Adams degree s, the map mn = P rH λn is the
+       k-linear dual of the canonical map
+                                     P
+              L                        id⊗θs−i L
+      Rs −→ 1≤i≤s−1 Qi ⊗ As−i −−−−−−−→ i1 +···+in =s Qi1 ⊗ · · · ⊗ Qin .
+Proof. We use induction on n.
+  (a) By definition,
+                                     X
+                                             (−1)i+1 Gλi
+                                                           N
+                          λn = λ2                              Gλj .
+                                    i+j=n
+                                     i,j>0
+
+For n = 2, the claim follows from (5.4.1). Now assume n > 2 and consider λn
+applied to b1 ⊗· · ·⊗bn , with bm ∈ Q#                 Lemma 5.4(c), when restricted
+                                     im for each m. By L
+    2
+                                                                        L
+to T−r  for any r, −G is dual to the map ξr : Ar →       Qi ⊗ Ar−i ⊂       Ai ⊗ Ar−i ,
+so by induction, for each m < n,
+          Gλm (b1 ⊗ · · · ⊗ bm ) ∈ G( i+j=i1 +···+im A#    #      #
+                                     L
+                                                      i ⊗ Aj ) ⊂ Ai1 +···+im ,
+
+and similarly for Gλn−m (bm+1 ⊗ · · · ⊗ bn ). Thus the first statement follows. The
+second statement follows from the assumption (5.1.2) about the map ξn .
+   (b) When n = 2, θ2 = ξ2 , and the claim follows from Lemma 5.4(c). Now we
+                                      1 ⊗n
+assume n > 2. When restricted                         N # s, part
+                              N to (E ) Lin Adams# degree        L (a) says Nthat if
+i > 1, then the image of Gλi    Gλj is in q+r=s Dq        Dr ⊂ q+r=s Dq# A#      r .
+By Lemma 5.4(b,c),
+            Gλ2 (Dq# A#             #     #          #     #      #
+                    N
+                          r ) = G(Dq ⊗ Ar ) = −(ξn ) (Dq ⊗ Ar ) = 0.
+
+Therefore, when restricted to ((E 1 )⊗n )s , we have
+            Gλn = Gλ2 [(−1)2 (−id) Gλn−1 ] = −Gλ2 (id Gλn−1 ).
+                                      N              N
+
+By induction on n, in any Adams degree r, Gλn−1 is −(θr )# composed with pro-
+jection to a summand, and by Lemma 5.4(c) we see that in Adams degree q, we
+have G = −(ξq )# . Hence when applied to b1 ⊗ b2 ⊗ · · ·⊗ bn with b1 in Adams degree
+i and b2 ⊗ · · · ⊗ bn in Adams degree s − i, we have
+            Gλn = (ξs )# λ2 (idEi1   −(θs−i )# ) = −((idQi ⊗ θs−i ) ◦ ξs )# ,
+                                   N
+18                 D.-M. LU, J. H. PALMIERI, Q.-S. WU AND J. J. ZHANG
+
+
+and thus Gλn is exactly −θs# followed by projection onto the tensor length n sum-
+mand
+                          L
+                            i1 +···+in =s Qi1 ⊗ · · · ⊗ Qin .
+                                                      L
+   (c) Since we assume that Rs is a subspace of 1≤i≤s−1 Qi ⊗ As−i , the dual of
+the inclusion
+                                   L
+                           Rs → 1≤i≤s−1 Qi ⊗ As−i
+                        L                     #
+is P rH restricted to      1≤i≤s−1 Qi ⊗ As−i        . Hence the dual of
+
+                                                              ⊗(n−1)
+                           L
+                    Rs →       1≤i≤s−1 Qi ⊗ As−i → (Q ⊗ Q              )s
+
+is equal to P rH ◦ ( id ⊗ θs−i )# .
+                    P
+   By Lemma 5.4(b), P rH is zero when applied to Dq# ⊗ A#
+                                                        r for all q. By (b),
+                                           !                             !
+                           X                           X
+                                                           idEq1 ⊗ (θr )# ,
+                                      N
+     P rH λn = P rH λ2 −         idQ#
+                                    q
+                                        Gλr = P rH
+                             q+r=s                            q+r=s
+
+which is the desired map.                                                          
+
+Proof of Theorem A. First of all by Lemma 5.2, we may assume that
+                                 L
+                          Rs ⊂ 1≤i≤s−1 Qi ⊗ As−i .
+
+Then we appeal to Lemmas 5.3, 5.4 and 5.5. The canonical map in Lemma 5.5(c)
+is just the inclusion, and so the assertion holds.                        
+
+Proof of Corollary B. Note that under the assumptions in the corollary, the vector
+space of indecomposables is canonically isomorphic to A1 . Thus various parts of
+Theorem A simplify; for example, E 1 is isomorphic to A#
+                                                       1 , and hence is concentrated
+in Adams degree −1.                                                               
+
+     The following corollary is immediate.
+
+Corollary 5.6. Let A and E be as in Theorem A.
+     (a) The algebra A is determined by the maps mn restricted to (E 1 )⊗n for all n.
+     (b) The A∞ -structure of E is determined up to quasi-isomorphism by the maps
+         mn restricted to (E 1 )⊗n for all n.
+
+Proof. (a) By Theorem A, the map R → T hQi can be recovered from mn restricted
+to (E 1 )⊗n . Hence the structure of A is determined.
+   (b) After A is recovered, the A∞ -structure of E is determined by A. Therefore
+the structure of E is determined by the restriction of mn on (E 1 )⊗n , up to quasi-
+isomorphism.                                                                      
+
+Proof of Proposition 1.2. By the construction given above, it is clear that if the
+grading group for the Adams grading is Z ⊕ G for some abelian group G, then all
+of the maps including mn preserve the G-grading. The assertion follows.         
+                      A-INFINITY STRUCTURE ON EXT-ALGEBRAS                               19
+
+
+                                       6. Examples
+   Several examples of A∞ -algebras E are given in [LP1, Exs. 3.5, 3.7, 13.4 and
+13.5]. We conclude this paper with a few more examples.
+
+Example 6.1. Fix a field k and consider the free algebra B = khx1 , x2 i on two
+generators, each in Adams degree 1. Fix an integer q ≥ 2, and let f (x1 , x2 ) be
+an element in Adams degree q, and let A = B/(f ). Then the minimal resolution
+(5.0.1) for kA has the form
+                                   i
+                                  → Ae1 ⊕ Ae2 → A → kA → 0,
+                       · · · → Ar −
+
+where the generator ei corresponds to xi , and r corresponds to f (x1 , x2 ). Order
+the monomials in B left-lexicographically, setting x1 < x2 , and assume that with
+respect to this ordering, f (x1 , x2 ) has leading term xi2 x1q−i with 0 < i < q. Then
+one can show that the map i : Ar → Ae1 ⊕ Ae2 is injective, so
+                                         
+                                         k
+                                         
+                                         
+                                                                s = 0,
+                                         k(−1) ⊕ k(−1)         s = 1,
+                      ExtsA (kA , kA ) =
+                                         k(−q)
+                                                               s = 2,
+                                         
+                                           0                    else.
+                                         
+
+
+Ext1 is dual to A1 , and we choose (y1 , y2 ) to be the dual basis to (x1 , x2 ). We write
+z for the generator of Ext2 dual to f . For degree reasons, the A∞ -algebra structure
+on Ext has the property that mn = 0 unless n = q. By Theorem A, the map mq is
+“dual to the relations”:
+
+        mq (yi1 ⊗ · · · ⊗ yiq ) = αz   if αxi1 · · · xiq is a summand in f (x1 , x2 ).
+
+So for example, if q > 2, then as an associative algebra, Ext∗A (kA , kA ) has trivial
+multiplication no matter what f is, so one cannot recover A from the ordinary
+algebra structure. One can recover A from the A∞ -algebra structure, though.
+
+Example 6.2. Let A = k[x2 , x3 ]/(x23 −x32 ), graded by giving each xi Adams degree
+i. The graded vector space Q has two nonzero graded pieces: Qi is spanned by xi
+when i = 2, 3. Let (b2 , b3 ) be the graded basis for Q# which is dual to (x2 , x3 ).
+The space R of relations has two graded pieces also: there is the degree 5 relation
+r5 = x2 x3 − x3 x2 , and the degree 6 relation r6 = x23 − x32 . Let (s5 , s6 ) be the graded
+basis for R# which is dual to the basis (r5 , r6 ). Thus in low dimensions, the Ext
+algebra is given by
+                                        
+                                        k
+                                                             n = 0,
+                          n
+                       ExtA (kA , kA ) = k(−2) ⊕ k(−3) n = 1,
+                                        
+                                          k(−5) ⊕ k(−6) n = 2.
+                                        
+
+Indeed, by viewing A as a subalgebra of k[y] (with A ֒→ k[y] defined by xi 7→ y i ),
+one can construct a minimal resolution for kA to find that if n > 0,
+
+                        ExtnA (kA , kA ) = k(−3n + 1) ⊕ k(−3n),
+20                  D.-M. LU, J. H. PALMIERI, Q.-S. WU AND J. J. ZHANG
+
+
+with vector space basis (b2 b3n−1 , bn3 ). Theorem A gives us the following formulas in
+Ext:
+                                       m2 (b2 ⊗ b3 ) = s5 ,
+                                       m2 (b3 ⊗ b2 ) = −s5 ,
+                                       m2 (b3 ⊗ b3 ) = s6 ,
+                                  m3 (b2 ⊗ b2 ⊗ b2 ) = −s6 .
+All other instances of m2 and m3 on classes from E 1 are zero, for degree reasons.
+Example 6.3. Fix p > 2 and let A = k[x]/(xp ) with x in Adams degree 2d (so
+that A is graded commutative). Its Ext algebra is
+                              Ext∗A (kA , kA ) ∼
+                                               = Λ(y1 ) ⊗ k[y2 ],
+with yi in Exti , with y1 in Adams degree −2d and y2 in Adams degree −2dp. Then
+Theorem A tells us that we may choose y1 and y2 so that mp (y1 ⊗· · ·⊗y1 ) = y2 . It is
+a standard Massey product computation that the p-fold Massey product hy1 , . . . , y1 i
+equals a generator of Ext2 (with no indeterminacy, for degree reasons), and Theorem
+3.1 tells us that with our choice of y1 and y2 , we have hy1 , . . . , y1 i = {(−1)(p+1)/2 y2 }.
+Example 6.4. Let k be a field of characteristic 2, and define the k-algebra A by
+                            A = khx1 , x2 i/(x21 , x1 x2 x1 + x22 ),
+graded by putting xi in Adams degree i. This is the sub-Hopf algebra A(1) of
+the mod 2 Steenrod algebra, and its cohomology can be computed using spectral
+sequences – see Wilkerson [Wi, 2.4] or Ravenel [Ra, 3.1.25], for instance. In low
+degrees, it has
+                                    
+                                    k
+                                                     n = 0,
+                      n
+                   ExtA (kA , kA ) = k(−1) ⊕ k(−2), n = 1,
+                                    
+                                      k(−2) ⊕ k(−4), n = 2.
+                                    
+
+Following Wilkerson, we write (h0 , h1 ) for the basis of Ext1 , with hi in Adams
+degree −2i . Then Theorem A tells us that m2 (h0 ⊗ h0 ) 6= 0 and m2 (h1 ⊗ h1 ) 6= 0,
+so (h20 , h21 ) is a basis for Ext2 . Theorem A also gives the formula
+                                  m3 (h0 ⊗ h1 ⊗ h0 ) = h21 .
+This reflects the Massey product computation hh0 , h1 , h0 i = {h21 }.
+
+                                   Acknowledgments
+   D.-M. Lu is supported by the Pao Yu-Kong and Pao Zhao-Long Scholarship
+and the NSFC (project 10571152). Q.-S. Wu is supported by the NSFC (project
+10171016, key project 10331030), in part by the grant of STCSM:03JC14013 in
+China, and by the Ky/Yu-Fen Fan Fund of the American Mathematical Society.
+J.J. Zhang is supported by grants from the National Science Foundation (USA)
+and Leverhulme Research Interchange Grant F/00158/X (UK). A part of research
+was done when J.J. Zhang was visiting the Institute of Mathematics, Fudan Uni-
+versity, China. J.J. Zhang thanks Fudan University for the warm hospitality and
+the financial support.
+                       A-INFINITY STRUCTURE ON EXT-ALGEBRAS                                     21
+
+
+                                        References
+[Ad]     J.F. Adams, On the non-existence of elements of Hopf invariant one, Ann. of Math.
+         (2) 72 (1960), no.1, 20–104.
+[AFH]    L.L. Avramov, H.-B. Foxby, and S. Halperin, Differential graded homological algebra,
+         manuscript.
+[FHT]    Y. Félix, S. Halperin, and J.-C. Thomas, Rational homotopy theory, Springer-Verlag,
+         New York, 2001.
+[HL]     J.-W. He and D.-M. Lu, Higher Koszul algebras and A-infinity algebras, J. Algebra,
+         293 (2005), 335-362.
+[JL]     L. Johansson and L. Lambe, Transferring algebra structures up to homology equivalence,
+         Scand. Math. 89 (2001), no. 2, 181–200.
+[Ka]     T.V. Kadeishvili, On the theory of homology of fiber spaces, (Russian) International
+         Topology Conference (Moscow State Univ., Moscow, 1979). Uspekhi Mat. Nauk 35
+         (1980), no. 3(213), 183–188. Translated in Russ. Math. Surv. 35 (1980), no. 3, 231–238.
+[Ke1]    B. Keller, Deriving DG categories, Ann. Sci. École Norm. Sup. (4) 27 (1994), no. 1,
+         63–102.
+[Ke2]    B. Keller, Bimodule complexes via strong homotopy actions, Algebr. Represent. Theory
+         3 (2000), no. 4, 357–376, Special issue dedicated to Klaus Roggenkamp on the occasion
+         of his 60th birthday.
+[Ke3]    B. Keller, Introduction to A-infinity algebras and modules, Homology Homotopy Appl.
+         3 (2001), no. 1, 1–35 (electronic).
+[Ke4]    B. Keller, A-infinity algebras in representation theory, Contribution to the Proceedings
+         of ICRA IX, Beijing 2000.
+[Ko]     M. Kontsevich, Homological algebra of mirror symmetry, Proceedings of the Interna-
+         tional Congress of Mathematicians, Vol. 1, 2 (Zürich, 1994), 120–139, Birkhäuser, Basel,
+         1995.
+[LP1]    D.-M. Lu, J.H. Palmieri, Q.-S. Wu, and J.J. Zhang, A∞ -algebras for ring theorists,
+         Algebra Colloquium, 11 (2004), no. 1, 91-128.
+[LP2]    D.-M. Lu, J.H. Palmieri, Q.-S. Wu, and J.J. Zhang, Koszul equivalences in A∞ -algebras,
+         in preparation.
+[LP3]    D.-M. Lu, J.H. Palmieri, Q.-S. Wu, and J.J. Zhang, Regular algebras of dimension 4
+         and their A∞ -Ext-algebras, submitted for publication.
+[Ma]     J. P. May, Matric Massey products, J. Algebra 12 (1969), 533–568.
+[Me]     S.A. Merkulov, Strong homotopy algebras of a Kähler manifold, Internat. Math. Res.
+         Notices 1999, no. 3, 153–164.
+[MM]     J. W. Milnor and J. C. Moore, On the structure of Hopf algebras, Ann. of Math. (2)
+         81 (1965), 211–264.
+[Ra]     D. C. Ravenel, Complex cobordism and stable homotopy groups of spheres, AMS Chelsea
+         Publishing, Providence, 2004.
+[St1]    J. D. Stasheff, Homotopy associativity of H-spaces. I, II, Trans. Amer. Math. Soc. 108
+         (1963), 275-292; ibid. 108 (1963), 293–312.
+[St2]    J. D. Stasheff, H-spaces from a homotopy point of view, Lecture Notes in Mathematics,
+         Vol. 161, Springer-Verlag, Berlin, 1970.
+[Wi]     C. Wilkerson, The cohomology algebras of finite dimensional Hopf algebras, Trans.
+         Amer. Math. Soc. 264 (1981), 137–150.
+
+
+
+   (Lu) Department of Mathematics, Zhejiang University, Hangzhou 310027, China
+   E-mail address: dmlu@zju.edu.cn
+
+
+   (Palmieri) Department of Mathematics, Box 354350, University of Washington, Seat-
+tle, WA 98195, USA
+   E-mail address: palmieri@math.washington.edu
+
+
+   (Wu) Institute of Mathematics, Fudan University, Shanghai, 200433, China
+   E-mail address: qswu@fudan.edu.cn
+22               D.-M. LU, J. H. PALMIERI, Q.-S. WU AND J. J. ZHANG
+
+
+   (Zhang) Department of Mathematics, Box 354350, University of Washington, Seat-
+tle, WA 98195, USA
+   E-mail address: zhang@math.washington.edu
+

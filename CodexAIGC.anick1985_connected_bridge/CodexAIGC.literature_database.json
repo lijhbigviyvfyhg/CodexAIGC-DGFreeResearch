@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0",
+  "package": "CodexAIGC.anick1985_connected_bridge",
+  "frozen_at": "2026-08-26T13:01:21+08:00",
+  "global_verdict": "OPEN: no primary-source identification of the exact Anick-attributed space-level predicate and no audited iff reduction from that predicate to quasi-isomorphism or derived Morita equivalence of connected finitely presented semifree associative DGAs.",
+  "access_replay": [
+    {
+      "url": "https://www.jstor.org/stable/pdf/1971370.pdf",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "interpretation": "Client Challenge HTML, not a PDF"
+    },
+    {
+      "url": "https://www.researchgate.net/publication/261877702_Diophantine_Equations_Hilbert_Series_and_Undecidable_Spaces",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "interpretation": "Temporarily Unavailable / Access restricted"
+    },
+    {
+      "url": "https://www.researchgate.net/profile/David-Anick/publication/261877702_Diophantine_Equations_Hilbert_Series_and_Undecidable_Spaces/links/00463535cf479edb39000000/Diophantine-Equations-Hilbert-Series-and-Undecidable-Spaces.pdf",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "interpretation": "Temporarily Unavailable / Access restricted; direct author-upload route"
+    },
+    {
+      "url": "https://www.researchgate.net/publication/261877702_Diophantine_Equations_Hilbert_Series_and_Undecidable_Spaces/links/00463535cf479edb39000000/Diophantine-Equations-Hilbert-Series-and-Undecidable-Spaces.pdf",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "interpretation": "Temporarily Unavailable / Access restricted; alternate legacy direct route"
+    },
+    {
+      "url": "https://archive.org/metadata/sim_annals-of-mathematics_1985-07_122_1",
+      "http_status": 200,
+      "content_type": "application/json",
+      "interpretation": "public metadata; issue is access-restricted and body derivatives are private"
+    }
+  ],
+  "sources": [
+    {
+      "id": "anick1985-official-metadata",
+      "type": "official-journal-metadata",
+      "citation": "David J. Anick, Diophantine Equations, Hilbert Series, and Undecidable Spaces, Ann. of Math. (2) 122 (1985), 87-112.",
+      "url": "https://annals.math.princeton.edu/1985/122-1/p04",
+      "doi": "10.2307/1971370",
+      "local_evidence": [
+        "CodexAIGC.annals_anick1985_metadata.html",
+        "CodexAIGC.crossref_anick1985.json",
+        "CodexAIGC.openalex_anick1985.json",
+        "CodexAIGC.zbmath_anick1985.json"
+      ],
+      "access": "metadata only; legal full text not obtained",
+      "confidence": "A for bibliography; insufficient for theorem content",
+      "supports": [
+        "author/title/venue/volume/issue/pages/DOI",
+        "paper concerns Diophantine encodings, graded Hopf algebras, local rings and loop-space invariants"
+      ],
+      "does_not_support": [
+        "primary verification of Theorem 3.3",
+        "effective construction into connected DGAs",
+        "any DGA undecidability bridge"
+      ]
+    },
+    {
+      "id": "anick-thm3.3-secondary",
+      "type": "expert-secondary-quotation",
+      "citation": "Nicholas Kuhn, MathOverflow answer 487293 (2025).",
+      "url": "https://mathoverflow.net/a/487293",
+      "local_evidence": [
+        "CodexAIGC.mathoverflow_q487269_answers.json",
+        "CodexAIGC.mathoverflow_q487269_comments.json"
+      ],
+      "locator": "answer items[0], answer_id=487293; comments comment_id=1270546 and 1270562",
+      "confidence": "B-: precise expert attribution, but the answer author's later comment narrows/rephrases the predicate and expresses uncertainty; neither wording is checked against the primary text",
+      "supports": [
+        "secondary attribution of a 2-and-4-cell loop-space rational-homotopy undecidability statement to Anick Theorem 3.3",
+        "secondary clarification that Anick's examples are finite and, according to a separate commenter, simply connected"
+      ],
+      "does_not_support": [
+        "exact primary wording",
+        "the unproved equivalence between the answer's rational-homotopy-type predicate and the later comment's graded-rational-homotopy-groups predicate",
+        "primary confirmation of finiteness, simple connectivity, or input encoding details",
+        "meaning of rational homotopy type in the original",
+        "effective Adams/cobar construction",
+        "DGA quasi-isomorphism iff"
+      ]
+    },
+    {
+      "id": "rivera2026-v3",
+      "type": "primary-preprint",
+      "citation": "Manuel Rivera, Undecidability of the quasi-isomorphism problem for semi-free dg algebras via the cobar construction, arXiv:2607.09667v3.",
+      "url": "https://arxiv.org/abs/2607.09667",
+      "local_evidence": [
+        "CodexAIGC.rivera_2607.09667v3.pdf",
+        "CodexAIGC.rivera_2607.09667v3.txt",
+        "CodexAIGC.rivera_2607.09667v3.source.tar"
+      ],
+      "confidence": "A: complete two-page primary text read",
+      "claims": [
+        {
+          "locator": "PDF p.1; txt lines 59-60",
+          "status": "THEOREM",
+          "statement": "General quasi-isomorphism undecidability for finitely presentable semifree associative DGAs over a Turing-computable ring."
+        },
+        {
+          "locator": "PDF p.2; txt lines 96-98",
+          "status": "THEOREM-COROLLARY",
+          "statement": "The same construction yields derived Morita undecidability."
+        },
+        {
+          "locator": "PDF p.2; txt lines 111-115",
+          "status": "OPEN",
+          "statement": "The strict connected A_0=R=B_0, nonnegative associative quasi-isomorphism/derived-Morita decision questions remain open; Anick is cited only for related results."
+        }
+      ]
+    },
+    {
+      "id": "rivera-zeinalian2018",
+      "type": "primary-paper",
+      "citation": "Manuel Rivera and Mahmoud Zeinalian, Cubical rigidification, the cobar construction, and the based loop space, Algebr. Geom. Topol. 18 (2018), arXiv:1612.04801.",
+      "url": "https://arxiv.org/abs/1612.04801",
+      "local_evidence": [
+        "CodexAIGC.rivera_zeinalian_1612.04801.pdf",
+        "CodexAIGC.rivera_zeinalian_1612.04801.txt"
+      ],
+      "confidence": "A for cited statements; targeted rather than full page-by-page read",
+      "claims": [
+        {
+          "locator": "PDF p.16; txt lines 841-843",
+          "status": "THEOREM",
+          "statement": "For 0-reduced S, Lambda(S)(x,x) is isomorphic to the cobar DGA Omega Q_Delta(S)."
+        },
+        {
+          "locator": "PDF p.22; txt lines 1191-1207",
+          "status": "THEOREM/REMARK",
+          "statement": "Cobar models Moore-loop chains; for no nondegenerate 1-simplices, the simply-connected coalgebra comparison applies."
+        }
+      ],
+      "does_not_support": [
+        "an iff between underlying rational homotopy type and associative-DGA quasi-isomorphism",
+        "an effective conversion from Anick's unspecified input encoding"
+      ]
+    },
+    {
+      "id": "manolescu-rozenblyum2026",
+      "type": "primary-preprint",
+      "citation": "Ciprian Manolescu and David Rozenblyum, Undecidability of the quasi-isomorphism problem for DGA, arXiv:2605.08122.",
+      "url": "https://arxiv.org/abs/2605.08122",
+      "local_evidence": [
+        "CodexAIGC.manolescu_rozenblyum_2605.08122.pdf",
+        "CodexAIGC.manolescu_rozenblyum_2605.08122.txt"
+      ],
+      "confidence": "A for targeted degree-zero-generator check",
+      "claims": [
+        {
+          "locator": "txt lines 116-121",
+          "status": "BOUNDARY-EVIDENCE",
+          "statement": "Their displayed construction uses degree-zero generators and A_0 equal to a noncommutative free algebra, not the strict connected class."
+        }
+      ]
+    }
+  ],
+  "bridge_gaps": [
+    {
+      "id": "E",
+      "name": "effective finite-model gap",
+      "required": "A uniform algorithm from the exact Anick inputs to finite 1-reduced simplicial sets or explicit finite connected Adams-Hilton/cobar DGAs.",
+      "status": "OPEN"
+    },
+    {
+      "id": "R",
+      "name": "relation/reflection iff gap",
+      "required": "On Anick's output family, loop-space rational equivalence iff associative-DGA quasi-isomorphism.",
+      "status": "OPEN"
+    },
+    {
+      "id": "M",
+      "name": "derived Morita reflection gap",
+      "required": "On the same family, a Morita invariant or iff theorem that reflects Anick's yes/no instances.",
+      "status": "OPEN"
+    }
+  ],
+  "prohibited_inference": "Do not register undecidability of connected finitely presented semifree associative-DGA quasi-isomorphism or derived Morita equivalence from the present evidence."
+}

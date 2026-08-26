@@ -1,0 +1,50 @@
+{
+  "characteristic_not_3_corollary": "the same formula holds for every field of characteristic different from three",
+  "claim_levels": {
+    "not_identified_with": [
+      "geometric orbits over an algebraic closure",
+      "quotient-stack groupoid cardinality",
+      "affine GIT quotient points"
+    ],
+    "stack_inertia": "the k-object represented by A retains K x Aut_k-alg(A), with K isomorphic to G_m; purely inseparable cases may be non-smooth",
+    "strict_orbit_set": "X_0(k)/G(k); classified by k-isomorphism classes of 3-dimensional commutative unital k-algebras"
+  },
+  "excluded_build_artifacts": [
+    "CodexAIGC.tmp/",
+    "__pycache__/",
+    "CodexAIGC.arbitrary_char2_rankzero_theorem.aux",
+    "CodexAIGC.arbitrary_char2_rankzero_theorem.fdb_latexmk",
+    "CodexAIGC.arbitrary_char2_rankzero_theorem.fls",
+    "CodexAIGC.arbitrary_char2_rankzero_theorem.log",
+    "CodexAIGC.arbitrary_char2_rankzero_theorem.out"
+  ],
+  "files": {
+    "CodexAIGC.arbitrary_char2_rankzero_certificate.json": {
+      "bytes": 6178,
+      "sha256": "99b7ce95456b33a68d8e289c7979f65ffb7f38ad76f4d6b2330686f7f078f7da"
+    },
+    "CodexAIGC.arbitrary_char2_rankzero_theorem.pdf": {
+      "bytes": 324331,
+      "sha256": "84c8abdfb37d0192243e411485a4f1a3c3a1912b78623e972efe07afb974c5d4"
+    },
+    "CodexAIGC.arbitrary_char2_rankzero_theorem.tex": {
+      "bytes": 14696,
+      "sha256": "38904e16973b626bc9762269d56542ab6caef3bccab4d303b464703e4b2692fa"
+    },
+    "CodexAIGC.verify_arbitrary_char2_rankzero.py": {
+      "bytes": 16711,
+      "sha256": "dc4a331a4f226f3993f04ee2131b001ec3b86cb899f27715e149beee36576349"
+    }
+  },
+  "generated_at": "2026-08-26T00:00:00+08:00",
+  "independence": "the verifier imports no code or data from CodexAIGC.binary_cubic_boundary",
+  "main_result": "4 + #QExt_2(k) + #FExt_3(k) strict k-rational orbits",
+  "parent_files_modified": [],
+  "replay_commands": [
+    "python CodexAIGC.verify_arbitrary_char2_rankzero.py --check-only",
+    "latexmk -pdf -interaction=nonstopmode -halt-on-error CodexAIGC.arbitrary_char2_rankzero_theorem.tex"
+  ],
+  "schema": "CodexAIGC.arbitrary-char2-rankzero.manifest.v1",
+  "scope": "isolated completion of the arbitrary imperfect characteristic-two rank-zero classification",
+  "status": "proved"
+}

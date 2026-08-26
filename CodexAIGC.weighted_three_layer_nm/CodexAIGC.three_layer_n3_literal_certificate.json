@@ -1,0 +1,202 @@
+{
+  "schema": "CodexAIGC.weighted-three-layer-n3-literal-certificate.v1",
+  "certificate_sha256": "00b15ef110060fdf4a5cfd919b42759ecc7bca3bc73ebde7580b2231d520c130",
+  "payload": {
+    "method": "literal ordered words; substitution-generated complete orbits; image-subspace invariant",
+    "does_not_import_primary_implementation": true,
+    "field": "F2",
+    "parameters": {
+      "m": 3,
+      "n": 3,
+      "support": [
+        3,
+        8,
+        9
+      ],
+      "tensor_arity": 3
+    },
+    "primary_results_file_sha256": "7bfd67befe4917aadfe1a91ab20449a9275848289dbf2a4ae3defd48da73214d",
+    "primary_mathematical_payload_sha256": "26369fcce7fa259a680088fb7a9574290604fab1c413880fa183336de9f95549",
+    "profiles": {
+      "0,0,1": {
+        "raw_differentials": 1,
+        "strict_orbits": 1,
+        "partition_sha256": "d0bca111f8628137adc4c16f123496dcdd1d590d06cb5d9acd68b39fe656fb97",
+        "literal_invariant_partition_exact_match": true,
+        "square_zero_checked_for_every_raw_state": true
+      },
+      "0,1,0": {
+        "raw_differentials": 1,
+        "strict_orbits": 1,
+        "partition_sha256": "d0bca111f8628137adc4c16f123496dcdd1d590d06cb5d9acd68b39fe656fb97",
+        "literal_invariant_partition_exact_match": true,
+        "square_zero_checked_for_every_raw_state": true
+      },
+      "1,0,0": {
+        "raw_differentials": 1,
+        "strict_orbits": 1,
+        "partition_sha256": "d0bca111f8628137adc4c16f123496dcdd1d590d06cb5d9acd68b39fe656fb97",
+        "literal_invariant_partition_exact_match": true,
+        "square_zero_checked_for_every_raw_state": true
+      },
+      "0,0,2": {
+        "raw_differentials": 1,
+        "strict_orbits": 1,
+        "partition_sha256": "d0bca111f8628137adc4c16f123496dcdd1d590d06cb5d9acd68b39fe656fb97",
+        "literal_invariant_partition_exact_match": true,
+        "square_zero_checked_for_every_raw_state": true
+      },
+      "0,1,1": {
+        "raw_differentials": 2,
+        "strict_orbits": 2,
+        "partition_sha256": "463f2998327eb3a694145e6014444480b2235be84aa6cfd57871cc64f1cd816c",
+        "literal_invariant_partition_exact_match": true,
+        "square_zero_checked_for_every_raw_state": true
+      },
+      "0,2,0": {
+        "raw_differentials": 1,
+        "strict_orbits": 1,
+        "partition_sha256": "d0bca111f8628137adc4c16f123496dcdd1d590d06cb5d9acd68b39fe656fb97",
+        "literal_invariant_partition_exact_match": true,
+        "square_zero_checked_for_every_raw_state": true
+      },
+      "1,0,1": {
+        "raw_differentials": 1,
+        "strict_orbits": 1,
+        "partition_sha256": "d0bca111f8628137adc4c16f123496dcdd1d590d06cb5d9acd68b39fe656fb97",
+        "literal_invariant_partition_exact_match": true,
+        "square_zero_checked_for_every_raw_state": true
+      },
+      "1,1,0": {
+        "raw_differentials": 2,
+        "strict_orbits": 2,
+        "partition_sha256": "463f2998327eb3a694145e6014444480b2235be84aa6cfd57871cc64f1cd816c",
+        "literal_invariant_partition_exact_match": true,
+        "square_zero_checked_for_every_raw_state": true
+      },
+      "2,0,0": {
+        "raw_differentials": 1,
+        "strict_orbits": 1,
+        "partition_sha256": "d0bca111f8628137adc4c16f123496dcdd1d590d06cb5d9acd68b39fe656fb97",
+        "literal_invariant_partition_exact_match": true,
+        "square_zero_checked_for_every_raw_state": true
+      },
+      "0,1,2": {
+        "raw_differentials": 4,
+        "strict_orbits": 2,
+        "partition_sha256": "1695b35eda9e314970fca3951f1dc813667626f7151cee697ba1d2f324ed0cc3",
+        "literal_invariant_partition_exact_match": true,
+        "square_zero_checked_for_every_raw_state": true
+      },
+      "0,2,1": {
+        "raw_differentials": 4,
+        "strict_orbits": 2,
+        "partition_sha256": "1695b35eda9e314970fca3951f1dc813667626f7151cee697ba1d2f324ed0cc3",
+        "literal_invariant_partition_exact_match": true,
+        "square_zero_checked_for_every_raw_state": true
+      },
+      "1,0,2": {
+        "raw_differentials": 1,
+        "strict_orbits": 1,
+        "partition_sha256": "d0bca111f8628137adc4c16f123496dcdd1d590d06cb5d9acd68b39fe656fb97",
+        "literal_invariant_partition_exact_match": true,
+        "square_zero_checked_for_every_raw_state": true
+      },
+      "1,1,1": {
+        "raw_differentials": 4,
+        "strict_orbits": 3,
+        "partition_sha256": "db89c82b917418df029f189946e6694e6fb2ac99843049b114af126a277925d2",
+        "literal_invariant_partition_exact_match": true,
+        "square_zero_checked_for_every_raw_state": true
+      },
+      "1,2,0": {
+        "raw_differentials": 4,
+        "strict_orbits": 2,
+        "partition_sha256": "1695b35eda9e314970fca3951f1dc813667626f7151cee697ba1d2f324ed0cc3",
+        "literal_invariant_partition_exact_match": true,
+        "square_zero_checked_for_every_raw_state": true
+      },
+      "2,0,1": {
+        "raw_differentials": 1,
+        "strict_orbits": 1,
+        "partition_sha256": "d0bca111f8628137adc4c16f123496dcdd1d590d06cb5d9acd68b39fe656fb97",
+        "literal_invariant_partition_exact_match": true,
+        "square_zero_checked_for_every_raw_state": true
+      },
+      "2,1,0": {
+        "raw_differentials": 256,
+        "strict_orbits": 52,
+        "partition_sha256": "8c2445a36bd635515859472e5ea7755c4367d6f3f9d7ea5f0698119b6cd600df",
+        "literal_invariant_partition_exact_match": true,
+        "square_zero_checked_for_every_raw_state": true
+      },
+      "0,2,2": {
+        "raw_differentials": 16,
+        "strict_orbits": 3,
+        "partition_sha256": "a97e9af86cbb8bc7a24e70e4410f28c23a3727a8644d3233f41e37908149ea2b",
+        "literal_invariant_partition_exact_match": true,
+        "square_zero_checked_for_every_raw_state": true
+      },
+      "1,1,2": {
+        "raw_differentials": 8,
+        "strict_orbits": 3,
+        "partition_sha256": "e3d2f7db51b087418266cc62d957466efc4cc74910639ff155305c3155753c40",
+        "literal_invariant_partition_exact_match": true,
+        "square_zero_checked_for_every_raw_state": true
+      },
+      "1,2,1": {
+        "raw_differentials": 16,
+        "strict_orbits": 4,
+        "partition_sha256": "cbc61fadd7bd9c1bb4d89b83a674dfdc034b24711af7330d466c979d74b803e4",
+        "literal_invariant_partition_exact_match": true,
+        "square_zero_checked_for_every_raw_state": true
+      },
+      "2,0,2": {
+        "raw_differentials": 1,
+        "strict_orbits": 1,
+        "partition_sha256": "d0bca111f8628137adc4c16f123496dcdd1d590d06cb5d9acd68b39fe656fb97",
+        "literal_invariant_partition_exact_match": true,
+        "square_zero_checked_for_every_raw_state": true
+      },
+      "2,1,1": {
+        "raw_differentials": 512,
+        "strict_orbits": 53,
+        "partition_sha256": "812d378dd0f3de62792fb94955125a36d7dbcd6ecc981acf48fc34cdf5e643fd",
+        "literal_invariant_partition_exact_match": true,
+        "square_zero_checked_for_every_raw_state": true
+      },
+      "2,2,0": {
+        "raw_differentials": 65536,
+        "strict_orbits": 1936,
+        "partition_sha256": "f71bda7cc13e8a70bd6435a444107691534f635ed4b9ef898cd660c7e20dc87d",
+        "literal_invariant_partition_exact_match": true,
+        "square_zero_checked_for_every_raw_state": true
+      }
+    },
+    "totals": {
+      "profiles": 22,
+      "raw_square_zero_differentials": 66374,
+      "strict_orbits": 2074,
+      "block_decomposition_evaluations": 179,
+      "decomposable_orbits": 136,
+      "atomic_orbits": 1938,
+      "decomposition_witness_pairs": 179,
+      "atom_multiset_ambiguities": 0,
+      "factorization_digest_sha256": "5de2eec976f6c0d9d6d1b102b588b5c1a99f535a44f0dc2568acca2b74e5e613",
+      "ordered_coproduct_evaluations": 350,
+      "stabilization_fibers": 350,
+      "cancellation_collisions": 0,
+      "stabilization_digest_sha256": "79f58f1c9252d1431d539fa9cb605426ffcf80b1482d2112e562152e59df77d3"
+    },
+    "checks": [
+      "every raw differential squares to zero under the literal F2 derivation",
+      "literal substitution orbit partition equals the primary full-group partition state by state",
+      "independent kernel-image-subspace invariant partition equals the literal orbit partition state by state",
+      "ordered cubic words are never commuted",
+      "all Y_j -> Y_j + X_i X_j X_k translations are included",
+      "atom multisets are unique throughout the finite window",
+      "all in-window stabilization fibers are injective"
+    ],
+    "logic_boundary": "finite verification does not prove the arbitrary-field theorem"
+  }
+}

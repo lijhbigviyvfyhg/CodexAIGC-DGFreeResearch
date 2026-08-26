@@ -1,0 +1,2592 @@
+{
+  "schema_version": "1.0.0",
+  "material_passport": {
+    "origin_skill": "academic-research-suite/experiment-agent",
+    "origin_mode": "validate",
+    "origin_date": "2026-08-26",
+    "verification_status": "VERIFIED",
+    "reproducibility_verdict": "REPRODUCIBLE"
+  },
+  "scope": "strict k-rational minimal (1,1,2) DG orbit sets and k-rational stabilizer groups over nonzero two-dimensional associative algebra blocks",
+  "action_convention": "(g,s).(chiL,chiR,[t])=(chiL o g^-1,chiR o g^-1,[s*t o (g^-1)^tensor3]); s is inverse to the literal z-rescaling if that convention is used",
+  "blocks": [
+    {
+      "block": "B1",
+      "normal_form": "e^2=e; all other products zero",
+      "Aut_k_points": "g_u(e)=e, g_u(f)=u f; u in k^times",
+      "characters": [
+        "0",
+        "epsilon"
+      ],
+      "ordered_pair_orbits": 4,
+      "nonzero_HH3": "(0,0), dimension 1, weight s*u^-3",
+      "strict_orbits": 5
+    },
+    {
+      "block": "B2",
+      "normal_form": "f^2=e; all other products zero",
+      "Aut_k_points": "g_(a,b)(e)=b^2 e, g_(a,b)(f)=a e+b f; a in k, b in k^times",
+      "characters": [
+        "0"
+      ],
+      "ordered_pair_orbits": 1,
+      "nonzero_HH3": "(0,0), dimension 1, weight s*b^-4",
+      "strict_orbits": 2
+    },
+    {
+      "block": "B3",
+      "normal_form": "e^2=e, ef=f",
+      "Aut_k_points": "g_(a,b)(e)=e+a f, g_(a,b)(f)=b f",
+      "characters": [
+        "0",
+        "epsilon"
+      ],
+      "ordered_pair_orbits": 4,
+      "nonzero_HH3": "none",
+      "strict_orbits": 4
+    },
+    {
+      "block": "B4",
+      "normal_form": "e^2=e, fe=f",
+      "Aut_k_points": "g_(a,b)(e)=e+a f, g_(a,b)(f)=b f",
+      "characters": [
+        "0",
+        "epsilon"
+      ],
+      "ordered_pair_orbits": 4,
+      "nonzero_HH3": "none",
+      "strict_orbits": 4
+    },
+    {
+      "block": "B5",
+      "normal_form": "e is a unit, f^2=0",
+      "Aut_k_points": "g_u(e)=e, g_u(f)=u f; in char 2 the full Aut scheme has additional alpha_2-valued points",
+      "characters": [
+        "0",
+        "epsilon"
+      ],
+      "ordered_pair_orbits": 4,
+      "nonzero_HH3": "(epsilon,epsilon), dimension 1, weight s*u^-3",
+      "strict_orbits": 5
+    },
+    {
+      "block": "B6",
+      "normal_form": "k x k in primitive idempotents e,f",
+      "Aut_k_points": "C2 swaps e and f",
+      "characters": [
+        "0",
+        "pi_e",
+        "pi_f"
+      ],
+      "ordered_pair_orbits": 5,
+      "nonzero_HH3": "none",
+      "strict_orbits": 5
+    },
+    {
+      "block": "B7(L)",
+      "normal_form": "a quadratic field extension L/k",
+      "Aut_k_points": "C2 if separable, trivial if purely inseparable; the full purely inseparable Aut scheme is not classified here",
+      "characters": [
+        "0"
+      ],
+      "ordered_pair_orbits": 1,
+      "nonzero_HH3": "none (including the purely inseparable case)",
+      "strict_orbits": "1 for each k-isomorphism class of L"
+    }
+  ],
+  "integral_Smith_certificate": [
+    {
+      "block": "B1",
+      "left_character": [
+        0,
+        0
+      ],
+      "right_character": [
+        0,
+        0
+      ],
+      "rank_delta2_every_field": 2,
+      "rank_delta3_every_field": 5,
+      "HH3_dimension_every_field": 1,
+      "all_nonzero_Smith_factors_are_1": true
+    },
+    {
+      "block": "B1",
+      "left_character": [
+        0,
+        0
+      ],
+      "right_character": [
+        1,
+        0
+      ],
+      "rank_delta2_every_field": 3,
+      "rank_delta3_every_field": 5,
+      "HH3_dimension_every_field": 0,
+      "all_nonzero_Smith_factors_are_1": true
+    },
+    {
+      "block": "B1",
+      "left_character": [
+        1,
+        0
+      ],
+      "right_character": [
+        0,
+        0
+      ],
+      "rank_delta2_every_field": 3,
+      "rank_delta3_every_field": 5,
+      "HH3_dimension_every_field": 0,
+      "all_nonzero_Smith_factors_are_1": true
+    },
+    {
+      "block": "B1",
+      "left_character": [
+        1,
+        0
+      ],
+      "right_character": [
+        1,
+        0
+      ],
+      "rank_delta2_every_field": 2,
+      "rank_delta3_every_field": 6,
+      "HH3_dimension_every_field": 0,
+      "all_nonzero_Smith_factors_are_1": true
+    },
+    {
+      "block": "B2",
+      "left_character": [
+        0,
+        0
+      ],
+      "right_character": [
+        0,
+        0
+      ],
+      "rank_delta2_every_field": 2,
+      "rank_delta3_every_field": 5,
+      "HH3_dimension_every_field": 1,
+      "all_nonzero_Smith_factors_are_1": true
+    },
+    {
+      "block": "B3",
+      "left_character": [
+        0,
+        0
+      ],
+      "right_character": [
+        0,
+        0
+      ],
+      "rank_delta2_every_field": 2,
+      "rank_delta3_every_field": 6,
+      "HH3_dimension_every_field": 0,
+      "all_nonzero_Smith_factors_are_1": true
+    },
+    {
+      "block": "B3",
+      "left_character": [
+        0,
+        0
+      ],
+      "right_character": [
+        1,
+        0
+      ],
+      "rank_delta2_every_field": 3,
+      "rank_delta3_every_field": 5,
+      "HH3_dimension_every_field": 0,
+      "all_nonzero_Smith_factors_are_1": true
+    },
+    {
+      "block": "B3",
+      "left_character": [
+        1,
+        0
+      ],
+      "right_character": [
+        0,
+        0
+      ],
+      "rank_delta2_every_field": 4,
+      "rank_delta3_every_field": 4,
+      "HH3_dimension_every_field": 0,
+      "all_nonzero_Smith_factors_are_1": true
+    },
+    {
+      "block": "B3",
+      "left_character": [
+        1,
+        0
+      ],
+      "right_character": [
+        1,
+        0
+      ],
+      "rank_delta2_every_field": 2,
+      "rank_delta3_every_field": 6,
+      "HH3_dimension_every_field": 0,
+      "all_nonzero_Smith_factors_are_1": true
+    },
+    {
+      "block": "B4",
+      "left_character": [
+        0,
+        0
+      ],
+      "right_character": [
+        0,
+        0
+      ],
+      "rank_delta2_every_field": 2,
+      "rank_delta3_every_field": 6,
+      "HH3_dimension_every_field": 0,
+      "all_nonzero_Smith_factors_are_1": true
+    },
+    {
+      "block": "B4",
+      "left_character": [
+        0,
+        0
+      ],
+      "right_character": [
+        1,
+        0
+      ],
+      "rank_delta2_every_field": 4,
+      "rank_delta3_every_field": 4,
+      "HH3_dimension_every_field": 0,
+      "all_nonzero_Smith_factors_are_1": true
+    },
+    {
+      "block": "B4",
+      "left_character": [
+        1,
+        0
+      ],
+      "right_character": [
+        0,
+        0
+      ],
+      "rank_delta2_every_field": 3,
+      "rank_delta3_every_field": 5,
+      "HH3_dimension_every_field": 0,
+      "all_nonzero_Smith_factors_are_1": true
+    },
+    {
+      "block": "B4",
+      "left_character": [
+        1,
+        0
+      ],
+      "right_character": [
+        1,
+        0
+      ],
+      "rank_delta2_every_field": 2,
+      "rank_delta3_every_field": 6,
+      "HH3_dimension_every_field": 0,
+      "all_nonzero_Smith_factors_are_1": true
+    },
+    {
+      "block": "B5",
+      "left_character": [
+        0,
+        0
+      ],
+      "right_character": [
+        0,
+        0
+      ],
+      "rank_delta2_every_field": 2,
+      "rank_delta3_every_field": 6,
+      "HH3_dimension_every_field": 0,
+      "all_nonzero_Smith_factors_are_1": true
+    },
+    {
+      "block": "B5",
+      "left_character": [
+        0,
+        0
+      ],
+      "right_character": [
+        1,
+        0
+      ],
+      "rank_delta2_every_field": 3,
+      "rank_delta3_every_field": 5,
+      "HH3_dimension_every_field": 0,
+      "all_nonzero_Smith_factors_are_1": true
+    },
+    {
+      "block": "B5",
+      "left_character": [
+        1,
+        0
+      ],
+      "right_character": [
+        0,
+        0
+      ],
+      "rank_delta2_every_field": 3,
+      "rank_delta3_every_field": 5,
+      "HH3_dimension_every_field": 0,
+      "all_nonzero_Smith_factors_are_1": true
+    },
+    {
+      "block": "B5",
+      "left_character": [
+        1,
+        0
+      ],
+      "right_character": [
+        1,
+        0
+      ],
+      "rank_delta2_every_field": 2,
+      "rank_delta3_every_field": 5,
+      "HH3_dimension_every_field": 1,
+      "all_nonzero_Smith_factors_are_1": true
+    }
+  ],
+  "symbolic_certificate": {
+    "k_point_automorphism_formulas_verified": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6",
+      "B7_char_not_2"
+    ],
+    "HH3_generators": {
+      "B1_(0,0)": "theta(f,f,f)=1",
+      "B2_(0,0)": "theta(e,f,f)=theta(f,e,f)=1",
+      "B5_(epsilon,epsilon)": "theta(f,f,f)=1"
+    },
+    "Aut_pullback_weights_before_z_scaling": {
+      "B1": "u^-3",
+      "B2": "b^-4 (the additive parameter acts trivially on HH3)",
+      "B5": "u^-3"
+    },
+    "purely_inseparable_char2_B7_audit": {
+      "field": "GF(2)(a2)",
+      "algebra": "GF(2)(a2)[t]/(t^2-a2)",
+      "rank_delta2_zero_character": 2,
+      "rank_delta3_zero_character": 6,
+      "HH3_dimension": 0,
+      "conceptual_reason": "for any unital B with zero left/right action, insertion of 1 contracts the nonunital bar cochain complex"
+    },
+    "scheme_level_boundary_observations_not_a_classification": {
+      "B5_char2_Aut_R_points_contains": "f maps to r*e+u*f with r^2=0 and u a unit; this is alpha_2 semidirect Gm and reduces to u in k^times on field-valued points",
+      "B5_character_scheme_warning": "the unit-character branch has a y^2=0 infinitesimal direction; the full Aut/character-scheme action and quotient are not classified here",
+      "purely_inseparable_B7_Aut_R_points": "t maps to r+u*t, u a unit, r^2+a*(u^2-1)=0",
+      "purely_inseparable_B7_character_functor": "pairs (q,iota) with q^2=q and iota:L->qR unital; represented by Spec(k) disjoint_union Spec(L)",
+      "purely_inseparable_B7_full_scheme_quotient": "not classified"
+    }
+  },
+  "finite_prime_field_audits": [
+    {
+      "p": 2,
+      "blocks": [
+        {
+          "block": "B1",
+          "character_count": 2,
+          "Aut_order": 1,
+          "ordered_pair_orbit_count": 4,
+          "strict_DG_orbit_contribution": 5,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 1,
+              "rank_delta2": 2,
+              "rank_delta3": 5,
+              "HH3_dimension": 1,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 1,
+                "nonzero_HH_class_under_Aut_x_Gm": 1
+              }
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 1,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 1
+              }
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 1,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 1
+              }
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 1,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 1
+              }
+            }
+          ]
+        },
+        {
+          "block": "B2",
+          "character_count": 1,
+          "Aut_order": 2,
+          "ordered_pair_orbit_count": 1,
+          "strict_DG_orbit_contribution": 2,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 2,
+              "rank_delta2": 2,
+              "rank_delta3": 5,
+              "HH3_dimension": 1,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 2,
+                "nonzero_HH_class_under_Aut_x_Gm": 2
+              }
+            }
+          ]
+        },
+        {
+          "block": "B3",
+          "character_count": 2,
+          "Aut_order": 2,
+          "ordered_pair_orbit_count": 4,
+          "strict_DG_orbit_contribution": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 2,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 2
+              }
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 2,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 2
+              }
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 2,
+              "rank_delta2": 4,
+              "rank_delta3": 4,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 2
+              }
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 2,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 2
+              }
+            }
+          ]
+        },
+        {
+          "block": "B4",
+          "character_count": 2,
+          "Aut_order": 2,
+          "ordered_pair_orbit_count": 4,
+          "strict_DG_orbit_contribution": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 2,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 2
+              }
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 2,
+              "rank_delta2": 4,
+              "rank_delta3": 4,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 2
+              }
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 2,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 2
+              }
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 2,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 2
+              }
+            }
+          ]
+        },
+        {
+          "block": "B5",
+          "character_count": 2,
+          "Aut_order": 1,
+          "ordered_pair_orbit_count": 4,
+          "strict_DG_orbit_contribution": 5,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 1,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 1
+              }
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 1,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 1
+              }
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 1,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 1
+              }
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 1,
+              "rank_delta2": 2,
+              "rank_delta3": 5,
+              "HH3_dimension": 1,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 1,
+                "nonzero_HH_class_under_Aut_x_Gm": 1
+              }
+            }
+          ]
+        },
+        {
+          "block": "B6",
+          "character_count": 3,
+          "Aut_order": 2,
+          "ordered_pair_orbit_count": 5,
+          "strict_DG_orbit_contribution": 5,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 2,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 2
+              }
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "pair_stabilizer_order": 1,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 1
+              }
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "pair_stabilizer_order": 1,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 1
+              }
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "pair_stabilizer_order": 1,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 1
+              }
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "pair_stabilizer_order": 1,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 1
+              }
+            }
+          ]
+        },
+        {
+          "block": "B7",
+          "character_count": 1,
+          "Aut_order": 2,
+          "ordered_pair_orbit_count": 1,
+          "strict_DG_orbit_contribution": 1,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 2,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 2
+              }
+            }
+          ]
+        }
+      ],
+      "contribution_vector": [
+        5,
+        2,
+        4,
+        4,
+        5,
+        5,
+        1
+      ],
+      "total": 26
+    },
+    {
+      "p": 3,
+      "blocks": [
+        {
+          "block": "B1",
+          "character_count": 2,
+          "Aut_order": 2,
+          "ordered_pair_orbit_count": 4,
+          "strict_DG_orbit_contribution": 5,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 2,
+              "rank_delta2": 2,
+              "rank_delta3": 5,
+              "HH3_dimension": 1,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 4,
+                "nonzero_HH_class_under_Aut_x_Gm": 2
+              }
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 2,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 4
+              }
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 2,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 4
+              }
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 2,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 4
+              }
+            }
+          ]
+        },
+        {
+          "block": "B2",
+          "character_count": 1,
+          "Aut_order": 6,
+          "ordered_pair_orbit_count": 1,
+          "strict_DG_orbit_contribution": 2,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 6,
+              "rank_delta2": 2,
+              "rank_delta3": 5,
+              "HH3_dimension": 1,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 12,
+                "nonzero_HH_class_under_Aut_x_Gm": 6
+              }
+            }
+          ]
+        },
+        {
+          "block": "B3",
+          "character_count": 2,
+          "Aut_order": 6,
+          "ordered_pair_orbit_count": 4,
+          "strict_DG_orbit_contribution": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 6,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 12
+              }
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 6,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 12
+              }
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 6,
+              "rank_delta2": 4,
+              "rank_delta3": 4,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 12
+              }
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 6,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 12
+              }
+            }
+          ]
+        },
+        {
+          "block": "B4",
+          "character_count": 2,
+          "Aut_order": 6,
+          "ordered_pair_orbit_count": 4,
+          "strict_DG_orbit_contribution": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 6,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 12
+              }
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 6,
+              "rank_delta2": 4,
+              "rank_delta3": 4,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 12
+              }
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 6,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 12
+              }
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 6,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 12
+              }
+            }
+          ]
+        },
+        {
+          "block": "B5",
+          "character_count": 2,
+          "Aut_order": 2,
+          "ordered_pair_orbit_count": 4,
+          "strict_DG_orbit_contribution": 5,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 2,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 4
+              }
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 2,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 4
+              }
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 2,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 4
+              }
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 2,
+              "rank_delta2": 2,
+              "rank_delta3": 5,
+              "HH3_dimension": 1,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 4,
+                "nonzero_HH_class_under_Aut_x_Gm": 2
+              }
+            }
+          ]
+        },
+        {
+          "block": "B6",
+          "character_count": 3,
+          "Aut_order": 2,
+          "ordered_pair_orbit_count": 5,
+          "strict_DG_orbit_contribution": 5,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 2,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 4
+              }
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "pair_stabilizer_order": 1,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 2
+              }
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "pair_stabilizer_order": 1,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 2
+              }
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "pair_stabilizer_order": 1,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 2
+              }
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "pair_stabilizer_order": 1,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 2
+              }
+            }
+          ]
+        },
+        {
+          "block": "B7",
+          "character_count": 1,
+          "Aut_order": 2,
+          "ordered_pair_orbit_count": 1,
+          "strict_DG_orbit_contribution": 1,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 2,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 4
+              }
+            }
+          ]
+        }
+      ],
+      "contribution_vector": [
+        5,
+        2,
+        4,
+        4,
+        5,
+        5,
+        1
+      ],
+      "total": 26
+    },
+    {
+      "p": 5,
+      "blocks": [
+        {
+          "block": "B1",
+          "character_count": 2,
+          "Aut_order": 4,
+          "ordered_pair_orbit_count": 4,
+          "strict_DG_orbit_contribution": 5,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 4,
+              "rank_delta2": 2,
+              "rank_delta3": 5,
+              "HH3_dimension": 1,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 16,
+                "nonzero_HH_class_under_Aut_x_Gm": 4
+              }
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 4,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 16
+              }
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 4,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 16
+              }
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 4,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 16
+              }
+            }
+          ]
+        },
+        {
+          "block": "B2",
+          "character_count": 1,
+          "Aut_order": 20,
+          "ordered_pair_orbit_count": 1,
+          "strict_DG_orbit_contribution": 2,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 20,
+              "rank_delta2": 2,
+              "rank_delta3": 5,
+              "HH3_dimension": 1,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 80,
+                "nonzero_HH_class_under_Aut_x_Gm": 20
+              }
+            }
+          ]
+        },
+        {
+          "block": "B3",
+          "character_count": 2,
+          "Aut_order": 20,
+          "ordered_pair_orbit_count": 4,
+          "strict_DG_orbit_contribution": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 20,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 80
+              }
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 20,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 80
+              }
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 20,
+              "rank_delta2": 4,
+              "rank_delta3": 4,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 80
+              }
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 20,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 80
+              }
+            }
+          ]
+        },
+        {
+          "block": "B4",
+          "character_count": 2,
+          "Aut_order": 20,
+          "ordered_pair_orbit_count": 4,
+          "strict_DG_orbit_contribution": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 20,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 80
+              }
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 20,
+              "rank_delta2": 4,
+              "rank_delta3": 4,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 80
+              }
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 20,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 80
+              }
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 20,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 80
+              }
+            }
+          ]
+        },
+        {
+          "block": "B5",
+          "character_count": 2,
+          "Aut_order": 4,
+          "ordered_pair_orbit_count": 4,
+          "strict_DG_orbit_contribution": 5,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 4,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 16
+              }
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 4,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 16
+              }
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 4,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 16
+              }
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 4,
+              "rank_delta2": 2,
+              "rank_delta3": 5,
+              "HH3_dimension": 1,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 16,
+                "nonzero_HH_class_under_Aut_x_Gm": 4
+              }
+            }
+          ]
+        },
+        {
+          "block": "B6",
+          "character_count": 3,
+          "Aut_order": 2,
+          "ordered_pair_orbit_count": 5,
+          "strict_DG_orbit_contribution": 5,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 2,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 8
+              }
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "pair_stabilizer_order": 1,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 4
+              }
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "pair_stabilizer_order": 1,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 4
+              }
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "pair_stabilizer_order": 1,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 4
+              }
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "pair_stabilizer_order": 1,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 4
+              }
+            }
+          ]
+        },
+        {
+          "block": "B7",
+          "character_count": 1,
+          "Aut_order": 2,
+          "ordered_pair_orbit_count": 1,
+          "strict_DG_orbit_contribution": 1,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 2,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 8
+              }
+            }
+          ]
+        }
+      ],
+      "contribution_vector": [
+        5,
+        2,
+        4,
+        4,
+        5,
+        5,
+        1
+      ],
+      "total": 26
+    },
+    {
+      "p": 7,
+      "blocks": [
+        {
+          "block": "B1",
+          "character_count": 2,
+          "Aut_order": 6,
+          "ordered_pair_orbit_count": 4,
+          "strict_DG_orbit_contribution": 5,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 6,
+              "rank_delta2": 2,
+              "rank_delta3": 5,
+              "HH3_dimension": 1,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 36,
+                "nonzero_HH_class_under_Aut_x_Gm": 6
+              }
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 6,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 36
+              }
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 6,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 36
+              }
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 6,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 36
+              }
+            }
+          ]
+        },
+        {
+          "block": "B2",
+          "character_count": 1,
+          "Aut_order": 42,
+          "ordered_pair_orbit_count": 1,
+          "strict_DG_orbit_contribution": 2,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 42,
+              "rank_delta2": 2,
+              "rank_delta3": 5,
+              "HH3_dimension": 1,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 252,
+                "nonzero_HH_class_under_Aut_x_Gm": 42
+              }
+            }
+          ]
+        },
+        {
+          "block": "B3",
+          "character_count": 2,
+          "Aut_order": 42,
+          "ordered_pair_orbit_count": 4,
+          "strict_DG_orbit_contribution": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 42,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 252
+              }
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 42,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 252
+              }
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 42,
+              "rank_delta2": 4,
+              "rank_delta3": 4,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 252
+              }
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 42,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 252
+              }
+            }
+          ]
+        },
+        {
+          "block": "B4",
+          "character_count": 2,
+          "Aut_order": 42,
+          "ordered_pair_orbit_count": 4,
+          "strict_DG_orbit_contribution": 4,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 42,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 252
+              }
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 42,
+              "rank_delta2": 4,
+              "rank_delta3": 4,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 252
+              }
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 42,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 252
+              }
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 42,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 252
+              }
+            }
+          ]
+        },
+        {
+          "block": "B5",
+          "character_count": 2,
+          "Aut_order": 6,
+          "ordered_pair_orbit_count": 4,
+          "strict_DG_orbit_contribution": 5,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 6,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 36
+              }
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 6,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 36
+              }
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 6,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 36
+              }
+            },
+            {
+              "representative": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 6,
+              "rank_delta2": 2,
+              "rank_delta3": 5,
+              "HH3_dimension": 1,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 36,
+                "nonzero_HH_class_under_Aut_x_Gm": 6
+              }
+            }
+          ]
+        },
+        {
+          "block": "B6",
+          "character_count": 3,
+          "Aut_order": 2,
+          "ordered_pair_orbit_count": 5,
+          "strict_DG_orbit_contribution": 5,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 2,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 12
+              }
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "pair_stabilizer_order": 1,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 6
+              }
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "pair_stabilizer_order": 1,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 6
+              }
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "pair_stabilizer_order": 1,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 6
+              }
+            },
+            {
+              "representative": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 2,
+              "pair_stabilizer_order": 1,
+              "rank_delta2": 3,
+              "rank_delta3": 5,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 6
+              }
+            }
+          ]
+        },
+        {
+          "block": "B7",
+          "character_count": 1,
+          "Aut_order": 2,
+          "ordered_pair_orbit_count": 1,
+          "strict_DG_orbit_contribution": 1,
+          "pair_orbits": [
+            {
+              "representative": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "pair_orbit_size": 1,
+              "pair_stabilizer_order": 2,
+              "rank_delta2": 2,
+              "rank_delta3": 6,
+              "HH3_dimension": 0,
+              "full_stabilizer_orders": {
+                "zero_HH_class_under_Aut_x_Gm": 12
+              }
+            }
+          ]
+        }
+      ],
+      "contribution_vector": [
+        5,
+        2,
+        4,
+        4,
+        5,
+        5,
+        1
+      ],
+      "total": 26
+    }
+  ],
+  "global_result": {
+    "fixed_six_contribution_B1_to_B6": 25,
+    "B7_contribution": "one per k-isomorphism class of quadratic field extensions L/k",
+    "all_nonzero_blocks": "25 + cardinality(QExt_2(k))",
+    "finite_field_specialization": "QExt_2(F_q) has one element, hence 26"
+  },
+  "coproduct_interface": {
+    "proof": {
+      "baseline": "one decomposable (0,0,0) class for each algebra block: 6 + cardinality(QExt_2(k))",
+      "B1_extra": "B1 splits into its idempotent and zero ideals; all four nonbaseline classes remain supported in one factor and are decomposable",
+      "B6_extra": "among the four nonbaseline split-etale pair orbits, three have both nonzero supports in one primitive ideal and are decomposable; the cross-support orbit connects the two ideals and is indecomposable",
+      "other_blocks": "B2,B3,B4,B5 and every B7(L) are indecomposable algebras, so splitting degree-one generators is impossible; separating z requires the baseline data",
+      "sum": "(6 + cardinality(QExt_2(k))) + 4 + 3 = 13 + cardinality(QExt_2(k))"
+    },
+    "decomposable_by_block": {
+      "B1": "all 5",
+      "B2": "only (0,0,0): 1 of 2",
+      "B3": "only (0,0,0): 1 of 4",
+      "B4": "only (0,0,0): 1 of 4",
+      "B5": "only (0,0,0): 1 of 5",
+      "B6": "4 of 5; only the cross-support pair orbit (pi_e,pi_f)/(pi_f,pi_e) is indecomposable",
+      "B7(L)": "its unique baseline class, for every concrete quadratic field L/k"
+    },
+    "all_nonzero_blocks_decomposable": "13 + cardinality(QExt_2(k))",
+    "all_nonzero_blocks_indecomposable": 12
+  },
+  "small_characteristic_boundary": {
+    "char_3": "Smith ranks and orbit counts do not change; u^3 is inseparable as a morphism, but the independent z-scaling still makes the nonzero HH line one orbit",
+    "char_2": "use primitive idempotents for B6; on k-points B5 still has Aut=k^times but its full Aut scheme contains alpha_2 semidirect Gm; B7 includes separable Artin-Schreier and purely inseparable quadratic fields; a purely inseparable B7 has trivial Aut(k), one character k-point, and HH3=0, while its full Aut/character schemes are not classified here"
+  },
+  "moduli_scope": {
+    "strict_isomorphism_set": "uses k-points modulo H_B(k), and a one-dimensional HH fiber has two orbits: zero and nonzero",
+    "stabilizers": "only stabilizer subgroups of H_B(k) on k-rational points are claimed",
+    "affine_GIT": "A1//Gm is one point, so it collapses those two orbit strata",
+    "not_classified": "full Aut schemes, full character schemes, quotient stacks, nonreduced moduli, and derived enhancements"
+  }
+}

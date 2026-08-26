@@ -1,0 +1,74 @@
+{
+  "schema": "CodexAIGC.weighted-three-layer-nm.manifest.v1",
+  "created_date": "2026-08-26",
+  "task": "Q002 general three-layer weighted tensor DG classification and coproduct cancellation",
+  "write_scope": "D:\\CS rival\\CodexAIGC.DGFreeResearch\\CodexAIGC.weighted_three_layer_nm only",
+  "result": {
+    "status": "proved",
+    "arbitrary_field_theorem": "For every field, m>=3, and n>=2, strict tensor DG algebras supported in {m,nm-1,nm} are completely classified by the reduced strict isoclass [(X,ker L,q|ker L)], rank L, and dim coker L.",
+    "normal_form": "A is the free product of M(X,ker L,q|ker L), rank(L) copies of D_{nm-1}, and dim(coker L) copies of S_{nm}.",
+    "coproduct_scope": "The family is factor-closed even for factorizations first sought in the full finite positive-weight category; Krull--Schmidt holds. Cancellation requires A, B, and C all to belong to this same factor-closed family.",
+    "m2_boundary": "The extension fails at m=2: dy=xz with |x|=2, |z|=2n-1, |y|=2n is square-zero and has an omitted XZ term. At (m,n)=(2,2), dx=z is another omitted linear term.",
+    "importance_rating": 5,
+    "relevance_rating": 5,
+    "proof_confidence": "A",
+    "finite_regression_scope": "F2, (m,n)=(3,3), support {3,8,9}, coordinate dimensions 0..2, nonzero total dimension <=4, complete ordered-cubic triangular group.",
+    "finite_regression_totals": {
+      "profiles": 22,
+      "raw_square_zero_differentials": 66374,
+      "strict_orbits": 2074,
+      "atomic_orbits": 1938,
+      "decomposable_orbits": 136,
+      "block_decomposition_evaluations": 179,
+      "atom_multiset_ambiguities": 0,
+      "ordered_coproduct_evaluations": 350,
+      "stabilization_fibers": 350,
+      "cancellation_collisions": 0
+    },
+    "mathematical_payload_sha256": "26369fcce7fa259a680088fb7a9574290604fab1c413880fa183336de9f95549",
+    "literal_certificate_sha256": "00b15ef110060fdf4a5cfd919b42759ecc7bca3bc73ebde7580b2231d520c130"
+  },
+  "files": [
+    {
+      "path": "CodexAIGC.enumerate_three_layer_n3_f2.py",
+      "bytes": 21624,
+      "sha256": "dc24ecdffc4685957b19b6fea74e37c542a93b57b07963b364fe502889b22b69"
+    },
+    {
+      "path": "CodexAIGC.three_layer_n3_literal_certificate.json",
+      "bytes": 8515,
+      "sha256": "59084a423c3b7c7ffc265cb48c930a6203073acfa192aed42c6e4b98a0ddbcda"
+    },
+    {
+      "path": "CodexAIGC.three_layer_n3_results.json",
+      "bytes": 1527046,
+      "sha256": "7bfd67befe4917aadfe1a91ab20449a9275848289dbf2a4ae3defd48da73214d"
+    },
+    {
+      "path": "CodexAIGC.verify_three_layer_n3_literal.py",
+      "bytes": 22023,
+      "sha256": "94afd5d88baa4e0b1402cb5ac350d3e15a6233826520b14ebbf85ad6e938f897"
+    },
+    {
+      "path": "CodexAIGC.weighted_three_layer_nm_certificate.json",
+      "bytes": 4326,
+      "sha256": "4fdc4ef65148d48645e3316a1592cce9ff5abec801ab479c5cac8b56a0e30a5e"
+    },
+    {
+      "path": "CodexAIGC.weighted_three_layer_nm_theorem.zh-CN.md",
+      "bytes": 13278,
+      "sha256": "d1374f4cf636fd84ca402082651d8166f17dd9db959aee56d64cb54697084454"
+    }
+  ],
+  "replay": [
+    "python -B CodexAIGC.enumerate_three_layer_n3_f2.py --check-only",
+    "python -B CodexAIGC.verify_three_layer_n3_literal.py --check-only"
+  ],
+  "logic_boundary": [
+    "The arbitrary-field theorem is proved by weight arithmetic, complete triangular elimination, and the previously proved generator-separated Krull--Schmidt theorem; it is not inferred from finite computation.",
+    "All tensor words are ordered and noncommutative. No symmetric-power replacement is made.",
+    "Koszul signs do not impose additional equations because dX=dY=0.",
+    "All statements concern strict degree-preserving unital DG-isomorphism, not quasi-isomorphism.",
+    "No file outside this directory was modified."
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "package": "weighted_linearizable_cancellation",
+  "frozen_at": "2026-08-26T00:00:00+08:00",
+  "scope": {
+    "category": "connected cochain unital associative tensor DG algebras over an arbitrary field",
+    "isomorphism": "strict degree-preserving unital DG-algebra isomorphism",
+    "coproduct": "free product amalgamated over the base field",
+    "not_in_scope": "quasi-isomorphism cancellation"
+  },
+  "proved": [
+    "Strict isomorphism classes admitting a pure-linear presentation d(V) subset V form a coproduct submonoid canonically isomorphic to the direct-sum monoid of finite-dimensional positive graded complexes.",
+    "That linearizable submonoid is free commutative on sphere blocks S_n and adjacent contractible disk blocks D_n, hence is cancellative over every field.",
+    "For a finite support S satisfying (S union (S+1)) disjoint from the weights of all words of length at least two, every differential and every graded algebra morphism is automatically linear.",
+    "For such separated S, every ambient coproduct factor remains supported in S, so Krull-Schmidt uniqueness and cancellation hold relative to the full weighted tensor DG category.",
+    "For every m at least 2, all profiles supported in [m,2m-2] give an explicit infinite family satisfying the separated-support theorem."
+  ],
+  "sharpness_boundary": {
+    "statement": "Automatic linearity fails already at the next weight 2m-1.",
+    "example": "|x|=m, |z|=2m-1, dx=0, dz=x^2",
+    "warning": "This is not a cancellation counterexample and separated support is not claimed necessary."
+  },
+  "finite_regression": {
+    "logical_role": "sanity certificate only; not used to prove or enlarge the arbitrary-field theorem",
+    "field": "F2",
+    "weights": [4, 5, 6],
+    "dimension_values_each_weight": [0, 1, 2],
+    "profiles_exhausted": 27,
+    "raw_candidates": 499,
+    "square_zero_complexes": 207,
+    "complete_base_change_orbits": 61,
+    "stabilization_maps": 318,
+    "source_class_evaluations": 443,
+    "cancellation_collisions": 0,
+    "mathematical_payload_sha256": "e84efb5fffc2eb8f59257649d65741bfbe0857b4153042556d3227f358b29334",
+    "implementation_independence": "Primary uses bit-packed column matrices. Independent verifier imports no primary code and uses immutable row-major matrices, coordinate multiplication, and RREF."
+  },
+  "replay": [
+    "python \"D:\\CS rival\\CodexAIGC.DGFreeResearch\\CodexAIGC.weighted_linearizable_cancellation\\CodexAIGC.verify_linearizable_primary.py\" --check-only",
+    "python \"D:\\CS rival\\CodexAIGC.DGFreeResearch\\CodexAIGC.weighted_linearizable_cancellation\\CodexAIGC.verify_linearizable_independent.py\" --check-only"
+  ],
+  "files": {
+    "CodexAIGC.linearizable_cancellation_theorems.zh-CN.md": {
+      "bytes": 12166,
+      "sha256": "756b7bf446702f6794c6a8083466c24469ebd3fabf4ba3020d7c8ab1e700d271"
+    },
+    "CodexAIGC.linearizable_independent_certificate.json": {
+      "bytes": 7712,
+      "sha256": "f3d018b9152171e69b6e68b5d697812aeb8747105d740ceded4b914c5d6a430b"
+    },
+    "CodexAIGC.linearizable_primary_certificate.json": {
+      "bytes": 7616,
+      "sha256": "848b7bdcdf4bbbd87dc8aa0102b708b3e13a2f22b4da7e54e0695bd9f92fba88"
+    },
+    "CodexAIGC.replay.zh-CN.md": {
+      "bytes": 1463,
+      "sha256": "0f5bfe3281adda97c85bbb22ca2495ef37d4877c1cea5ec1091f800e112323c1"
+    },
+    "CodexAIGC.summary.zh-CN.md": {
+      "bytes": 1854,
+      "sha256": "0a69dc393eb422fc2b85bb3fd66ca3277ca4add984f0ccc2e0b78d06f9a46350"
+    },
+    "CodexAIGC.verify_linearizable_independent.py": {
+      "bytes": 10401,
+      "sha256": "cd700341b7113bff3a2c0bbd110c6c3fdf3ddc6e6fe76a50e97e86c909975a24"
+    },
+    "CodexAIGC.verify_linearizable_primary.py": {
+      "bytes": 10712,
+      "sha256": "3ac4b3a0096212320c3734e4704b89e74b9cb9a1fe4ea5b14e6965b9111a2149"
+    }
+  },
+  "limitations": [
+    "The linearizable-submonoid theorem does not assert that every ambient factor of a linearizable object is linearizable.",
+    "The separated-support theorem supplies ambient factor closure, but its support condition is sufficient rather than necessary.",
+    "Nonlinear triangular automorphisms can exist for pure-linear objects, so the arbitrary-profile statement is an isomorphism-class monoid theorem, not an equivalence of full morphism categories.",
+    "The finite F2 zero-collision count is confined to the explicitly stated 27-profile dimension box."
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema": "CodexAIGC.q005_frontier2.certificate.v1",
+  "created_at": "2026-08-26T00:00:00+08:00",
+  "scope": "Isolated Q005 frontier survey and theorem draft; no root or frozen-package writes",
+  "imported_dependencies": [
+    "Frozen Q005 v2 group hierarchy H, G0, Gtilde, W, K, N",
+    "Frozen Q005 all-degree invariant and semistable stabilizer table",
+    "Frozen imperfect-characteristic-three transporter and S_kappa calculations"
+  ],
+  "new_results": [
+    {
+      "id": "A1",
+      "statement": "A positive central one-parameter subgroup extending to an A1 contraction makes [Y/Q] -> Spec(k) categorical for maps to arbitrary algebraic spaces, under the stated local-noetherian hypotheses.",
+      "proof_boundary": "Uses the explicit lambda-equivariance F(ua,y)=lambda(u)F(a,y), Alper Good Moduli Theorem 6.6 only on Theta x Y -> Y, canonical 2-isomorphisms on the a=0,1 sections, zero-truncated uniqueness for algebraic-space targets, and faithful fppf descent along Y -> [Y/Q]."
+    },
+    {
+      "id": "A2-A3",
+      "statement": "The H, G0 and full DG quotient stacks all have categorical quotient Spec(k) for arbitrary algebraic-space targets and none has any algebraic-space coarse moduli space.",
+      "proof_boundary": "Coarse contradiction uses two distinct geometric isomorphism classes, zero and any nonzero tensor."
+    },
+    {
+      "id": "B1-B4",
+      "statement": "Rigidified affine/nullcone point quotients are adequate in all characteristics and good in characteristic zero; full affine/unstable/semistable stacks admit no adequate or good moduli map; semistable and unstable pieces cannot be glued into an algebraic-space target that distinguishes them.",
+      "proof_boundary": "Full-stack obstruction uses the closed zero stabilizer and Alper Adequate Proposition 9.3.4; in characteristic three the semistable obstruction passes from Q to Q_red by Theorem 9.4.1 and from Q_red to its identity component by Theorem 9.7.6; gluing obstruction is both categorical (A1) and Theta-surjectivity failure (AHLH)."
+    },
+    {
+      "id": "C1-C4",
+      "statement": "Imperfect characteristic-three descent separates stabilizer forms (fppf H1 of Aut), rational strict orbits (fppf H1 of the stabilizer), and nonneutral gerbes (Giraud banded nonabelian H2).",
+      "proof_boundary": "No explicit Aut(S1) Hopf algebra or complete cocycle table is claimed. The k-rational tensor T has neutral residual gerbe BS_T."
+    }
+  ],
+  "negative_boundaries": [
+    "No general arbitrary-target universality theorem is attributed to adequate moduli spaces.",
+    "Failure of Keel-Mori finite-inertia hypotheses is not used by itself as a nonexistence proof.",
+    "The neutral relative BN-gerbe is not identified with a product gerbe.",
+    "Purely inseparable adjoining of tau is not claimed to identify S_kappa with S_1 without the possible square-root step.",
+    "Geometric stabilizer type is not claimed to determine the imperfect-field form."
+  ],
+  "survey": {
+    "candidate_count": 16,
+    "saved_pdf_count": 12,
+    "deep_read_groups": 8,
+    "title_primary_key_file": "CodexAIGC.papers.json"
+  },
+  "replay_commands": [
+    "python .\\CodexAIGC.verify_frontier2.py --check-only",
+    "python .\\CodexAIGC.verify_frontier2.py --check-only --strict"
+  ],
+  "manifest_policy": "CodexAIGC.manifest.json lists every package file except itself, with SHA-256 and exact bytes."
+}

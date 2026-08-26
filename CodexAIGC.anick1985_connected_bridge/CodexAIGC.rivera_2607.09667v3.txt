@@ -1,0 +1,132 @@
+                                             UNDECIDABILITY OF THE QUASI-ISOMORPHISM PROBLEM FOR SEMI-FREE DG
+                                                           ALGEBRAS VIA THE COBAR CONSTRUCTION
+
+
+                                                                                                     MANUEL RIVERA
+
+
+                                                  Abstract. We explain how the undecidability of the quasi-isomorphism and derived Morita equivalence problems
+                                                  for semi-free finitely presented dg associative algebras follows as an immediate consequence of an extension of Adams’
+                                                  cobar theorem to non-simply connected spaces and the triviality problem for finitely presented groups.
+
+
+
+                                          In [4], a proof to Theorem 2 below is presented based on autonomous responses of Aletheia, an AI math research
+                                          agent, providing a solution to the first half of Problem 5.16 from the K3 Problem List in Low-Dimensional Topology
+                                          [3]. In this note, I explain how Theorem 2 is a straightforward consequence of the main result of [5] (Theorem
+                                          1 below) and the undecidability of the triviality problem for finitely presented groups. I believe the argument is
+                                          conceptually clarifying. In fact, given any finitely presented group, the cobar construction algorithmically provides
+arXiv:2607.09667v3 [math.RA] 7 Aug 2026
+
+
+
+
+                                          a semi-free finitely presented differential graded (dg) algebra whose zeroth Hochschild homology is the free module
+                                          on the set of conjugacy classes of the group. The Aletheia raw output linked in [4] contains an attempt to a
+                                          solution using [5], which the authors do not discuss. We first fix notation and recall the main theorem of [5]. Fix
+                                          a (non-trivial) commutative ring with unit R.
+                                               (1) Denote by Ω : dgCoalgR → dgAlgR the cobar functor from the category of dg coassociative coaugmented R-
+                                                   coalgebras to the category of dg associative augmented R-algebras. For any C ∈ dgCoalgR , the dg algebra
+                                                   Ω(C) is semi-free, its underlying graded algebra being the free associative graded algebra on s−1 C, where
+                                                   C is the cokernel of the coaugmentation and s−1 the “shift down by 1” functor. The differential is defined
+                                                   by extending the differential and coproduct of C as a graded derivation.
+                                               (2) For any simplicial set X, denote by C∗ (X; R) the dg R-coalgebra of normalized chains on X with Alexander-
+                                                   Whitney coproduct. A choice of vertex in X gives a coaugmentation R → C∗ (X; R). For any topological
+                                                   space Y , denote by S∗ (Y ; R) the dg R-module of normalized singular chains on Y . A topological monoid
+                                                   structure on Y induces a dg algebra structure on S∗ (Y, R).
+                                               (3) If X is a simplicial set with a single vertex and σ ∈ Xn>0 a non-degenerate n-simplex, the differential
+                                                   d : Ω(C∗ (X; R)) → Ω(C∗ (X; R)) is given explicitly by
+                                                                         n
+                                                                         X                                           n−1
+                                                                                                                     X
+                                                           d(s−1 σ) =          (−1)i+1 s−1 σ(0, ..., î, ..., n) +         (−1)j s−1 σ(0, ..., j) ⊗ s−1 σ(j, ..., n),
+                                                                         i=0                                         j=1
+
+                                                 where σ(i0 , ..., ik ) denotes the k-simplex obtained by restricting σ to the vertices i0 , ..., ik .
+                                             (4) Denote by Ω : Top∗ → MonTop the based (Moore) loops functor from the category of pointed topological
+                                                 spaces to the category of topological monoids.
+                                             (5) The homotopy category of a simplicial set X is the category π(X) obtained by applying the left adjoint of
+                                                 the nerve functor to X.
+                                             (6) Two dg associative algebras are quasi-isomorphic if they are connected by a zig-zag of maps of dg associative
+                                                 algebras each inducing an isomorphism on homology.
+                                          Theorem 1 ([5]). If X is a simplicial set with a single vertex and π(X) is a group, then the dg associative algebras
+                                          ΩC∗ (X; R) and S∗ (Ω|X|; R) are naturally quasi-isomorphic.
+                                          The above theorem was originally stated for Kan complexes in [5]. However, the composition of functors Ω ◦ C∗
+                                          sends categorical equivalences (also known as Joyal equivalences) between simplicial sets to quasi-isomorphisms of dg
+                                          algebras [5, Proposition 8.2]. Any simplicial set whose homotopy category is a groupoid is categorically equivalent
+                                          to a Kan complex. The notion of categorical equivalence is strictly stronger than weak homotopy equivalence. We
+                                          now deduce the main theorem.
+                                          Theorem 2. If R is Turing computable, the problem of determining whether two semi-free finitely presentable
+                                          differential graded associative R-algebras are quasi-isomorphic is undecidable.
+                                          Proof of Theorem 2. We reduce the statement to the triviality problem for finitely presented groups, which is
+                                          known to be undecidable [6]. Given any finitely presented group (G, P ) we associate two explicit semi-free, finitely
+                                                                                                               1
+                                                                                                                              2
+
+presented, dg algebras AP and BP which are quasi-isomorphic if and only if G is trivial. First, one can effectively
+associate to (G, P ) a 2-skeletal simplicial set KP′ with a single vertex and a finite number of simplices modeling
+the presentation complex of P . Glue a copy of ∆3 / ∼, where ∼ collapses [0, 2] to a vertex [0] = [2] and [1, 3] to
+[1] = [3], along the 1-simplex [1, 2] to each 1-simplex of KP′ . Denote by KP the resulting simplicial set. Then
+π(KP ) ∼= π1 (|KP |) ∼= π1 (|KP′ |) ∼
+                                    = G. Define AP = ΩC∗ (KP ; R). By Theorem 1, AP is quasi-isomorphic to
+  ′
+                                                                                             Wk(P )
+AP = S∗ (Ω|KP |; R). If G is the trivial group, then AP is quasi-isomorphic to BP = ΩC∗ ( i=1 S 2 ; R), where k(P )
+the number of relations minus the number of generators in P and S 2 is the simplicial set ∆2 /∂∆2 . Conversely, if
+AP and BP are quasi-isomorphic, by Theorem 1 and the quasi-isomorphism invariance of Hochschild homology, we
+have isomorphisms
+                                          = HH∗ (AP , AP ) ∼
+                         HH∗ (A′P , A′P ) ∼                = HH∗ (BP , BP ) ∼
+                                                                            = HH∗ (BP′ , BP′ ),
+                      k(P )
+where BP′ = S∗ (Ω| i=1 S 2 |; R). By section V.1 of [2], there are isomorphisms
+                    W
+
+                                                                                          k(P )
+                                       = HH∗ (A′P , A′P ) ∼
+                        H∗ (L|KP |; R) ∼                  = HH∗ (BP′ , BP′ ) ∼
+                                                                                          _
+                                                                             = H∗ (L|             S 2 |; R)
+                                                                                          i=1
+where L denotes the free loop space functor. Since the zeroth homology of the free loop space is the free R-module
+generated by the set of conjugacy classes of the fundamental group, it follows that G = π1 (|KP |) has a single
+conjugacy class, so G is trivial.                                                                               □
+
+Remarks.
+   (1) If two dg algebras are quasi-isomorphic then they are derived Morita equivalent and Hochschild homology
+       is derived Morita equivalence invariant. Hence, Theorem 2 holds when “quasi-isomorphic” is replaced by
+       “derived Morita equivalent”.
+   (2) The cobar functor Ω does not send quasi-isomorphisms of dg coalgebras to quasi-isomorphisms of dg al-
+       gebras. If X is a simplicial set with exactly one vertex, one non-degenerate 1-simplex, and every other
+       simplex degenerate, the natural map f : C∗ (X; R) → S∗ (|X|; R) is a quasi-isomorphism of dg coaugmented
+       coalgebras but H0 (Ω(f )) is the inclusion R[x] → R[x, x−1 ].
+   (3) If C and C ′ are simply connected dg coalgebras (i.e. R = C0 = C0′ , 0 = C1 = C1′ , and 0 = Ci = Ci′ for
+       i < 0), any quasi-isomorphism f : C → C ′ induces a quasi-isomorphism Ω(f ) : Ω(C) → Ω(C ′ ). This follows
+       from a standard spectral sequence argument.
+   (4) A quasi-isomorphism of homologically simply connected dg coaugmented coalgebras may not induce a
+       quasi-isomorphism of dg algebras after applying Ω. Let Y be a pointed space with non-trivial perfect
+       fundamental group and let Y + be its Quillen plus construction. Then 0 = H1 (Y ; R) = H1 (Y + ; R) and
+       there is a quasi-isomorphism S∗ (Y ; R) → S∗ (Y + ; R), that does not induce a quasi-isomorphism of dg
+       algebras after applying Ω.
+   (5) Two better questions, which remain open at moment, are the following: Suppose that A and B are semi-
+       free finitely presented dg associative algebras that are connected, i.e. A0 = R = B0 , and non-negatively
+       graded. Is the problem of determining whether A and B are quasi-isomorphic/derived Morita equivalent
+       algorithmically decidable? What if A and B are required to be semi-free finitely presented dg commutative
+       algebras? See [1] for related results.
+Acknowledgments. The author would like to thank Eric Samperton for fruitful discussions about decision
+problems.
+
+                                                       References
+[1] D. Anick, Diophantine equations, Hilbert series, and undecidable spaces. Ann. of Math. (2) 122 (1985), no. 1, 87–112.
+[2] T. Goodwillie, Cyclic homology, derivations, and the free loopspace. Topology 24 (1985), no. 2, 187–215.
+[3] R.I. Baykur, R. C. Kirby, and D. Ruberman, editors, K3: A New Problem List in Low-Dimensional Topology, volume 295 of
+    Mathematical Surveys and Monographs, American Mathematical Society, Providence, RI, (2026).
+[4] C. Manolescu, N. Rozenblyum, Undecidability problems for semi-free DG algebras, arXiv:2605.08122, (2026).
+[5] M. Rivera and M. Zeinalian, Cubical rigidification, the cobar construction and the based loop space. Algebr. Geom. Topol. 18
+    (2018), no. 7, 3789–3820.
+[6] M.O. Rabin, Recursive unsolvability of group theoretic problems. Ann. of Math. (2) 67 (1958), 172–194.
+
+
+M.R., Department of Mathematics, Purdue University
+   Email address: manuelr@purdue.edu
+

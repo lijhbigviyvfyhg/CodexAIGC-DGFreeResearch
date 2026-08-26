@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "artifact_id": "Q002-F2-GENERAL-CANCELLATION-WINDOW-01",
+  "generated_at": "2026-08-26T10:07:13.6816269+08:00",
+  "workspace": "D:\\CS rival\\CodexAIGC.DGFreeResearch\\CodexAIGC.general_cancellation_counterexample",
+  "environment": {
+    "python": "3.11.0",
+    "os": "Microsoft Windows NT 10.0.19045.0",
+    "field": "F2",
+    "deterministic": true,
+    "external_dependencies": []
+  },
+  "scope": {
+    "stratum_A": "weights 2..5, total generators <=4, parameter bits <=16",
+    "stratum_B": "exactly one weight-1 generator, total generators <=3, other weights 2..5, parameter bits <=20",
+    "excluded_profile": "(2,2,2,5)",
+    "strict_only": true,
+    "complete_triangular_automorphism_group": true,
+    "square_zero_required": true
+  },
+  "results": {
+    "nonempty_profiles": 83,
+    "raw_derivations": 1233732,
+    "square_zero_differentials": 87647,
+    "strict_orbits": 7181,
+    "decomposable_orbits": 494,
+    "atomic_orbits": 6687,
+    "ambiguous_atomic_factorization_orbits": 0,
+    "stabilization_maps": 910,
+    "source_class_evaluations": 1458,
+    "cancellation_counterexamples": 0,
+    "comparison_payload_sha256": "c32312dcb732fb1525ceb3ddc51d8f8165a506926781aae34f110f3539528f14",
+    "primary_mathematical_payload_sha256": "812ff968789944c15621d43f5bfa33a4ac028300bde95ad0fcf5ced69add62ec"
+  },
+  "replay": [
+    "python -B CodexAIGC.enumerate_general_cancellation.py --check-only",
+    "python -B CodexAIGC.verify_general_cancellation_independent.py --check-only"
+  ],
+  "files": [
+    {
+      "name": "CodexAIGC.enumerate_general_cancellation.py",
+      "bytes": 28456,
+      "sha256": "9f7bf826116846aaedde7908aab3cd85dbfb914ab96dafc0121d5a29653744c1"
+    },
+    {
+      "name": "CodexAIGC.general_cancellation_certificate.json",
+      "bytes": 4465121,
+      "sha256": "5124b5387ede8ed65cf228a8ffedd1cf5af2c222ad1eeba577e7cab2112fdd45"
+    },
+    {
+      "name": "CodexAIGC.general_cancellation_independent_certificate.json",
+      "bytes": 1714,
+      "sha256": "3d49b6f8f8fc3b1931d891587c6441d9a98bc764005b1aaf533862ad04dcc7b9"
+    },
+    {
+      "name": "CodexAIGC.general_cancellation_window_theorem.zh-CN.md",
+      "bytes": 10658,
+      "sha256": "b09ca62fdd1a4aabe6769c672151fdcff2fbc3499c75f85c9d2ed3cf9d27c989"
+    },
+    {
+      "name": "CodexAIGC.verify_general_cancellation_independent.py",
+      "bytes": 25499,
+      "sha256": "c94379b3c39e58f8dffef40ec7c18703a2b3de0dc091143b9531109347ceb509"
+    }
+  ],
+  "manifest_self_hash": "excluded by design"
+}

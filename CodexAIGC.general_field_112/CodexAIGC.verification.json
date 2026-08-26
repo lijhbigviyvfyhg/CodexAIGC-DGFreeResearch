@@ -1,0 +1,19 @@
+{
+  "base_ring_for_signed_audit": "Z",
+  "characteristic_two_unsigned_specialization_matches": true,
+  "coefficient_equation_slots": {
+    "d2x": 12,
+    "d2y": 12,
+    "d2z": 29,
+    "total": 53
+  },
+  "coordinate_free_formula_matches_direct_signed_expansion": true,
+  "equation_digest_sha256": "a8b71ad519b155141bc0703bb2cf7a4b941e3353bdc09e0882ef77845be6deaa",
+  "minimal_u4_equation_is_minus_hochschild_delta3": true,
+  "quadratic_translation_is_hochschild_delta2": true,
+  "rank_one_forces_A_B_C_zero": true,
+  "rank_one_nonzero_lambda_normalizes_to_one": true,
+  "right_character_is_minus_R_outside_characteristic_two": true,
+  "status": "PASS",
+  "universal_parameters": 22
+}

@@ -1,0 +1,126 @@
+{
+  "action_convention": {
+    "all_characteristics_twisted_tensor_group": "GL2 acts on Gamma^3 by M.star_Gamma.T=det(M)^(-1)*M^(tensor 3)T",
+    "binary_cubic_identification": "only if char != 3, Gamma^3 -> Sym^3 identifies star_Gamma with M.star.f=det(M)^(-1)*Sym^3(M)f",
+    "characteristic_3_boundary": "Gamma^3 -> Sym^3 is not an isomorphism; no ordinary-binary-cubic quotient identification is asserted",
+    "kernel": "{(t I_2,t^(-3)):t nonzero}",
+    "quotient_homomorphism": "Phi(g,s)=s*det(g)*g",
+    "tensor_group": "G=GL2 x Gm acts by (g,s).T=s*g^(tensor 3)T"
+  },
+  "characteristic_3_divided_power": {
+    "prime_field": {
+      "covered_tensors": 81,
+      "field": "F_3",
+      "formula_checks": 3888,
+      "orbit_sizes": {
+        "Q_nonzero_B0_C0": 8,
+        "Q_nonzero_B1_C0": 16,
+        "Q_nonzero_C_nonsquare": 24,
+        "Q_nonzero_C_square": 24,
+        "Q_zero_nonzero_kernel": 8,
+        "zero": 1
+      },
+      "representation": "Gamma^3, not ordinary binary cubics",
+      "slice_checks": 108,
+      "total_orbits": 6
+    },
+    "quadratic_extension": {
+      "covered_tensors": 6561,
+      "field": "F_9=F_3[u]/(u^2+1)",
+      "field_encoding": "a+3b represents a+b*u",
+      "nonsquare_representative": 4,
+      "orbit_sizes": {
+        "Q_nonzero_B0_C0": 80,
+        "Q_nonzero_B1_C0": 640,
+        "Q_nonzero_C_nonsquare": 2880,
+        "Q_nonzero_C_square": 2880,
+        "Q_zero_nonzero_kernel": 80,
+        "zero": 1
+      },
+      "slice_checks": 46656,
+      "total_orbits": 6
+    }
+  },
+  "finite_field_delone_faddeev": {
+    "2": {
+      "covered_tensors": 16,
+      "field": "F_2",
+      "orbit_sizes": {
+        "double_plus_simple_k_times_dual_numbers": 6,
+        "irreducible_cubic_field": 2,
+        "linear_times_irreducible_quadratic": 3,
+        "three_rational_roots_k3": 1,
+        "triple_root_k_t_mod_t3": 3,
+        "zero_square_zero_algebra": 1
+      },
+      "total_orbits": 6,
+      "twisted_stabilizer_orders": {
+        "double_plus_simple_k_times_dual_numbers": 1,
+        "irreducible_cubic_field": 3,
+        "linear_times_irreducible_quadratic": 2,
+        "three_rational_roots_k3": 6,
+        "triple_root_k_t_mod_t3": 2,
+        "zero_square_zero_algebra": 6
+      }
+    },
+    "5": {
+      "covered_tensors": 625,
+      "field": "F_5",
+      "orbit_sizes": {
+        "double_plus_simple_k_times_dual_numbers": 120,
+        "irreducible_cubic_field": 160,
+        "linear_times_irreducible_quadratic": 240,
+        "three_rational_roots_k3": 80,
+        "triple_root_k_t_mod_t3": 24,
+        "zero_square_zero_algebra": 1
+      },
+      "total_orbits": 6,
+      "twisted_stabilizer_orders": {
+        "double_plus_simple_k_times_dual_numbers": 4,
+        "irreducible_cubic_field": 3,
+        "linear_times_irreducible_quadratic": 2,
+        "three_rational_roots_k3": 6,
+        "triple_root_k_t_mod_t3": 20,
+        "zero_square_zero_algebra": 480
+      }
+    },
+    "7": {
+      "covered_tensors": 2401,
+      "field": "F_7",
+      "orbit_sizes": {
+        "double_plus_simple_k_times_dual_numbers": 336,
+        "irreducible_cubic_field": 672,
+        "linear_times_irreducible_quadratic": 1008,
+        "three_rational_roots_k3": 336,
+        "triple_root_k_t_mod_t3": 48,
+        "zero_square_zero_algebra": 1
+      },
+      "total_orbits": 6,
+      "twisted_stabilizer_orders": {
+        "double_plus_simple_k_times_dual_numbers": 6,
+        "irreducible_cubic_field": 3,
+        "linear_times_irreducible_quadratic": 2,
+        "three_rational_roots_k3": 6,
+        "triple_root_k_t_mod_t3": 42,
+        "zero_square_zero_algebra": 2016
+      }
+    }
+  },
+  "phi_binary_cubic_identity_checks_char_not_3": {
+    "2": 96,
+    "5": 163840,
+    "7": 245760
+  },
+  "phi_tensor_identity_checks_all_characteristics": {
+    "2": 96,
+    "3": 7776,
+    "5": 40960
+  },
+  "proof_boundary": [
+    "Finite-field enumeration is a regression check, not the proof over a general field.",
+    "The Phi pullback is checked on Gamma^3 in characteristic 3; the binary-cubic identification is deliberately not used there.",
+    "The characteristic-3 perfect-field normal forms use Frobenius surjectivity.",
+    "No claim is made here for a uniform explicit orbit table over imperfect characteristic-3 fields."
+  ],
+  "schema": "CodexAIGC.binary-cubic-boundary.certificate.v1"
+}

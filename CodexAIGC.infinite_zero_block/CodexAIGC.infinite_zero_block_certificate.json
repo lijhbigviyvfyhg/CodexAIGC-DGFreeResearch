@@ -1,0 +1,203 @@
+{
+  "action": "(g,s).T = s*g^(tensor 3)T",
+  "all_characteristic_rank_two_checks": {
+    "11": {
+      "converse_checks": 400,
+      "covariance_checks": 400,
+      "invariant_checks": 400,
+      "slice_checks": 400,
+      "trials": 400
+    },
+    "2": {
+      "converse_checks": 400,
+      "covariance_checks": 400,
+      "invariant_checks": 400,
+      "slice_checks": 400,
+      "trials": 400
+    },
+    "3": {
+      "converse_checks": 400,
+      "covariance_checks": 400,
+      "invariant_checks": 400,
+      "slice_checks": 400,
+      "trials": 400
+    },
+    "5": {
+      "converse_checks": 400,
+      "covariance_checks": 400,
+      "invariant_checks": 400,
+      "slice_checks": 400,
+      "trials": 400
+    },
+    "7": {
+      "converse_checks": 400,
+      "covariance_checks": 400,
+      "invariant_checks": 400,
+      "slice_checks": 400,
+      "trials": 400
+    }
+  },
+  "boundary": {
+    "rank_0_char_not_3": "binary cubic forms modulo GL2 and overall scale",
+    "rank_1_degenerate_or_char_3": "E*K=0 and the characteristic-three rank-zero/rank-one layers remain to be stratified",
+    "rank_1_generic_char_not_3": "on each row-line chart, E*K != 0 has unique cubic normal form (1,I,0,J), with J != 0"
+  },
+  "char_not_3_splitting_checks": {
+    "11": {
+      "converse_checks": 400,
+      "covariance_checks": 400,
+      "normalization_checks": 360,
+      "reconstruction_checks": 400,
+      "trials": 400
+    },
+    "2": {
+      "converse_checks": 400,
+      "covariance_checks": 400,
+      "normalization_checks": 148,
+      "reconstruction_checks": 400,
+      "trials": 400
+    },
+    "5": {
+      "converse_checks": 400,
+      "covariance_checks": 400,
+      "normalization_checks": 314,
+      "reconstruction_checks": 400,
+      "trials": 400
+    },
+    "7": {
+      "converse_checks": 400,
+      "covariance_checks": 400,
+      "normalization_checks": 340,
+      "reconstruction_checks": 400,
+      "trials": 400
+    }
+  },
+  "claim": "the rank-two diagonal binary 3-tensor quotient is A4 in every characteristic; symmetric-cubic and generic rank-one coordinates are added in characteristic not 3",
+  "complete_rank_two_enumerations": {
+    "2": {
+      "all_tensors": 256,
+      "dense_open_orbits": 16,
+      "dense_open_tensors": 96,
+      "effective_gl2_order": 6,
+      "orbit_size": 6,
+      "slice_points": 16,
+      "status": "PASS"
+    },
+    "3": {
+      "all_tensors": 6561,
+      "dense_open_orbits": 81,
+      "dense_open_tensors": 3888,
+      "effective_gl2_order": 48,
+      "orbit_size": 48,
+      "slice_points": 81,
+      "status": "PASS"
+    }
+  },
+  "dense_open": "det W_T != 0",
+  "exact_linear_algebra": {
+    "basis_roundtrips": 8,
+    "integral_coordinate_determinant": 9,
+    "integral_coordinate_order": [
+      "f000",
+      "3f001",
+      "a0",
+      "b0",
+      "3f011",
+      "a1",
+      "b1",
+      "f111"
+    ],
+    "invertible_characteristics": "char(k) != 3"
+  },
+  "f2_complete_enumeration": {
+    "all_tensors": 256,
+    "all_zero_block_orbits": 52,
+    "dense_open_orbits": 16,
+    "dense_open_tensors": 96,
+    "fiber_sizes": {
+      "6": 16
+    },
+    "gl2_order": 6,
+    "normal_forms": [
+      "0000",
+      "0001",
+      "0010",
+      "0011",
+      "0100",
+      "0101",
+      "0110",
+      "0111",
+      "1000",
+      "1001",
+      "1010",
+      "1011",
+      "1100",
+      "1101",
+      "1110",
+      "1111"
+    ],
+    "orbit_action_checks": 96,
+    "rank_strata": {
+      "0": {
+        "orbit_size_histogram": {
+          "1": 2,
+          "2": 1,
+          "3": 2,
+          "6": 1
+        },
+        "orbits": 6,
+        "tensors": 16
+      },
+      "1": {
+        "orbit_size_histogram": {
+          "3": 12,
+          "6": 18
+        },
+        "orbits": 30,
+        "tensors": 144
+      },
+      "2": {
+        "orbit_size_histogram": {
+          "6": 16
+        },
+        "orbits": 16,
+        "tensors": 96
+      }
+    }
+  },
+  "quotient": "Omega/(GL2 x G_m) is the affine four-space W^{-1}(I), in every characteristic, on k-points and as a geometric quotient",
+  "rank_one_generic_checks": {
+    "11": {
+      "action_formula_checks": 400,
+      "chart_transition_checks": 400,
+      "generic_trials": 400,
+      "invariant_checks": 400,
+      "normal_form_checks": 400
+    },
+    "2": {
+      "action_formula_checks": 400,
+      "chart_transition_checks": 400,
+      "generic_trials": 400,
+      "invariant_checks": 400,
+      "normal_form_checks": 400
+    },
+    "5": {
+      "action_formula_checks": 400,
+      "chart_transition_checks": 400,
+      "generic_trials": 400,
+      "invariant_checks": 400,
+      "normal_form_checks": 400
+    },
+    "7": {
+      "action_formula_checks": 400,
+      "chart_transition_checks": 400,
+      "generic_trials": 400,
+      "invariant_checks": 400,
+      "normal_form_checks": 400
+    }
+  },
+  "schema_version": "1.0.0",
+  "status": "PASS",
+  "symmetric_complete_invariant_char_not_3": "F_T=det(W_T)*Sym^3(W_T^{-1})f_T",
+  "universal_complete_invariant": "N_T=det(W_T)*(W_T^{-1})^(tensor 3)T, the unique representative with W=I"
+}

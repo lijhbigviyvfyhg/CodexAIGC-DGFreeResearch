@@ -1,0 +1,1756 @@
+{
+  "schema_version": "1.0.0",
+  "object": {
+    "field": "F_q, q any prime power",
+    "space": "U^tensor3 with dim(U)=2",
+    "group": "GL(U) x F_q^times",
+    "action": "(g,c).tau = c * g^tensor3(tau); replacing c by c^-1 gives the same orbit relation",
+    "zero_tensor_included": true,
+    "DG_zero_block": "dx=dy=0, dz=tau; z-translations act trivially, so strict DG classes equal these tensor orbits"
+  },
+  "theorem": {
+    "PORC_modulus": 6,
+    "q_mod_6_2_or_4__characteristic_2": "q^4+q^3+4q^2+3q+6",
+    "q_mod_6_3__characteristic_3": "q^4+q^3+4q^2+4q+6",
+    "q_mod_6_1_or_5__characteristic_not_2_or_3": "q^4+q^3+4q^2+4q+7",
+    "counts_zero": true,
+    "nonzero_projective_count": "the displayed polynomial minus 1"
+  },
+  "burnside_class_sum_formula": {
+    "denominator": "|GL2(F_q)|*(q-1)=q*(q-1)^3*(q+1)",
+    "scalar": "(q-1)*(q^8+q-2)",
+    "jordan": "(q-1)*(q^2-1)*(q^kappa+q-2), kappa=4 in char 2 and 3 otherwise",
+    "split": "q*(q+1)*(q-1)/2 * [n2*F2+n3*F3+(q-2-n2-n3)*Fg]",
+    "split_parameters": {
+      "n2": "1 if 2|(q-1), else 0",
+      "n3": "2 if 3|(q-1), else 0",
+      "F2": "2q^4+q-3",
+      "F3": "2q^3+q^2+q-4",
+      "Fg": "2q^3+3q-5"
+    },
+    "irreducible": "q*(q-1)*[C3*(q^2+q-2)+(q*(q-1)/2-C3)*(q-1)]",
+    "irreducible_parameter": "C3=q-1 if 3|(q+1), else 0"
+  },
+  "symbolic_simplification_certificate": {
+    "method": "degree <= 9 polynomial identity checked at 10 distinct rational-integer points",
+    "branches": [
+      {
+        "branch": "char2_q_mod3_1",
+        "degree_bound": 9,
+        "distinct_exact_evaluation_points": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "identity_verified": true
+      },
+      {
+        "branch": "char2_q_mod3_2",
+        "degree_bound": 9,
+        "distinct_exact_evaluation_points": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "identity_verified": true
+      },
+      {
+        "branch": "odd_q_mod3_0",
+        "degree_bound": 9,
+        "distinct_exact_evaluation_points": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "identity_verified": true
+      },
+      {
+        "branch": "odd_q_mod3_1",
+        "degree_bound": 9,
+        "distinct_exact_evaluation_points": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "identity_verified": true
+      },
+      {
+        "branch": "odd_q_mod3_2",
+        "degree_bound": 9,
+        "distinct_exact_evaluation_points": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "identity_verified": true
+      }
+    ]
+  },
+  "values": [
+    {
+      "q": 2,
+      "characteristic": 2,
+      "q_mod_6": 2,
+      "formula_branch": "char_2__q4+q3+4q2+3q+6",
+      "GL2_order": 6,
+      "acting_group_order": 6,
+      "GL2_conjugacy_class_count": 3,
+      "Burnside_fixed_point_sum": 312,
+      "orbit_count_including_zero": 52,
+      "nonzero_projective_orbit_count": 51,
+      "fixed_kernel_nullity_histogram": {
+        "2": 2,
+        "4": 3,
+        "8": 1
+      },
+      "contribution_fixed_point_sums": {
+        "scalar": 256,
+        "jordan": 48,
+        "split_semisimple": 0,
+        "irreducible_semisimple": 8
+      },
+      "conjugacy_type_data": {
+        "scalar": {
+          "class_count": 1,
+          "class_size": 1,
+          "lambda_sum_per_element": 256
+        },
+        "jordan": {
+          "class_count": 1,
+          "class_size": 3,
+          "tensor_cube_fixed_dimension": 4,
+          "lambda_sum_per_element": 16
+        },
+        "split_semisimple": {
+          "class_size": 6,
+          "ratio_order_2": {
+            "ratio_count": 0,
+            "class_count": 0,
+            "element_count": 0,
+            "lambda_sum_per_element": 31
+          },
+          "ratio_order_3": {
+            "ratio_count": 0,
+            "class_count": 0,
+            "element_count": 0,
+            "lambda_sum_per_element": 18
+          },
+          "ratio_order_greater_than_3": {
+            "ratio_count": 0,
+            "class_count": 0,
+            "element_count": 0,
+            "lambda_sum_per_element": 17
+          }
+        },
+        "irreducible_semisimple": {
+          "class_size": 2,
+          "total_class_count": 1,
+          "order_3_ratio_class_count": 1,
+          "generic_class_count": 0,
+          "special_lambda_sum_per_element": 4,
+          "generic_lambda_sum_per_element": 1
+        }
+      }
+    },
+    {
+      "q": 3,
+      "characteristic": 3,
+      "q_mod_6": 3,
+      "formula_branch": "char_3__q4+q3+4q2+4q+6",
+      "GL2_order": 48,
+      "acting_group_order": 96,
+      "GL2_conjugacy_class_count": 8,
+      "Burnside_fixed_point_sum": 15552,
+      "orbit_count_including_zero": 162,
+      "nonzero_projective_orbit_count": 161,
+      "fixed_kernel_nullity_histogram": {
+        "0": 54,
+        "3": 16,
+        "4": 24,
+        "8": 2
+      },
+      "contribution_fixed_point_sums": {
+        "scalar": 13124,
+        "jordan": 448,
+        "split_semisimple": 1944,
+        "irreducible_semisimple": 36
+      },
+      "conjugacy_type_data": {
+        "scalar": {
+          "class_count": 2,
+          "class_size": 1,
+          "lambda_sum_per_element": 6562
+        },
+        "jordan": {
+          "class_count": 2,
+          "class_size": 8,
+          "tensor_cube_fixed_dimension": 3,
+          "lambda_sum_per_element": 28
+        },
+        "split_semisimple": {
+          "class_size": 12,
+          "ratio_order_2": {
+            "ratio_count": 1,
+            "class_count": 1,
+            "element_count": 12,
+            "lambda_sum_per_element": 162
+          },
+          "ratio_order_3": {
+            "ratio_count": 0,
+            "class_count": 0,
+            "element_count": 0,
+            "lambda_sum_per_element": 62
+          },
+          "ratio_order_greater_than_3": {
+            "ratio_count": 0,
+            "class_count": 0,
+            "element_count": 0,
+            "lambda_sum_per_element": 58
+          }
+        },
+        "irreducible_semisimple": {
+          "class_size": 6,
+          "total_class_count": 3,
+          "order_3_ratio_class_count": 0,
+          "generic_class_count": 3,
+          "special_lambda_sum_per_element": 10,
+          "generic_lambda_sum_per_element": 2
+        }
+      }
+    },
+    {
+      "q": 4,
+      "characteristic": 2,
+      "q_mod_6": 4,
+      "formula_branch": "char_2__q4+q3+4q2+3q+6",
+      "GL2_order": 180,
+      "acting_group_order": 540,
+      "GL2_conjugacy_class_count": 15,
+      "Burnside_fixed_point_sum": 217080,
+      "orbit_count_including_zero": 402,
+      "nonzero_projective_orbit_count": 401,
+      "fixed_kernel_nullity_histogram": {
+        "0": 312,
+        "2": 60,
+        "3": 120,
+        "4": 45,
+        "8": 3
+      },
+      "contribution_fixed_point_sums": {
+        "scalar": 196614,
+        "jordan": 11610,
+        "split_semisimple": 8640,
+        "irreducible_semisimple": 216
+      },
+      "conjugacy_type_data": {
+        "scalar": {
+          "class_count": 3,
+          "class_size": 1,
+          "lambda_sum_per_element": 65538
+        },
+        "jordan": {
+          "class_count": 3,
+          "class_size": 15,
+          "tensor_cube_fixed_dimension": 4,
+          "lambda_sum_per_element": 258
+        },
+        "split_semisimple": {
+          "class_size": 20,
+          "ratio_order_2": {
+            "ratio_count": 0,
+            "class_count": 0,
+            "element_count": 0,
+            "lambda_sum_per_element": 513
+          },
+          "ratio_order_3": {
+            "ratio_count": 2,
+            "class_count": 3,
+            "element_count": 60,
+            "lambda_sum_per_element": 144
+          },
+          "ratio_order_greater_than_3": {
+            "ratio_count": 0,
+            "class_count": 0,
+            "element_count": 0,
+            "lambda_sum_per_element": 135
+          }
+        },
+        "irreducible_semisimple": {
+          "class_size": 12,
+          "total_class_count": 6,
+          "order_3_ratio_class_count": 0,
+          "generic_class_count": 6,
+          "special_lambda_sum_per_element": 18,
+          "generic_lambda_sum_per_element": 3
+        }
+      }
+    },
+    {
+      "q": 5,
+      "characteristic": 5,
+      "q_mod_6": 5,
+      "formula_branch": "char_not_2_or_3__q4+q3+4q2+4q+7",
+      "GL2_order": 480,
+      "acting_group_order": 1920,
+      "GL2_conjugacy_class_count": 24,
+      "Burnside_fixed_point_sum": 1683840,
+      "orbit_count_including_zero": 877,
+      "nonzero_projective_orbit_count": 876,
+      "fixed_kernel_nullity_histogram": {
+        "0": 1140,
+        "1": 240,
+        "2": 80,
+        "3": 336,
+        "4": 120,
+        "8": 4
+      },
+      "contribution_fixed_point_sums": {
+        "scalar": 1562512,
+        "jordan": 12288,
+        "split_semisimple": 106320,
+        "irreducible_semisimple": 2720
+      },
+      "conjugacy_type_data": {
+        "scalar": {
+          "class_count": 4,
+          "class_size": 1,
+          "lambda_sum_per_element": 390628
+        },
+        "jordan": {
+          "class_count": 4,
+          "class_size": 24,
+          "tensor_cube_fixed_dimension": 3,
+          "lambda_sum_per_element": 128
+        },
+        "split_semisimple": {
+          "class_size": 30,
+          "ratio_order_2": {
+            "ratio_count": 1,
+            "class_count": 2,
+            "element_count": 60,
+            "lambda_sum_per_element": 1252
+          },
+          "ratio_order_3": {
+            "ratio_count": 0,
+            "class_count": 0,
+            "element_count": 0,
+            "lambda_sum_per_element": 276
+          },
+          "ratio_order_greater_than_3": {
+            "ratio_count": 2,
+            "class_count": 4,
+            "element_count": 120,
+            "lambda_sum_per_element": 260
+          }
+        },
+        "irreducible_semisimple": {
+          "class_size": 20,
+          "total_class_count": 10,
+          "order_3_ratio_class_count": 4,
+          "generic_class_count": 6,
+          "special_lambda_sum_per_element": 28,
+          "generic_lambda_sum_per_element": 4
+        }
+      }
+    },
+    {
+      "q": 7,
+      "characteristic": 7,
+      "q_mod_6": 1,
+      "formula_branch": "char_not_2_or_3__q4+q3+4q2+4q+7",
+      "GL2_order": 2016,
+      "acting_group_order": 12096,
+      "GL2_conjugacy_class_count": 48,
+      "Burnside_fixed_point_sum": 35985600,
+      "orbit_count_including_zero": 2975,
+      "nonzero_projective_orbit_count": 2974,
+      "fixed_kernel_nullity_histogram": {
+        "0": 9114,
+        "1": 672,
+        "2": 336,
+        "3": 1632,
+        "4": 336,
+        "8": 6
+      },
+      "contribution_fixed_point_sums": {
+        "scalar": 34588836,
+        "jordan": 100224,
+        "split_semisimple": 1291248,
+        "irreducible_semisimple": 5292
+      },
+      "conjugacy_type_data": {
+        "scalar": {
+          "class_count": 6,
+          "class_size": 1,
+          "lambda_sum_per_element": 5764806
+        },
+        "jordan": {
+          "class_count": 6,
+          "class_size": 48,
+          "tensor_cube_fixed_dimension": 3,
+          "lambda_sum_per_element": 348
+        },
+        "split_semisimple": {
+          "class_size": 56,
+          "ratio_order_2": {
+            "ratio_count": 1,
+            "class_count": 3,
+            "element_count": 168,
+            "lambda_sum_per_element": 4806
+          },
+          "ratio_order_3": {
+            "ratio_count": 2,
+            "class_count": 6,
+            "element_count": 336,
+            "lambda_sum_per_element": 738
+          },
+          "ratio_order_greater_than_3": {
+            "ratio_count": 2,
+            "class_count": 6,
+            "element_count": 336,
+            "lambda_sum_per_element": 702
+          }
+        },
+        "irreducible_semisimple": {
+          "class_size": 42,
+          "total_class_count": 21,
+          "order_3_ratio_class_count": 0,
+          "generic_class_count": 21,
+          "special_lambda_sum_per_element": 54,
+          "generic_lambda_sum_per_element": 6
+        }
+      }
+    },
+    {
+      "q": 8,
+      "characteristic": 2,
+      "q_mod_6": 2,
+      "formula_branch": "char_2__q4+q3+4q2+3q+6",
+      "GL2_order": 3528,
+      "acting_group_order": 24696,
+      "GL2_conjugacy_class_count": 63,
+      "Burnside_fixed_point_sum": 120862224,
+      "orbit_count_including_zero": 4894,
+      "nonzero_projective_orbit_count": 4893,
+      "fixed_kernel_nullity_histogram": {
+        "0": 17808,
+        "1": 3024,
+        "2": 392,
+        "3": 3024,
+        "4": 441,
+        "8": 7
+      },
+      "contribution_fixed_point_sums": {
+        "scalar": 117440554,
+        "jordan": 1808982,
+        "split_semisimple": 1577016,
+        "irreducible_semisimple": 35672
+      },
+      "conjugacy_type_data": {
+        "scalar": {
+          "class_count": 7,
+          "class_size": 1,
+          "lambda_sum_per_element": 16777222
+        },
+        "jordan": {
+          "class_count": 7,
+          "class_size": 63,
+          "tensor_cube_fixed_dimension": 4,
+          "lambda_sum_per_element": 4102
+        },
+        "split_semisimple": {
+          "class_size": 72,
+          "ratio_order_2": {
+            "ratio_count": 0,
+            "class_count": 0,
+            "element_count": 0,
+            "lambda_sum_per_element": 8197
+          },
+          "ratio_order_3": {
+            "ratio_count": 0,
+            "class_count": 0,
+            "element_count": 0,
+            "lambda_sum_per_element": 1092
+          },
+          "ratio_order_greater_than_3": {
+            "ratio_count": 6,
+            "class_count": 21,
+            "element_count": 1512,
+            "lambda_sum_per_element": 1043
+          }
+        },
+        "irreducible_semisimple": {
+          "class_size": 56,
+          "total_class_count": 28,
+          "order_3_ratio_class_count": 7,
+          "generic_class_count": 21,
+          "special_lambda_sum_per_element": 70,
+          "generic_lambda_sum_per_element": 7
+        }
+      }
+    },
+    {
+      "q": 9,
+      "characteristic": 3,
+      "q_mod_6": 3,
+      "formula_branch": "char_3__q4+q3+4q2+4q+6",
+      "GL2_order": 5760,
+      "acting_group_order": 46080,
+      "GL2_conjugacy_class_count": 80,
+      "Burnside_fixed_point_sum": 352788480,
+      "orbit_count_including_zero": 7656,
+      "nonzero_projective_orbit_count": 7655,
+      "fixed_kernel_nullity_histogram": {
+        "0": 36072,
+        "1": 4320,
+        "3": 4960,
+        "4": 720,
+        "8": 8
+      },
+      "contribution_fixed_point_sums": {
+        "scalar": 344373824,
+        "jordan": 471040,
+        "split_semisimple": 7922880,
+        "irreducible_semisimple": 20736
+      },
+      "conjugacy_type_data": {
+        "scalar": {
+          "class_count": 8,
+          "class_size": 1,
+          "lambda_sum_per_element": 43046728
+        },
+        "jordan": {
+          "class_count": 8,
+          "class_size": 80,
+          "tensor_cube_fixed_dimension": 3,
+          "lambda_sum_per_element": 736
+        },
+        "split_semisimple": {
+          "class_size": 90,
+          "ratio_order_2": {
+            "ratio_count": 1,
+            "class_count": 4,
+            "element_count": 360,
+            "lambda_sum_per_element": 13128
+          },
+          "ratio_order_3": {
+            "ratio_count": 0,
+            "class_count": 0,
+            "element_count": 0,
+            "lambda_sum_per_element": 1544
+          },
+          "ratio_order_greater_than_3": {
+            "ratio_count": 6,
+            "class_count": 24,
+            "element_count": 2160,
+            "lambda_sum_per_element": 1480
+          }
+        },
+        "irreducible_semisimple": {
+          "class_size": 72,
+          "total_class_count": 36,
+          "order_3_ratio_class_count": 0,
+          "generic_class_count": 36,
+          "special_lambda_sum_per_element": 88,
+          "generic_lambda_sum_per_element": 8
+        }
+      }
+    },
+    {
+      "q": 11,
+      "characteristic": 11,
+      "q_mod_6": 5,
+      "formula_branch": "char_not_2_or_3__q4+q3+4q2+4q+7",
+      "GL2_order": 13200,
+      "acting_group_order": 132000,
+      "GL2_conjugacy_class_count": 120,
+      "Burnside_fixed_point_sum": 2178924000,
+      "orbit_count_including_zero": 16507,
+      "nonzero_projective_orbit_count": 16506,
+      "fixed_kernel_nullity_histogram": {
+        "0": 107250,
+        "1": 10560,
+        "2": 1100,
+        "3": 11760,
+        "4": 1320,
+        "8": 10
+      },
+      "contribution_fixed_point_sums": {
+        "scalar": 2143588900,
+        "jordan": 1608000,
+        "split_semisimple": 33534600,
+        "irreducible_semisimple": 192500
+      },
+      "conjugacy_type_data": {
+        "scalar": {
+          "class_count": 10,
+          "class_size": 1,
+          "lambda_sum_per_element": 214358890
+        },
+        "jordan": {
+          "class_count": 10,
+          "class_size": 120,
+          "tensor_cube_fixed_dimension": 3,
+          "lambda_sum_per_element": 1340
+        },
+        "split_semisimple": {
+          "class_size": 132,
+          "ratio_order_2": {
+            "ratio_count": 1,
+            "class_count": 5,
+            "element_count": 660,
+            "lambda_sum_per_element": 29290
+          },
+          "ratio_order_3": {
+            "ratio_count": 0,
+            "class_count": 0,
+            "element_count": 0,
+            "lambda_sum_per_element": 2790
+          },
+          "ratio_order_greater_than_3": {
+            "ratio_count": 8,
+            "class_count": 40,
+            "element_count": 5280,
+            "lambda_sum_per_element": 2690
+          }
+        },
+        "irreducible_semisimple": {
+          "class_size": 110,
+          "total_class_count": 55,
+          "order_3_ratio_class_count": 10,
+          "generic_class_count": 45,
+          "special_lambda_sum_per_element": 130,
+          "generic_lambda_sum_per_element": 10
+        }
+      }
+    },
+    {
+      "q": 13,
+      "characteristic": 13,
+      "q_mod_6": 1,
+      "formula_branch": "char_not_2_or_3__q4+q3+4q2+4q+7",
+      "GL2_order": 26208,
+      "acting_group_order": 314496,
+      "GL2_conjugacy_class_count": 168,
+      "Burnside_fixed_point_sum": 9904422528,
+      "orbit_count_including_zero": 31493,
+      "nonzero_projective_orbit_count": 31492,
+      "fixed_kernel_nullity_histogram": {
+        "0": 268788,
+        "1": 17472,
+        "2": 2184,
+        "3": 23856,
+        "4": 2184,
+        "8": 12
+      },
+      "contribution_fixed_point_sums": {
+        "scalar": 9788768784,
+        "jordan": 4451328,
+        "split_semisimple": 111056400,
+        "irreducible_semisimple": 146016
+      },
+      "conjugacy_type_data": {
+        "scalar": {
+          "class_count": 12,
+          "class_size": 1,
+          "lambda_sum_per_element": 815730732
+        },
+        "jordan": {
+          "class_count": 12,
+          "class_size": 168,
+          "tensor_cube_fixed_dimension": 3,
+          "lambda_sum_per_element": 2208
+        },
+        "split_semisimple": {
+          "class_size": 182,
+          "ratio_order_2": {
+            "ratio_count": 1,
+            "class_count": 6,
+            "element_count": 1092,
+            "lambda_sum_per_element": 57132
+          },
+          "ratio_order_3": {
+            "ratio_count": 2,
+            "class_count": 12,
+            "element_count": 2184,
+            "lambda_sum_per_element": 4572
+          },
+          "ratio_order_greater_than_3": {
+            "ratio_count": 8,
+            "class_count": 48,
+            "element_count": 8736,
+            "lambda_sum_per_element": 4428
+          }
+        },
+        "irreducible_semisimple": {
+          "class_size": 156,
+          "total_class_count": 78,
+          "order_3_ratio_class_count": 0,
+          "generic_class_count": 78,
+          "special_lambda_sum_per_element": 180,
+          "generic_lambda_sum_per_element": 12
+        }
+      }
+    }
+  ],
+  "requested_values": {
+    "q2": 52,
+    "q3": 162,
+    "q5": 877,
+    "q7": 2975,
+    "q11": 16507,
+    "q13": 31493
+  },
+  "full_classification": {
+    "theorem": {
+      "nonzero_algebra_blocks_over_every_finite_field": 7,
+      "nonzero_block_contributions": [
+        5,
+        2,
+        4,
+        4,
+        5,
+        5,
+        1
+      ],
+      "nonzero_block_total": 26,
+      "nonminimal_classes_over_every_field": 2,
+      "minimal_classes": "N(q)+26",
+      "all_strict_DG_classes": "N(q)+28",
+      "char_2_all_classes": "q^4+q^3+4q^2+3q+34",
+      "char_3_all_classes": "q^4+q^3+4q^2+4q+34",
+      "char_not_2_or_3_all_classes": "q^4+q^3+4q^2+4q+35"
+    },
+    "two_dimensional_algebra_classification_scope": "over every finite field: zero plus four nonunital/non-two-sided-unital forms and three unital quadratic forms (dual, split etale, quadratic field)",
+    "universal_nonzero_blocks": [
+      {
+        "block": "B1_idempotent_plus_annihilator",
+        "multiplication": "e^2=e; ef=fe=f^2=0",
+        "characters": [
+          "0",
+          "epsilon(e)=1, epsilon(f)=0"
+        ],
+        "Aut_order_over_Fq": "q-1",
+        "ordered_character_pair_orbits": 4,
+        "nonzero_HH3_pair_orbits": [
+          "(0,0), dimension 1"
+        ],
+        "minimal_DG_contribution": 5
+      },
+      {
+        "block": "B2_nilpotent_square",
+        "multiplication": "f^2=e; all other products zero",
+        "characters": [
+          "0"
+        ],
+        "Aut_order_over_Fq": "q(q-1)",
+        "ordered_character_pair_orbits": 1,
+        "nonzero_HH3_pair_orbits": [
+          "(0,0), dimension 1"
+        ],
+        "minimal_DG_contribution": 2
+      },
+      {
+        "block": "B3_left_unital",
+        "multiplication": "e^2=e, ef=f; fe=f^2=0",
+        "characters": [
+          "0",
+          "epsilon"
+        ],
+        "Aut_order_over_Fq": "q(q-1)",
+        "ordered_character_pair_orbits": 4,
+        "nonzero_HH3_pair_orbits": [],
+        "minimal_DG_contribution": 4
+      },
+      {
+        "block": "B4_right_unital",
+        "multiplication": "e^2=e, fe=f; ef=f^2=0",
+        "characters": [
+          "0",
+          "epsilon"
+        ],
+        "Aut_order_over_Fq": "q(q-1)",
+        "ordered_character_pair_orbits": 4,
+        "nonzero_HH3_pair_orbits": [],
+        "minimal_DG_contribution": 4
+      },
+      {
+        "block": "B5_dual_numbers",
+        "multiplication": "e=1, f^2=0",
+        "characters": [
+          "0",
+          "epsilon"
+        ],
+        "Aut_order_over_Fq": "q-1",
+        "ordered_character_pair_orbits": 4,
+        "nonzero_HH3_pair_orbits": [
+          "(epsilon,epsilon), dimension 1"
+        ],
+        "minimal_DG_contribution": 5
+      },
+      {
+        "block": "B6_split_etale",
+        "multiplication": "F_q x F_q",
+        "characters": [
+          "0",
+          "pi_1",
+          "pi_2"
+        ],
+        "Aut_order_over_Fq": "2",
+        "ordered_character_pair_orbits": 5,
+        "nonzero_HH3_pair_orbits": [],
+        "minimal_DG_contribution": 5
+      },
+      {
+        "block": "B7_quadratic_field",
+        "multiplication": "F_(q^2) as a two-dimensional F_q-algebra",
+        "characters": [
+          "0"
+        ],
+        "Aut_order_over_Fq": "2",
+        "ordered_character_pair_orbits": 1,
+        "nonzero_HH3_pair_orbits": [],
+        "minimal_DG_contribution": 1
+      }
+    ],
+    "universal_bar_Smith_certificate": [
+      {
+        "block": "B1",
+        "left_character": [
+          0,
+          0
+        ],
+        "right_character": [
+          0,
+          0
+        ],
+        "rank_delta2": 2,
+        "rank_delta3": 5,
+        "HH3_dimension_every_field": 1,
+        "all_nonzero_Smith_factors_are_1": true
+      },
+      {
+        "block": "B1",
+        "left_character": [
+          0,
+          0
+        ],
+        "right_character": [
+          1,
+          0
+        ],
+        "rank_delta2": 3,
+        "rank_delta3": 5,
+        "HH3_dimension_every_field": 0,
+        "all_nonzero_Smith_factors_are_1": true
+      },
+      {
+        "block": "B1",
+        "left_character": [
+          1,
+          0
+        ],
+        "right_character": [
+          0,
+          0
+        ],
+        "rank_delta2": 3,
+        "rank_delta3": 5,
+        "HH3_dimension_every_field": 0,
+        "all_nonzero_Smith_factors_are_1": true
+      },
+      {
+        "block": "B1",
+        "left_character": [
+          1,
+          0
+        ],
+        "right_character": [
+          1,
+          0
+        ],
+        "rank_delta2": 2,
+        "rank_delta3": 6,
+        "HH3_dimension_every_field": 0,
+        "all_nonzero_Smith_factors_are_1": true
+      },
+      {
+        "block": "B2",
+        "left_character": [
+          0,
+          0
+        ],
+        "right_character": [
+          0,
+          0
+        ],
+        "rank_delta2": 2,
+        "rank_delta3": 5,
+        "HH3_dimension_every_field": 1,
+        "all_nonzero_Smith_factors_are_1": true
+      },
+      {
+        "block": "B3",
+        "left_character": [
+          0,
+          0
+        ],
+        "right_character": [
+          0,
+          0
+        ],
+        "rank_delta2": 2,
+        "rank_delta3": 6,
+        "HH3_dimension_every_field": 0,
+        "all_nonzero_Smith_factors_are_1": true
+      },
+      {
+        "block": "B3",
+        "left_character": [
+          0,
+          0
+        ],
+        "right_character": [
+          1,
+          0
+        ],
+        "rank_delta2": 3,
+        "rank_delta3": 5,
+        "HH3_dimension_every_field": 0,
+        "all_nonzero_Smith_factors_are_1": true
+      },
+      {
+        "block": "B3",
+        "left_character": [
+          1,
+          0
+        ],
+        "right_character": [
+          0,
+          0
+        ],
+        "rank_delta2": 4,
+        "rank_delta3": 4,
+        "HH3_dimension_every_field": 0,
+        "all_nonzero_Smith_factors_are_1": true
+      },
+      {
+        "block": "B3",
+        "left_character": [
+          1,
+          0
+        ],
+        "right_character": [
+          1,
+          0
+        ],
+        "rank_delta2": 2,
+        "rank_delta3": 6,
+        "HH3_dimension_every_field": 0,
+        "all_nonzero_Smith_factors_are_1": true
+      },
+      {
+        "block": "B4",
+        "left_character": [
+          0,
+          0
+        ],
+        "right_character": [
+          0,
+          0
+        ],
+        "rank_delta2": 2,
+        "rank_delta3": 6,
+        "HH3_dimension_every_field": 0,
+        "all_nonzero_Smith_factors_are_1": true
+      },
+      {
+        "block": "B4",
+        "left_character": [
+          0,
+          0
+        ],
+        "right_character": [
+          1,
+          0
+        ],
+        "rank_delta2": 4,
+        "rank_delta3": 4,
+        "HH3_dimension_every_field": 0,
+        "all_nonzero_Smith_factors_are_1": true
+      },
+      {
+        "block": "B4",
+        "left_character": [
+          1,
+          0
+        ],
+        "right_character": [
+          0,
+          0
+        ],
+        "rank_delta2": 3,
+        "rank_delta3": 5,
+        "HH3_dimension_every_field": 0,
+        "all_nonzero_Smith_factors_are_1": true
+      },
+      {
+        "block": "B4",
+        "left_character": [
+          1,
+          0
+        ],
+        "right_character": [
+          1,
+          0
+        ],
+        "rank_delta2": 2,
+        "rank_delta3": 6,
+        "HH3_dimension_every_field": 0,
+        "all_nonzero_Smith_factors_are_1": true
+      },
+      {
+        "block": "B5",
+        "left_character": [
+          0,
+          0
+        ],
+        "right_character": [
+          0,
+          0
+        ],
+        "rank_delta2": 2,
+        "rank_delta3": 6,
+        "HH3_dimension_every_field": 0,
+        "all_nonzero_Smith_factors_are_1": true
+      },
+      {
+        "block": "B5",
+        "left_character": [
+          0,
+          0
+        ],
+        "right_character": [
+          1,
+          0
+        ],
+        "rank_delta2": 3,
+        "rank_delta3": 5,
+        "HH3_dimension_every_field": 0,
+        "all_nonzero_Smith_factors_are_1": true
+      },
+      {
+        "block": "B5",
+        "left_character": [
+          1,
+          0
+        ],
+        "right_character": [
+          0,
+          0
+        ],
+        "rank_delta2": 3,
+        "rank_delta3": 5,
+        "HH3_dimension_every_field": 0,
+        "all_nonzero_Smith_factors_are_1": true
+      },
+      {
+        "block": "B5",
+        "left_character": [
+          1,
+          0
+        ],
+        "right_character": [
+          1,
+          0
+        ],
+        "rank_delta2": 2,
+        "rank_delta3": 5,
+        "HH3_dimension_every_field": 1,
+        "all_nonzero_Smith_factors_are_1": true
+      }
+    ],
+    "finite_field_audits": [
+      {
+        "q": 4,
+        "field_model": {
+          "p": 2,
+          "degree": 2,
+          "modulus_low_to_high": [
+            1,
+            1,
+            1
+          ]
+        },
+        "blocks": [
+          {
+            "block": "B1_idempotent_plus_annihilator",
+            "character_count": 2,
+            "Aut_order": 3,
+            "ordered_character_pair_orbit_count": 4,
+            "HH3_dimensions_by_pair_orbit": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "minimal_DG_contribution": 5
+          },
+          {
+            "block": "B2_nilpotent_square",
+            "character_count": 1,
+            "Aut_order": 12,
+            "ordered_character_pair_orbit_count": 1,
+            "HH3_dimensions_by_pair_orbit": [
+              1
+            ],
+            "minimal_DG_contribution": 2
+          },
+          {
+            "block": "B3_left_unital",
+            "character_count": 2,
+            "Aut_order": 12,
+            "ordered_character_pair_orbit_count": 4,
+            "HH3_dimensions_by_pair_orbit": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "minimal_DG_contribution": 4
+          },
+          {
+            "block": "B4_right_unital",
+            "character_count": 2,
+            "Aut_order": 12,
+            "ordered_character_pair_orbit_count": 4,
+            "HH3_dimensions_by_pair_orbit": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "minimal_DG_contribution": 4
+          },
+          {
+            "block": "B5_dual_numbers",
+            "character_count": 2,
+            "Aut_order": 3,
+            "ordered_character_pair_orbit_count": 4,
+            "HH3_dimensions_by_pair_orbit": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "minimal_DG_contribution": 5
+          },
+          {
+            "block": "B6_split_etale",
+            "character_count": 3,
+            "Aut_order": 2,
+            "ordered_character_pair_orbit_count": 5,
+            "HH3_dimensions_by_pair_orbit": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "minimal_DG_contribution": 5
+          },
+          {
+            "block": "B7_quadratic_field",
+            "character_count": 1,
+            "Aut_order": 2,
+            "ordered_character_pair_orbit_count": 1,
+            "HH3_dimensions_by_pair_orbit": [
+              0
+            ],
+            "minimal_DG_contribution": 1
+          }
+        ],
+        "nonzero_block_contributions": [
+          5,
+          2,
+          4,
+          4,
+          5,
+          5,
+          1
+        ],
+        "nonzero_block_total": 26
+      },
+      {
+        "q": 8,
+        "field_model": {
+          "p": 2,
+          "degree": 3,
+          "modulus_low_to_high": [
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        "blocks": [
+          {
+            "block": "B1_idempotent_plus_annihilator",
+            "character_count": 2,
+            "Aut_order": 7,
+            "ordered_character_pair_orbit_count": 4,
+            "HH3_dimensions_by_pair_orbit": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "minimal_DG_contribution": 5
+          },
+          {
+            "block": "B2_nilpotent_square",
+            "character_count": 1,
+            "Aut_order": 56,
+            "ordered_character_pair_orbit_count": 1,
+            "HH3_dimensions_by_pair_orbit": [
+              1
+            ],
+            "minimal_DG_contribution": 2
+          },
+          {
+            "block": "B3_left_unital",
+            "character_count": 2,
+            "Aut_order": 56,
+            "ordered_character_pair_orbit_count": 4,
+            "HH3_dimensions_by_pair_orbit": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "minimal_DG_contribution": 4
+          },
+          {
+            "block": "B4_right_unital",
+            "character_count": 2,
+            "Aut_order": 56,
+            "ordered_character_pair_orbit_count": 4,
+            "HH3_dimensions_by_pair_orbit": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "minimal_DG_contribution": 4
+          },
+          {
+            "block": "B5_dual_numbers",
+            "character_count": 2,
+            "Aut_order": 7,
+            "ordered_character_pair_orbit_count": 4,
+            "HH3_dimensions_by_pair_orbit": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "minimal_DG_contribution": 5
+          },
+          {
+            "block": "B6_split_etale",
+            "character_count": 3,
+            "Aut_order": 2,
+            "ordered_character_pair_orbit_count": 5,
+            "HH3_dimensions_by_pair_orbit": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "minimal_DG_contribution": 5
+          },
+          {
+            "block": "B7_quadratic_field",
+            "character_count": 1,
+            "Aut_order": 2,
+            "ordered_character_pair_orbit_count": 1,
+            "HH3_dimensions_by_pair_orbit": [
+              0
+            ],
+            "minimal_DG_contribution": 1
+          }
+        ],
+        "nonzero_block_contributions": [
+          5,
+          2,
+          4,
+          4,
+          5,
+          5,
+          1
+        ],
+        "nonzero_block_total": 26
+      },
+      {
+        "q": 9,
+        "field_model": {
+          "p": 3,
+          "degree": 2,
+          "modulus_low_to_high": [
+            1,
+            0,
+            1
+          ]
+        },
+        "blocks": [
+          {
+            "block": "B1_idempotent_plus_annihilator",
+            "character_count": 2,
+            "Aut_order": 8,
+            "ordered_character_pair_orbit_count": 4,
+            "HH3_dimensions_by_pair_orbit": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "minimal_DG_contribution": 5
+          },
+          {
+            "block": "B2_nilpotent_square",
+            "character_count": 1,
+            "Aut_order": 72,
+            "ordered_character_pair_orbit_count": 1,
+            "HH3_dimensions_by_pair_orbit": [
+              1
+            ],
+            "minimal_DG_contribution": 2
+          },
+          {
+            "block": "B3_left_unital",
+            "character_count": 2,
+            "Aut_order": 72,
+            "ordered_character_pair_orbit_count": 4,
+            "HH3_dimensions_by_pair_orbit": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "minimal_DG_contribution": 4
+          },
+          {
+            "block": "B4_right_unital",
+            "character_count": 2,
+            "Aut_order": 72,
+            "ordered_character_pair_orbit_count": 4,
+            "HH3_dimensions_by_pair_orbit": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "minimal_DG_contribution": 4
+          },
+          {
+            "block": "B5_dual_numbers",
+            "character_count": 2,
+            "Aut_order": 8,
+            "ordered_character_pair_orbit_count": 4,
+            "HH3_dimensions_by_pair_orbit": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "minimal_DG_contribution": 5
+          },
+          {
+            "block": "B6_split_etale",
+            "character_count": 3,
+            "Aut_order": 2,
+            "ordered_character_pair_orbit_count": 5,
+            "HH3_dimensions_by_pair_orbit": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "minimal_DG_contribution": 5
+          },
+          {
+            "block": "B7_quadratic_field",
+            "character_count": 1,
+            "Aut_order": 2,
+            "ordered_character_pair_orbit_count": 1,
+            "HH3_dimensions_by_pair_orbit": [
+              0
+            ],
+            "minimal_DG_contribution": 1
+          }
+        ],
+        "nonzero_block_contributions": [
+          5,
+          2,
+          4,
+          4,
+          5,
+          5,
+          1
+        ],
+        "nonzero_block_total": 26
+      },
+      {
+        "q": 11,
+        "field_model": {
+          "p": 11,
+          "degree": 1,
+          "modulus_low_to_high": [
+            0,
+            1
+          ]
+        },
+        "blocks": [
+          {
+            "block": "B1_idempotent_plus_annihilator",
+            "character_count": 2,
+            "Aut_order": 10,
+            "ordered_character_pair_orbit_count": 4,
+            "HH3_dimensions_by_pair_orbit": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "minimal_DG_contribution": 5
+          },
+          {
+            "block": "B2_nilpotent_square",
+            "character_count": 1,
+            "Aut_order": 110,
+            "ordered_character_pair_orbit_count": 1,
+            "HH3_dimensions_by_pair_orbit": [
+              1
+            ],
+            "minimal_DG_contribution": 2
+          },
+          {
+            "block": "B3_left_unital",
+            "character_count": 2,
+            "Aut_order": 110,
+            "ordered_character_pair_orbit_count": 4,
+            "HH3_dimensions_by_pair_orbit": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "minimal_DG_contribution": 4
+          },
+          {
+            "block": "B4_right_unital",
+            "character_count": 2,
+            "Aut_order": 110,
+            "ordered_character_pair_orbit_count": 4,
+            "HH3_dimensions_by_pair_orbit": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "minimal_DG_contribution": 4
+          },
+          {
+            "block": "B5_dual_numbers",
+            "character_count": 2,
+            "Aut_order": 10,
+            "ordered_character_pair_orbit_count": 4,
+            "HH3_dimensions_by_pair_orbit": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "minimal_DG_contribution": 5
+          },
+          {
+            "block": "B6_split_etale",
+            "character_count": 3,
+            "Aut_order": 2,
+            "ordered_character_pair_orbit_count": 5,
+            "HH3_dimensions_by_pair_orbit": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "minimal_DG_contribution": 5
+          },
+          {
+            "block": "B7_quadratic_field",
+            "character_count": 1,
+            "Aut_order": 2,
+            "ordered_character_pair_orbit_count": 1,
+            "HH3_dimensions_by_pair_orbit": [
+              0
+            ],
+            "minimal_DG_contribution": 1
+          }
+        ],
+        "nonzero_block_contributions": [
+          5,
+          2,
+          4,
+          4,
+          5,
+          5,
+          1
+        ],
+        "nonzero_block_total": 26
+      },
+      {
+        "q": 13,
+        "field_model": {
+          "p": 13,
+          "degree": 1,
+          "modulus_low_to_high": [
+            0,
+            1
+          ]
+        },
+        "blocks": [
+          {
+            "block": "B1_idempotent_plus_annihilator",
+            "character_count": 2,
+            "Aut_order": 12,
+            "ordered_character_pair_orbit_count": 4,
+            "HH3_dimensions_by_pair_orbit": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "minimal_DG_contribution": 5
+          },
+          {
+            "block": "B2_nilpotent_square",
+            "character_count": 1,
+            "Aut_order": 156,
+            "ordered_character_pair_orbit_count": 1,
+            "HH3_dimensions_by_pair_orbit": [
+              1
+            ],
+            "minimal_DG_contribution": 2
+          },
+          {
+            "block": "B3_left_unital",
+            "character_count": 2,
+            "Aut_order": 156,
+            "ordered_character_pair_orbit_count": 4,
+            "HH3_dimensions_by_pair_orbit": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "minimal_DG_contribution": 4
+          },
+          {
+            "block": "B4_right_unital",
+            "character_count": 2,
+            "Aut_order": 156,
+            "ordered_character_pair_orbit_count": 4,
+            "HH3_dimensions_by_pair_orbit": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "minimal_DG_contribution": 4
+          },
+          {
+            "block": "B5_dual_numbers",
+            "character_count": 2,
+            "Aut_order": 12,
+            "ordered_character_pair_orbit_count": 4,
+            "HH3_dimensions_by_pair_orbit": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "minimal_DG_contribution": 5
+          },
+          {
+            "block": "B6_split_etale",
+            "character_count": 3,
+            "Aut_order": 2,
+            "ordered_character_pair_orbit_count": 5,
+            "HH3_dimensions_by_pair_orbit": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "minimal_DG_contribution": 5
+          },
+          {
+            "block": "B7_quadratic_field",
+            "character_count": 1,
+            "Aut_order": 2,
+            "ordered_character_pair_orbit_count": 1,
+            "HH3_dimensions_by_pair_orbit": [
+              0
+            ],
+            "minimal_DG_contribution": 1
+          }
+        ],
+        "nonzero_block_contributions": [
+          5,
+          2,
+          4,
+          4,
+          5,
+          5,
+          1
+        ],
+        "nonzero_block_total": 26
+      }
+    ],
+    "counts": [
+      {
+        "q": 2,
+        "characteristic": 2,
+        "zero_block": 52,
+        "seven_nonzero_blocks": 26,
+        "minimal_DG_classes": 78,
+        "nonminimal_DG_classes": 2,
+        "all_strict_DG_classes": 80
+      },
+      {
+        "q": 3,
+        "characteristic": 3,
+        "zero_block": 162,
+        "seven_nonzero_blocks": 26,
+        "minimal_DG_classes": 188,
+        "nonminimal_DG_classes": 2,
+        "all_strict_DG_classes": 190
+      },
+      {
+        "q": 4,
+        "characteristic": 2,
+        "zero_block": 402,
+        "seven_nonzero_blocks": 26,
+        "minimal_DG_classes": 428,
+        "nonminimal_DG_classes": 2,
+        "all_strict_DG_classes": 430
+      },
+      {
+        "q": 5,
+        "characteristic": 5,
+        "zero_block": 877,
+        "seven_nonzero_blocks": 26,
+        "minimal_DG_classes": 903,
+        "nonminimal_DG_classes": 2,
+        "all_strict_DG_classes": 905
+      },
+      {
+        "q": 7,
+        "characteristic": 7,
+        "zero_block": 2975,
+        "seven_nonzero_blocks": 26,
+        "minimal_DG_classes": 3001,
+        "nonminimal_DG_classes": 2,
+        "all_strict_DG_classes": 3003
+      },
+      {
+        "q": 8,
+        "characteristic": 2,
+        "zero_block": 4894,
+        "seven_nonzero_blocks": 26,
+        "minimal_DG_classes": 4920,
+        "nonminimal_DG_classes": 2,
+        "all_strict_DG_classes": 4922
+      },
+      {
+        "q": 9,
+        "characteristic": 3,
+        "zero_block": 7656,
+        "seven_nonzero_blocks": 26,
+        "minimal_DG_classes": 7682,
+        "nonminimal_DG_classes": 2,
+        "all_strict_DG_classes": 7684
+      },
+      {
+        "q": 11,
+        "characteristic": 11,
+        "zero_block": 16507,
+        "seven_nonzero_blocks": 26,
+        "minimal_DG_classes": 16533,
+        "nonminimal_DG_classes": 2,
+        "all_strict_DG_classes": 16535
+      },
+      {
+        "q": 13,
+        "characteristic": 13,
+        "zero_block": 31493,
+        "seven_nonzero_blocks": 26,
+        "minimal_DG_classes": 31519,
+        "nonminimal_DG_classes": 2,
+        "all_strict_DG_classes": 31521
+      }
+    ],
+    "proof_boundary": {
+      "minimal_structure_quotient": "uses the frozen general-field theorem (B,chi_L,chi_R,[tau])/(Aut(B) x F_q^times)",
+      "nonminimal_completeness": "uses the frozen general-field rank-one theorem giving exactly two classes",
+      "nonzero_block_HH3": "integral Smith normal forms have only unit nonzero invariant factors, so no characteristic rank drop",
+      "separable_blocks": "external unitizations of F_q x F_q and F_(q^2) are separable, so HH^n=0 for n>0 and every bimodule"
+    }
+  },
+  "scope_and_boundary": {
+    "closed_formula_scope": "all finite fields F_q, q a prime power",
+    "tensor_enumeration_used": false,
+    "main_algorithm": "four GL2 rational conjugacy types plus exact Burnside fixed-space dimensions",
+    "independent_check": "one script scans every (g,c) for prime q=2,3,5,7,11,13 and row-reduces the explicit 8x8 tensor-cube matrix; a second recomputes integral Smith forms and genuine GF(4),GF(8),GF(9),GF(11),GF(13) block data",
+    "independent_extension_field_scan": "implemented for nonzero blocks over GF(4), GF(8), GF(9); zero-block extension-field counts use the all-finite-field conjugacy-class proof"
+  }
+}

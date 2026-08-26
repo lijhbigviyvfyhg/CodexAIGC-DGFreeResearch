@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0.0",
+  "command": "python CodexAIGC.classify_f5_112.py",
+  "check_command": "python CodexAIGC.classify_f5_112.py --check",
+  "files": {
+    "CodexAIGC.classify_f5_112.py": {
+      "sha256": "040d133cb8b283a8d7af261fac9f123aed2c5c5d450fea26c72771506e10d046",
+      "bytes": 45299
+    },
+    "CodexAIGC.verify_f5_112.py": {
+      "sha256": "2467ddf4693f031a054345769cf29820c2f5682952264a0942109b6e7cc10b47",
+      "bytes": 8327
+    },
+    "CodexAIGC.f5_minimal_classification.json": {
+      "sha256": "f75e3f4ecbb596a0d22aed5a944357da0d0b024c9e6359368aa53625a4e86e81",
+      "bytes": 537420
+    },
+    "CodexAIGC.summary.json": {
+      "sha256": "4568789b6298e9266fc60cad9d3f24f7883f62e989eb74f1bc50c17980544419",
+      "bytes": 2328
+    },
+    "CodexAIGC.f5_minimal_classification.zh-CN.md": {
+      "sha256": "51f0e1c43ca9f3e26fd4339a184a4b0b6175161949f7036d4799cfaf8fcaf353",
+      "bytes": 3594
+    }
+  }
+}

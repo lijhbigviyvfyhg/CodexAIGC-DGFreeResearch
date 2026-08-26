@@ -1,0 +1,30 @@
+{
+  "schema": "CodexAIGC.manifest.v1",
+  "package": "CodexAIGC.char3_rank1_boundary",
+  "status": "frozen",
+  "claim": "The full rank-one zero-product boundary is classified over every characteristic-three field; over F_(3^m) it has q(q+2)^2 strict orbits.",
+  "evidence_boundary": "The arbitrary-field result is proved by displayed algebraic normalizations. The executable certificate is a complete F3 regression, not a formal proof over all fields; an independent audit also checked the local count over GF(9).",
+  "replay": "python -B .\\CodexAIGC.verify_char3_rank1.py --check-only",
+  "files": [
+    {
+      "name": "CodexAIGC.verify_char3_rank1.py",
+      "bytes": 11608,
+      "sha256": "fdbd559c51b7e830907a4ee73bdd42810b0c75595f5ac03af90308cb2f951958"
+    },
+    {
+      "name": "CodexAIGC.char3_rank1_certificate.json",
+      "bytes": 3278,
+      "sha256": "3f8fba2a3b6a88a02bb75172dfbf5d8e75cf1618fa433c9584c805b7c2770188"
+    },
+    {
+      "name": "CodexAIGC.char3_rank1_theorem.zh-CN.md",
+      "bytes": 5847,
+      "sha256": "18b08288900d2f8df702f5d8b3295502bc755c8758df1c89b14cbe87ced0eec1"
+    }
+  ],
+  "not_claimed": [
+    "characteristic-three rank-zero classification over arbitrary imperfect fields",
+    "formal verification of the arbitrary-field normal-form proof",
+    "a global derived quotient-stack enhancement"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "artifact": "Mao-Xie-Yang-Abla arXiv:1805.02001v1 Section 4 reduction",
+  "frozen_date": "2026-08-25",
+  "files": [
+    {
+      "name": "CodexAIGC.section4_audit.zh-CN.md",
+      "bytes": 8816,
+      "sha256": "a979c18c293b0d1157ec3a51b132db7147c9bfe510f448236f4afef6db880419"
+    },
+    {
+      "name": "CodexAIGC.section4_reduction.json",
+      "bytes": 18147,
+      "sha256": "296e00eb4d31e53e9753e0bb0dd04a3d545b2275beb257667516c9a6bb3b487a"
+    },
+    {
+      "name": "CodexAIGC.verify_section4_reduction.py",
+      "bytes": 12639,
+      "sha256": "d879674ddf45e69ae59eb3b4570f3c18a50cce2d377c4010e513656f287551d9"
+    }
+  ],
+  "run_command": "python \"D:\\CS rival\\CodexAIGC.DGFreeResearch\\CodexAIGC.paper_section4_reduction\\CodexAIGC.verify_section4_reduction.py\"",
+  "expected_checks": {
+    "discrete_associativity": 12,
+    "discrete_GL2_reductions": 12,
+    "direct_duplicate_isomorphisms": 5,
+    "family_associativity": true,
+    "family_strata_symbolically_verified": 4
+  },
+  "notes": "Hashes cover the three substantive frozen artifacts; this manifest intentionally does not hash itself."
+}

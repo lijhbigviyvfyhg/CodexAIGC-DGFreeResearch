@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "replay_command": "python CodexAIGC.zero_block_burnside.py",
+  "check_command": "python CodexAIGC.zero_block_burnside.py --check",
+  "independent_check_command": "python CodexAIGC.verify_zero_block_direct.py",
+  "universal_nonzero_check_command": "python CodexAIGC.verify_nonzero_blocks_universal.py",
+  "files": {
+    "CodexAIGC.zero_block_burnside.py": {
+      "bytes": 35925,
+      "sha256": "afa3c0f0012b0bd1008cff6864ef14bb96249a996f6d6efe9a5a4c6641e2da62"
+    },
+    "CodexAIGC.verify_zero_block_direct.py": {
+      "bytes": 5359,
+      "sha256": "c58a916567127c15ffcabaaa0923d38e51280c74ccc4915eff1f0a6115c06304"
+    },
+    "CodexAIGC.verify_nonzero_blocks_universal.py": {
+      "bytes": 16252,
+      "sha256": "6506f63ad274593045722aa911ada8ed12954130450cb6fe8d627d2b333eb448"
+    },
+    "CodexAIGC.zero_block_burnside.json": {
+      "bytes": 46205,
+      "sha256": "e77266473ca551f7f7d97547bf52f081c18d06927c3de9a50b1d4bd09e267f47"
+    },
+    "CodexAIGC.zero_block_burnside_theorem.zh-CN.md": {
+      "bytes": 9342,
+      "sha256": "30693c6150acad4d5b7ddb300c82ec92456ae086ff86554f5a9e96e6266a5636"
+    }
+  }
+}

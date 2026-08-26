@@ -1,0 +1,39 @@
+{
+  "schema": "CodexAIGC.rethlas_session10_checkpoint.v1",
+  "workflow": "Rethlas repository verifier",
+  "model": "gpt-5.6-sol",
+  "reasoning_effort": "max",
+  "generation_completed": false,
+  "source_runs": [
+    {
+      "run_id": "20260826T044523Z_f2cdcd8191f1",
+      "target": "F2 profile (2,2,2,5)",
+      "verdict": "correct",
+      "source_theorem_sha256": "a7b8f0ab13f62bcceba83a7527332b4eca96504b7328b0dc9c11ff865c424bb2",
+      "source_manifest_sha256": "072e75553da71ac3b27b5e04c3789489f2d0f11dcb64c3051102f736e4051596",
+      "verification_sha256": "507fd129456a564d6091245cf1d1e36923d6a97dc0081cf8bba9a77e9b9d0d9f"
+    },
+    {
+      "run_id": "20260826T045854Z_fdfc0fa6c94b",
+      "target": "Q005 frontier 2",
+      "verdict": "wrong",
+      "source_theorem_sha256": "ce40c8d5bbb31c522386fd43271d5fa3e70a93986650b71c5d3d4daff9cac935",
+      "source_manifest_sha256": "084b948071b04407135bbfaaaf4babcef7f9f7df09cb8b6a3ea86b052c8234ca",
+      "verification_sha256": "72414379ceebed4d5fd018671fab8b71fa3ec811afd7fc42f5126ab54ec2d2c0"
+    }
+  ],
+  "files": {
+    "CodexAIGC.README.zh-CN.md": {
+      "bytes": 2187,
+      "sha256": "85773fcfd762de8df19dd51f5d956091b7f21ecf3939328bf943c6b89cbff080"
+    },
+    "CodexAIGC.f2_frozen_verifier_response.json": {
+      "bytes": 1148,
+      "sha256": "c77b467c78e57850ddd5f1d997ab831f2a9b76ecfcce6d672696f9c1ecb1275d"
+    },
+    "CodexAIGC.q005_frozen_verifier_response.json": {
+      "bytes": 2807,
+      "sha256": "0d8cc8aa2fdec5ee6b40342b1da9307273d63887507c96238243c6a5059d890d"
+    }
+  }
+}

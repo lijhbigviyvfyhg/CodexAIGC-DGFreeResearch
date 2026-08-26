@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "verified_at": "2026-08-26T00:00:00+08:00",
+  "python": "3.11.0",
+  "command": "python CodexAIGC.verify_prop62_boundary.py --max-n 4 --max-degree 5",
+  "status": "pass",
+  "bounds": {
+    "n_min": 0,
+    "n_max": 4,
+    "degree_min": 0,
+    "degree_max": 5
+  },
+  "cohomology_dimensions_by_n": {
+    "0": [1, 0, 0, 0, 0, 0],
+    "1": [1, 0, 0, 0, 0, 0],
+    "2": [2, 3, 6, 12, 24, 48],
+    "3": [3, 8, 24, 72, 216, 648],
+    "4": [4, 15, 60, 240, 960, 3840]
+  },
+  "assertions": [
+    "Every constructed differential squares to zero.",
+    "For n=0, dim H^0=1 and dim H^m=0 for m>0.",
+    "For n>=1, dim H^0=n.",
+    "For n>=1 and m>=1, dim H^m=n^(m-1)*(n^2-1).",
+    "The n=1 checked complex has total cohomology dimension one."
+  ],
+  "note": "The mathematical report proves the all-degree formula; finite matrix checks are regression evidence only."
+}

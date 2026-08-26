@@ -1,0 +1,31 @@
+{
+  "core_profile_fields_checked": [
+    "raw_square_zero_differentials",
+    "complete_triangular_group_order",
+    "strict_orbit_count",
+    "orbit_size_histogram",
+    "representatives",
+    "orbit_sizes_in_representative_order",
+    "decomposable_representatives",
+    "indecomposable_representatives",
+    "factorization_ambiguity_representatives"
+  ],
+  "diagonal_metadata_checked": false,
+  "diagonal_metadata_note": "The literal verifier does not independently recompute primary diagonal_representatives, diagonal_signatures, or diagonal_signature_orbit_mismatches.",
+  "exact_core_profile_payload_match": true,
+  "exact_stabilization_map_match": true,
+  "literal_certificate_sha256": "baeade54fa2b4ab13792aadc1f9ecaecd11d94e6cccc29f0df5ceb79d8a0c379",
+  "method": "literal noncommutative frozenset words; involutive GL2 generators and every Y->Y+XX translation; no import from primary",
+  "primary_mathematical_payload_sha256": "656175b0c599650d752d165bef110218072fca118806765a891fb2ecbdb647e2",
+  "profiles_checked": 25,
+  "schema": "CodexAIGC.weighted-cancellation-frontier2.literal.v1",
+  "totals": {
+    "cancellation_collisions": 0,
+    "decomposable_orbits": 78,
+    "factorization_ambiguity_orbits": 0,
+    "raw_square_zero_differentials": 1526,
+    "source_class_evaluations": 368,
+    "stabilization_maps": 241,
+    "strict_orbits": 96
+  }
+}

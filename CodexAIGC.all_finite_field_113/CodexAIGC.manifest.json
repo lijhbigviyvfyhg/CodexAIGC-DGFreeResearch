@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "isolated all-finite-field weight-(1,1,3) strict DG classification",
+  "replay_commands": [
+    "python CodexAIGC.finite_field_113.py --write",
+    "python CodexAIGC.verify_zero_block_direct.py --write",
+    "python CodexAIGC.verify_nonzero_blocks_hh4.py --write",
+    "python CodexAIGC.finite_field_113.py --manifest"
+  ],
+  "check_commands": [
+    "python CodexAIGC.verify_zero_block_direct.py --check",
+    "python CodexAIGC.verify_nonzero_blocks_hh4.py --check",
+    "python CodexAIGC.finite_field_113.py --check"
+  ],
+  "files": {
+    "CodexAIGC.finite_field_113.py": {
+      "bytes": 21216,
+      "sha256": "25268bf4fb6185ebad371a84d3ec6b95f70ba465fcb286e9f120db9f1d63cbec"
+    },
+    "CodexAIGC.verify_zero_block_direct.py": {
+      "bytes": 9982,
+      "sha256": "02ca7476a1b7caef8edc928fb11c616bcdd4c141c0b165a9f7ecb2608e35580f"
+    },
+    "CodexAIGC.verify_nonzero_blocks_hh4.py": {
+      "bytes": 18441,
+      "sha256": "9b24e8d0131793e11c3c21dfad6a584282b62d26dc5ab2f7f1d07f881c45e425"
+    },
+    "CodexAIGC.finite_field_113_theorem.zh-CN.md": {
+      "bytes": 10240,
+      "sha256": "364030121884134efc6b65c4308a481f92af3847661490497f5f92ca34a79697"
+    },
+    "CodexAIGC.all_finite_field_113.json": {
+      "bytes": 18707,
+      "sha256": "b8923f57d980eaa630699b2e000291a3d9f98324a8e57fee21426641aff45a88"
+    },
+    "CodexAIGC.direct_zero_block_verification.json": {
+      "bytes": 4081,
+      "sha256": "6bfc60c9479616252d81caf3d0fef5f6d0643ab8eb8bb0aeea21a2efc3bdfdf8"
+    },
+    "CodexAIGC.nonzero_blocks_hh4_verification.json": {
+      "bytes": 90261,
+      "sha256": "b5c5b7028d0ffbbc5b3faf5e19107aa86f796bdb6ae556cee667853e43ba4bed"
+    }
+  },
+  "excluded_parent_state": [
+    "CodexAIGC.README.md",
+    "CodexAIGC.01_research_ledger.md",
+    "CodexAIGC.research.sqlite3",
+    "CodexAIGC.*session*"
+  ]
+}

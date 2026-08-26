@@ -1,0 +1,459 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-08-26T06:43:09+08:00",
+  "primary_key": "title",
+  "sqlite_import_hint": "SELECT p.key AS title_key, p.value FROM json_each(readfile('CodexAIGC.papers.json'), '$.papers_by_title') AS p;",
+  "scope": {
+    "max_read_papers": null,
+    "included": 16,
+    "downloaded": 16,
+    "read": 15,
+    "download_failed": 0,
+    "queued": 0,
+    "stop_reason": "targeted Q002 expansion completed: math/0606517v1 downloaded and read at 4/4 pages; Ginzburg remains downloaded-only"
+  },
+  "search_queries": [
+    "\"Isomorphism Problem and Homological Properties of DG Free Algebras\"",
+    "arXiv 1805.02001v1",
+    "\"Isomorphism Problem and Homological Properties of DG Free Algebras\" error OR erratum OR correction",
+    "\"crisscross ordered\" DG algebra",
+    "DG free algebra isomorphism graded automorphism tensor algebra",
+    "classification two dimensional associative algebras nonunital complex",
+    "classification three dimensional associative algebras moduli space",
+    "classification nilpotent associative algebras small dimension finite field F2",
+    "finite-dimensional commutative nonunital algebra classification dimension 3",
+    "moduli space commutative algebras finite rank structure constants GL_n",
+    "weighted graded tensor differential A-infinity coderivation",
+    "tensor coalgebra square-zero coderivation associative algebra A∞",
+    "Adams grading A-infinity Ext relations connected graded",
+    "bar cobar tensor algebra dg coalgebra adjunction",
+    "differential graded algebra free product coproduct associative DG algebras",
+    "Hochschild bar construction bialgebra Keller",
+    "DG polynomial algebra odd generators Calabi-Yau arXiv 1711.01156",
+    "\"Calabi-Yau algebras\" Ginzburg arXiv math/0612139",
+    "free product cancellation associative algebras theorem",
+    "\"Cancellation conjecture for free associative algebras\" Drensky Yu"
+  ],
+  "source_links": [
+    "https://arxiv.org/abs/1805.02001v1",
+    "https://arxiv.org/pdf/1805.02001v1",
+    "https://arxiv.org/e-print/1805.02001v1",
+    "https://doi.org/10.1080/00927872.2019.1576187",
+    "https://arxiv.org/abs/0903.5004v1",
+    "https://arxiv.org/abs/0807.3178v1",
+    "https://arxiv.org/abs/1009.5339v2",
+    "https://arxiv.org/abs/math/0608491v2",
+    "https://arxiv.org/abs/math/9910179v2",
+    "https://arxiv.org/abs/math/0510508v3",
+    "https://arxiv.org/abs/math/0101097v1",
+    "https://arxiv.org/abs/math/0606144v1",
+    "https://arxiv.org/abs/1311.7681v1",
+    "https://www.maths.tcd.ie/EMIS/journals/AMUC/_vol-66/_no_2/_bordema/bordeman.pdf",
+    "https://arxiv.org/abs/1504.02885v2",
+    "https://arxiv.org/abs/1810.10068v4",
+    "https://arxiv.org/abs/1711.01156v1",
+    "https://arxiv.org/abs/math/0612139v3",
+    "https://arxiv.org/pdf/math/0612139v3",
+    "https://arxiv.org/abs/math/0606517v1",
+    "https://arxiv.org/pdf/math/0606517v1",
+    "https://doi.org/10.1090/S0002-9939-08-09111-9"
+  ],
+  "papers_by_title": {
+    "Isomorphism Problem and Homological Properties of DG Free Algebras": {
+      "title": "Isomorphism Problem and Homological Properties of DG Free Algebras",
+      "status": "already_read",
+      "authors": [
+        "X.-F. Mao",
+        "J.-F. Xie",
+        "Y.-N. Yang",
+        "Almire Abla"
+      ],
+      "arxiv": "1805.02001v1",
+      "arxiv_id": "1805.02001v1",
+      "year_or_version_date": "2018-05-05",
+      "subject_area": "math.RA; MSC 16E45, 16E65, 16W20, 16W50",
+      "source": "https://arxiv.org/abs/1805.02001v1",
+      "source_url": "https://arxiv.org/abs/1805.02001v1",
+      "local_path": "CodexAIGC.papers/CodexAIGC.1805.02001v1.pdf",
+      "source_local_path": "CodexAIGC.sources/CodexAIGC.1805.02001v1.tex",
+      "sha256": "35F8123DE3D546E56DFFE532BF53B20329966B301A11E65B4DE310F9A8763234",
+      "download_attempts": {
+        "count": 1,
+        "result": "success",
+        "url": "https://arxiv.org/pdf/1805.02001v1"
+      },
+      "found_from": "required target; exact arXiv ID and exact-title query",
+      "cited_by_read_papers": [],
+      "related": "全文 29 页逐页审计。第 5–8 页的 crisscross 方程直接对偶为有限维结合非幺代数的结合律；第 10–19 页代表与参数族已被显式归约为少数经典二维结合代数类；第 15、20、22 页有源码可确认的标签/符号问题；第 24–25 页 Proposition 6.2 已由全次数 RHom 计算证伪于 n=1，正确边界为 n=0,1 时 Gorenstein、n>=2 时非 Gorenstein。显式 graded-A^e 计算还证明 rank-one 零微分例为 0-Calabi--Yau，故 Remark 6.3 在 rank one 为假。"
+    },
+    "DG polynomial algebras and their homological properties": {
+      "title": "DG polynomial algebras and their homological properties",
+      "status": "already_read",
+      "authors": [
+        "X.-F. Mao",
+        "X.-D. Gao",
+        "Y.-N. Yang",
+        "J.-H. Chen"
+      ],
+      "arxiv": "1711.01156v1",
+      "arxiv_id": "1711.01156v1",
+      "year_or_version_date": "2017-11-03",
+      "subject_area": "math.RA; DOI 10.1007/s11425-017-9182-1",
+      "source": "https://arxiv.org/abs/1711.01156v1",
+      "source_url": "https://arxiv.org/abs/1711.01156v1",
+      "local_path": "CodexAIGC.papers/CodexAIGC.1711.01156v1.pdf",
+      "sha256": "252CFEE6CDF2DBC35E48F89D649837F50D3C6C138EE95B25D3549A87C317F32F",
+      "download_attempts": {
+        "count": 1,
+        "result": "success",
+        "url": "https://arxiv.org/pdf/1711.01156v1"
+      },
+      "found_from": "Remark 6.3 rank-one Calabi--Yau cross-check; cited in arXiv:1805.02001v1",
+      "cited_by_read_papers": [
+        "Isomorphism Problem and Homological Properties of DG Free Algebras"
+      ],
+      "related": "全文 20/20 页文本阅读，公式密集物理页 2–19 已渲染核验。Theorems 3.1、4.1 与 Corollaries 4.2/4.3 复算通过。Proposition 5.1 的正确上同调是 k[x_2,...,x_n] 的二次 Veronese 子环，不是 n>=3 时的自由多项式环；因此 Theorem 5.2 仅形式性普遍保留，非平凡 n>=3 不 homologically smooth，偶数 n>=4 也不 Gorenstein，Corollary 6.3 在 n>=3 失效。Theorems 6.2/6.4 作为强 polynomial-cohomology 条件命题未发现反例；Corollary 6.5 的 rank-one 结论独立核验，并直接反驳 arXiv:1805.02001v1 Remark 6.3。"
+    },
+    "Calabi-Yau algebras": {
+      "title": "Calabi-Yau algebras",
+      "status": "already_downloaded",
+      "authors": [
+        "Victor Ginzburg"
+      ],
+      "arxiv": "math/0612139v3",
+      "arxiv_id": "math/0612139v3",
+      "year_or_version_date": "2007-01-09",
+      "subject_area": "math.AG; hep-th; math.CT; math.QA; math.RA",
+      "source": "https://arxiv.org/abs/math/0612139v3",
+      "source_url": "https://arxiv.org/abs/math/0612139v3",
+      "local_path": "CodexAIGC.papers/CodexAIGC.math.0612139v3.pdf",
+      "sha256": "EF22F5B752597AB08A4073B65B56DA459C601842EA98AD1A217369C9CD5C5BFF",
+      "download_attempts": {
+        "count": 1,
+        "result": "success",
+        "url": "https://arxiv.org/pdf/math/0612139v3"
+      },
+      "found_from": "arXiv:1711.01156v1 reference [Gin]; official arXiv metadata correction",
+      "cited_by_read_papers": [
+        "DG polynomial algebras and their homological properties",
+        "Isomorphism Problem and Homological Properties of DG Free Algebras"
+      ],
+      "related": "仅完成官方元数据核验与 PDF 下载，未宣称 79 页全文已读。arXiv:1711.01156v1 第 20 页把作者误写为 Ginzberg、题名误写为单数并把 arXiv 号写成 math.AG/0612.139；官方记录为 Victor Ginzburg, Calabi-Yau algebras, math/0612139v3。"
+    },
+    "Cancellation conjecture for free associative algebras": {
+      "title": "Cancellation conjecture for free associative algebras",
+      "status": "already_read",
+      "authors": [
+        "Vesselin Drensky",
+        "Jie-Tai Yu"
+      ],
+      "arxiv": "math/0606517v1",
+      "arxiv_id": "math/0606517v1",
+      "year_or_version_date": "2006-06-21",
+      "subject_area": "math.RA (primary); math.AC (secondary); MSC 16S10, 13B10, 13F20, 14R10, 16W20; DOI 10.1090/S0002-9939-08-09111-9",
+      "source": "https://arxiv.org/abs/math/0606517v1",
+      "source_url": "https://arxiv.org/abs/math/0606517v1",
+      "local_path": "CodexAIGC.papers/CodexAIGC.math.0606517v1.pdf",
+      "sha256": "46F264F446B7C0E7CD681EE446A15A198F7B9E504D12AA5B63F0FA6FF0113F98",
+      "download_attempts": {
+        "count": 1,
+        "result": "success",
+        "url": "https://arxiv.org/pdf/math/0606517v1"
+      },
+      "found_from": "Q002 targeted search: free-product cancellation for associative algebras",
+      "cited_by_read_papers": [],
+      "related": "全文 4/4 页阅读。Theorem 1.3 证明：任意域上若 R*K[z] 同构于二生成自由结合代数，则 R 同构于 K[x]；证明用 Bergman centralizer theorem 和令 z=0 的 retract。它只处理无 differential 的 rank-two 特例，不推出本项目一般 weighted DG cancellation，但说明相邻的底层自由积 cancellation 本身已属非平凡问题。逐页笔记见 CodexAIGC.math.0606517v1.page_by_page.zh-CN.md。"
+    },
+    "The Moduli Space of Complex Two Dimensional Associative Algebras": {
+      "title": "The Moduli Space of Complex Two Dimensional Associative Algebras",
+      "status": "already_read",
+      "authors": [
+        "Derek Bodin",
+        "Chris DeCleene",
+        "William Hager",
+        "Carolyn Otto",
+        "Michael Penkava",
+        "Mitch Phillipson",
+        "Ryan Steinbach",
+        "Eric Weber"
+      ],
+      "arxiv": "0903.5004v1",
+      "arxiv_id": "0903.5004v1",
+      "year_or_version_date": "2009-03-28",
+      "subject_area": "math.RA",
+      "source": "https://arxiv.org/abs/0903.5004v1",
+      "source_url": "https://arxiv.org/abs/0903.5004v1",
+      "local_path": "CodexAIGC.papers/CodexAIGC.0903.5004v1.pdf",
+      "sha256": "E8A4EF029D582AF4F507021C117FF5157C54524E47A63035C6B16158FB08EE73",
+      "download_attempts": {
+        "count": 1,
+        "result": "success",
+        "url": "https://arxiv.org/pdf/0903.5004v1"
+      },
+      "found_from": "query: classification two dimensional associative algebras nonunital complex",
+      "cited_by_read_papers": [],
+      "related": "第 2–7 页把二维结合乘法写成 m:V⊗V→V、GL(V) 等价及张量煤代数上的二次 codifferential，并列出六个非等价非零二维复结合代数及乘法表；零乘法另计。它是目标论文 n=2 标准情形的直接校准源。"
+    },
+    "The Moduli Space of 3-Dimensional Associative Algebras": {
+      "title": "The Moduli Space of 3-Dimensional Associative Algebras",
+      "status": "already_read",
+      "authors": [
+        "Alice Fialowski",
+        "Michael Penkava"
+      ],
+      "arxiv": "0807.3178v1",
+      "arxiv_id": "0807.3178v1",
+      "year_or_version_date": "2008-07-20",
+      "subject_area": "math.RT",
+      "source": "https://arxiv.org/abs/0807.3178v1",
+      "source_url": "https://arxiv.org/abs/0807.3178v1",
+      "local_path": "CodexAIGC.papers/CodexAIGC.0807.3178v1.pdf",
+      "sha256": "87D9ED6453098B8C653A0CD9A905261A6DFD8B3238DEB9EEA7DAEF04832C8335",
+      "download_attempts": {
+        "count": 1,
+        "result": "success",
+        "url": "https://arxiv.org/pdf/0807.3178v1"
+      },
+      "found_from": "query: classification three dimensional associative algebras moduli space",
+      "cited_by_read_papers": [],
+      "related": "第 3–4 页把结合代数结构表为 [d,d]=0 的 codifferential，GL 作用正是同构；第 11–13 页给三维复结合代数 22 个 strata（21 点加 P^1/Σ2 族）的表和扩张构造。可用于标准三生成元 DG 分类交叉校验。"
+    },
+    "Classification of Nilpotent Associative Algebras of Small Dimension": {
+      "title": "Classification of Nilpotent Associative Algebras of Small Dimension",
+      "status": "already_read",
+      "authors": [
+        "Willem A. de Graaf"
+      ],
+      "arxiv": "1009.5339v2",
+      "arxiv_id": "1009.5339v2",
+      "year_or_version_date": "2017-05-22",
+      "subject_area": "math.RA",
+      "source": "https://arxiv.org/abs/1009.5339v2",
+      "source_url": "https://arxiv.org/abs/1009.5339v2",
+      "local_path": "CodexAIGC.papers/CodexAIGC.1009.5339v2.pdf",
+      "sha256": "B0F35AB5751DAF8C2951E5C2BC84B1196FFEBCAA1E03620BE340D4370F806BD3",
+      "download_attempts": {
+        "count": 1,
+        "result": "success",
+        "url": "https://arxiv.org/pdf/1009.5339v2"
+      },
+      "found_from": "query: classification nilpotent associative algebras small dimension finite field F2",
+      "cited_by_read_papers": [],
+      "related": "第 5 节第 7 页列出任意域上的三维幂零结合代数并给有限域计数：q 奇为 q+6，q 偶为 q+5；故 F2 上有 7 个三维幂零类。适合作为 F2 枚举器的独立回归测试。"
+    },
+    "The Moduli Space of Commutative Algebras of Finite Rank": {
+      "title": "The Moduli Space of Commutative Algebras of Finite Rank",
+      "status": "already_read",
+      "authors": [
+        "Bjorn Poonen"
+      ],
+      "arxiv": "math/0608491v2",
+      "arxiv_id": "math/0608491v2",
+      "year_or_version_date": "2007-03-21",
+      "subject_area": "math.AG; math.AC",
+      "source": "https://arxiv.org/abs/math/0608491v2",
+      "source_url": "https://arxiv.org/abs/math/0608491v2",
+      "local_path": "CodexAIGC.papers/CodexAIGC.math.0608491v2.pdf",
+      "sha256": "1261759BC63F0CE098F762819C72B407E9CA403FB4D36545F48CFE43FEFB3B53",
+      "download_attempts": {
+        "count": 1,
+        "result": "success",
+        "url": "https://arxiv.org/pdf/math/0608491v2"
+      },
+      "found_from": "query: moduli space commutative algebras finite rank structure constants GL_n",
+      "cited_by_read_papers": [],
+      "related": "第 1–5 页以结构常数方程构造 based rank-n commutative unital algebra 的仿射模空间，GL_n 轨道给同构类、稳定子给自同构群。它是交换有幺的相邻框架，不能替代本项目一般非交换非幺对应。"
+    },
+    "Introduction to A-infinity Algebras and Modules": {
+      "title": "Introduction to A-infinity Algebras and Modules",
+      "status": "already_read",
+      "authors": [
+        "Bernhard Keller"
+      ],
+      "arxiv": "math/9910179v2",
+      "arxiv_id": "math/9910179v2",
+      "year_or_version_date": "2001-01-12",
+      "subject_area": "math.RA",
+      "source": "https://arxiv.org/abs/math/9910179v2",
+      "source_url": "https://arxiv.org/abs/math/9910179v2",
+      "local_path": "CodexAIGC.papers/CodexAIGC.math.9910179v2.pdf",
+      "sha256": "FDDC7AD7039E2D1A7F2248F1B74904B0B7873103466482E1F452B92FA648A144",
+      "download_attempts": {
+        "count": 1,
+        "result": "success",
+        "url": "https://arxiv.org/pdf/math/9910179v2"
+      },
+      "found_from": "query: tensor coalgebra square-zero coderivation associative algebra A∞",
+      "cited_by_read_papers": [],
+      "related": "第 6–12 页写出 Stasheff 恒等式；第 11–12 页证明 T(SA) 上 coderivation 平方为零等价于 A∞ 结构，DG 煤态射等价于 A∞ 态射。直接支持 (1,1,2) 对偶为只含 m1,m2,m3 的截断分次 A∞ 结构。"
+    },
+    "A-infinity Algebras, Modules and Functor Categories": {
+      "title": "A-infinity Algebras, Modules and Functor Categories",
+      "status": "already_read",
+      "authors": [
+        "Bernhard Keller"
+      ],
+      "arxiv": "math/0510508v3",
+      "arxiv_id": "math/0510508v3",
+      "year_or_version_date": "2006-02-12",
+      "subject_area": "math.RT; math.RA",
+      "source": "https://arxiv.org/abs/math/0510508v3",
+      "source_url": "https://arxiv.org/abs/math/0510508v3",
+      "local_path": "CodexAIGC.papers/CodexAIGC.math.0510508v3.pdf",
+      "sha256": "992EE01DE8A5B7ABE7AEB1EFEECF0C959A1C7E6C46EC402C861354330223717A",
+      "download_attempts": {
+        "count": 1,
+        "result": "success",
+        "url": "https://arxiv.org/pdf/math/0510508v3"
+      },
+      "found_from": "query: bar cobar tensor algebra dg coalgebra adjunction; Hochschild bar construction bialgebra Keller",
+      "cited_by_read_papers": [],
+      "related": "第 11–14 页给 BA=T^c(SA)、ΩC=T(S^-1 Cbar) 与 Ω⊣B，并说明 cofibrant DG algebra 底层分次代数自由；第 25–26 页构造 Hochschild bar bialgebra。后者与 DGAlg 的 free-product coproduct 必须区分。"
+    },
+    "Deformation Theory of Infinity Algebras": {
+      "title": "Deformation Theory of Infinity Algebras",
+      "status": "already_read",
+      "authors": [
+        "Alice Fialowski",
+        "Michael Penkava"
+      ],
+      "arxiv": "math/0101097v1",
+      "arxiv_id": "math/0101097v1",
+      "year_or_version_date": "2001-01-11",
+      "subject_area": "math.RT; math.AC",
+      "source": "https://arxiv.org/abs/math/0101097v1",
+      "source_url": "https://arxiv.org/abs/math/0101097v1",
+      "local_path": "CodexAIGC.papers/CodexAIGC.math.0101097v1.pdf",
+      "sha256": "D2C623D57E06EEEFDFB434391D305A04F43BA89AAF994E2A35AAE4EAF8C4FC80",
+      "download_attempts": {
+        "count": 1,
+        "result": "success",
+        "url": "https://arxiv.org/pdf/math/0101097v1"
+      },
+      "found_from": "query: weighted graded tensor differential A-infinity coderivation",
+      "cited_by_read_papers": [],
+      "related": "第 1–7 页给出 tensor coalgebra 的 deconcatenation、coderivation 插入公式和 [d,d]=0；二次 codifferential 恰为结合代数，一般 codifferential 为 A∞。为权重分类的 Maurer–Cartan/变形语言提供一手依据。"
+    },
+    "A-infinity Structure on Ext-algebras": {
+      "title": "A-infinity Structure on Ext-algebras",
+      "status": "already_read",
+      "authors": [
+        "D.-M. Lu",
+        "J. H. Palmieri",
+        "Q.-S. Wu",
+        "J. J. Zhang"
+      ],
+      "arxiv": "math/0606144v1",
+      "arxiv_id": "math/0606144v1",
+      "year_or_version_date": "2006-06-06",
+      "subject_area": "math.KT; math.AT",
+      "source": "https://arxiv.org/abs/math/0606144v1",
+      "source_url": "https://arxiv.org/abs/math/0606144v1",
+      "local_path": "CodexAIGC.papers/CodexAIGC.math.0606144v1.pdf",
+      "sha256": "F0F633EB09F00D0595AE8138F048BC4EA84EE458CC3FD92682869029AB079E23",
+      "download_attempts": {
+        "count": 1,
+        "result": "success",
+        "url": "https://arxiv.org/pdf/math/0606144v1"
+      },
+      "found_from": "query: Adams grading A-infinity Ext relations connected graded",
+      "cited_by_read_papers": [],
+      "related": "第 1–4 页 Theorem A 说明 connected graded locally finite algebra关系由 Ext 上高阶乘法系数恢复，并定义保持内次数的 Adams-graded A∞。为非标准权重与 m2,m3 并存提供成熟双分次记号。"
+    },
+    "Bar and Cobar Constructions for Curved Algebras and Coalgebras": {
+      "title": "Bar and Cobar Constructions for Curved Algebras and Coalgebras",
+      "status": "already_read",
+      "authors": [
+        "Volodymyr Lyubashenko"
+      ],
+      "arxiv": "1311.7681v1",
+      "arxiv_id": "1311.7681v1",
+      "year_or_version_date": "2013-11-29",
+      "subject_area": "math.KT; math.CT",
+      "source": "https://arxiv.org/abs/1311.7681v1",
+      "source_url": "https://arxiv.org/abs/1311.7681v1",
+      "local_path": "CodexAIGC.papers/CodexAIGC.1311.7681v1.pdf",
+      "sha256": "27FDD09779595727595344DCAE90E3024F1905423172FE145CA3BE19A65C7BB7",
+      "download_attempts": {
+        "count": 1,
+        "result": "success",
+        "url": "https://arxiv.org/pdf/1311.7681v1"
+      },
+      "found_from": "query: bar cobar tensor algebra dg coalgebra adjunction",
+      "cited_by_read_papers": [],
+      "related": "第 10–13 页把 Cobar C 的底层代数明确构造为移位约化煤模上的 tensor algebra，微分由煤结构延拓；第 19–20 页给 Bar/Cobar adjunction。对未来允许常数项/曲率的变体有用。"
+    },
+    "Nondegenerate Invariant Bilinear Forms on Nonassociative Algebras": {
+      "title": "Nondegenerate Invariant Bilinear Forms on Nonassociative Algebras",
+      "status": "already_read",
+      "authors": [
+        "Martin Bordemann"
+      ],
+      "arxiv": null,
+      "arxiv_id": null,
+      "year_or_version_date": "1997",
+      "subject_area": "finite-dimensional algebra decomposition; nonassociative algebras",
+      "source": "https://www.maths.tcd.ie/EMIS/journals/AMUC/_vol-66/_no_2/_bordema/bordeman.pdf",
+      "source_url": "https://www.maths.tcd.ie/EMIS/journals/AMUC/_vol-66/_no_2/_bordema/bordeman.pdf",
+      "local_path": "CodexAIGC.Bordemann1997.NonassociativeAlgebras.pdf",
+      "sha256": "92F6BA38594A1F352AAE7F2E39639F5AA7AD760EDBD0E163A67246EDBCFEFFAF",
+      "download_attempts": {
+        "count": 1,
+        "result": "success",
+        "url": "https://www.maths.tcd.ie/EMIS/journals/AMUC/_vol-66/_no_2/_bordema/bordeman.pdf"
+      },
+      "found_from": "coproduct cancellation and Krull–Schmidt audit",
+      "cited_by_read_papers": [],
+      "related": "已核读 Appendix A 第 194–195 页及 Theorem 4.3：任意域上的有限维代数（不要求结合或有幺）分解为不可分解理想后，因子在置换及投影诱导同构意义下唯一。应用于有限维非幺结合代数，得到标准全 degree-1 DG 同构类在 coproduct 下的 Krull–Schmidt 唯一分解与 cancellation。"
+    },
+    "The derived non-commutative Poisson bracket on Koszul Calabi-Yau algebras": {
+      "title": "The derived non-commutative Poisson bracket on Koszul Calabi-Yau algebras",
+      "status": "already_read",
+      "authors": [
+        "Xiaojun Chen",
+        "Alimjon Eshmatov",
+        "Farkhod Eshmatov",
+        "Song Yang"
+      ],
+      "arxiv": "1504.02885v2",
+      "arxiv_id": "1504.02885v2",
+      "year_or_version_date": "2017-01-22",
+      "subject_area": "math.QA",
+      "source": "https://arxiv.org/abs/1504.02885v2",
+      "source_url": "https://arxiv.org/abs/1504.02885v2",
+      "local_path": "CodexAIGC.papers/CodexAIGC.1504.02885v2.pdf",
+      "sha256": "02E7A94FE09D2492EA7B4FB0538404301C98ED0F28C478F8F91D25F4E120C5BD",
+      "download_attempts": {
+        "count": 1,
+        "result": "success",
+        "url": "https://arxiv.org/pdf/1504.02885"
+      },
+      "found_from": "Rethlas minimal-Hochschild convention audit",
+      "cited_by_read_papers": [],
+      "related": "核读 Definition 8.1 及其相邻页：明确写出 C^n(A;M)=Hom(A^⊗n,M) 与左右端作用加内部乘法的 Hochschild coboundary。它支撑本项目实际出现的 bar cochain 公式；对非幺 B 仍需在本项目中显式声明所用复形，不能把未说明的 Ext 幺化约定混入。"
+    },
+    "Enhanced finite triangulated categories": {
+      "title": "Enhanced finite triangulated categories",
+      "status": "already_read",
+      "authors": [
+        "Fernando Muro"
+      ],
+      "arxiv": "1810.10068v4",
+      "arxiv_id": "1810.10068v4",
+      "year_or_version_date": "2020-05-11",
+      "subject_area": "math.KT; math.AT; math.CT; math.QA",
+      "source": "https://arxiv.org/abs/1810.10068v4",
+      "source_url": "https://arxiv.org/abs/1810.10068v4",
+      "local_path": "CodexAIGC.papers/CodexAIGC.1810.10068v4.pdf",
+      "sha256": "5E6B6C0C273F0A5C80DC6B08644A208DD7E9DFD29ED29D45803674AD78F5EDD4",
+      "download_attempts": {
+        "count": 1,
+        "result": "success",
+        "url": "https://arxiv.org/pdf/1810.10068"
+      },
+      "found_from": "Rethlas restricted A-infinity audit",
+      "cited_by_read_papers": [],
+      "related": "核读第 8 节 Definition 8.3 及相邻页：minimal A∞ 结构的 m3 是 Hochschild cocycle，其类为 universal Massey product。对本项目只采用这一局部机制，并另行直接检查两层支持使 m3∘m3 与更高 Stasheff 项消失；不借用论文的 Morita/triangulated 分类结论。"
+    }
+  }
+}

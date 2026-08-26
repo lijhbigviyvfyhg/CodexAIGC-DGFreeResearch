@@ -1,0 +1,864 @@
+                                                                    QUOTIENTS BY GROUPOIDS
+arXiv:alg-geom/9508012v1 25 Aug 1995
+
+
+
+
+                                                                      Seán Keel and Shigefumi Mori
+
+
+                                                                                 Aug. 25, 1995
+
+
+
+
+                                                              §1 Introduction and Statement of Results
+
+                                         The main result of this note is the following: (all relevant terms will be defined shortly.
+                                       The spaces are algebraic spaces of finite type over a locally Noetherian base, unless otherwise
+                                       mentioned.)
+
+                                       1.1 Theorem. Let R ⇒ X (i.e. j : R → X × X) be a flat groupoid such that its stabilizer
+                                       j −1 (∆X ) → X is finite. Then there is an algebraic space which is a uniform geometric quotient,
+                                       and a uniform categorical quotient. If j is finite, this quotient space is separated.
+
+                                         Our principal interest in (1.1) is:
+
+                                       1.2 Corollary. Let G be a flat group scheme acting properly on X with finite stabilizer, then
+                                       a uniform geometric and uniform categorical quotient for X/G exists as a separated algebraic
+                                       space.
+
+                                          A version of (1.2) with stronger assumptions is the main result of [Kollár95], which we refer to
+                                       for applications, including the existence of many moduli spaces whose existence was previously
+                                       known only in charateristic zero. Our proof is based on entirely different ideas. We make use of
+                                       the greater flexibility of groupoids vs. group actions to give an elementary and straightforward
+                                       argument.
+                                         Note that an immediate corollary of (1.1) is:
+
+                                                                                        1
+1.3 Corollary. (1) A separated algebraic stack [FaltingsChai80, 4.9] has a coarse moduli space
+which is a separated algebraic space.
+  (2) An algebraic stack in Artin’s sense [Artin74, 5.1, 6.1] has a GC quotient as an algebraic
+space if its stabilizer is finite (2.7). If the stack is separated, so is the GC quotient.
+
+   (1.3.1) has a sort of folk status. It appears for example in [FaltingsChai80, 4.10], but without
+reference or proof.
+  We note in §9 that for GIT quotients, the assumptions of (1.1) are satisfied, and the quotients
+obtained are the same.
+  Several special cases of (1.1) appear in [SGA3,V.4], and our (5.1) can be derived from [SGA3,
+V.4.1].
+
+1.4 Definitions and Notations. When we say a scheme in this paper, it is not necessarily
+separated. By a sheaf, we mean a sheaf in the qff (quasi-finite flat) topology of schemes.
+  We fix a base scheme L which is locally Noetherian, and work only on L-schemes. Thus the
+product X × Y means X ×L Y , and if we talk about the properties of X (e.g. separated, of
+finite type etc.), it is about those of X → L unless otherwise mentioned.
+  By a geometric point, we mean the spectrum of an algebraically closed field which is an
+L-scheme. (This is not of finite type.)
+
+1.5 Definition. By a relation we mean any map j : R → X × X. We say j is a pre-
+equivalence relation if the image of j(T ) : R(T ) → X(T ) ×X(T ) is an equivalence relation (of
+sets) for all schemes T . If in addition j(T ) is always a monomorphism, we call j an equivalence
+relation. For a pre-equivalence relation we write X/R for the quotient sheaf.
+
+  Throughout this paper j will indicate a relation, with projections pi : R → X.
+
+1.6 Definition. A sheaf Q is said to be an algebraic space over L if Q = U/V for some
+schemes U, V over L and an equivalence relation j : V → U × U of finite type such that each
+of the projections pi : V → U is étale. We say that Q is of finite type (resp. separated) if
+furthermore U, V, j are chosen so that U is of finite type ( resp. j is a closed embedding).
+
+  We note that fiber products always exist in the category of algebraic spaces [Knudson71,
+II.1.5]. Therefore the notions of relation, pre-equivalence relation and equivalence relation make
+sense when X, R are algebraic spaces.
+                                                  2
+1.7 Remark. If X/R → Q is a map to an algebraic space and if Q′ → Q is a map of algebraic
+spaces, then any relation j : R → X × X can be pulled back to relation R′ = R ×Q Q′ of
+X ′ = X ×Q Q′ with pi,R′ = pi,R ×Q Q′ : R′ → X ′ . It is easy to check that if R is a pre-
+equivalence relation (or an equivalence relation) then so is R′ . Another form of pullback (which
+we call restriction) will be discussed in §2.
+
+1.8 Definition. Let j : R → X × X be a pre-equivalence relation. And let q : X/R → Q be a
+map to an algebraic space Q. Consider the following properties
+  (G) X(ξ)/R(ξ) → Q(ξ) is a bijection for any geometric point ξ.
+  (C) q is universal for maps to (not necessarily separated) algebraic spaces.
+ (UC) (X ×Q Q′ )/(R ×Q Q′ ) → Q′ satisfies (C) for any flat map Q′ → Q.
+ (US) q is a universal submersion.
+   (F) The sequence of sheaves in the étale topology
+
+                                                 p∗ −p∗
+                             0 → OQ → q∗ (OX ) 1→ 2 (q ◦ pi )∗ (OR )
+
+       is exact (i.e. the regular functions of Q are the R-invariant functions of X).
+  Note from the definition of quotient sheaf, that (UC) implies (F).
+  If q satisfies (C) it is called a categorical quotient, and if it satisfies (UC) it is called a
+uniform categorical quotient. If it satisfies (G) and (C) it is called a coarse moduli space.
+If it satisfies (G), (US) and (F) it is called a geometric quotient. By a GC quotient we will
+mean a quotient satisfying all the above properties.
+
+1.9 Remark. Note (1.8.G) is by definition universal, i.e. is preserved by any pullback Q′ → Q.
+                                                                                    −1
+Thus if U ′ ⊂ X ′ = X ×Q Q′ is an R′ invariant set (R′ = R ×Q Q′ ), then U ′ = q ′ (q ′ (U ′ )) (as
+sets). If the projections pi are universally open, and q satisfies (1.8.G) and (1.8.US), then q is
+universally open.
+   In the category of schemes a geometric quotient is always categorical, and in particular unique
+(see 0.1 of [MumfordFogarty82]). This however fails for algebraic spaces (see [Kollár95]).
+  Let us now give a rough idea of the proof, and an overview of the layout of the paper: The
+basic idea in our proof of 1.1 is to simplify the situation by restriction. The idea comes from the
+sketch on pg. 218 of [MumfordFogarty82] of a proof of 1.1 in the analytic case, and is roughly as
+follows: To form the quotient we have to identify elements in the same orbit. If W is a general
+                                                3
+slice through x ∈ X, then W meets each orbit a finite number of times, and we should be able
+to form the quotient from W by identifying each w ∈ W with finitely many “equivalent” points
+(points in the same orbit in X). This equivalence is no longer described by a group action, but
+a good deal of structure is preserved. This leads to the notion of a groupoid, defined in §2. The
+groupoid formalism is very flexible, and allows us to simplify by various restrictions (see §3).
+We can work étale locally around a point x ∈ X. By taking the slice W we reduce to the case
+where the projections p1 , p2 : R → X are quasi-finite. Then in §4 we reduce to the case where R
+is split, a disjoint union of a finite flat sub-groupoid P and a piece which does not have effects on
+x (in particular P contains the stabilizer of x). In §5 we treat the case of a finite flat groupoid,
+very similar to the case where a finite group acts. In §7 we construct the quotient. We first mod
+out by P , and afterwards we have a free étale action, which thus defines an algebraic space.
+  Thanks: We would like to thank A. Corti, J. Kollár, E. Viehweg, N. Shepherd-Barron, and
+P. Deligne for helpful discussions. In addition the preprints [Viehweg95] and [Kollár95] helped
+clarify a number of issues. In particular, (3.1.2) comes from [Viehweg95, 9.7], and definitions
+(2.2) and (2.4) come from [Kollár95, 2.11,2.14].
+
+                                          §2 Groupoids
+
+  We begin with some trivial categorical remarks, which in the end is all there is to a groupoid.
+  First, for a small category C, write R = Hom(C) and X = Obj(C). Then we have two natural
+maps s, t : R → X giving for each morphism f its source and target objects, and composition
+                       c
+                       → R, and the identity map gives e : X → R, a section for both s and t.
+gives a map R ×(s,t) R −
+There are obvious compatibilities between these maps reflecting the axioms of a category, and
+a small category can be equivalently defined as a pair of sets R, X with maps s, t, e, c satisfying
+the various compatibilities.
+  If in addition every morphism in C is an isomorphism, C is called a groupoid. It is denoted
+by R ⇒ X. Then we have a map i : R → R sending a morphism to its inverse.
+  Observe that if C is a groupoid, then the image of j = (t, s) : R → X ×X is an pre-equivalence
+relation (where two objects are equivalent if they are isomorphic).
+   Let s, t, e, c, R, X define a category, C. If A → X is a map (of sets), then fiber product defines
+a category C|A , with objects A and maps R|A = R ×X×X A × A, where a map between two
+objects a, b in A is just a map between their images in X, with composition taking place on X.
+If C is a groupoid, so is C|A . We refer to R|A as the restriction of R to A.
+                                                 4
+   Let p : X → Z be a map (of sets) such that p ◦ s = p ◦ t and let Z ′ → Z be any map. Set
+X ′ = X ×Z Z ′ and R′ = R ×Z Z ′ . The two maps s, t : R → X induce s′ , t′ : R′ → X ′ , and it is
+immediate that these define a groupoid. This is compatible with (1.7). Note there is a natural
+injection R′ ֒→ R|X ′ , and that in this way (R′ , X ′ ) is a subcategory of (R|X ′ , X ′ ). We refer to
+R′ as the pullback.
+
+
+2.1 Definition. A groupoid space is a quintuple of maps s, t, c, e, i (all of finite type) of
+algebraic spaces as above, such that for all T , the quintuple s(T ), t(T ), c(T ), e(T ), i(T ) define a
+groupoid R(T ) ⇒ X(T ), in a functorial way.
+   For a groupoid (space) s, t : R ⇒ X, we use the following convention throughout this paper:
+j = (t, s), p1 = t, p2 = s.
+
+
+   From now on we talk about algebraic spaces. For simplicity we will abuse notation and call
+a groupoid space, a groupoid. When we wish to return to the categorical setup, we will speak
+of a groupoid of sets.
+   By a flat (resp étale, etc.) groupoid, we mean one for which the maps s, t are flat (resp étale,
+etc.).
+   It is immediate from the categorical remarks that a groupoid is an pre-equivalence relation,
+and that the restriction or pullback (defined in the obvious way generalizing the definition for
+sets) of a groupoid is again a groupoid. Note in particular that when X is a geometric point
+then R is a group scheme, so in particular for any geometric point x ∈ X, R|x is a group scheme,
+called the stabilizer at x. We call the group scheme S = j −1 (∆X ) → X the stabilizer.
+  By a map g : (R′ , X ′ ) → (R, X) between groupoids we mean a pair of maps g : R′ → R
+and g : X ′ → X such that the induced map between categories (R′ (T ), X ′ (T )) → (R(T ), X(T ))
+is a functor for all T (this of course can be equivalently expressed by saying various diagrams
+commute).
+   We say a geometric point x ∈ X is fixed by a pre-equivalence relation, if x is the only
+geometric point of its orbit t(s−1 (x)).
+   It will be useful to know when a map of groupoids is a pullback.
+
+
+2.2 Definition. Let g : (R′ , X ′ ) → (R, X) be a map of groupoids.
+                                                   5
+  (1) We say that g is a square when the commutative diagram
+
+                                          R′ −−−−→ X ′
+                                                   
+                                          
+                                         gy
+                                                    
+                                                   gy
+
+
+                                          R −−−−→ X
+
+is a fiber square, if we take for the horizontal maps either both source maps, or both target
+maps.
+   (2) We say that g is fixed point reflecting if for each geometric point x′ ∈ X ′ the induced map
+of stabilizers Sx′ → Sg(x′ ) is a set bijection.
+
+2.3 Remark. It is immediate that if X → Z is R-invariant, and (R′ , X ′ ) is the pullback along
+any map Z ′ → Z, then (R′ , X ′ ) → (R, X) is square and fixed point reflecting.
+   Note that in (2.2.1), if the diagram is a fiber square for the source, then the same follows for
+the target because t = s ◦ i.
+
+2.4. We will say that a GC quotient X → Q for a groupoid R ⇒ X satisfies the descent
+condition if whenever g : (R′ , X ′ ) → (R, X) is an étale square fixed point reflecting map of
+groupoids such that a GC quotient q ′ : X ′ → Q′ for X ′ /R′ exists, then the induced map Q′ → Q
+is étale and X ′ ≃ X ×Q Q′ .
+
+2.5. One checks easily that a map of groupoids of sets g : (R′ , X ′ ) → (R, X) is obtained by
+pullback from the induced map Q′ → Q iff g is square and fixed point reflecting. That is, the
+descent condition always holds for groupoids of sets.
+
+2.6 Remark. We note for convenience that for any map f : W → X, the restriction R|W is
+described by the following diagram, in which every square is a fiber square:
+
+                                R|W    −−−−→ R ×(p2 ,f ) W −−−−→ W
+                                                               
+                                                               
+                                                                fy
+                                 y                y
+                                                                p2
+                          W ×(f,p1 ) R −−−−→           R     −−−−→ X
+                                                       
+                                                       
+                                                     p1 y
+                              y
+                                          f
+                                W      −−−−→          X
+  The following will alleviate separation anxiety:
+                                                6
+2.7 Lemma-Definition. Let R ⇒ X be a groupoid and let j : R → X × X be the induced
+map and S the stabilizer group scheme j −1 (∆X ) → X over X. Then j is separated iff S → X is
+separated.
+   In this case, we say that R ⇒ X has a separated stabilizer.
+Proof. The only if part is obvious because S → X is the base change of j by ∆X → X × X.
+    Assume that S → X is separated. Hence any section in particular the identity section
+e : X → S is a closed immersion (cf. [Knudson71, II.3.11]). Look at the commutative diagram:
+                                 R ×X×X R                R ×(s,s) S
+                                     x                      x
+                                                           
+                                    ∆                      
+                                      R                R ×(s,s) e(X)
+where the top identity is obtained by the isomorphism (r1 , r2 ) 7→ (r1 , i(r1 ) ◦ r2 ). Since e(X) → S
+is a closed embedding, so are the vertical maps. Thus j is separated. 
+2.8 Corollary. If R ⇒ X has a separated stabilizer, so does R|W for any map g : W → X.
+  We will assume throughout that every groupoid has a separated stabilizer.
+
+                       §3 Localizing the construction of quotients
+
+3.1 Lemma. Let R be an pre-equivalence relation. Let g : W → X be a map, and R|W defined
+as in (2.6).
+   (1) The canonical map W/(R|W ) → X/R of sheaves is injective, and is an isomorphism if
+the composition
+                                                            p2
+                                                     → R −→ X
+                                    p : W ×(g,p1 ) R −
+is surjective in the qff topology.
+   (2) (Open) Assume that p1 , p2 : R → X are universally open, that p above is universally
+open, and as a map to its image, is surjective in the qff topology. Suppose X → Z is a GC
+quotient. Then the image, V , of the composition W → X → Z is open, and the induced map
+W → V is a GC quotient.
+   (3) (Surjection) Assume that p1 , p2 : R → X are universally open and p above is surjective
+in the qff topology. Suppose W/(R|W ) → Z is a GC quotient. By (1) there is an induced map
+X/R = W/(R|W ) → Z. It is a GC quotient.
+Proof. Let qX and qW be the quotient maps (with domains X and W ).
+                                                   7
+  If Z ′ → Z is a map, then for W ′ , X ′ , R′ the fiber products of W, X, R with Z ′ over Z, we
+have a fiber diagram
+
+                                                       p′
+                         W ′ ×g ′ ,p′1 R′ −−−−→ R′ −−−2−→ X ′ −−−−→ Z ′
+                                                                 
+(*)                           
+                              y
+                                                
+                                                y
+                                                          
+                                                          y
+                                                                    
+                                                                    y
+                                                       p2
+                          W ×g,p1 R −−−−→ R −−−−→ X −−−−→ Z
+
+(here for a map f , f ′ indicates the pullback).
+  (1) follows from the definitions of sheaves.
+  For (2): V is open and qX is universally open, by (1.9). Analogous remarks using ∗ show
+qX ◦ g is universally open.
+  By definition the result holds if W is an R-invariant open set, thus we may replace X by U .
+Then W/(R|W ) = X/R so (1.8.G) and (1.8.C) hold.
+  By ∗ the assumptions are preserved by any flat base extension Z ′ → Z. Thus (1.8.UC) holds.
+  For (3): By ∗ the assumptions are preserved by pullback along any flat Z ′ → Z, so it is
+enough to consider properties (1.8.G), (1.8.C) and (1.8.US). (1.8.G) and (1.8.C) depend only on
+the sheaf W/(R|W ) = X/R and thus hold for qX iff they hold for qW . Since qW factors through
+qX , if qW is a submersion, so is qX . 
+
+3.2 Lemma. Assume that p1 , p2 : R → X are universally open. Suppose {Ui } is a finite étale
+cover of X Suppose GC quotients qi : Ui /(R|Ui ) → Qi exist for all i. Then a GC quotient
+q : X → Q exists.
+
+Proof. By (3.1.3), and induction, we may assume we have a Zariski cover by two R-invariant
+open sets. By (3.1.2), the GC quotient of (U1 ∩ U2 )/(R|U1 ∩U2 ) exists as open set of the GC
+quotient of Ui /(R|Ui ) for i = 1, 2. Since the categorical quotients are unique, these glue. The
+rest is easy. 
+
+Corollary 3.2.1. Suppose q : X/R → Q is a map. To check it is a GC quotient we may work
+étale locally on Q.
+
+Proof. If Q is étale locally the GC quotient, then q satisfies (1.8.C) by decent. Also X has an
+GC quotient by (3.2). Thus since a categorical quotient is unique, q is the GC quotient. 
+
+                                                   8
+Lemma 3.3. Assume that s, t : R → X is flat and j is quasi-finite. Let x ∈ X be a geometric
+closed point. To prove that there is an étale neighborhood U of x ∈ X such that a GC quotient
+exists for U/(R|U ), we may assume R and X are separated schemes, s, t : R → X are quasi-
+finite and flat and x is fixed. To show the GC quotient has any additional property for which
+(3.1.2) and (3.1.3) hold, we can make the same assumptions.
+
+Proof. By (3.1.2) we can assume X is a separated scheme. Since R is separated and quasi-finite
+over X × X, R is also a separated scheme by [Knudson71, II.6.16].
+
+Claim 1. We can assume F = s−1 (x) is Cohen Macaulay along j −1 (x, x).
+
+Proof. Since j is quasi-finite, there is a geometric closed point w ∈ F such that F is Cohen
+Macaulay along t−1 t(w). (Keep cutting down t(F ) with a general hypersurface of high degree
+till one gets a 0-dimensional component V . Then take w ∈ F ∩t−1 (V ).) We have an isomorphism
+   ◦i(w)
+F −−−→ s−1 (t(w)) sending w to e(t(w)). We can replace x by t(w), and thus the claim follows
+after a Zariski shrinking around x. 
+
+Claim 2. We can assume s, t are flat and quasi-finite.
+
+Proof. Let x ∈ W ⊂ X be the closed subscheme defined by dimx F elements of mx , whose
+intersection with ox = t(s−1 (x)) is zero dimensional at x (lift any parameters of the maximal
+                                                                                                s
+ideal of ox at x). Since F is Cohen Macaulay along j −1 (x, x), by [Matsumura80] p : W ×(g,t) R →
+X is flat over x, and s : R|W → W is flat and quasi-finite over x. After a Zariski shrinking, this
+holds globally. The assertion on t holds by t = s ◦ i. By 3.1.3 we may restrict to W .   
+
+  Once s, t are quasi-finite, we can assume x is fixed after a Zariski shrinking.   
+
+                                         §4 Splitting
+
+4.1 Definition. We say that a flat groupoid R ⇒ X is split over a point x ∈ X if R is a
+                                                  `
+disjoint union of open and closed subschemes R = P R2 , with P a subgroupoid finite and flat,
+and j −1 (x, x) ⊂ P .
+
+  Our main goal in this section is to prove:
+
+4.2 Proposition. Let s, t : R ⇒ X be a quasi-finite flat groupoid of separated schemes. Then
+every point x ∈ X has an affine étale neighborhood (W, w) such that R|W is split over w.
+
+                                                9
+Lemma 4.3. Let p : X → Y be a map, and F, G ⊂ X two closed subschemes. If F is finite flat
+over Y then there is unique closed subscheme i : I → Y such that f : T → Y factors through i
+iff FT is a subscheme of GT .
+
+Proof. I is obviously unique, so we can construct it locally, and so can assume p∗ (OF ) is free.
+Then there is a presentation
+
+                                       h
+                                    → p∗ (OF ) → p∗ (OF ∩G ) → 0
+                                   K−
+
+with K free. I is defined by the vanishing of h.          
+
+  Now let s, t : R ⇒ X be as in (4.2). Note that s : R → X is quasi-affine since it is separated
+and quasi-finite [EGA, IV.18.12.12]. Thus one can embed s : R → X into a projective scheme
+of finite type over X. Thus the standard theory of Hilbert schemes applies to our set up.
+   Let g : H → X be the relative Hilbert scheme HilbR/X parametrizing closed subschemes of
+R which are proper flat over X via s. Let W ⊂ H be the closed subscheme of (4.3) of families
+containing the identity section e : X → R. Let s : P → W be the universal family.
+   An S point of P consists of a pair (F, a) of a map a : S → R, and a family F ⊂ R ×(s,s(a)) S
+flat over S, with a factoring through F . Note that g maps (F, a) to the S point [F ] of W
+representing F ⊂ R ×(s,s(a)) S, and s sends [F ] to the S point s(a) of X. The composition of
+                                                                             ◦a−1
+component R with i(a) = a−1 gives an isomorphism R ×(s,s(a)) S −−−→ R ×(s,t(a)) S. We write
+the image of F under this isomorphism as F ◦ a−1 . Since a factors through F , the identity map
+e factors through F ◦ a−1 , and F ◦ a−1 ⊂ R ×(s,t(a)) S defines an S point [F ◦ a−1 ] of W . Thus
+we have a map t : P → W given by t(F, a) = [F ◦ a−1 ], and g([F ◦ a−1 ]) = t(a).
+
+4.4 Lemma. The pair s, t : P ⇒ W is a finite flat subgroupoid of R|W .
+
+Proof. In the big diagram (2.6) defining R|W , P ⊂ R ×(s,g) W . Let prR : P → R be the induced
+map. Then g ◦ t = t ◦ prR , and thus (F, a) 7→ ([F ◦ a−1 ], a, [F ]) embeds P in R|W (2.6).
+  Let ((F, a), (G, b)) be an S point of P ×(s,t) P . Then we have F = G ◦ b−1 and
+
+                ([F ◦ a−1 ], a, [F ]) ◦ ([G ◦ b−1 ], b, [G]) = ([G ◦ (a ◦ b)−1 ], a ◦ b, [G])
+
+by the composition law of R|W . Thus P has the induced composition law
+
+                           (F, a) ◦ (G, b) = (G, a ◦ b) if F = G ◦ b−1 ,
+                                                     10
+the identity section is given by e([F ]) = (F, e), and the inverse by i(F, a) = (F ◦ a−1 , a−1 ). (Note
+i(F, a) ∈ P by our definition of W , this is the reason for restricting from H to W .) 
+
+  Let x ∈ X be an arbitrary point and let Px ⊂ R be the open closed set of Rx whose support is
+j −1 (x, x). Indeed if M is the defining ideal of x in X, then Px is defined in Rx by (s∗ M + t∗ M )n
+for n ≫ 0.
+  Let w = [Px ] ∈ W , that is Pw = Px .
+
+4.5 Lemma. f : H → X is étale at w, isomorphic on residue fields k(w) ≃ k(x) and H = W
+in a neighborhood of w.
+
+Proof. The construction of Pw ⊂ R ×X k(x) shows k(w) ≃ k(x). It remains to see
+
+             Hom(X,x) ((S, y), (W, w)) = Hom(X,x) ((S, y), (H, w)) = (one point set)
+
+for any artin schemes (S, y) over (X, x). Since RS contains an open closed subscheme P ′ such
+that P ′ ×S y = Px ×x y, we see P ′ ⊃ e(S) and these are obvious.       
+
+4.6 Corollary. R|W = P ∪ R2 , for R2 a closed subscheme with R2 ∩ P ∩ s−1 (w) = ∅.
+                                                                                        ′
+Proof. Let R′ = R|W , and let y be an arbitrary point of the finite set Pw . Then Pw = Rw
+as schemes at y. Let I ⊂ OR′ be the defining ideal of P in R′ . Then Pw = Rw      ′
+                                                                                    at y implies
+I ⊗OW k(w) = 0 at y by the flatness of P over W . Thus I ⊗OR′ k(y) = 0. Hence in a neighborhood
+of y, we have I = 0 (that is P = R′ ) by Nakayama’s Lemma. The result follows. 
+
+   Now to prove (4.2), we will shrink W so that R2 and P become disjoint. In order to preserve
+the finiteness of P , we want to shrink using P invariant open sets. For this a general construction
+will be useful:
+
+A geometric construction of equivalence classes.
+
+4.7 Lemma. Let A → B be a local map of local Noetherian rings, with B/(mA · B) of finite
+dimension k over A/mA . Then mkB ⊂ mA · B.
+
+Proof. We can replace B by B/(mA · B), and so assume A is a field. Now the result follows by
+Nakayama’s Lemma. 
+
+  Let P ⇒ X be a finite flat groupoid, x ∈ X a point fixed by P , and k the degree of s over x.
+                                                  11
+   We consider the functor on X-schemes, whose (α : T → X)-point consists of k sections
+gi : P ×(s,α) T → T of P whose scheme theoretic union in T × R (the closed subscheme defined
+by the product of the defining ideals of the k sections gi ) contains the pullback ΓT , where
+Γ ⊂ X × P is the graph of s. By 4.3, this functor is represented by a closed subscheme I of the
+k-fold fiber product of s : P → X.
+  A geometric point of I consists of a k-tuple of points in a fiber of s, whose scheme theoretic
+union contains the fiber. Let p : I → X be the map induced by s. By 4.7, p is surjective on a
+neighborhood of x. Let πi be the map
+                                                k times
+                                           z     }|       { pri     t
+                        πi : I ⊂ P ×X k (= P ×X · · · ×X P ) −−→ P −
+                                                                   → X.
+                                     Sk
+For a point α ∈ I, note that the set i πi (α) ⊂ X is the full P -equivalence class [p(α)].
+4.8 Lemma. With the above notation and assumptions, let ξ be a geometric point at x and U
+an open set U ⊃ [ξ] such that s is of constant degree k over U . Let V = s(t−1 (U c ))c . Then V is
+an P -invariant open neighborhood of x, V ⊂ U , and V = {η ∈ X|[η] ⊂ U }. If U is affine then
+V is affine. In particular, x has a base of P -invariant open affine neighborhoods.
+Proof. Since the projections are closed, everything before the final assertion is clear.
+  Now assume U is affine. Set
+                                             \k
+                                        J=      πi−1 (U ).
+                                              i=1
+
+  Note (as a set) J = {α|[s(α)] ⊂ U }. Since p is surjective, J = p−1 (V ), and hence p : J → V
+is finite. Since πi is finite, and I is separated, J is affine. Thus so is V . 
+Proof of (4.2). After a Zariski shrinking, we can assume x is fixed by R. We have by (4.6),
+R|W = P ∪ R2 , with w outside the image (under either projection) of R2 . This is preserved by
+restriction to P -invariant open sets. Since R2 ∩ P ⊂ P is closed, and does not meet the fiber,
+we can assume by (4.8) and (4.5), that R2 and P are disjoint, and W → X is étale. 
+
+               §5 quotients for finite flat groupoids with affine base
+
+5.1 Proposition (Finite-Over-Affine case). Let A be a Noetherian ring and B an A-algebra
+of finite type. Let R be an affine groupoid finite and free over Spec B. Then B R is an A-algebra
+of finite type and
+                                q : X = Spec B → Q = Spec(B R )
+                                                 12
+is finite and the GC quotient of X/R.
+
+   For some large number n, let x1 = 1, x2 , · · · , xn ∈ B be a set of generators as an A-algebra.
+Let ξ1 , · · · , ξn be indeterminates over B and by the flat base change A → A[ξ1 , · · · , ξn ] we may
+                                                      P
+treat ξ’s as R-invariant indeterminates. Let φ = i xi ξi .
+
+5.2 Lemma. We have N mt (s∗ φ) ∈ B R [ξ], where N mt is the norm for the finite free morphism
+t : R → X.
+
+Proof of (5.2). It is enough to prove t∗ N mt (s∗ φ) = s∗ N mt (s∗ φ). By the definition of norm, we
+have
+
+(5.2.1)                           s∗ N mt (s∗ φ) = N mpr1 (pr2 ∗ s∗ φ),
+
+where pr1 , pr2 are defined in the following diagram.
+                                                  pr2                 s
+                                  R ×(s,t) R −−−−→ R −−−−→ X
+                                                   
+                                       
+                                   pr1 y
+                                                    
+                                                   ty
+
+                                                   s
+                                        R       −−−−→ X
+Let
+                                        τ : R ×(s,t) R ≃ R ×(t,t) R
+
+be a morphism defined by (r1 , r2 ) 7→ (r1 , r1 ◦ r2 ), which is an R-isomorphism via the first
+projection. Then we have a commutative diagram.
+                                  pr1                       pr2               s
+                            R ←−−−− R ×(s,t) R −−−−→ R −−−−→ X
+                                        
+                                        
+                                       τy
+
+                                  pr′                       pr′               s
+                                                   2
+                            R ←−−1−− R ×(t,t) R −−−−→ R −−−−→ X
+                                                                  ∗
+Similarly to (5.2.1), we see t∗ N mt (s∗ φ) = N mpr1′ (pr2′ s∗ φ). Then starting with φ on X on the
+right, we can send it along the diagram either by pull back or by norm. On the left, we get the
+equality
+                                                                          ∗
+               s∗ N mt (s∗ φ) = N mpr1 (pr2 ∗ s∗ φ) = N mpr1′ (pr2′ s∗ φ) = t∗ N mt (s∗ φ),
+
+which proves the R-invariance as required.        
+                                                       13
+5.3 Lemma. B R is an A-algebra of finite type and B is a finite B R -module. In particular q is
+finite and surjective. The formation of Q commutes with any flat base extension Q′ → Q with
+Q′ affine.
+
+Proof of (5.3). Let F (ξ) = N mt (s∗ φ) ∈ B R [ξ] by (5.2). Let C be the A-subalgebra of B R
+generated by all the coefficients of F . We note that
+                                              i-th
+                           F (xi , 0, · · · , 0, − 1, 0, · · · , 0) = 0       ∀i ≥ 2
+
+because t : R → X has a section e such that s ◦ e = t ◦ e = id. Since F (ξ) is monic in ξ1 , each
+xi is integral over C. Since xi generate B as an A-algebra, B is finite over C. Thus B R is also
+a finite C-module and hence the lemma is proved.              
+
+5.4 Lemma. q satisfies the condition (1.8.G).
+
+Proof of (5.4). Since q is finite dominating, the map in (1.8.G) is surjective. It is enough to prove
+the injectivity. Let us look at F (ξ) in the proof of (5.3) as Ft (ξ) parametered by t ∈ Spec B R .
+Let a ∈ X be a geometric point. Then by the definition of norm, we have a polynomial identity
+                                               Y              n
+                                                              X
+                              Fq(a) (ξ) =             (ξ1 +         xi (s(b))ξi ),
+                                            b∈t−1 (a)         i=2
+
+
+where b is chosen with multiplicity. So if q(a) = q(a′ ), then there exists b ∈ t−1 (a) such that
+xi (s(b)) = xi (s(a′ )) for all i. Since xi generate the A-algebra B, we have a′ = b. 
+
+Proof of (5.1). By 3.2.1 and 5.3 we can work locally in the étale topology on Q.
+   For the condition (1.8.UC), let g : X → Z be an R-invariant map. It is enough to prove that
+for any geometric point q0 ∈ Q there is an étale neighborhood Q′ of q0 such that X ×Q Q′ →
+Z factors through Q′ . Passing to the strict henselization, we may assume (Q, q0 ) is strictly
+henselian. Then X, since it is finite over Q, is a disjoint union of strictly henselian local
+schemes, and R acts transitively on the components by (5.4). By (3.1.3), we may drop all but
+one component without affecting Q, or the existence of a factorization, and so assume X is
+strictly henselian (X, x). Then X → Z factors through a strict henselization of (Z, g(x)) which
+is R-invariant since R acts trivially on the residue field of X. Thus g factors through Q by
+construction of Q.
+  q is a universal submersion since it is a finite surjection.            
+                                                        14
+                                      §6 Auxiliary Results
+
+  Let g : (R′ , X ′ ) → (R, X) be a map of groupoids. Let T → X be a map and T ′ = T ×X X ′ .
+There is then an induced map of groupoids gT : (R′ |T ′ , T ′ ) → (R|T , T ).
+
+6.1 Lemma. If g is square, so is gT .
+
+Proof. Passing to Hom we can assume we are working with groupoids of sets. One simply
+                                   gT ×s
+considers the natural map R′ |T ′ −−−→ R|T ×T T ′ and checks it is a bijection. 
+
+6.2 Remark. Let f : X → Y be a map of algebraic spaces. Then
+  (1) g : X ×Y X → X × X is separated.
+  (2) If X is separated, then f is separated.
+
+Proof. The map g is a monomorphism (of sheaves) by the definition of X ×Y X. Hence g is
+separated. Assume that X is separated. Since the composition X → X ×Y X → X × X is a
+closed immersion, so is X → X ×Y X [Knudson71, I.1.21]. 
+
+6.3 Lemma. Let R ⇒ X be a finite flat groupoid with separated X. Let q : X → Q be a GC
+quotient. Then q is finite, it is the GC quotient, and also satisfies the descent condition (2.4).
+
+Proof. Since X is separated, so is q (6.2). By (3.2.1) we can assume Q is an affine scheme by a
+base change. Since q is separated and quasi-finite by (1.8.G), X and R are separated schemes
+[Knudson71, I.I6.16].
+  After shrinking Q we can assume q is quasi-projective [EGA, IV.18.12.12]: We can complete
+               q′                                  q′
+q to X ⊂ X ′ −→ Q with X ⊂ X ′ open and X ′ −→ Q projective.
+  Let F ⊂ X be the fiber over a geometric point p ∈ Q. Then F ⊂ X ′ is closed. Let
+Z = X ′ \ X, and let H ⊂ X ′ be a general hypersurface such that Z ⊂ H. Then H ∩ F = ∅.
+Thus F ⊂ H c = U ⊂ X is an open affine set. By 4.8 we can assume U is R-invariant, and so
+can assume X is affine. Thus q is finite, and so it is a universal submersion. The additional
+properties follow from 5.1.
+   Now let g : (R′ , X ′ ) → (R, X) be as in the definition 2.4. We can check the descent condition
+locally in the étale topology on Q. Thus we may assume Q = (Q, z) is strictly henselian and
+x′ ∈ X ′ any point lying over z. Then X is a disjoint union of strictly henselian schemes. We can
+obviously prove X ′ = X ×Q Q′ one connected component of X at a time. Note that if W is a
+connected component of X, then R|W ⇒ W is again finite. By (3.2) replacing X by a connected
+                                                  15
+component containing g(x′ ) does not affect Q′ → Q, and by (6.1) the assumptions are preserved.
+                                                                       ` `
+So we may assume X is strictly henselian. Then X ′ is a disjoint union Xi Y1 with each Xi
+isomorphic under g to X, and z 6∈ g(Y1 ). Let i be such that {x′ } = g −1 (x)∩Xi . Since R′ ⇒ X ′ is
+                   −1                                                               −1
+finite flat, t′ (s′ Xi ) is an open closed set of X ′ and finite over X. Thus t′ (s′ Xi ) is a union of
+                                                                                       −1
+some Xj ’s. The fixed point reflecting condition Sx = Sx′ means that g −1 (x) ∩ t′ (s′ Xi ) = {x′ }.
+          −1
+Thus t′ (s′ Xi ) = Xi , and Xi is R′ -invariant. Thus (R′ |Xi , Xi ) → (R, X) is square, and we can
+assume X ′ = Xi . Then we have (R′ , X ′ ) ≃ (R, X). 
+
+6.4 Lemma. Let s, t : R → X be a groupoid with j proper. Then if q : X → Q is a GC quotient
+for X/R, then Q is separated.
+
+Proof. We can replace X with its étale affine cover (3.1.2). The proof of (2.9) of [Kollár95]
+extends to groupoids without change.       
+
+6.5 Fine Quotients Lemma. Let R ⇒ X be a finite flat groupoid of separated schemes such
+that j : R → X × X is a closed embedding. Then X/R is represented by a finite flat morphism
+q : X → Q for the qff topology. The map q is flat, the construction commutes with pullback
+along any Q′ → Q, and q is a GC quotient.
+
+Proof. Since R ⊂ X × X is finite and flat over X, t : R → X defines an R-invariant map
+q : X → HilbX . Let i : Z ⊂ HilbX ×X be the universal family. Then R = X ×Hilb Z. By the
+universal property of Z, the section e of t induces a map γ : X → Z such that i ◦ γ = (q, id).
+thus γ is a closed embedding. In particular, since π : Z → HilbX is finite, q = π ◦ γ is finite.
+Let Q ⊂ HilbX be the scheme theoretic image of q. We abuse notation, and write for Z its
+restriction to X × Q, whence Z ×Q X = R ⊂ X × X.
+  Let q : R → Z be the projection.
+   We now show γ : X ֒→ Z is an isomorphism. Since γ is a closed embedding, X ×Q X ⊂ X ×X
+factors as
+                   X ×Q X = X ×Q Z ×Z γ(X) = R ×Z γ(X) ⊂ R ⊂ X × X.
+
+Since q is R-invariant, R ⊂ X ×Q X. Thus R = R ×Z γ(X).
+   Since q is affine, by the definition of the scheme theoretic image, OQ → q∗ (OX ) is injective.
+Since π is flat, OZ → q∗ (OR ) is injective. Thus R = R ×Z γ(X) implies γ is an isomorphism.
+  Thus we have that q is flat and R = X ×Q X. Note these two properties are preserved by
+pullback along any Q′ → Q. They also imply Q = X/R as sheaves in the qff topology. Now the
+                                                  16
+rest follows easily. 
+
+                                 §7 The Boot Strap Theorem
+
+  We begin with a number of categorical remarks, which will guide our construction when we
+move to algebraic spaces. In addition, for GC quotients, these categorical remarks will describe
+what happens on T -valued points for arbitrary schemes T .
+  Suppose s, t : R → X defines a groupoid of sets.
+  Let S ⊂ R be the subgroupoid of automorphism. Let P ⊂ R be a subgroupoid, and SP =
+S ∩ P.
+7.1 Definition. P is normal if the map
+
+                                          SP ×(s,t) R → S
+
+given by (s, r) → i(r) ◦ s ◦ r factors through SP .
+  (7.2) P acts on R by either pre-composition, or post-composition, or both. Thus we have
+groupoids (of sets):
+   (1) P ⇒ X
+   (2) P ×(s,t) R ⇒ R
+   (3) R ×(s,t) P ⇒ R
+   (4) P ×(s,t) R ×(s,t) P ⇒ R
+    (7.3) We indicate their quotients respectively by X ′ , Rt , Rs , R′′ . Note there are natural maps
+s : Rt → X, t : Rs → X, and s′′ , t′′ : R′′ → X ′ . and groupoids
+   (1) P ×(s,t) Rs ⇒ Rs
+   (2) Rt ×(s,t) P ⇒ Rt .
+  It is elementary to check that R′′ is the quotient of either 7.3.1 or 7.3.2.
+  The following is easy (if a bit tedious) to check:
+7.4 Lemma. s′′ , t′′ define a groupoid such that the map (R, X) → (R′′ , X ′ ) is a map of groupoids
+iff P is normal.
+  Pre-composition on the first factor, and post composition composed with the inverse on the
+second factor give a groupoid
+
+(7.5)                     M = P ×(t,s◦pr1 ) (Rt ×(s,t) Rs ) ⇒ Rt ×(s,t) Rs
+                                                  17
+(informally, the action is (p, a, b) → (a ◦ p, i(p) ◦ b)). There are maps of groupoids
+
+                                 g : (Rt ×(s,t) P, Rt) → (P, X)
+                               h : (M, Rt ×(s,t) Rs ) → (Rt ×(s,t) P, Rt)
+
+which are square by construction.
+
+7.6 Lemma. If P is normal then g and h are fixed point reflecting.
+
+Proof. First for any P , note that for β ∈ R, and p ∈ P , [β ◦ p] = [β] in Rt iff β ◦ p ◦ i(β) ∈ P .
+Thus if P is normal, the stabilizer of [β] is the fiber of SP over s(β). Of course similar result
+apply to Rs . Now the lemma follows easily. 
+
+   Let Z = Rt ×(s,t) Rs /M . There is a natural M invariant surjection
+
+                                     Rt ×(s,t) Rs → R′′ ×(s′′ ,t′′ ) R′′
+
+and thus a surjection p : Z → R′′ ×(s′′ ,t′′ ) R′′ .
+
+7.7 Lemma. If P is normal, p is an isomorphism. If S ⊂ P then R′′ → X ′ × X ′ is injective.
+
+Proof. This follows easily from the stabilizer remarks in the proof of 7.6. 
+
+   Now we work with separated schemes:
+
+7.8 Boot Strap Theorem. We follow the above notation. Assume R ⇒ X, is a quasi-finite
+flat groupoid of separated schemes, and P ⊂ R a closed and open subgroupoid which is finite
+(and necessarily flat) over X. Assume GC quotients exist in (7.2.1), (7.2.4), (7.3.1) and (7.3.2)
+(Note quotients exist for (7.2.2) and (7.2.3) by (6.5)).
+   (1) If S ⊂ P , then R′′ ⇒ X ′ is an étale equivalence relation and the algebraic space X ′ /R′′
+       is the GC quotient for X/R.
+   (2) If P is normal, R′′ ⇒ X ′ is an an étale groupoid such that GC quotient for X/R exists
+       iff one for X ′ /R′′ does, and if it does then they are isomorphic. I.e. X/R and X ′ /R′′
+       define the same GC quotient problem in a neighborhood of x.
+
+Proof. Note the groupoids (7.2.2) and (7.2.3) are free, and thus fine quotients exist by (6.5).
+The map
+                                       R ×(s,t) R → Rt ×(s,t) Rs
+                                                       18
+is also a fine quotient, as it is obtained from the fine quotient R × R → Rt × Rs by pullback. In
+particular these quotients are flat and commute with any base extension.
+   We show next s : Rt → X is étale. It is flat since R → Rt is flat. e gives a section e of s, and
+e(X) is a connected component since P is a connected component of R. Thus s is unramified
+along e. Translating by the inverse gives an automorphism of the fiber carrying a prescribed
+point to e, thus s is unramified, and hence étale.
+  Now g and h are étale, square, and fixed point reflecting by (7.6) (the only thing left to check
+is fixed point reflecting, which is a set theoretic question, and thus follows from the categorical
+case since the quotients are geometric).
+   Now by (6.3) s′′ , t′′ , h : Z → R′′ are étale. The universal property of Z induces a commutative
+diagram
+                                                p
+                                        Z −−−−→ R′′ ×(s′′ ,t′′ ) R′′
+                                                            
+                                                            
+                                                         pr1 y
+                                       hy
+
+                                   R′′               R′′ .
+p is a bijection on geometric points by (7.7). Since both sides are étale over R′′ , the map is an
+isomorphism. The universal properties of both maps
+                                  R ×(s,t) R → Rt ×(s,t) Rs → Z
+together with the composition of R induce a map c : R′′ ×(s′′ ,t′′ ) R′′ → R′′ . Such that the
+diagram
+                                                 c
+                                  R ×(s,t) R  −−−−→ R
+                                                     
+                                                     
+                                      y               y
+                                                        c
+                                R′′ ×(s′′ ,t′′ ) R′′ −−−−→ R′′
+commutes. Similarly we have induced commutative diagrams
+                                                  i
+                                           R −−−−→     R
+                                                      
+                                                      
+                                           y           y
+                                                  i
+                                          R′′ −−−−→ R′′
+and
+                                                 e
+                                          X −−−−→      R
+                                                      
+                                                      
+                                          y            y
+                                                 e
+                                          X ′ −−−−→ R′′ .
+                                                 19
+To check these define a groupoid, we need to check various diagrams commute. In most cases
+this follows from the corresponding diagram of (R, X) by the universal property. For example
+to see                                                    c
+                                   R′′ ×(s′′ ,t′′ ) R′′ −−−−→ R′′
+                                                                
+                                           
+                                       pr1 y                  ′′
+                                                                 
+                                                             t y
+
+                                                          t′′
+                                      R′′     −−−−→ X ′
+commutes, one compares this with the commutative diagram
+                                                      c
+                                      R ×(s,t) R −−−−→ R
+                                                       
+                                           
+                                       pr1 y
+                                                        
+                                                       ty
+
+                                                      t
+                                          R        −−−−→ X
+and uses that
+
+                                  R ×(s,t) R → R′′ ×(s′′ ,t′′ ) R′′
+                                           R → R′′
+                                           X→X
+
+are all categorical surjections, by the universal properties. Note in particular that since t′′ and
+s′′ are étale, this gives that c is étale. The only diagram which must be treated differently is
+for the associativity of composition. Since c is étale, this amounts to checking equality between
+étale maps. This is a set theoretic question, and so follows from (7.4). One could also express
+the three fold fiber products of R′′ as geometric quotients and then apply the universal property.
+    Now suppose S ⊂ P . R′′ → X ′ × X ′ is unramified, since the projections are étale. It is
+injective on geometric points by (7.4). Thus it is a monomorphism. Now let Q = X ′ /R′′ . Since
+q : X → Q is the composition of two GC quotient maps, the result follows easily. 
+
+                                  §8 Proof of Theorem 1.1
+
+8.1 Lemma. Let R ⇒ X be a flat quasi-finite groupoid with finite j. Then a GC quotient
+exists.
+
+Proof. Note the assumptions are preserved by any flat pullback. By (3.2) its enough to construct
+the quotient locally in a neighborhood of x ∈ X. Thus we can assume x is fixed by R. By (4.1)
+                                                 20
+we can assume R is split over x, and that X, and hence R (since j is finite) are affine schemes.
+Then each of the necessary GC quotients in (7.8) exists by (5.1) 
+
+Proof of Theorem 1. Since the stabilizer (2.7) is finite, j is quasi-finite. We can assume we are
+in the situation of (3.3). We reduce to R split as in the proof of (8.1). By (8.1) each of the
+necessary quotients in (7.8) exists. 
+
+
+                                    §9 Relations to GIT
+
+  Throughout this section we assume L is the spectrum of a field. We follow the notation of
+[MumfordFogarty82].
+  Note first that for any map p : S → X there is a unique maximal open subset of X over
+which p is proper. When p is the stabilizer of a groupoid, we call this open set X(P ropStab).
+
+9.1 Proposition. Let G be a reductive group acting on a scheme X. Then U = X0s (P re) ⊂
+X(P ropStab), and the quotients of U given by [MumfordFogarty82,1.9] is isomorphic to the GC
+quotient of U/G.
+
+Proof. Let q : U → Y be the GIT quotient. To check finiteness of the stabilizer, we can replace
+Y by any etale cover, and so can assume Y and thus U are affine (note q is affine), and in
+particular separated. Then by [MumfordFogarty82,0.8] the action of G is proper.
+   Now let g : U → Q be the GC quotient of (1.1). Q is universal among algebraic spaces,
+while Y is universal among schemes. We have an induced map h : Q → Y . We can check h
+is an isomorphism locally on Y , and so can assume as above that G acts properly. Then Q is
+separated, and h is set theoretically one to one. Thus by [Knudson71, I.I6.16] Q is a scheme,
+and so h is an isomorphism by the universality of Y . 
+
+9.2 Remark. A reductive group acting with quasi-finite stabilizer does not in general have finite
+stabilizer. For example if G = Aut(P 1 ) acting on the n-th symmetric product X of P 1 for n ≥ 4
+and U is the open set of X where the stabilizers are quasi-finite, then U 6⊂ X(P ropStab).
+
+9.3 Remark. In (1.1), assume that j is finite, s, t are affine, and L is the spectrum of a field.
+Then the argument of [MumfordFogarty82,0.7], which extends without change to groupoids,
+shows that the quotient map is affine. Mumford also remarks on pg. 16 that (0.7) holds for
+arbitrary base.
+                                               21
+                                               References
+[Artin74] M. Artin, Versal deformations and algebraic stacks, Invent. Math. 27 (1974), 165–189.
+[EGA] A. Grothendieck – J. Dieudonné, Eléments de Géométrie Algébriqe, vol. 4, 8, 11, 17, 20, 24, 28, 32,
+    Publ. Math. IHES, 1960–67.
+[FaltingsChai80] G. Faltings and C. Chai, Degeneration of Abelian Varieties, Springer Verlag, 1980.
+[Kollár95] J. Kollár, Quotient Spaces Modulo Algebraic Groups (1995), Preprint.
+[Knudson71] D. Knudson, Algebraic Spaces, vol. 203, Springer Lecture Notes, 1971.
+[Matsumura80] H. Matsumura, Commutative Algebra, Benjamin/Cummings Publ. Co., 1980.
+[MumfordFogarty82] D. Mumford and J. Fogarty, Geometric Invariant Theory, Springer Verlag, 1982.
+[SGA3] M. Demazure - A. Grothendieck, Schémas en Groupes, vol. 151,152,153, Springer Lecture Notes, 1970.
+[Viehweg95] E. Viehweg, Quasi-Projective Moduli of Polarized Manifolds, Springer Verlag, 1995.
+
+   Mathematics Department, University of Texas at Austin Austin, Texas 78712 USA
+   email: keel@mail.ma.utexas.edu
+
+   Research Institute for Mathematical Sciences, Kyoto University, Kyoto, 606 Japan
+   email : mori@kurims.kyoto-u.ac.jp
+
+
+
+
+                                                     22

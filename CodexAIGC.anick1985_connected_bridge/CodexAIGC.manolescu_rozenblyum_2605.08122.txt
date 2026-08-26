@@ -1,0 +1,296 @@
+                                                   UNDECIDABILITY PROBLEMS FOR SEMIFREE DG ALGEBRAS
+
+                                                                        CIPRIAN MANOLESCU AND NICK ROZENBLYUM
+
+
+                                                   Abstract. We prove that the stable tame isomorphism, quasi-isomorphism, and derived Morita
+                                                   equivalence problems for semifree noncommutative differential graded algebras (DGAs) are all un-
+                                                   decidable. This resolves half of Problem 5.16 from the K3 Problem List in Low-Dimensional Topol-
+                                                   ogy. We present two solutions, both obtained (essentially autonomously) by Gemini Deep Think /
+arXiv:2605.08122v1 [math.RA] 28 Apr 2026
+
+
+
+
+                                                   Aletheia.
+
+
+
+
+                                                                                        1. Introduction
+                                              Differential graded algebras play an important role in numerous branches of mathematics, in-
+                                           cluding algebraic geometry, representation theory, homotopy theory, symplectic geometry, and
+                                           low-dimensional topology.
+                                              Some of the DGAs that appear in practice are graded commutative, and some are not. In
+                                           particular, in contact geometry, the Chekanov-Eliashberg Legendrian contact DGA [5, 7] associates
+                                           to a Legendrian submanifold a noncommutative DGA that is semifree (i.e., its underlying graded
+                                           algebra is free). A Legendrian isotopy induces a stable tame isomorphism of the Legendrian contact
+                                           DGAs.
+                                              It is thus a natural question whether we can tell semifree DGAs apart. There are several vari-
+                                           ants of this question, because there exist different notions of equivalence for DGAs: stable tame
+                                           isomorphism, quasi-isomorphism, and derived Morita equivalence (ordered here from the strongest
+                                           notion to the weakest). We refer to Section 2 for the exact definitions.
+                                              Let R be a nontrivial, unital commutative ring. For the decidability questions below to make
+                                           sense, we assume that R is Turing computable.1
+                                           Theorem 1. Let A and B be semifree differential graded algebras over R. The following questions
+                                           are undecidable:
+                                             (a) whether A and B are stable tame isomorphic;
+                                             (b) whether A and B are quasi-isomorphic;
+                                             (c) whether A and B are derived Morita equivalent.
+                                              This answers one half of Problem 5.16 from [2]. The other half consists of the analogous problems
+                                           for semifree graded commutative DGAs, which remain open.
+                                              We give two proofs of Theorem 1. The first is based on constructing two DGAs that are equivalent
+                                           (in any of the above senses) if and only if a certain associative algebra is trivial. We then apply the
+                                           undecidability of the triviality problem for such algebras. The second solution is based on a similar
+                                           reduction to another known undecidable problem: the triviality of finitely presented groups.
+                                              The first proof is shorter than the second. However, the second has the advantage that it explicitly
+                                           reduces to the better-known Adyan-Rabin theorem about groups, and that it proves undecidability
+                                           of a few other related problems. (See Remarks 1 and 2.)
+                                             Note on AI use. The solutions are based on querying Aletheia, a math research agent based
+                                           on Gemini Deep Think [9]. Specifically, the agent produced the first solution when asked about
+                                             1This includes rings such as Z, Q and Z/n, but excludes uncountable rings such as R or C. One can replace R and
+                                           C with their subfields made of computable numbers. Alternatively, one could work in the BSS model of computation
+                                           [3], where R and C are allowed.
+                                                                                                  1
+2                             CIPRIAN MANOLESCU AND NICK ROZENBLYUM
+
+
+part (b) of Theorem 1, and the second when asked about part (a). It also produced a somewhat
+more complicated solution to part (c), based on the Adams cobar construction, which we do not
+discuss here. The raw outputs on which this paper is based can be found at: https://github.
+com/google-deepmind/superhuman/tree/main/aletheia/
+   The contributions of the human authors are as follows. They checked the proofs, noticed that
+either solution applies just as well to all three parts of the problem (by putting together arguments
+from different AI responses), and added this observation. They also streamlined the exposition,
+found and added precise references, and wrote the introduction and the background section.
+   In terms of the classification of AI-generated mathematics proposed in [9, Table 1], we judge this
+paper to be Level 2 and Essentially Autonomous. In retrospect, the solutions are rather simple and
+an expert in decidability may well have been able to find them with some thought. Nevertheless,
+they seem to have eluded topologists.
+  Acknowledgements. We thank Google DeepMind and especially Tony Feng, Junehyuk Jung,
+Quoc V. Le, and Thang Luong for giving us access to the Aletheia model, and for interesting
+conversations. We thank Robert Lipshitz for suggesting this problem, and for helpful comments.
+CM was partially supported by a Simons Investigator Award, the Simons Collaboration Grant on
+New Structures in Low-Dimensional Topology, and an NSF AIMing grant (DMS-2522743). NR
+was partially supported by an NSERC Discovery Grant (RGPIN-2025-0696).
+
+                                            2. Background
+   A differential graded algebra A = ⊕i∈Z Ai over R is a Z-graded unital algebra together with a
+differential ∂ : A → A of degree −1 satisfying ∂ 2 = 0 and the graded Leibniz rule. We say that A is
+semifree if, as a graded algebra, A is isomorphic to the free, noncommutative R-algebra on finitely
+many homogeneous generators xi , i.e., to the tensor algebra T (x1 , . . . , xn ) on the free R-module
+generated by x1 , . . . , xn .
+   An elementary automorphism of a free tensor algebra T (x1 , . . . , xn ) is one that maps exactly one
+generator xi 7→ αxi + P (where α ∈ R× and P is a homogeneous polynomial exclusively in the
+remaining generators) and leaves all other generators fixed. A tame isomorphism between tensor
+algebras T (x1 , . . . , xn ) and T (y1 , . . . , yn ) is the composition of some elementary automorphisms of
+T (x1 , . . . , xn ) followed by the isomorphism sending xi 7→ yi or all i.
+   A stabilization of a semifree DGA A is obtained from A by adjoining two free generators e and
+f of degrees k + 1 and k (for some k ∈ Z) such that ∂(e) = f and ∂(f ) = 0.
+   Following [5, 8], two semifree DGAs A and B are called tame isomorphic if they are related by a
+tame isomorphism (of the underlying tensor algebras) that commutes with the differentials. They
+are called stable tame isomorphic if they become tame isomorphic after applying finitely many
+stabilizations to each.
+   A quasi-isomorphism between DGAs A and B is a DG homomorphism A → B inducing an
+isomorphism on homology; two DGAs are called quasi-isomorphic if they are related by a zigzag of
+quasi-isomorphisms. If two semifree DGAs are stable tame isomorphic, they are quasi-isomorphic;
+see [8, Corollary 3.11].
+   Given a DGA A, we denote by D(A) the derived category of left DG modules over A. Two
+semifree DGAs A and B are derived Morita equivalent if D(A) and D(B) are equivalent as trian-
+gulated categories. Quasi-isomorphism implies derived Morita equivalence. We refer to [10, 11] for
+more on the Morita theory for DGAs.
+
+                                     3. Reduction to algebras
+    For the first proof of Theorem 1, we use the following result:
+Theorem 2 (Bokut’ [4]). Let A be a finitely presented (noncommutative, unital) algebra. The
+problem of whether A = 0 is undecidable.
+                       UNDECIDABILITY PROBLEMS FOR SEMIFREE DG ALGEBRAS                              3
+
+
+  In other words, if
+                                   S = {f1 , . . . , fm } ⊂ R⟨x1 , . . . , xn ⟩
+is a finite set of non-commutative polynomials, then it is undecidable whether it generates the unit
+ideal, i.e., whether 1 ∈ I := (f1 , . . . , fm ). Indeed, this would correspond to the algebra
+                                           A = R⟨x1 , . . . , xn ⟩/I
+being trivial.
+  Starting from a set S as above (where we may as well assume n, m ≥ 1) we construct a semifree
+non-commutative DGA A equipped with the following generators:
+     • Degree 0 generators: x1 , . . . , xn with differential ∂A (xi ) = 0.
+     • Degree 1 generators: r1 , . . . , rm with differential ∂A (rj ) = fj .
+The degree 0 module A0 is the free algebra R⟨x1 , . . . , xn ⟩, and the image of the differential ∂A :
+A1 → A0 is the two-sided ideal I. Consequently, the 0-th homology is given by
+                                           H0 (A) = A0 /I = A.
+  Next, let B be the semifree non-commutative DGA with the same generators xi and rj as before,
+with differential
+                                    ∂B (xi ) = 0, i = 1, . . . , n;
+                                       ∂B (rj ) = 1,     j = 1, . . . , m.
+Because 1 is a boundary, we deduce that 1 = 0 in the ring H∗ (B), so B is acyclic: H∗ (B) = 0.
+Proposition 3. For the algebras A and B described above, the following are equivalent:
+(a) A and B are stable tame isomorphic;
+(b) A and B are quasi-isomorphic;
+(c) A and B are derived Morita equivalent;
+(d) The algebra A is trivial: A = 0.
+Proof. As mentioned in Section 2, we have (a) ⇒ (b) ⇒ (c). It suffices to prove (c) ⇒ (d) and
+(d) ⇒ (a).
+   (c) ⇒ (d): Since B is acyclic, it is quasi-isomorphic (and hence derived Morita equivalent) to
+0. Thus, the derived category D(B) is equivalent to the zero category. Since we assumed (c), we
+deduce that D(A) is also equivalent to the zero category. The DGA A (viewed as a free module
+over itself) is a compact generator for D(A) (see [10]), with natural abelian group isomorphisms
+                                        HomD(A) (A, A) ∼
+                                                       = H0 (A).
+Therefore, we must have that A = H0 (A) is trivial.
+  (d) ⇒ (a): Since H0 (A) = 0, we have 1 = 0 in H∗ (A), so A is acyclic. By [6, Corollary 2.2],
+because A and B are acyclic and have the same number of generators and relations, they are stable
+tame isomorphic.                                                                               □
+
+  Theorem 1 follows by combining Theorem 2 with Proposition 3.
+
+                                       4. Reduction to groups
+  For the second proof we use the following result, which is arguably better known than Theorem 2:
+Theorem 4 (Adyan–Rabin [1, 12]). Let G be a finitely presented group. The question of whether
+G is trivial is undecidable.
+4                               CIPRIAN MANOLESCU AND NICK ROZENBLYUM
+
+
+    That is, there exists no general algorithm to decide whether an arbitrary finitely presented group
+G = ⟨g1 , . . . , gn | r1 , . . . , rm ⟩ is isomorphic to the trivial group {1}.
+    Starting from such a group presentation, we construct a pair of semifree DGAs A and B. Let
+X = {g1 , . . . , gn , g1′ , . . . , gn′ } be a set of 2n formal generators, where gi′ acts as the formal inverse of
+gi . We define elements f1 , . . . , fN (where N = m + 2n) in the free non-commutative algebra R⟨X⟩
+corresponding to the defining relations of G:
+       • rj − 1 for j = 1, . . . , m (with any occurrence of gi−1 replaced by gi′ ),
+       • gi gi′ − 1 and gi′ gi − 1 for i = 1, . . . , n.
+    Both A and B are defined as semifree non-commutative DGAs over R on the same finite set of
+homogeneous generators:
+       • Degree 0: The 2n generators x ∈ X.
+       • Degree 1: Some N generators yj ∈ Y = {y1 , . . . , yN } corresponding to the relations fj .
+       • Degree 1: Some 2n generators zx ∈ Z = {zx | x ∈ X} associated to the elements of X.
+    Extended via the graded Leibniz rule, we define the differential ∂A for A on the generators as
+follows:
+                                       ∂A (x) = 0     for all x ∈ X,
+                                      ∂A (yj ) = fj    for all j = 1, . . . , N,
+                                      ∂A (zx ) = 0    for all zx ∈ Z.
+    The differential ∂B for B is defined the same way on X and Y , but differently on Z:
+                                       ∂B (x) = 0     for all x ∈ X,
+                                      ∂B (yj ) = fj   for all j = 1, . . . , N,
+                                      ∂B (zx ) = x − 1    for all zx ∈ Z.
+Proposition 5. For the algebras A and B described above, the following are equivalent:
+(a) A and B are tame isomorphic;
+(b) A and B are stable tame isomorphic;
+(c) A and B are quasi-isomorphic;
+(d) A and B are derived Morita equivalent;
+(e) The group G is trivial: G ∼
+                              = 1.
+Proof. We have (a) ⇒ (b) ⇒ (c) ⇒ (d). It suffices to prove (d) ⇒ (e) and (e) ⇒ (a).
+   (d) ⇒ (e): Let us compute the 0-th homology H0 for both DGAs. Because there are no generators
+in negative degrees, the 0-cycles consist of the entire free algebra R⟨X⟩. The 0-th homology is
+therefore obtained by taking the quotient of this algebra by the two-sided ideal generated by the
+boundaries of the degree 1 elements.
+   For A, the boundaries are generated exactly by the relation polynomials fj . Hence,
+                                    H0 (A) = R⟨X⟩/⟨f1 , . . . , fN ⟩ ∼
+                                                                     = R[G],
+the group ring of G over R.
+   For B, the boundaries are generated by the ideal ⟨f1 , . . . , fN , {x − 1}x∈X ⟩. Setting x = 1 for all
+generators collapses all group elements to the identity, which automatically satisfies the relations
+fj = 1 − 1 = 0. The algebra therefore retracts to the base ring:
+                              H0 (B) = R⟨X⟩/⟨f1 , . . . , fN , {x − 1}x∈X ⟩ ∼
+                                                                            = R.
+  If two DGAs are derived Morita equivalent, their Hochschild homologies are isomorphic (see [11]).
+For any DGA supported in non-negative homological degrees, HH 0 is canonically H0 /[H0 , H0 ].
+                      = R, we have HH 0 (B) ∼
+  For B, since H0 (B) ∼                     = R.
+                       UNDECIDABILITY PROBLEMS FOR SEMIFREE DG ALGEBRAS                               5
+
+
+  For A, we have
+                                      = R[G]/[R[G], R[G]] ∼
+                             HH 0 (A) ∼
+                                                                      M
+                                                          =                      R,
+                                                                   [g]∈Conj(G)
+
+which is the free R-module generated by the conjugacy classes of G.
+   Since A and B are derived Morita equivalent, the isomorphism HH 0 (A) ∼        = HH 0 (B) forces the
+number of conjugacy classes to be exactly 1. Because the identity element always forms its own
+conjugacy class, this implies G ∼
+                                = 1.
+   (e) ⇒ (a): If G ∼
+                   = 1, then in the algebra R⟨X⟩/⟨f1 , . . . , fN ⟩, every generator x ∈ X evaluates to
+1. This means the element x − 1 resides inside the two-sided ideal generated by {fj }N    j=1 in R⟨X⟩.
+We can therefore express each x − 1 as a finite sum:
+                                               X
+                                       x−1=       px,l fjx,l qx,l
+                                                       l
+
+where px,l , qx,l ∈ A0 are polynomials over the generators in X.
+   We define elements wx ∈ A1 by substituting the generators yjx,l ∈ Y for the formal relations
+fjx,l :
+                                               X
+                                         wx =     px,l yjx,l qx,l .
+                                                   l
+By the graded Leibniz rule, we obtain:
+                               X                          X
+                    ∂A (wx ) =     px,l ∂A (yjx,l )qx,l =   px,l fjx,l qx,l = x − 1.
+                                    l                         l
+
+Note that wx is constructed exclusively from the generators X and Y ; it does not contain any
+variables from Z.
+  We now define a graded algebra homomorphism Φ : B → A on the free generators by:
+                                    Φ(x) = x      for all x ∈ X,
+                                    Φ(yj ) = yj   for all j = 1, . . . , N,
+                                   Φ(zx ) = zx + wx        for all zx ∈ Z.
+Because wx is independent of the Z-variables, Φ factors into a finite sequence of elementary auto-
+morphisms (shifting one zx at a time), making it a tame isomorphism of the underlying free graded
+algebras.
+   We verify that Φ intertwines with the differentials. On zx ∈ Z, we have:
+                           ∂A (Φ(zx )) = ∂A (zx + wx ) = 0 + (x − 1) = x − 1.
+This matches Φ(∂B (zx )) = Φ(x − 1) = x − 1. Since Φ acts as the identity on X and Y (where the
+differentials of both DGAs agree), Φ is a tame isomorphism.                                  □
+
+  Theorem 1 follows by combining Theorem 4 with Proposition 5.
+Remark 1. The argument in this second proof also shows that the tame isomorphism problem for
+semifree DGAs is undecidable.
+Remark 2. An augmentation of a DGA A is a DG map ϵ : A → R (such that ϵ(1) = 1). One can ask
+about the decidability of the three kinds of equivalence questions for augmented DGAs. The proof
+of Theorem 1 in Section 3 does not immediately apply because it involves the zero DGA, which
+cannot be augmented. The proof in this section does apply though, because the tame isomorphism
+in (e) ⇒ (a) in Proposition 5 is compatible with the natural augmentations of A and B (which send
+all the x’s to 1 and the other generators to 0).
+6                                CIPRIAN MANOLESCU AND NICK ROZENBLYUM
+
+
+                                                   References
+ [1] S. I. Adyan, Algorithmic unsolvability of problems of recognition of certain properties of groups, Dokl. Akad.
+     Nauk SSSR (N.S.), 103(1955).
+ [2] R. İ. Baykur, R. C. Kirby, and D. Ruberman, editors, K3: A New Problem List in Low-Dimensional Topology,
+     volume 295 of Mathematical Surveys and Monographs, American Mathematical Society, Providence, RI, prelim-
+     inary version available at https://bpb-us-e2.wpmucdn.com/websites.umass.edu/dist/b/22144/files/2026/
+     04/K3-problem-list-watermarked.pdf, 2026.
+ [3] L. Blum, M. Shub, and S. Smale, On a theory of computation and complexity over the real numbers: NP-
+     completeness, recursive functions and universal machines, Bull. Amer. Math. Soc. (N.S.), 21(1989), no. 1, 1–46.
+ [4] L. A. Bokut’, Unsolvability of certain algorithmic problems in a class of associative rings, Algebra i Logika,
+     9(1970), 137–144.
+ [5] Y. Chekanov, Differential algebra of Legendrian links, Invent. Math., 150(2002), no. 3, 441–483.
+ [6] G. Dimitroglou Rizell, Nontriviality results for the characteristic algebra of a DGA, Math. Proc. Cambridge
+     Philos. Soc., 162(2017), no. 3, 419–433.
+ [7] Y. Eliashberg, A. Givental, and H. Hofer, Introduction to symplectic field theory, Geom. Funct. Anal., (2000),
+     no. Special Volume, Part II, 560–673, GAFA 2000 (Tel Aviv, 1999).
+ [8] J. B. Etnyre, L. L. Ng, and J. M. Sabloff, Invariants of Legendrian knots and coherent orientations, J. Symplectic
+     Geom., 1(2002), no. 2, 321–367.
+ [9] T. Feng, T. H. Trinh, G. Bingham, D. Hwang, Y. Chervonyi, J. Jung, J. Lee, C. Pagano, S. hyun Kim,
+     F. Pasqualotto, S. Gukov, J. N. Lee, J. Kim, K. Hou, G. Ghiasi, Y. Tay, Y. Li, C. Kuang, Y. Liu, H. Lin,
+     E. Z. Liu, N. Nayakanti, X. Yang, H.-T. Cheng, D. Hassabis, K. Kavukcuoglu, Q. V. Le, and T. Luong, Towards
+     autonomous mathematics research, preprint, arXiv:2602.10177, 2026.
+[10] B. Keller, Deriving DG categories, Ann. Sci. École Norm. Sup. (4), 27(1994), no. 1, 63–102.
+[11] B. Keller, Invariance and localization for cyclic homology of DG algebras, J. Pure Appl. Algebra, 123(1998), no.
+     1-3, 223–273.
+[12] M. O. Rabin, Recursive unsolvability of group theoretic problems, Ann. of Math. (2), 67(1958), 172–194.
+
+  Department of Mathematics, Stanford University, 450 Jane Stanford Way, Building 380, Stanford,
+CA 94305, USA
+  Email address: cm5@stanford.edu
+
+  Department of Mathematics, University of Toronto, 40 St. George Street, Room 6290, Toronto,
+Ontario M5S 2E4, Canada
+  Email address: nick.rozenblyum@utoronto.ca
+

@@ -1,0 +1,2271 @@
+                                                THE DERIVED NON-COMMUTATIVE POISSON BRACKET ON
+                                                          KOSZUL CALABI-YAU ALGEBRAS
+
+                                                  XIAOJUN CHEN, ALIMJON ESHMATOV, FARKHOD ESHMATOV, AND SONG YANG
+
+
+                                                  Abstract. Let A be a Koszul (or more generally, N -Koszul) Calabi-Yau algebra. Inspired
+                                                  by the works of Kontsevich, Ginzburg and Van den Bergh, we show that there is a derived
+                                                  non-commutative Poisson structure on A, which induces a graded Lie algebra structure on
+                                                  the cyclic homology of A; moreover, we show that the Hochschild homology of A is a Lie
+arXiv:1504.02885v2 [math.QA] 22 Jan 2017
+
+
+
+
+                                                  module over the cyclic homology and the Connes long exact sequence is in fact a sequence
+                                                  of Lie modules. Finally, we show that the Leibniz-Loday bracket associated to the derived
+                                                  non-commutative Poisson structure on A is naturally mapped to the Gerstenhaber bracket
+                                                  on the Hochschild cohomology of its Koszul dual algebra and hence on that of A itself.
+                                                  Relations with some other brackets in literature are also discussed and several examples are
+                                                  given in detail.
+
+
+
+
+                                                                                         Contents
+
+                                             1. Introduction                                                                                      1
+                                             2. Hochschild and cyclic homologies of coalgebras                                                    6
+                                             3. Double Poisson algebras and bimodules                                                            13
+                                             4. Double Poisson structure on the cobar construction                                               16
+                                             5. Brackets on the bimodule of one-forms                                                            18
+                                             6. N -Koszul Calabi-Yau algebras                                                                    22
+                                             7. Derived representation schemes                                                                   27
+                                             8. Proof of main theorems                                                                           29
+                                             9. Example: the polynomial algebra                                                                  35
+                                             References                                                                                          38
+
+
+
+                                                                                    1. Introduction
+
+                                              The notion of Calabi-Yau algebras is introduced by Ginzburg ([23]), and has been inten-
+                                           sively studied in recent years. They are associative algebras with some additional properties,
+                                           and may be viewed as non-commutative generalization of affine Calabi-Yau varieties. It turns
+                                           out that they are related to representation theory, non-commutative symplectic/algebraic ge-
+                                           ometry, mirror symmetry, and much more. For more details, see, for example, [7, 8, 13, 23, 32]
+                                           and references therein.
+                                              In this paper, we study the derived non-commutative Poisson structure on Koszul (or more
+                                           generally, N -Koszul in the sense of Berger [4]) Calabi-Yau algebras, continuing the work of
+                                           Berest, Chen, Eshmatov and Ramadoss [1]. Let us start with some backgrounds.
+
+                                             2010 Mathematics Subject Classification. 14A22; 16S38.
+                                             Key words and phrases. Noncommutative Poisson structure, Calabi-Yau algebra, cyclic homology.
+                                             Corresponding author: Xiaojun Chen.
+                                                                                               1
+2         XIAOJUN CHEN, ALIMJON ESHMATOV, FARKHOD ESHMATOV, AND SONG YANG
+
+1.1. Derived non-commutative Poisson structures. Let k be an algebraically closed
+field of characteristic zero. In 2005 Crawley-Boevey ([12]) introduced for associative algebras
+the notion of H0 -Poisson structure. Suppose A is an associative algebra over k, then an
+H0 -Poisson structure on A is a Lie bracket on A/[A, A] such that
+                                 [a, −] : A/[A, A] → A/[A, A]
+is introduced by a derivation da : A → A, for all ā ∈ A/[A, A]. Such a notion perfectly
+fits a principle raised by Kontsevich and Rosenberg ([34]) in the study of non-commutative
+geometry, that is, any non-commutative geometric structure (such as the non-commutative
+symplectic, non-commutative Poisson, etc.) on a non-commutative space (here we mean
+an associative algebra) should induce its classical counterpart on the moduli space of its
+representations, i.e. on its representation scheme. Recall that for an associative algebra A,
+A/[A, A] is always considered as the space of functions on A, and there is the canonical trace
+map
+                           Tr : A/[A, A] −→ k[RepV (A)]
+                                                                                         (1.1)
+                                     ā     7−→ {ρ 7→ trace(ρ(a))}
+from the functions on A to the functions on the representation scheme of A in a k-vector
+space V . The trace map is GL(V )-invariant, and Crawley-Boevey showed that if A admits an
+H0 -Poisson structure, then it naturally induces via the trace map a unique Poisson structure
+on RepV (A)//GL(V ) for all n ∈ N such that Tr is a map of Lie algebras. The notation “H0 ”
+means the zero-th homology, since A/[A, A] is the zero-th Hochschild/cyclic homology of A.
+   In 2012 the H0 -Poisson structure was generalized to the higher degree case in [1], where
+all cyclic homology groups are taken into account. The starting point is that the trace map
+(1.1) is not perfect in the sense that in very rare cases RepV (A) is a smooth variety (cf. [14]
+for further studies), and there are obstructions for RepV (A) to have the desired geometric
+property. The work [3] shows that instead one has to consider the homotopy category (in
+the sense of Quillen) of DG associative algebras. The main idea is to replace the associative
+algebra A by its cofibrant resolution QA, and then consider the DG representations of QA. It
+turns out that: (i) there is a surjective map from the cyclic homology HC• (A) to the homology
+of the commutator quotient space QA/[QA, QA]; (ii) the n-dimensional DG representation
+scheme of QA, which up to homotopy is denoted by DRepV (A), is smooth in the differential
+graded sense. By passing to the homotopy category one obtains a natural map (called the
+derived trace map)
+                                   HC• (A) −→ H• (DRepV (A))                               (1.2)
+from the cyclic homology of A to the homology of the derived representation scheme of A.
+For more details of DRepV (A), one may refer to [2, 3].
+   The work [1] may be viewed as an application of the general result of [2, 3]. In that
+paper, an algebra A is called to admit a derived non-commutative Poisson structure if there
+is a DG non-commutative Poisson structure in the sense of Crawley-Boevey on its cofibrant
+resolution. It is proved in [1] that if A admits a derived non-commutative Poisson structure,
+then (1.2) induces a unique graded Poisson structure on the derived representation schemes.
+   As an important example, it is shown in [1] that the cobar construction Ω(C) of a cyclic
+coalgebra C (“cyclic” here means the dual space of C is a cyclic associative algebra) admits
+a derived non-commutative Poisson structure. Since Ω(C) is always a quasi-free (and hence
+cofibrant) DG algebra, from the above argument one obtains that any algebra A which is
+                               KOSZUL CALABI-YAU ALGEBRAS                                    3
+
+quasi-isomorphic to Ω(C) admits a derived non-commutative Poisson structure as well. It is
+exactly at this point that Koszul Calabi-Yau algebras come in.
+
+1.2. Koszul Calabi-Yau algebras. According to Ginzburg [23], an associative algebra A
+is called Calabi-Yau of dimension d (or d-Calabi-Yau for short) if
+    − A is homologically smooth, that is, it has a finite resolution of finitely generated
+      projective A ⊗ Aop modules;
+    − there exists an isomorphism
+
+                              RHomA⊗Aop (A, A ⊗ A) ≃ A[−d]
+
+       in the derived category of A ⊗ Aop modules.
+Ginzburg in loc. cit. also showed that if a Calabi-Yau algebra A is Koszul, then its Koszul
+dual algebra, denoted by A! , is cyclic. Dually, the Koszul dual coalgebra of A, denoted by
+A¡ , is a cyclic coalgebra. From Koszul duality theory there is a quasi-isomorphism
+                                                ≃
+                                        Ω(A¡ ) ։ A,
+
+and since Ω(A¡ ) is cofibrant, by the work [1] sketched above, we thus obtain a derived non-
+commutative Poisson structure on A.
+  In fact, a slightly more general class of Calabi-Yau algebras has the above property. In [4]
+Berger introduced the notion of N -Koszul algebras, where 2-Koszul is Koszul in the usual
+sense. If a Calabi-Yau algebra A is N -Koszul, then is Koszul dual coalgebra A¡ is a cyclic
+A∞ coalgebra. Denote the cobar construction of A¡ by Ω∞ (A¡ ); we still have A ≃ Ω∞ (A¡ ).
+There are many examples of N -Koszul Calabi-Yau algebras, such as the Sklyanin algebras,
+universal enveloping algebra of semi-simple Lie algebras, and Yang-Mills algebras, etc. The
+theorem below studies the derived non-commutative Poisson structure on N -Koszul Calabi-
+Yau algebras in this general setting:
+
+Theorem 1.1. Let A be an N -Koszul d-Calabi-Yau algebra. Then
+   (1) there is a degree 2−d derived non-commutative Poisson structure on A, which induces
+       a degree 2 − d graded Lie algebra structure on the cyclic homology HC• (A) of A; and
+   (2) there is a degree 2 − d Lie module structure on the Hochschild homology HH• (A) over
+       HC• (A).
+
+   The first statement in the theorem may be viewed as an application of [1, Lemma 11] to
+the Koszul Calabi-Yau case, and it also answers a question raised in the last paragraph in
+loc. cit. §5.4; the second statement is new.
+
+1.3. The Connes long exact sequence of Lie modules. The key ingredient in the above
+theorem is the structure of a differential graded version of the double Poisson bracket in the
+sense of Van den Bergh [45] on Ω∞ (Ã¡ ), where Ã¡ := k ⊕ A¡ is the co-augmentation of A¡ .
+According to Van den Bergh, a double Poisson bracket on an associative algebra, say R, is a
+bilinear map
+                                 {{−, −}} : R × R → R ⊗ R
+satisfying some additional conditions. If R admits a double Poisson structure, then the
+commutator quotient space R♮ = R/[R, R] naturally admits a Lie algebra structure satisfying
+the criterion of Crawley-Boevey. From the famous result of Feigin and Tsygan [20], for a
+4         XIAOJUN CHEN, ALIMJON ESHMATOV, FARKHOD ESHMATOV, AND SONG YANG
+
+
+Koszul algebra A, the homology of Ω∞ (Ã¡ )♮ is exactly HC• (A) and Theorem 1.1 part (1)
+follows.
+   Moreover, we recall that for an associative algebra A there is a well-known long exact
+sequence due to Connes, relating the cyclic and Hochschild homologies:
+                 B                  I           S                B                I
+             · · · −→ HH• (A) −→ HC• (A) −→ HC•−2 (A) −→ HH•−1 (A) −→ · · ·
+
+By using an elegant interpretation of the Hochschild and cyclic homology of an algebra in
+terms of its bar construction, which is due to Quillen [41], and by Theorem 1.1 part (1), we
+in fact obtain that HH• (A) and HC• (A) are Lie modules over the Lie algebra HC• (A), from
+which Theorem 1.1 part (2) follows, and we now claim that
+
+Theorem 1.2. The maps B, I and S are morphisms of Lie modules of degree 2 − d.
+
+1.4. The Poisson structure on derived representation schemes. The significance of
+the above two theorems is that the Lie module morphism naturally induces a Lie module
+morphism on the (derived) representation scheme of the Calabi-Yau algebra. As we mentioned
+above, there is a derived trace map
+
+                                    Tr : HC• (A) → H• (DRepV (A)).
+
+The images are GL(V )-invariant, and in [3, Theorem 5.2] this map is extended to Hochschild
+homology and there is in fact a commutative diagram
+                                                    B
+                       HC• (A)                                  / HH•+1 (A)              (1.3)
+                               Tr                                         Tr
+                                                                     
+                                                BV
+                 H• (DRepV (A)GL(V ) )                  / H• (Ω1 (DRep (A)GL(V ) )),
+                                                                      V
+
+where B in the upper line is the Connes differential, BV in the bottom line is the de Rham
+differential and (−)GL(V ) means the GL(V )-invariant space.
+   Now recall that in classical Poisson geometry, if a manifold M has a Poisson structure,
+then the space of differential forms Ω∗ (M ) on M is a Lie module over the space of functions
+Ω0 (M ), where the Lie action is given as follows: for f ∈ Ω0 (M ), ω ∈ Ω∗ (M ),
+
+                                           [f, ω] := LXf ω,
+
+where LXf is the Lie derivative of the vector field Xf associated to f . In derived non-
+commutative geometry, we have similar results, and claim that
+
+Theorem 1.3 (to appear in [9]). Let A be a Koszul Calabi-Yau algebra. Then the diagram
+(1.3) is a commutative diagram of Lie module morphisms.
+
+  To prove this theorem, we shall have to discuss the Lie derivative on the derived repre-
+sentation schemes, which is very much involved. We decide to give a complete proof in a
+separate paper; however, for reader’s convenience we give enough backgrounds in §7.
+
+1.5. Relations to the Gerstenhaber and the de Völcsey-Van den Bergh brackets.
+The construction of the double Poisson bracket on Ω∞ (Ã¡ ) is also inspired by the Kontsevich
+bracket in non-commutative symplectic geometry (see Kontsevich [33] as well as Ginzburg
+                                KOSZUL CALABI-YAU ALGEBRAS                                      5
+
+[22] and Van den Bergh [45] for further discussions). It is direct to check that if {{−, −}} is a
+double Poisson bracket on R then
+                              {−, −} = µ ◦ {{−, −}} : R × R → R
+defines a Leibniz-Loday bracket on R, where µ is the multiplication. For more details of
+the Leibniz-Loday bracket, see §3. It has been interesting for a long time to explore the
+relationships among the brackets such as the Gerstenhaber bracket, the Leibniz-Loday bracket
+and the non-commutative Poisson bracket of Kontsevich and Van den Bergh, etc. In this
+paper we also study this problem in the case of Koszul Calabi-Yau algebras with some detail.
+   First, we observe that there is a natural quasi-isomorphism (a version of non-commutative
+Poincaré duality originally due to Tradler [44])
+                                   Φ : CH• (A¡ ) −→ CH• (A! )
+from the Hochschild chain complex of A¡ to the Hochschild cochain complex of A! . Second,
+we observe that Ω(A¡ ) naturally embeds into CH• (A¡ ) as chain complexes. By combining
+these two observations, we obtain the following theorem:
+
+Theorem 1.4. Let A be an N -Koszul d-Calabi-Yau algebra. Denote by A¡ its Koszul dual
+coalgebra. Denote by {−, −}DNCP the Leibniz-Loday bracket associated to the derived non-
+commutative Poisson structure on A and by {−, −}G the Gerstenhaber bracket on CH• (A! ),
+respectively. Then we have
+                          Φ ◦ B{u, v}DNCP = {Φ ◦ B(u), Φ ◦ B(v)}G ,
+for any u, v ∈ Ω∞ (A¡ ), where B is the Connes cyclic operator.
+
+   A classical result of Keller [31, Theorem 3.5] says that if A is Koszul, then the Hochschild
+cohomology of A and of A! are isomorphic as Gerstenhaber algebras. His theorem holds
+for N -Koszul algebras, too. Therefore, Theorem 1.4 implies that Φ ◦ B, composed with the
+isomorphism of Keller, maps the Leibniz-Loday bracket of A to the Gerstenhaber bracket on
+the Hochschild cohomology of A itself.
+   The above result allows us to give an explicit formula for the Lie bracket on the cyclic
+homology and the Lie module structure on the Hochschild homology. First, we recall that
+(HH• (A), ∪) is a graded commutative algebra and (HH• (A), ∩) is a graded module
+                    ∩ : HHm (A) ⊗ HHn (A) → HHm−n (A) , α ⊗ f 7→ α ∩ f
+and we denote ιf (α) := α ∩ f . Now if A is d-Calabi-Yau, then there in fact exists an element
+ω ∈ HHd (A) such that the cap product with ω:
+                                Ψ : HH• (A) −→ HHd−• (A)
+                                           f   7−→ ιf ω
+is an isomorphism, which is called the non-commutative Van den Bergh-Poincaré duality for
+A. We can show
+
+Corollary 1.5. The Lie bracket of Theorem 1.1 on HC• (A) is given by
+                          {α, β}DNCP = (−1)(d−|α|−1) ιΨ−1 (B(α)) B(β)                       (1.4)
+for α, β ∈ HC• (A), where B : HC• (A) → HH•+1 (A) is the Connes operator. The Lie module
+structure on HH• (A) is also given by the bracket (1.4) for β ∈ HH• (A).
+6         XIAOJUN CHEN, ALIMJON ESHMATOV, FARKHOD ESHMATOV, AND SONG YANG
+
+  Another consequence of Theorem 1.4 is that it relates the Lie bracket {−, −}DNCP of
+Theorem 1.1 on HC• (A) with the Lie bracket {−, −}dVV of de Völcsey-Van den Bergh on the
+negative cyclic homology HC−  • (A) introduced in [17]. Let us briefly recall their construction.
+        −
+Let CC• (A) be the negative cyclic complex and let π : CC−    • (A) → CH• (A) be the natural
+projection in to the last two columns (see e.g. [35, Section 5.1.4.1]). Next, let ∪ be the cup
+product on HH• (A). Then
+                                       −
+    {−, −}dVV : HC−         −
+                  n (A) × HCm (A) −→ HCn+m−d+1 (A)
+
+                                                7−→ (−1)|η1 |+d B ◦ Ψ Ψ−1 (π(η1 )) ∪ Ψ−1 (π(η2 ))
+                                                                                                 
+                       (η1 , η2 )
+                                                                                                     (1.5)
+where B : HHq (A) → HC−
+                      q+1 (A) is the map induced from the Connes operator and Ψ is
+the non-commutative Poincaré duality. From the following commutative diagram (see [35,
+Proposition 5.1.5])
+                                                      B     / HC− (A)
+                                    HC• (A)                     •+1                                  (1.6)
+
+                                           id                         π
+                                                                 
+                                                      B
+                                    HC• (A)                / HH•+1 (A),
+
+we have
+
+Theorem 1.6. Let A be an N -Koszul d-Calabi-Yau algebra. Then
+                                B{α, β}DNCP = {B(α), B(β)}dVV
+for any α, β ∈ HC• (A).
+
+   The rest of the paper is devoted to the proof of the above theorems. It is organized as
+follows: in §2 we recollect several basic notions such as the Hochschild and cyclic homology of
+algebras and coalgebras; in §3 we recall the definition of double Poisson algebras in the sense
+of Van den Bergh and their bimodules; in §4 we show that for a class of coalgebras there is a
+double Poisson bracket on their cobar construction; in §5 we continue to show that, for the
+cobar construction, when viewing it as a DG algebra, its non-commutative differential 1-forms
+admit a double Poisson bimodule structure; in §6 we show N -Koszul Calabi-Yau algebras have
+a derived non-commutative Poisson structure; in §7 we give a brief introduction to derived
+representation schemes and derived non-commutative Poisson structures; in §8 we prove the
+main theorems listed in §1; and in §9 we give by explicit formulas several brackets on the
+space of polynomials of several variables.
+
+Acknowledgements. We would like to thank Yuri Berest for helpful communications and
+NSFC (No. 11271269) for partial support.
+
+                2. Hochschild and cyclic homologies of coalgebras
+
+2.1. Bar and cobar constructions. Let k be a field of characteristic zero. An associative
+k-algebra A is said to be augmented if there is an algebra homomorphism ǫ : A → k, called
+the augmentation map. In particular, A is canonically isomorphic, as a vector space, to k ⊕ Ā,
+where Ā = Ker(ǫ).
+   The bar construction of an augmented algebra A, denoted by B(A), is a DG coalgebra
+defined as follows. First, recall that the suspension of a graded vector space V is the graded
+vector space sV such that (sV )i = Vi−1 . Similarly, the desuspension is s−1 V such that
+                                           KOSZUL CALABI-YAU ALGEBRAS                                                  7
+
+(s−1 V )i = Vi+1 . As a coalgebra B(A) is the tensor coalgebra T (sĀ) of the underlying vector
+space of Ā located in degree one. The coproduct is
+                                                        n
+                                                        X
+                          △(a1 , · · · , an ) =           (a1 , · · · , ai ) ⊗ (ai+1 , · · · , an )
+                                                        i=0
+while the differential is
+                                                  n−1
+                                                  X
+                      b′ (a1 , · · · , an ) =           (−1)i−1 (a1 , · · · , ai · ai+1 , · · · , an ) .
+                                                  i=1
+
+The counit η : B(A) → k is the projection onto A⊗0 = k and we will denote by B̄(A) the
+Ker(η).
+  A coassociative coalgebra (C, △) is a coaugmented coalgebra if there is coalgebra homo-
+morphism u : k → C. Then C can be identified as a vector space to k ⊕ C̄, where C̄ is the
+                                       ¯ : C̄ → C̄ ⊗ C̄ as the composite
+Coker(u). Define the reduced coproduct △
+                                              i           △               π⊗π
+                                           C̄ −→ C −→ C ⊗ C −→ C̄ ⊗ C̄
+where i and π are canonical inclusion and projection. Then cobar construction of C is a DG
+algebra Ω(C) 1 defined as follows. As an algebra it is the tensor algebra T (s−1 C̄) and the
+differential is
+                                          n X
+                                          X
+                    ′
+                   b (c1 , · · · , cn ) =    (−1)i−1 (c1 , · · · , c′i , c′′i , · · · , cn )
+                                                  i=1 (ci )
+       ¯ i) =
+where △(c
+                 P           ′ ′′                                                         ⊗0 = k, and
+                     (ci ) (ci , ci ). The unit map ǫ : k → Ω(C) is the inclusion into C̄
+we will write Ω(C) for Coker(ǫ), which is the reduced cobar construction of C.
+
+2.2. The cyclic bicomplex. Let C be a coalgebra over k. We write △(c) = (c) c′ ⊗ c′′
+                                                                               P
+
+for the coproduct in C. Then we consider the following double complex which is obtained by
+reversing the arrows in the standard (Tsygan) double complex of an algebra:
+
+                                       O                           O                         O
+                                   b                          b′                         b
+                           N                      1−T                        N                     1−T
+                                 / C ⊗3                       / C ⊗3                  / C ⊗3                   /
+                                       O                           O                      O
+                                   b                          b′                         b
+                           N                      1−T                        N                     1−T
+                                 / C ⊗2                       / C ⊗2                  / C ⊗2                   /
+                                     O                            O                       O
+                                   b                          b′                         b
+                           N                      1−T                        N                     1−T
+                                   /C                          /C                       /C                     /
+                                     O                           O                        O
+
+
+                                       0                           0                         0
+This double complex is 2-periodic in horizontal direction, with operators b′ , b, T, N given by
+                                              n X
+                                              X
+                 ′
+                b (c1 , · · · , cn ) :=                   (−1)i−1 (c1 , · · · , c′i , c′′i , · · · , cn ),
+                                              i=1 (ci )
+                                                                        X
+                 b(c1 , · · · , cn ) := b′ (c1 , · · · , cn ) +              (−1)n (c′′1 , c2 , · · · , cn , c′1 ) ,
+
+  1In this paper the cobar construction is denoted by the bold face Ω while the standard Ω means the
+
+non-commutative differential forms.
+8         XIAOJUN CHEN, ALIMJON ESHMATOV, FARKHOD ESHMATOV, AND SONG YANG
+
+              T (c1 , · · · , cn ) := (−1)n−1 (c2 , · · · , cn , c1 ),
+                                        n−1
+                                        X
+                            N    :=           T i.
+                                        i=0
+
+The b-column is called the Hochschild chain complex CH• (C) of C: it defines the Hochschild
+homology HH• (C). The b′ -column is the reduced cobar construction of co-augmented coal-
+gebra C̃ = k ⊕ C shifted by degree one; here C̃ is the co-augmentation of C, which, as a
+vector space, is k ⊕ C, with k being the co-unit. The kernel of 1 − T from the b-complex to
+the b′ -complex is called the cyclic complex CC• (C): by definition, its homology is the cyclic
+homology HC• of C.
+  In practice, to compute the Hochschild and cyclic homologies, one usually considers the
+normalized Hochschild complex. For a co-augmented coalgebra C, the normalized Hochschild
+complex
+                                         CHn (C) := C ⊗ (C̄)⊗n
+with the differential induced from b. Similarly to the algebra case, CH• (C) and CH• (C)
+are quasi-isomorphic; however, CH• (C) may be viewed as a tensor product C ⊗ Ω(C) with
+a twisted differential given by id ⊗ b′ + τL + τR , where b′ is the differential in the cobar
+construction, and τL and τR are given by
+                                                    X
+                      τL (c0 , c1 , · · · , cn ) :=  (c′0 , c′′0 , c1 , · · · , cn ),
+                                                      (c0 )
+                                                    X
+                      τR (c0 , c1 , · · · , cn ) :=  (−1)n (c′′0 , c1 , · · · , cn , c′0 ).
+                                                      (c0 )
+
+Under this identification, one sees that the cobar construction embeds into the Hochschild
+complex as complexes
+                                 Ω(C)           −→ CH• (C)
+                                                                                     (2.1)
+                             (c1 , · · · , cn ) 7−→ 1 ⊗ (c1 , · · · , cn ).
+  We now recall some facts about the cyclic bicomplex from Quillen [41, Section 1.3]. Let
+A be an associative algebra. The commutator subspace of A is [A, A] which is the image of
+µ − µσ : A ⊗ A → A where µ is the product in A and σ is the switching operator, and the
+commutator quotient space is
+
+                                  A♮ := A/[A, A] = Coker(µ − µσ).
+
+Dually, for a coassociative coalgebra C the cocommutator subspace of C is
+
+                                C ♮ := Ker{△ − σ△ : C → C ⊗ C}.
+
+   Let Ã = k ⊕ A be the augmentation of A (recall that the augmentation of a not-necessarily
+unital algebra A is the algebra Ã = k ⊕ A where k plays the role of the unit). Let B̄ be the
+reduced bar construction of Ã. The following lemma is [41, Lemma 1.2]:
+
+Lemma 2.1. The space B̄♮n is the kernel of 1 − T acting on A⊗n . Hence, we have the
+isomorphism of complexes CC•−1 (A) ∼
+                                   = B̄♮ .
+
+Remark 2.2. For the convenience of later discussions, from now on we shall shift
+the degrees of CC• (A) up by one, and just write the above identity and alike as
+CC• (A) ∼
+        = B̄♮ .
+                                KOSZUL CALABI-YAU ALGEBRAS                                     9
+
+
+  Dually, the space (Ω(C̃)♮ )n is the cokernel of 1 − T acting on C ⊗n . Thus, by the isomor-
+phisms
+
+    CC• (A) = Coker(1 − T ) ∼
+                            = Ker(1 − T ) , CC• (C) = Ker(1 − T ) ∼
+                                                                  = Coker(1 − T ),         (2.2)
+
+we have the following lemma
+
+Lemma 2.3. As complexes of k-vector spaces Ω(C̃)♮ ∼
+                                                  = CC• (C). Hence,
+
+                                    HC• (C) ∼
+                                            = H• [Ω(C̃)♮ ].
+
+  There is an efficient way to compute the cyclic homology. Let us recall that (cf. [35]) for
+a unital and augmented algebra A = k ⊕ Ā, its reduced cyclic chain complex
+
+                           CC• (A) := Coker{1 − T : C̄ ⊗n → C̄ ⊗n }.
+
+The associated homology is the reduced cyclic homology of A, and is denoted by HC• (A),
+and there is in fact a decomposition
+
+                                HC• (A) ∼
+                                        = HC• (k) ⊕ HC• (A).
+
+The following is originally due to Feigin and Tsygan, and is now well-known (see e.g. [3,
+Proposition 4.2]):
+                            ≃
+Proposition 2.4. Let R ։ A be a quasi-free resolution of an algebra A. Then there is
+quasi-isomorphism CC• (A) → R̄♮ inducing isomorphism of homologies HC• (A) ≃ H• (R̄♮ ),
+where CC• (−) and HC• (−) are the reduced cyclic chain complex and reduced cyclic homology
+respectively.
+
+  Thus, combining the above two results, one obtains
+                                                                          ≃
+Corollary 2.5. Let C be a coaugmented coalgebra such that Ω(C) ։ A is a quasi-free
+resolution of an algebra A. Then HC• (A) ∼
+                                         = HC• (C). Moreover, if A is an augmented
+                     ∼
+algebra then HC• (A) = HC• (C).
+
+Proof. First, by Proposition 2.4, HC• (A) ≃ H• [Ω(C)♮ ]. The later by definition is isomorphic
+to HC• (C̄). Since C is coaugmented, using arguments similar to that in [35, Proposition
+2.2.16], we obtain HC• (C̄) ∼
+                            = HC• (C).
+   The second part follows from the first one, since in this case HC• (A) = HC• (k) ⊕ HC• (A)
+and HC• (C) = HC• (k) ⊕ HC• (C).                                                            
+
+2.3. Non-commutative differential forms on algebras and coalgebras. The most of
+the material in this section is either taken from [41, 15] or merely stating the dual version of
+those results.
+   For a DG algebra R, we denote by Ω1R the kernel of the multiplication map R⊗R → R. It is
+a DG bimodule induced from outer bimodule structure on R ⊗ R and it represents Der(R, −),
+the complex of k-linear graded derivations. Thus, for any R-bimodule M , we have
+
+                                Der(R, M ) ∼
+                                           = HomRe (Ω1R , M ) .
+
+If M = Ω1R , the derivation ∂ : R → Ω1R then corresponding to the identity map under this
+isomorphism, is a universal derivation.
+10          XIAOJUN CHEN, ALIMJON ESHMATOV, FARKHOD ESHMATOV, AND SONG YANG
+
+   Let V be a k-linear vector space and R be the free algebra ⊕n≥0 V ⊗n . Then Ω1R can be
+identified with R ⊗ V ⊗ R. Indeed, there is a bijection I : R ⊗ V ⊗ R → Ω1R (see [41, Example
+3.10])
+
+                        I{(v1 · · · vp−1 ) ⊗ vp ⊗ (vp+1 · · · vm )}
+                    = (v1 · · · vp ) ⊗ (vp+1 · · · vm ) − (v1 · · · vp−1 ) ⊗ (vp · · · vm )                      (2.3)
+
+and the universal derivation ∂ : R → Ω1R is given by
+                                         m
+                                         X
+                    ∂(v1 v2 · · · vm ) =   (v1 · · · vi−1 ) ⊗ vi ⊗ (vi+1 · · · vm ) .
+                                                     i=1
+
+A simple computation shows
+
+                 I(∂(v1 v2 · · · vm )) = (v1 v2 · · · vm ) ⊗ 1 − 1 ⊗ (v1 v2 · · · vm ).                          (2.4)
+
+  Next, for an R-bimodule M , we define M♮ := M/[R, M ]. Then Ω1R,♮ is isomorphic to R ⊗ V
+and the map ∂¯ : R → Ω1R,♮ induced by ∂ is defined as
+                            m
+      ¯ 1 v2 · · · vm ) =
+                            X
+      ∂(v                         (−1)(|v1 |+···+|vi |)(|vi+1 |+···+|vm |) (vi+1 ... vm v1 · · · vi−1 ) ⊗ vi .   (2.5)
+                            i=1
+
+One can also define a graded map β : Ω1 (R)♮ → R given by
+
+ β (v1 · · · vm ) ⊗ vm+1 = (v1 · · · vm vm+1 ) − (−1)|vm+1 |(|v1 |+···+|vm |) (vm+1 v1 · · · vm ) . (2.6)
+                        
+
+                                ¯ = 0 (see [41, Proposition 3.8]).
+It is easy to check that β ∂¯ = ∂β
+   The above maps give a commutative diagram
+
+                                             Ω1R               / R⊗R                                            (2.7)
+                                                      
+
+                                             ♮                            µ◦σ
+                                                          β          
+                                            Ω1R,♮                  /R
+
+where σ : R ⊗ R → R ⊗ R, r ⊗ q 7→ (−1)|r||q| q ⊗ r the graded switching operator.
+  Now let (C, △) be a coalgebra. Then M is a bicomodule over C is a vector space equipped
+with left and right coproducts △l : M → C ⊗ M, △r : M → M ⊗ C defining left and right
+comodule structures which commute: (△l ⊗ 1) ◦ △r = (1 ⊗ △r ) ◦ △l . The cocommutator
+subspace of M is
+                              M ♮ := Ker{△l − σ△r : M → C ⊗ M } .
+  We let ΩC , the non-commutative differentials one-forms on C, be the bicomodule Coker(△).
+The cocommutator subspace we denote by ΩC,♮. We can introduce the maps β : C → ΩC,♮
+and ∂¯ : ΩC,♮ → C.
+  Recall that B is the bar construction of Ã. The following is proved in [41, Theorem 4]:
+
+Theorem 2.6. The complex ΩB,♮ is canonically isomorphic to CH• (A), the Hochschild com-
+plex of A. Under this identification β = 1 − T and ∂¯ = N .
+
+     Dually we can show
+
+Theorem 2.7. Let C be a coalgebra and let R = Ω(C̃), where C̃ := k ⊕ C. Then the complex
+Ω1R,♮ is isomorphic to CH• (C). Under this identification β = 1 − T and ∂¯ = N .
+                                     KOSZUL CALABI-YAU ALGEBRAS                                         11
+
+  It has been pointed out in [41, Remark 5.14] that the cyclic bicomplex for the algebra A
+can be identified with the periodic sequence of complexes
+                                         ∂¯          −β
+                                                           / ΩB,♮   ∂¯            −β
+                                              / B̄                        / B̄          /            (2.8)
+Similarly, in view of Lemma 2.3 and Theorem 2.7 one has
+
+Proposition 2.8. The cyclic bicomplex for the coalgebra C can be identified with
+                                  ∂¯ /               −β              ∂¯                −β
+                                         Ω1R,♮            / Ω(C̃)         / Ω1
+                                                                                 R,♮
+                                                                                                /    (2.9)
+
+  The following result is essentially established in [30] (see also [10]):
+                                                                                            ≃
+Lemma 2.9. Let C be a coaugmented coalgebra such that Ω(C) ։ A is a quasi-free resolution
+of an algebra A. Then HH• (A) ∼
+                              = HH• (C).
+
+  Combining the above lemma with Theorem 2.7 one obtains
+                              ≃
+Corollary 2.10. If Ω(C) ։ A is a quasi-free resolution of A and R = Ω(C̃) then
+                                                HH• (A) ∼
+                                                        = H• (Ω1R,♮ ).                              (2.10)
+
+2.4. The A∞ algebra and coalgebra case. The advantage of rephrasing the Hochschild
+and cyclic homology groups in the proceeding subsections is that they can be easily generalized
+to the A∞ algebra and coalgebra case.
+
+Definition 2.11 (A∞ algebra). Let A be a graded vector space. An A∞ algebra structure
+on A is a sequence of linear operators
+                                    mn : A⊗n −→ A,                  n = 1, 2, · · ·                 (2.11)
+of degree n − 2 such that
+                         X
+                                   (−1)r+st mr+1+t (id⊗r ⊗ ms ⊗ id⊗t ) = 0.                         (2.12)
+                         r+s+t=n
+
+An A∞ algebra A is called unital, if there exists a map k → A which maps 1 to 1, such that
+ µ1 (1) = 0, µ2 (a, 1) = µ2 (1, a) = a, and µn (a1 , · · · , ai−1 , 1, ai+1 , an ) = 0, for all n ≥ 3,
+where µ1 , µ2 , · · · are the A∞ operators. It is called unital and augmented if furthermore there
+is a map A → k such that the composition
+                                                      k→A→k
+is the identity. In this case, A is decomposed into direct sum k · 1 ⊕ A of A∞ algebras.
+
+Definition 2.12 (A∞ coalgebras). Let C be a graded vector space. An A∞ coalgebra struc-
+ture on C is a sequence of linear operators
+                                    △n : C −→ C ⊗n ,                n = 1, 2, · · ·                 (2.13)
+of degree n − 2 such that
+                         X
+                                   (−1)r+st (id⊗r ⊗ △s ⊗ id⊗t )△r+1+t = 0.                          (2.14)
+                         r+s+t=n
+
+An A∞ coalgebra C is said to be co-unital if there is a map η : C → k such that for all c ∈ C,
+                                                          η ◦ △1 (c) = 0,
+12            XIAOJUN CHEN, ALIMJON ESHMATOV, FARKHOD ESHMATOV, AND SONG YANG
+
+                                    (η ⊗ id + id ⊗ η) ◦ △2 (c) = 1 ⊗ c + c ⊗ 1, and
+                          X                       
+                                   id⊗j ⊗ η ⊗ id⊗k ◦ △n (c) = 0, for all n ≥ 3.
+                         j+k+1=n
+
+It is called co-unital and co-augmented if furthermore there is a map k → C such that the
+composition k → C → k is the identity.
+
+Assumption 2.13. From now on we shall assume2 that for an A∞ -coalgebra C, in each
+grading Ci is finite dimensional (in literature C is called locally finite dimensional), and
+that all but finitely many △n (v) vanish, for each v ∈ C. In particular, the Koszul dual A∞
+coalgebra A¡ of an N -Koszul algebra (to be studied later), which only has △2 and △N , satisfies
+this assumption.
+
+Definition 2.14 (Bar and cobar constructions). Suppose A is a unital and augmented A∞
+algebra, and C is a co-unital and co-augmented A∞ coalgebra (satisfying Assumption 2.13
+above). The bar construction of A, denoted by B∞ (A), is the quasi-free graded coalgebra
+T (sA) generated by sA, with differential d = d1 + d2 + · · · , where dn is defined on the
+co-generators by
+
+             dn : (sA)⊗n           −→      sA ⊂ T (sA)
+             (sa1 , · · · , san ) 7−→ (−1)(n−1)|a1 |+(n−2)|a1 |+···+|an−1 | s ◦ π ◦ µn (a1 , · · · , an )
+
+and is extended to T (sA) by derivation, where π : A → A is the projection.
+   Similarly, the cobar construction of C, denoted by Ω∞ (C), is the quasi-free graded algebra
+T (s−1 C) generated by s−1 C with differential d defined on the generators by
+
+                     s−1 C −→ T (s−1 C)
+                      s−1 c 7−→ (s−1 ◦ π ◦ △1 + (s−1 )⊗2 ◦ (π ⊗2 ) ◦ △2 + · · · )(c),
+
+which extends to T (s−1 (A)) by derivation, where in the above expression, π : C → C is the
+projection.
+
+Definition 2.15 (Hochschild and cyclic homology of A∞ algebras and coalgebras). (1) For
+an A∞ algebra A, define its Hochschild homology HH• (A) to be H• (ΩB∞ (Ã),♮ ) as in Theorem
+2.6, and its cyclic homology HC• (A) to be H• (B̄∞ (Ã)♮ ) as in Lemma 2.1.
+   (2) For an A∞ coalgebra C, define its Hochschild homology HH• (C) to be H• (Ω1Ω (C̃),♮ ) as
+                                                                                                            ∞
+
+in Theorem 2.7, and its cyclic homology HC• (C) to be H• (Ω∞ (C̃)♮ ) as in Lemma 2.3.
+
+  In the above definition, Ã and C̃ are the augmentation of A and the co-augmentation of
+C, respectively, which are defined to be the same as for algebras and coalgebras.
+
+Remark 2.16. As has been shown above, for DG algebras and coalgebras, the definitions
+given above coincide with the standard ones (cf. Loday [35]).
+
+Proposition 2.17. Throughout Lemma 2.1-Corollary 2.10, the statements remain true when
+the algebra A is replaced by an A∞ algebra A and respectively the coalgebra C is replaced by
+an A∞ coalgebra C.
+
+     2This assumption is also used by Prouté in his definition of A
+                                                                       ∞ coalgebras; see [39, Définition 3.2].
+                                  KOSZUL CALABI-YAU ALGEBRAS                                    13
+
+
+Proof. In the proofs of these statements, the only fact that is used is that B(Ã) is a quasi-free
+DG coalgebra and Ω(C̃) is a quasi-free DG algebra, which is also true for B∞ (Ã) and Ω∞ (C̃)
+respectively.                                                                                   
+
+  Finally, we show that for unital and augmented A∞ algebras and coalgebras, their Hochschild
+chain complex is quasi-isomorphic to their normalized Hochschild chain complex.
+
+Proposition 2.18. Suppose A is a unital and augmented A∞ algebra and C is a co-unital
+and co-augmented A∞ coalgebra. The the following are quasi-isomorphic
+
+                           CH• (A) ≃ CH• (A),          CH• (C) ≃ CH• (C).
+
+Proof. The same argument for algebras (see Loday [35, Proposition 1.6.5]) remains to hold
+for the A∞ case.                                                                       
+
+  As an application, we see that
+
+                      CH• (A) ≃ A ⊗ B∞ (A),            CH• (C) ≃ C ⊗ Ω∞ (C),
+
+with the differential properly defined. In particular, there is an embedding
+                                  Ω∞ (C)           −→      CH• (C)
+                                                                                           (2.15)
+                                (a1 , · · · , an ) 7−→ (1, a1 , · · · , an )
+of chain complexes similar to the coalgebra case (compare with (2.1)).
+
+                      3. Double Poisson algebras and bimodules
+
+   In this section we remind the definition of a double Poisson algebra A, and introduce the
+notion of a double Poisson bimodule M . After that, we discuss the construction of n-Poisson
+structures.
+
+3.1. Double Poisson algebras.
+
+Definition 3.1. Suppose A is a unital, associative algebra over a field k. A double bracket
+on A is a bilinear map {{−, −}} : A × A → A ⊗ A which satisfies
+
+                                      {{a, b}} = −{{b, a}}◦ ,                               (3.1)
+                                      {{a, bc}} = b{{a, c}} + {{a, b}}c ,                   (3.2)
+
+where (u ⊗ v)◦ = v ⊗ u. Here the action of b and c is given via outer bimodule structure
+on A ⊗ A, that is, b(a1 ⊗ a2 )c := ba1 ⊗ a2 c. We recall that the inner bimodule structure on
+A ⊗ A is given by
+                                  b ∗ (a1 ⊗ a2 ) ∗ c := a1 c ⊗ ba2 .                        (3.3)
+The formulas (3.1) and (3.2) imply that {{−, −}} is a derivation on its first argument for the
+inner bimodule structure
+                                {{ab, c}} = a ∗ {{b, c}} + {{a, c}} ∗ b.                    (3.4)
+  Suppose that {{−, −}} is a double bracket on A. For a, b1 , ..., bn ∈ A, let
+
+                        {{a, b1 ⊗ · · · ⊗ bn }}L := {{a, b1 }} ⊗ b2 ⊗ · · · ⊗ bn ,
+
+and let
+                           σs (b1 ⊗ · · · ⊗ bn ) := bs−1 (1) ⊗ · · · ⊗ bs−1 (n) ,
+14            XIAOJUN CHEN, ALIMJON ESHMATOV, FARKHOD ESHMATOV, AND SONG YANG
+
+where s is a permutation of {1, 2, · · · , n}. If furthermore A satisfies the following double
+Jacobi identity
+                                                           
+                  a, {{b, c}} L + σ(123) b, {{c, a}} L + σ(132) c, {{a, b}} L = 0,       (3.5)
+then A is called a double Poisson algebra.
+   Let µ : A⊗ A → A denote the multiplication on A, and let {−, −} := µ ◦{{−, −}} : A⊗ A →
+A. Then {−, −} induces well-defined maps A♮ × A → A and A♮ × A♮ → A♮ (see [45, Lemma
+2.4.1]). Futhermore, the latter bracket is anti-symmetric.
+Definition 3.2. A left Leibniz-Loday algebra3 is a vector space L with a bilinear operation
+[−, −] such that it satisfies
+                                       [a, [b, c]] = [[a, b], c] + [b, [a, c]] .
+     From the definition one immediately sees that
+Lemma 3.3. (A, {−, −}) is a left Leibniz-Loday algebra.
+     As a consequence of Lemma 3.3 and (3.1), we have
+Corollary 3.4. If A is a double Poisson algebra, then {−, −} makes A♮ = A/[A, A] into a
+Lie algebra and A into a Lie module over A♮ .
+Proof. See Van den Bergh [45, Lemmas 2.4.2 and 2.6.2].                                                       
+
+3.2. Double Poisson bimodules.
+Definition 3.5. Let A be a double Poisson algebra with the double bracket {{−, −}} and let
+M be an A-bimodule. Then a double Poisson bracket on M is a bilinear product {{−, −}}M :
+A × M → (A ⊗ M ) ⊕ (M ⊗ A) such that the following axioms hold for all a, b ∈ A and all
+m, n ∈ M :
+      (i) {{a, bm}}M = {{a, b}} m + b {{a, m}}M , {{a, mb}}M = {{a, m}}M b + m {{a, b}}M ;
+     (ii) {{ab, m}}M = a ∗ {{b, m}}M + {{a, m}}M ∗ b.
+Remark 3.6. Expressions {{a, b}} m and m {{a, b}}M should be understood as follows. If
+{{a, b}} = {{a, b}}′ ⊗ {{a, b}}′′ , then {{a, b}} m ∈ A ⊗ M via the left action of {{a, b}}′′ on m
+and m {{a, b}} ∈ M ⊗ A via the right action of {{a, b}}′ on m. Also, ∗ in a ∗ {{b, m}}M and
+{{a, m}}M ∗ b is the action of A on A ⊗ M and M ⊗ A as inner bimodules (compare to (3.3)).
+  Our next is to introduce the Jacobi identity for the double bracket {{−, −}}M . For this we
+                                                                          
+need to define the following expressions: a, {{b, m}}M L , b, {{m, a}}M L , m, {{b, a}} L .
+First, we define
+                                {{m, b}}M := −({{b, m}}M )◦ ,                           (3.6)
+that is, if {{b, m}}M = (b1 ⊗ m1 ) ⊕ (m2 ⊗ b2 ), then {{m, b}}M = −(b2 ⊗ m2 ) ⊕ (m1 ⊗ b1 ). Then
+                                                                     
+                     a, {{b, m}}M L :=          a, b1 ⊗ m1 ⊕    a, m2 M ⊗ b2 ,              (3.7)
+                                                                               
+which is in (A⊗A⊗M )⊕(A⊗M ⊗A). Using (3.6) and (3.7) , we can define b, {{m, a}}M L .
+Finally, if {{a, b}} = {{a, b}}′ ⊗ {{a, b}}′′ , then
+            m, {{a, b}} L := m, {{a, b}}′ M ⊗ {{a, b}}′′ ∈ (A ⊗ M ⊗ A) ⊕ (M ⊗ A ⊗ A) .
+                             
+
+     3This algebraic structure is introduced by Loday, which he calls Leibniz algebra, while some other authors,
+
+for example, Van den Bergh [45], call it Loday algebra; we here combine these two terminologies together.
+                                  KOSZUL CALABI-YAU ALGEBRAS                               15
+
+Definition 3.7. Let A be a double Poisson algebra with the double bracket {{−, −}} and
+let M be an A-bimodule with a double bracket {{−, −}}M . Then we say that M is a double
+Poisson A-bimodule if
+                                                         
+     (iii)    a, {{b, m}}M L + σ(123) b, {{m, a}}M L + σ(132) m, {{a, b}} L = 0 , (3.8)
+for all a, b ∈ A and m, n ∈ M .
+
+Remark 3.8. It is clear that A itself a double Poisson A-bimodule.
+
+  Let (M, {{−, −}}M ) be a double Poisson A-bimodule. Then we define
+                         {−, −}M = µM ◦ {{−, −}}M : A × M → M ,
+where µM : (A ⊗ M ) ⊕ (M ⊗ A) → M is the bimodule action map. And one can prove
+
+Proposition 3.9. {−, −}M induces well-defined maps A♮ × M → M and A♮ × M♮ → M♮ .
+
+Proof. (1) Let a, b ∈ A and m ∈ M . Then
+{ab − ba, m}M     = µM {{ab, m}}M − µM {{ba, m}}M
+                  = µM (a ∗ {{b, m}}M + {{a, m}}M ∗ b) − µM (b ∗ {{a, m}}M + {{b, m}}M ∗ a)
+                  = {{b, m}}′M a {{b, m}}′′M + {{a, m}}′M b {{a, m}}′′M
+                  − {{a, m}}′M b {{a, m}}′′M − {{b, m}}′M a {{b, m}}′′M = 0 .
+  (2) We let
+                          {−, −}M,♮ := ♮ ◦ {−, −}M : A × M → M♮ ,                       (3.9)
+where ♮ : M → M♮ is the projection map. Then
+                                                                      
+         {a, cm − mc}M,♮ = ♮ {a, c}m − m{a, c} + ♮ c{a, m}M − {a, m}M c = 0 ,
+and hence by (1) we have {−, −}M,♮ : A♮ × M♮ → M♮ .                                        
+  Next, we establish the following statement
+
+Proposition 3.10. The brackets {−, −}M and {−, −}M,♮ define on M and M♮ respectively
+Lie module structures over the Lie algebra A♮ .
+
+Proof. We need to show that
+                      {{a, b}, m}M = {a, {b, m}M }M − {b, {a, m}M }M .                 (3.10)
+Indeed, we have
+                           {{a, b}}′ · {{a, b}}′′ , m M
+                                                     
+  {{a, b}, m}M    = µM
+
+                      µM {{a, b}}′ ∗ {{a, b}}′′ , m M + {{a, b}}′ , m M ∗ {{a, b}}′′
+                                                                                
+                  =
+                                                                                       
+                  =   µM (1 ⊗ µM ) ◦ σ(132) m, {{b, a}} L − (µM ⊗ 1) ◦ σ(132) m, {{a, b}} L ,
+                      µM a, {{b, m}}′M · {{b, m}}′′M M
+                                                       
+{a, {b, m}M }M    =
+
+                      µM a, {{b, m}}′M · {{b, m}}′′M + {{b, m}}′M · a, {{b, m}}′′M
+                                                                                  
+                  =
+                                                                                     
+                  =   µM (µM ⊗ 1) a, {{b, m}}M L − (1 ⊗ µM ) ◦ σ(123) a, {{m, b}}M L ,
+                      µM b, {{a, m}}′M · {{a, m}}′′M M
+                                                       
+{b, {a, m}M }M    =
+
+                      µM b, {{a, m}}′M · {{a, m}}′′M + {{a, m}}′M · b, {{a, m}}′′M
+                                                                                   
+                  =
+16           XIAOJUN CHEN, ALIMJON ESHMATOV, FARKHOD ESHMATOV, AND SONG YANG
+                                                                                                                
+                      = µM (1 ⊗ µM ) b, {{a, m}}M                L
+                                                                   − (µ M ⊗ 1) ◦ σ (123)    b, {{m, a}}M         L
+                                                                                                                         .
+Using these identities and (3.8) we obtain (3.10).                                                                           
+
+3.3. Double n-Poisson structures. One can easily generalize the above notions to the
+n-graded case. Indeed, let A = ⊕i∈Z Ai be a Z-graded vector space. We denote by A[n] the
+graded vector space with degree shifted by n, explicitly, A[n] = ⊕(A[n])i with (A[n])i = Ai−n .
+Then a double bracket of degree n on A is a bilinear map {{−, −}} : A × A → (A ⊗ A)[−n]
+satisfying
+                                {{a, b}} = −(−1)(|a|+n)(|b|+n) {{b, a}}◦ ,                                       (3.11)
+                            {{a, b · c}} = {{a, b}} · c + (−1)|b|(|a|+n) b · {{a, c}} .                          (3.12)
+The pair (A, {{−, −}}) is a double n-Poisson algebra if in addition it satisfies the n-graded
+version of the Jacobi identity
+   a, {{b, c}} L +(−1)(|a|+n)(|b|+|c|) σ(123) b, {{c, a}} L +(−1)(|c|+n)(|a|+|b|) σ(132) c, {{a, b}} L = 0.
+                                                                                    
+
+Similarly, we can define the notion of a double n-Poisson bimodule and n-graded version of
+results of previous two sections can be summarized in the following proposition
+
+Proposition 3.11. Let A be a double n-Poisson algebra and M be a double n-Poisson A-
+bimodule. Then
+      (i) the bracket {−, −} makes A♮ into an n-Lie algebra and A into n-Lie module;
+     (ii) the brackets {−, −}M and {−, −}M,♮ make M and M♮ respectively into n-Lie module
+          over A♮ .
+
+                4. Double Poisson structure on the cobar construction
+
+  In this section, we will define a natural double bracket on the DG algebra R which is the
+cobar construction of a cyclic A∞ coalgebra.
+
+4.1. Cyclic algebras and coalgebras. The notion of cyclic A∞ algebras is first introduced
+by Kontsevich ([33]). Recall that a symmetric bilinear form of degree −d on a graded vector
+space V is a bilinear pairing h −, −i : V ⊗ V → k[d] such that
+                                 hv, wi = (−1)|v||w| hw, vi        for all v, w ∈ V .                                    (4.1)
+A cyclic A∞ algebra A is an A∞ algebra with a non-degenerate symmetric bilinear form of
+degree −d
+                                h−, −i : A ⊗ A → k[d]
+such that
+      hµn (a1 , a2 , · · · , an ), an+1 i = (−1)n+|an+1 |(|a1 |+···+|an |) hµn (an+1 , a1 , · · · an−1 ), an i           (4.2)
+for all n ∈ N and all a0 , a1 , · · · , an ∈ A. Similarly, one can define cyclic A∞ coalgebras:
+
+Definition 4.1 (Cyclic A∞ coalgebra). Suppose (C, {△k }) is an A∞ coalgebra. C is called
+cyclic of degree −d if there is a non-degenerate symmetric bilinear form of degree −d
+                                              h−, −i : C ⊗ C → k[d]
+such that for any a, b ∈ C,
+                                                      1
+                   ha, b1 i · b2 · · · br = (−1)r+|b |(|a|+r) hb, ar i · a1 · · · ar−1 ∈ C ⊗(r−1) ,                      (4.3)
+                                        KOSZUL CALABI-YAU ALGEBRAS                                                17
+
+where we write △r (a) = a1 a2 · · · ar and △r (b) = b1 b2 · · · br .
+
+   The notion of cyclic A∞ coalgebras will be useful for our next discussion. We have the
+following lemma:
+
+Lemma 4.2. Suppose C is of finite dimension. Then C is a cyclic A∞ coalgebra if and only
+if A := C ∗ = Homk (C, k) is a cyclic A∞ algebra.
+
+Proof. Denote the A∞ operators of C and A by △1 , △2 , · · · and µ1 , µ2 , · · · , respectively.
+Under the isomorphism of k-vector spaces
+                                                    ∼
+                                                    =
+                                             C −→ A
+                                             a 7−→ a∗ := h−, ai,
+consider the evaluation of both sides of (4.3) on any (x1 , x2 , · · · , xr−1 ) ∈ A⊗(r−1) . We have:
+      (x1 , x2 , · · · , xr−1 ) hb, ar i(a1 · · · ar−1 ) = hb, ar i · (x1 , x2 , · · · , xr−1 )(a1 · · · ar−1 )
+                                                        
+
+                                                           = (x1 , x2 , · · · xr−1 , b∗ )(a1 a2 · · · ar )
+                                                           = (x1 , x2 , · · · , xr−1 , b∗ )△r (a)
+                                                           = (µr (x1 , x2 , · · · , xr−1 , b∗ )(a)
+                                                           = hµr (x1 , x2 , · · · , xr−1 , b∗ ), a∗ i.         (4.4)
+Similarly, the evaluation
+             (x1 , x2 , · · · , xr−1 ) ha, b1 i(b2 · · · br ) = (a∗ , x1 , x2 , · · · , xr−1 )(b1 · · · br )
+                                                             
+
+                                                              = (a∗ , x1 , x2 , · · · , xr−1 )△r (b)
+                                                              = µr (a∗ , x1 , x2 , · · · , xr−1 )(b)
+                                                              = hµr (a∗ , x1 , x2 , · · · , xr−1 ), b∗ i.      (4.5)
+The most right hand side of (4.4) equals the most right hand side of (4.5) with sign counted
+if and only if (4.2) holds, and thus the lemma follows.                                    
+
+Remark 4.3. By repeatedly applying (4.2) to (4.4) or to (4.5) one gets more identities like
+                   ham , bi · am+1 · · · ar a1 · · · ar−1 = ±ha, bℓ i · b1 · · · bℓ−1 bℓ+1 · · · br .          (4.6)
+We leave the check to the interested reader.
+
+4.2. Double bracket on the cobar construction. The following result has already ap-
+peared in [1, Theorem 15] when C is a cyclic coalgebra (not A∞ ).
+
+Lemma 4.4. Let C be a cyclic A∞ coalgebra of degree −d and let R = Ω∞ (C̃). Then we
+define {{−, −}} : R̄ × R̄ → R̄ ⊗ R̄ by
+                          X
+        {{r, q}} :=                (−1)|vi |+ǫ hvi , wj i · (s−1 w1 · · · s−1 wj−1 s−1 vi+1 · · · s−1 vk )
+                        i=1,··· ,k
+                      (j=1,··· ,m)
+
+                                     ⊗(s−1 v1 · · · s−1 vi−1 s−1 wj+1 · · · s−1 wm ) ,                         (4.7)
+for r = (s−1 v1 s−1 v2 · · · s−1 vk ) and q = (s−1 w1 s−1 w2 · · · s−1 wm ), where ǫ is
+(|r|+d)(|s−1 w1 |+· · ·+|s−1 wj−1 |)+(|s−1 v1 |+· · ·+|s−1 vi−1 |+|s−1 wj |+d)(|s−1 vi+1 |+· · ·+|s−1 vk |).
+Then the bracket (4.7) gives a DG double n-Poisson structure on R, where n = 2 − d .
+18                XIAOJUN CHEN, ALIMJON ESHMATOV, FARKHOD ESHMATOV, AND SONG YANG
+
+Proof. The proof is essentially the same as in [1, Theorem 15]. We only need to show that
+the bracket commutes with the differential, which involves the A∞ operators.
+  From the definition of the double bracket,
+{{d(a1 a2 · · · am ), b1 b2 · · · bn }}+(−1)|a| {{a1 a2 · · · am , d(b1 b2 · · · bn )}}−d ({{a1 a2 · · · am , b1 b2 · · · bn }})
+contains summands whose coefficient are pairings of components of △(a) with b, or pairings
+of a with components of △(b), namely,
+         XX
+              haki , bj ib1 b2 · · · bj−1 ak+1
+                                           i   · · · ari ai+1 · · · am ⊗ a1 a2 · · · ai−1 a1i · · · aik−1 bj+1 · · · bn
+              i,j    k
+          XX
+        −   hai , bℓj ib1 b2 · · · bj−1 b1j · · · bl−1                                 ℓ+1
+                                                   j ai+1 · · · am ⊗ a1 a2 · · · ai−1 bj   · · · bsj bj+1 · · · bn ,
+              i,j     ℓ
+
+if we write △k (ai ) = a1i a2i · · · aki and △ℓ (bj ) = b1j b2j · · · bℓj . However, from the cyclicity of the
+pairing (see (4.3) or its general form (4.6)), these two types of terms exactly cancel with each
+other. Thus the double bracket commutes with the differential.                                              
+
+Remark 4.5. One can easily extend {{−, −}} to R by taking {{r, 1}} = 0.
+
+                                 5. Brackets on the bimodule of one-forms
+
+  Let C be a cyclic A∞ coalgebra and let R := Ω∞ (C̃). Using the double bracket on R
+defined in Lemma 4.4, we introduce a double bracket on Ω1R and the induced bracket on Ω1R,♮ .
+Then we consider the corresponding Lie brackets on Ω1R and Ω1R,♮ .
+
+5.1. Double bracket on Ω1R . First we define a double bracket {{−, −}}R⊗R : R × (R ⊗ R) →
+R ⊗ (R ⊗ R) ⊕ (R ⊗ R) ⊗ R as follows
+                              {{r, p ⊗ q}}R⊗R := {{r, p}} ⊗ q + (−1)|p|(|r|+n)p ⊗ {{r, q}},                             (5.1)
+where {{−, −}} is a double bracket on R defined in Lemma 4.4, and in the right-hand side of
+(5.1), the first summand lies in R ⊗ (R ⊗ R) and the second lies in (R ⊗ R) ⊗ R. Then one
+can show
+
+Lemma 5.1. (R ⊗ R, {{−, −}}R⊗R ) is a DG double n-Poisson R-bimodule.
+
+Proof. We need to verify axioms (i) − (iii) for the double bimodule. We first verify
+            (i)     {{r, q · (p1 ⊗ p2 )}}R⊗R = {{r, q}}(p1 ⊗ p2 ) + (−1)|q|(|r|+n)q {{r, p1 ⊗ p2 }}R⊗R .
+By definition the left hand side (LHS) is
+                  {{r, q · p1 ⊗ p2 }}R⊗R = {{r, q}} · (p1 ⊗ p2 ) + (−1)|q|(|r|+n) q · {{r, p1 }} ⊗ p2
+
+                                             + (−1)(|q|+|p1 |)(|r|+n) q · p1 ⊗ {{r, p2 }}
+which is identically equal to the right hand side (RHS). Next we verify
+     (ii)   {{r · q, p1 ⊗ p2 }}R⊗R = r ∗ {{q, p1 ⊗ p2 }}R⊗R + (−1)|q|(|p1 |+|p2|+n) {{r, p1 ⊗ p2 }}R⊗R ∗ q .
+Indeed, the LHS is equal to
+                              {{r · q, p1 }} ⊗ p2 + (−1)|p1 |(|r|+|q|+n)p1 ⊗ {{r · q, p2 }}
+
+                          = r ∗ {{q, p1 }} ⊗ p2 + (−1)|q|(|p1 |+n) {{r, p1 }} ∗ q ⊗ p2
+
+                          + (−1)|p1 |(|r|+|q|+n)p1 ⊗ r ∗ {{q, p2 }} + (−1)|q|(|p2 |+n) {{r, p2 }} ∗ q
+                                                                                                            
+                                   KOSZUL CALABI-YAU ALGEBRAS                                                    19
+
+and the RHS is
+
+                          r ∗ {{q, p1 }} ⊗ p2 + (−1)|p1 |(|r|+|q|+n)p1 ⊗ r ∗ {{q, p2 }}
+
+                      + (−1)|q|(|p1 |+|p2|+n)+|q||p2| {{r, p1 }} ∗ q ⊗ p2
+
+                      + (−1)|q|(|p1 |+|p2|+n)+|p1 |(|r|+n)p1 ⊗ {{r, p2 }} ∗ q
+and hence they are equal. Similarly, we can prove the Jacobi identity (iii).
+  Next we show that {{−, −}}R⊗R commutes with the differential. Recall that dR⊗R =
+dR ⊗ 1 + 1 ⊗ dR . So we need to prove
+
+           dR {{r, p ⊗ q}}R⊗R = {{dR (r), p ⊗ q}}R⊗R + (−1)|r|+n {{r, dR (p ⊗ q)}}R⊗R .
+Indeed, using (5.1) one has
+
+      dR {{r, p ⊗ q}}R⊗R = dR {{r, p}} ⊗ q + (−1)|r|+|p|+n{{r, p}} ⊗ dR (q)
+
+                            + (−1)|p|(|r|+n)dR (p) ⊗ {{r, q}} + (−1)|p|(|r|+n+1)p ⊗ dR {{r, q}} ;
+
+    {{dR (r), p ⊗ q}}R⊗R = {{dR (r), p}} ⊗ q + (−1)|p|(|r|+n+1) p ⊗ {{dR (r), q}} ;
+
+    {{r, dR (p ⊗ q)}}R⊗R = {{r, dR (p) ⊗ q}} + (−1)|p| {{r, p ⊗ dR (q)}}
+
+                            = {{r, dR (p)}} ⊗ q + (−1)(|p|+1)(|r|+n) dR (p) ⊗ {{r, q}}
+
+                            + (−1)|p| {{r, p}} ⊗ dR (q) + (−1)|p|(|r|+n+1) p ⊗ {{r, dR (q)}}.
+Combining the RHS of these identities we get
+
+                 dR {{r, p}} − {{dR (r), p}} − (−1)|r|+n {{r, dR (p)}} ⊗ q
+                                                                      
+
+
+               +(−1)|p|(|r|+n+1) p ⊗ dR {{r, q}} − {{dR (r), q}} − (−1)|r|+n {{r, dR (q)}}
+                                                                                                      
+                                                                                                              (5.2)
+and this expression is equal to 0, since by Lemma 4.4 {{−, −}} commutes with dR . This
+finishes our proof.                                                                 
+
+   We claim that the bracket in (5.1) can be restricted to Ω1R . Recall that Ω1R =   ∼ R ⊗ s−1 C ⊗ R
+and Ω1R,♮ ∼
+          = s−1 C ⊗ R, where identifications are given by the map I defined in (2.3). Indeed,
+let
+                 ω = (s−1 v1 ... s−1 vp−1 ) ⊗ s−1 vp ⊗ (s−1 vp+1 ... s−1 vm ) ∈ Ω1R .
+Then I(ω) = b·s−1 vp ⊗c−b⊗s−1 vp ·c, where b = (s−1 v1 ... s−1 vp−1 ) and c = (s−1 vp+1 ... s−1 vm )
+and one has
+                                                                      −1 v )(|a|+n)
+        {{a, I(ω)}}R⊗R = {{a, b · s−1 vp }} ⊗ c + (−1)(|b|+|s             p
+                                                                                      b · s−1 vp ⊗ {{a, c}}
+
+                         − {{a, b}} ⊗ s−1 vp · c − (−1)|b|(|a|+n) b ⊗ {{a, s−1 vp · c}}
+
+                         = {{a, b}}(1) ⊗ {{a, b}}(2) · s−1 vp ⊗ c                                             (5.3)
+
+                         + (−1)|b|(|a|+n) b · {{a, s−1 vp }}(1) ⊗ {{a, s−1 vp }}(2) ⊗ c                       (5.4)
+
+                                                           b · s−1 vp ⊗ {{a, c}}(1) ⊗ {{a, c}}(2)
+                                          −1 v |)(|a|+n)
+                         + (−1)(|b|+|s        p
+                                                                                                              (5.5)
+
+                         − {{a, b}}(1) ⊗ {{a, b}}(2) ⊗ s−1 vp · c                                             (5.6)
+20          XIAOJUN CHEN, ALIMJON ESHMATOV, FARKHOD ESHMATOV, AND SONG YANG
+
+
+                             − (−1)|b|(|a|+n) b ⊗ {{a, s−1 vp }}(1) ⊗ {{a, s−1 vp }}(2) · c                     (5.7)
+
+                                                                 b ⊗ s−1 vp · {{a, c}}(1) ⊗ {{a, c}}(2) .
+                                                −1 v |)(|a|+n)
+                             − (−1)(|b|+|s          p
+                                                                                                                (5.8)
+Now (5.3)+(5.6) ∈ R ⊗ Ω1R and (5.5)+ (5.8) ∈ Ω1R ⊗ R. On the other hand
+               (5.4) − (−1)|b|(|a|+n) b ⊗ {{a, s−1 vp }}(1) · {{a, s−1 vp }}(2) ⊗ c ∈ Ω1R ⊗ R,                  (5.9)
+
+               (5.7) + (−1)|b|(|a|+n) b ⊗ {{a, s−1 vp }}(1) · {{a, s−1 vp }}(2) ⊗ c ∈ R ⊗ Ω1R .                (5.10)
+These two formulas hold since, for example in (5.9), by taking out the third common compo-
+nent c in the tensor, the first two components exactly lie in Ω1R . Thus, we define {{−, −}}Ω1 :
+                                                                                             R
+R × Ω1R → (R ⊗ Ω1R ) ⊕ (Ω1R ⊗ R) as
+                                          {{a, ω}}Ω1 := {{a, I(ω)}}R⊗R                                         (5.11)
+                                                     R
+
+and we have proved
+
+Corollary 5.2. (Ω1R , {{−, −}}Ω1 ) is a DG double n-Poisson sub-bimodule of R ⊗ R.
+                                      R
+
+
+5.2. Lie brackets on Ω1R and Ω1R,♮ . Let us recall some notations from the previous section.
+First, {−, −} := µR ◦ {{−, −}}, where µR is the multiplication map on R. Second,
+                   {−, −}Ω1 := µΩ1 ◦ {{−, −}}Ω1 ,                {−, −}Ω1               := ♮ ◦ {−, −}Ω1 ,
+                             R        R                   R                       R,♮                   R
+
+where µΩ1 is the bimodule action map.
+           R
+
+
+Theorem 5.3. Let C be a cyclic A∞ coalgebra of degree −d and let R = Ω∞ (C̃). Let
+n := 2 − d. Then
+      (a) {−, −} induces a DG n-Lie algebra structure on R♮ and a DG n-Lie module on R.
+      (b) {−, −}Ω1 and {−, −}Ω1 make Ω1R and Ω1R,♮ into DG n-Lie modules over R♮ .
+                    R                R,♮
+
+In particular, H• (R♮ ) is a graded n-Lie algebra and H• (R), H• (Ω1R ) and H• (Ω1R,♮ ) are n-Lie
+modules.
+
+Proof. Follows from Proposition 3.11 for the double bracket on R defined in Lemma 4.4 and
+the double bracket on Ω1R defined in Corollary 5.2.                                     
+
+     Now we turn our attention to the 2-periodic sequence of complexes
+
+                                      ∂¯ /           −β               ∂¯            −β
+                                             Ω1R,♮         /R              / Ω1
+                                                                             R,♮
+                                                                                           /
+
+which by Proposition 2.8 is identical to the cyclic bicomplex of C. Our claim is
+
+Theorem 5.4. ∂¯ and β are morphisms of Lie modules, that is,
+                                        ¯
+                            ¯ q}) = {r, ∂(q)}
+                          I(∂{r,                                   β{r, ω}♮ = {r, β(ω)}.
+                                             Ω1 ,         R,♮
+                                                                                                               (5.12)
+
+     We need the following auxiliary statement
+
+Lemma 5.5. Let r ∈ R and ω = q ⊗ s−1 v ∈ Ω1R,♮ . Then
+                            
+           {r, ω}Ω1   = ♮ ◦ {r, q}s−1 v ⊗ 1 − {r, q} ⊗ s−1 v
+                           R,♮
+                                                                                                           
+                                             |q|(|r|+n)               −1                          −1
+                                                                                                         
+                                 + (−1)                   q · {r, s        v} ⊗ 1 − q ⊗ {r, s          v} .    (5.13)
+                                     KOSZUL CALABI-YAU ALGEBRAS                                                            21
+
+Proof. It follows directly from the definition of the double bracket on Ω1R . Indeed, we have
+
+       {r, ω}Ω1
+               R
+
+   = µ ◦ {{r, I(ω)}}R⊗R
+
+   = µΩ1 ◦ {{r, q · s−1 v ⊗ 1}}R⊗R − {{r, q ⊗ s−1 v}}R⊗R
+                                                        
+          R
+
+
+   = µΩ1 ◦ {{r, q}} · s−1 v ⊗ 1 − {{r, q}} ⊗ s−1 v
+                                                  
+          R
+
+
+   + (−1)|q|(|r|+n) µΩ1 ◦ q · {{r, s−1 v}} ⊗ 1 − q ⊗ {{r, s−1 v}}
+                                                                 
+                          R
+
+
+   = {r, q}s−1 v ⊗ 1 − {r, q} ⊗ s−1 v
+
+   + (−1)|q|(|r|+n) µΩ1 ◦ q · {{r, s−1 v}}(1) ⊗ {{r, s−1 v}}(2) ⊗ 1 − q ⊗ {r, s−1 v} ⊗ 1
+                                                                                       
+                          R
+
+
+   + (−1)|q|(|r|+n) µΩ1 ◦ q ⊗ {r, s−1 v} ⊗ 1 − q ⊗ {{r, s−1 v}}(1) ⊗ {{r, s−1 v}}(2)
+                                                                                    
+                          R
+
+
+   = {r, q}s−1 v ⊗ 1 − {r, q} ⊗ s−1 v
+
+   + (−1)|q|(|r|+n) q · {{r, s−1 v}}(1) ⊗ {{r, s−1 v}}(2) − q ⊗ {r, s−1 v}
+                                                                          
+
+
+   + (−1)|q|(|r|+n) q · {r, s−1 v} ⊗ 1 − q · {{r, s−1 v}}(1) ⊗ {{r, s−1 v}}(2)
+                                                                                                
+
+
+   = {r, q} · s−1 v ⊗ 1 − {r, q} ⊗ s−1 v + (−1)|q|(|r|+n) q · {r, s−1 v} ⊗ 1 − q ⊗ {r, s−1 v} . 
+                                                                                             
+
+Proof of Theorem 5.4. To prove the first identity of (5.12), it suffices to show
+
+                                         I(∂{r, q}) = {r, ∂(q)}Ω1 .
+                                                                            R
+
+By (2.4), we have I(∂{r, q}) = {r, q} ⊗ 1 − 1 ⊗ {r, q}. On the other hand
+
+           {r, ∂(q)}Ω1        = µΩ1 {{r, I(∂(q))}}R⊗R = µΩ1 {{r, q ⊗ 1 − 1 ⊗ q}}R⊗R
+                      R           R                         R
+                                                              
+                              = µΩ1 {{r, q}} ⊗ 1 − 1 ⊗ {{r, q}} = {r, q} ⊗ 1 − 1 ⊗ {r, q}.
+                                    R
+
+  Let ω = q ⊗ s−1 v for some q ∈ R and v ∈ C. Then
+                                          −1 v||q|
+           β(ω) = q · s−1 v − (−1)|s                 s−1 v · q ,       I(ω) = q · s−1 v ⊗ 1 − q ⊗ s−1 v ,
+
+and
+                                                            −1 v||q|
+           {r, β(ω)} = {r, q · s−1 v} − (−1)|s                         {r, s−1 v · q}
+
+                         = {r, q} · s−1 v + (−1)|q|(|r|+n) q · {r, s−1 v}
+                                     −1 v||q|                                 −1 v|(|q|+|r|+n)
+                         − (−1)|s               {r, s−1 v} · q − (−1)|s                             s−1 v · {r, q} .   (5.14)
+
+On the other hand, by the commutative diagram (2.7) for R, we have
+
+                                     β({r, ω}♮ ) = µ ◦ σ(I {r, ω}Ω1 ) .                                                (5.15)
+                                                                                R
+
+Using (5.13) , one has
+                                                                   −1 v|(|r|+|q|+n)
+              β({r, ω}♮ ) = {r, q} · s−1 v − (−1)|s                                   s−1 v · {r, q}
+                                                                                    −1 v||q|
+                               + (−1)|q|(|r|+n)q · {r, s−1 v} − (−1)|s                         {r, s−1 v} · q.         (5.16)
+
+We finish our proof by comparing (5.14) and (5.16).                                                                        
+22        XIAOJUN CHEN, ALIMJON ESHMATOV, FARKHOD ESHMATOV, AND SONG YANG
+
+                             6. N -Koszul Calabi-Yau algebras
+
+Definition 6.1 (Ginzburg [23]). An associative algebra A is said to be a Calabi-Yau algebra
+of dimension d if A is homologically smooth and there exists an isomorphism
+                              η : RHomA⊗Aop (A, A ⊗ A) → A[−d]
+in the derived category of A ⊗ Aop -modules.
+
+   In the above definition, an algebra A is said to be homologically smooth if A is a perfect
+A ⊗ Aop -module, i.e. it has a finitely-generated projective resolution of finite length.
+   Ever since they are first introduced by Ginzburg, Calabi-Yau algebras have been widely
+studied by mathematicians from various fields.
+   So far, most of Calabi-Yau algebras appeared in literature are Koszul or N -Koszul, (the
+most general case is due to Van den Bergh [46]), and hence they are all of the form
+                                                          ≃
+                                             Ω∞ (A¡ ) ։ A,
+where A¡ is the Koszul dual A∞ coalgebra of A, which is a cyclic A∞ coalgebra.
+   We now recall the definition of N -Koszul algebras. Let V be a finite dimensional vector
+space over k, and S be a subspace of V ⊗N , where N ≥ 2 is an integer. Let T V be the tensor
+algebra of V , and hSi be the two-sided ideal of T V generated by S. The quotient algebra
+A := T V /hSi is called an N -homogeneous algebra, and is denoted by A = A(V, S). The
+N -homogenous algebra A∨ := T V ∗ /hS ⊥ i is called N -homogeneous dual algebra, where V ∗ is
+the dual space of V and S ⊥ ⊂ (V ∗ )⊗N is the orthogonal complement of S in (V ∗ )⊗N . The
+N -Koszul dual algebra A! of the N -homogenous algebra A is defined as follows: set
+                                        (
+                                          N j,      if i = 2j,
+                                N (i) =
+                                          N j + 1, if i = 2j + 1,
+and define A! :=
+                  L ∨                             ¡        ! ∗
+                     i AN (i) . We also denote A := (A ) ⊂ T V , which is called N -Koszul
+dual coalgebra of A. Here we use the convention that the dual of a graded space with finite-
+dimensional component is the direct sum of component-wise duals.
+
+Definition 6.2 (Berger [4], N -Koszul algebra). An N -homogeneous algebra A is (left) N -
+Koszul if the trivial left A-module A k admits a linear projective resolution
+                                      b/          b                  b /        b /
+                       ···     / Pi        Pi−1       / ···   / P1         P0         Ak
+
+with Pi = A ⊗k A¡i , and if we choose a basis {ei } for V and let {e∗ } be the dual basis, then
+the differential b = dim
+                    P V
+                      i     ei ⊗ e∗i .
+
+   One can define the right N -Koszul algebra similarly. In [4], it is proved that an N -
+homogeneous algebra is left N -Koszul if and only if it is right N -Koszul. Note that 2-Koszul
+algebras are Koszul algebras in the usual sense. For a 2-Koszul algebra A, it is known that the
+Yoneda algebra Ext•A (k, k) is an associative algebra. The A∞ algebra structure on Ext•A (k, k)
+is started by Lu, Palmieri, Wu and Zhang in papers [37, 38].
+
+Proposition 6.3 (Berger-Marconnet; He-Lu). Let A be an N -Koszul algebra. Then its
+Yoneda algebra Ext•A (k, k) is isomorphic to its N -Koszul dual algebra A! as unital, augmented
+A∞ algebras.
+
+Proof. See Berger-Marconnet [5, Proposition 3.1], or He-Lu [25, Theorem 6.5].                
+                                KOSZUL CALABI-YAU ALGEBRAS                                   23
+
+  More precisely, the authors cited above showed that for N -Koszul algebras, all the A∞
+operators but m2 , mN vanish. Now if A is an N -Koszul algebra, then A¡ is a co-unital,
+co-augmented A∞ coalgebra.
+
+Theorem 6.4 (Dotsenko-Vallette). Let A be an N -Koszul algebra, and A¡ be its N -Koszul
+                                                                 ≃
+dual A∞ coalgebra. Then the morphism of DG algebras Ω∞ (A¡ ) ։ A is a quasi-isomorphism.
+
+Proof. The N = 2 case is standard, see, for example, Loday-Vallette [36, Theorem 3.4.6]. For
+the N -Koszul case, see Dotsenko-Vallette [18, Theorem 5.1].                              
+
+Proposition 6.5 (He-Van Oystaeyen-Zhang; Wu-Zhu). Let A be an N -Koszul algebra (N ≥
+3). Then the following conditions are equivalent:
+   (1) A is a d-Calabi-Yau algebra;
+   (2) Ext•A (k, k) is a unital and augmented cyclic A∞ algebra of degree −d.
+
+Proof. See Wu-Zhu [48, Corollary 4.11] and He-Van Oystaeyen-Zhang [27, Proposition 3.3].
+                                                                                      
+
+   In view of Lemma 4.2, we can summarize the above three results in terms of A∞ coalge-
+bras in the following form (due to the works of Berger, Dotsenko-Vallette, He-Lu, He-Van
+Oystaeyen-Zhang, Van den Bergh and Wu-Zhu cited above):
+
+Theorem 6.6. Let A be an N -Koszul algebra. Then A is d-Calabi-Yau if and only if the
+Koszul dual A∞ coalgebra A¡ is cyclic of degree −d. Moreover, in this case Ω∞ (A¡ ) is a
+cofibrant resolution of A.
+
+  The most general form of this theorem is due to Van den Bergh given in [46, cf. Theorem
+11.1]. Van den Bergh does not use the terminology “N -Koszul”, but it is clear that all N -
+Koszul algebras are Koszul in the sense of [46], where the latter is the linear dual of the bar
+construction. Since the finite dimensionality Ext•A (k, k) is essentially used in the following
+construction, we focus only on the N -Koszul case.
+
+6.1. Examples. In this subsection, we list several known examples of N -Koszul Calabi-Yau
+algebras, and therefore they all admit a derived non-commutative Poisson structure. Note
+that by the above theorem, we only need to describe the cyclic A∞ algebra structure on their
+Koszul dual.
+   First let us remind that all graded 2- and 3-Calabi-Yau algebras are N -Koszul. This fact
+is proved by Berger-Marconnet in [5, Proposition 5.2]. Being graded is important here, since
+from Davison’s result there exist 3-Calabi-Yau algebras which are not superpotential algebras
+and hence not N -Koszul ([16]).
+
+6.1.1. Three dimensional Sklyanin algebras. Let a, b, c ∈ k. The three dimensional Sklyanin
+algebra A = A(a, b, c) is the graded k-algebra with generators x, y, z of degree one, and
+relations
+                                f1 = cx2 + bzy + ayz = 0,
+                                f2 = azx + cy 2 + bxz = 0,
+                                f3 = byx + axy + cz 2 = 0.
+This Sklyanin algebra is one of the important examples of Ginzburg’s Calabi-Yau algebras
+(see [23, Example 1.3.8]).
+24        XIAOJUN CHEN, ALIMJON ESHMATOV, FARKHOD ESHMATOV, AND SONG YANG
+
+  Smith showed in [42, Example 10.1] that A is Koszul, whose dual algebra A! is generated
+by ξ1 , ξ2 , ξ3 with relations
+
+                                 cξ2 ξ3 − bξ3 ξ2 ,           bξ12 − aξ2 ξ3 ,
+                                 cξ3 ξ1 − bξ1 ξ3 ,           bξ22 − aξ3 ξ1 ,
+                                 cξ1 ξ2 − bξ2 ξ1 ,           bξ32 − aξ1 ξ2 .
+
+To describe the non-degenerate pairing, choose a basis for A! :
+
+                                            A!0 :     1
+                                            A!1 :     ξ1 , ξ2 , ξ3
+                                            A!2 :     ξ12 , ξ22 , ξ32
+                                            A!3 :     ξ1 ξ2 ξ3
+
+The pairing hu, vi for homogeneous u, v ∈ A! is given by the scalar of uv with respect to
+ξ1 ξ2 ξ3 . This pairing is cyclically invariant, and therefore we obtain a derived non-commutative
+Poisson structure on A.
+
+6.1.2. Four dimensional Sklyanin algebras. Let α, β, γ ∈ k such that
+
+                       α + β + γ + αβγ = 0,              {α, β, γ} ∩ {0, ±1} = ∅.
+
+The four dimensional Sklyanin algebra A = A(α, β, γ) is the graded k-algebra with generators
+x0 , x1 , x2 , x3 of degree one, and relations fi = 0, where
+
+         f1 = x0 x1 − x1 x0 − α(x2 x3 + x3 x2 ),            f2 = x0 x1 + x1 x0 − (x2 x3 − x3 x2 ),
+         f3 = x0 x2 − x2 x0 − β(x3 x1 + x1 x3 ),            f4 = x0 x2 + x2 x0 − (x3 x1 − x1 x3 ),
+         f5 = x0 x3 − x3 x0 − γ(x1 x2 + x2 x1 ),            f6 = x0 x3 + x3 x0 − (x1 x2 − x2 x1 ).
+
+As proved by Smith and Stafford ([43, Propositions 4.3-4.9]), A is Koszul, whose Koszul dual
+algebra A! is generated by ξ0 , ξ1 , ξ2 , ξ3 with the following relations:
+
+                               ξ02 = ξ12 = ξ22 = ξ32 = 0,
+                               2ξ2 ξ3 + (α + 1)ξ0 ξ1 − (α − 1)ξ1 ξ0 = 0,
+                               2ξ3 ξ2 + (α − 1)ξ0 ξ1 − (α + 1)ξ1 ξ0 = 0,
+                               2ξ3 ξ1 + (β + 1)ξ0 ξ2 − (β − 1)ξ2 ξ0 = 0,
+                               2ξ1 ξ3 + (β − 1)ξ0 ξ2 − (β + 1)ξ2 ξ0 = 0,
+                               2ξ1 ξ2 + (γ + 1)ξ0 ξ3 − (γ − 1)ξ3 ξ0 = 0,
+                               2ξ2 ξ1 + (γ − 1)ξ0 ξ3 − (γ + 1)ξ3 ξ0 = 0.
+
+Smith and Stafford also showed that A! admits a non-degenerate symmetric pairing. To see
+this, A! is spanned by the following elements:
+
+                              A!0 :   1
+                              A!1 :   ξ0 , ξ1 , ξ2 , ξ3
+                              A!2 :   ξ0 ξ1 , ξ0 ξ2 , ξ0 ξ3 , ξ1 ξ0 , ξ2 ξ0 , ξ3 ξ0
+                              A!3 :   ξ0 ξ1 ξ0 , ξ0 ξ2 ξ0 , ξ0 ξ3 ξ0 , ξ1 ξ0 ξ1
+                              A!4 :   ξ0 ξ1 ξ0 ξ1
+                                 KOSZUL CALABI-YAU ALGEBRAS                                      25
+
+and all other degree components are zero. Also, in degree 4, we have the following identities
+              ξ0 ξj ξ0 ξj = −ξj ξ0 ξj ξ0 for 1 ≤ j ≤ 3, ξ0 ξi ξ0 ξj = 0   for i 6= j,
+                            1+α
+              ξ0 ξ3 ξ0 ξ3 =        ξ0 ξ1 ξ0 ξ1 ,
+                            1−γ
+                            1+γ 1+α
+              ξ0 ξ2 ξ0 ξ2 =                ξ0 ξ1 ξ0 ξ1 .
+                            1−β 1−γ
+The pairing ha, bi for homogeneous a, b ∈ A! is defined to be the scalar of ab with respect to
+ξ0 ξ1 ξ0 ξ1 . One easily sees the pairing such defined is graded symmetric and is cyclic. Therefore
+A(α, β, γ) is Koszul Calabi-Yau of dimension 4, and there is derived non-commutative Poisson
+structure on it.
+
+6.1.3. Universal enveloping algebras. Let us first say a bit about linear-quadratic Koszul
+algebras. Suppose V is a finite dimensional vector space. A linear quadratic relation is a
+subspace S ⊂ V ⊕ V ⊗2 . And we may define the linear quadratic algebra A(V, S) as before.
+   In this subsection, we assume S satisfies the following two conditions:
+
+                                                S∩V      = 0,                                (6.1)
+                            {S ⊗ V + V ⊗ S} ∩ V ⊗2 = S ∩ V ⊗2 .                              (6.2)
+
+Let qS : S → V ⊗2 be the projection.
+
+Definition 6.7 (Linear quadratic Koszul algebra). A linear quadratic algebra A = A(V, S) is
+said to be Koszul if it satisfies conditions (6.1) and (6.2) and if the quadratic algebra A(V, qS)
+is Koszul.
+
+  Since qS is the image of the projection of S to V ⊗2 , we in fact have a map
+
+                                           φ : qS → V
+
+such that S = {X − φ(X)|X ∈ qS}. Denote by (qA)¡ the quadratic dual coalgebra of
+T (V )/(qS), then this φ gives a map
+
+                                      dφ : (qA)¡ ։ qS → V,
+
+which extends to a coderivation dφ : (qA)¡ → T (V ).
+  Now if
+                                 {S ⊗ V + V ⊗ S} ∩ S ⊗2 ⊂ qS,
+then the images of dφ lie in (qA)¡ . We in fact get a co-derivation
+
+                                       dφ : (qA)¡ → (qA)¡ .
+
+And if furthermore,
+                              {S ⊗ V + V ⊗ S} ∩ S ⊗2 ⊂ S ⊗ V ⊗2 ,                            (6.3)
+then (dφ )2 = 0, and we obtain a differential graded coalgebra ((qA)¡ , dφ ), which is the Koszul
+dual coalgebra of A(V, S), and is denoted by (A(V, S)¡ , d). Its linear dual is a differential
+graded algebra, and is denoted by A(V, S)! . For more details, see [36, §3.6].
+
+Lemma 6.8. Suppose A(V, qS) is a Calabi-Yau algebra of dimension n. Then A(V, S) is a
+Calabi-Yau algebra of the same dimension if and only if any nonzero element in A(V, S)¡n is
+a cycle.
+26        XIAOJUN CHEN, ALIMJON ESHMATOV, FARKHOD ESHMATOV, AND SONG YANG
+
+Proof. As underlying spaces, A(V, S)! is isomorphic to A(V, qS)! . Since A(V, qS) is Calabi-
+Yau, there is a cyclically invariant non-degenerate pairing on A(V, qS)! , which then gives the
+same pairing on A(V, S)! . Thus to show A(V, S) is Calabi-Yau, it is equivalent to show such
+pairing respects the differential, which is again equivalent to show the fundamental chain (the
+top chain in A(V, S)¡ ) is a cycle. This completes the proof.                                
+   Suppose g is a Lie algebra, then the universal enveloping algebra U (g) has Koszul dual
+differential graded coalgebra which is exactly the Chevalley-Eilenberg complex (CE• (g), d).
+It is also known (cf. [24, Chapter V]) that the top chain of the Chevalley-Eilenberg complex
+is a cycle if and only if Tr(ad(g)) = 0 for all g ∈ g. A Lie algebra satisfying this property
+is called unimodular. Examples of unimodular Lie algebras are abelian Lie algebras, semi-
+simple Lie algebras, Heisenberg Lie algebras, and the Lie algebra of compact groups. Thus
+as a corollary to Lemma 6.8, we have the following statement, which is due to He, Van
+Oystaeyen and Zhang ([26, Theorem 5.3]).
+
+Theorem 6.9 (He, Van Oystaeyen and Zhang). Let g be a Lie algebra of dimension n. Then
+the universal enveloping algebra U (g) is n-Calabi-Yau if and only if g is unimodular.
+
+  The derived non-commutative Poisson structure on U (g) is highly nontrivial, even in the
+polynomial case (i.e. the case where g is abelian); for more details see §9.
+
+6.1.4. Yang-Mills algebras. Yang-Mills algebras are introduced by Connes and Dubois-Violette
+([11]). An algebra A is called a Yang-Mills algebra if A is generated by the elements xi
+(i ∈ {1, · · · , n}) with the following relations:
+                             g ij [xi , [xj , xl ]] = 0, l ∈ {1, 2, · · · , n},
+where (gij ) is a symmetric invertible n × n-matrix. Equivalently, A = A(V, S) is a 3-
+homogenous algebra, with V := i kxi , and S ⊂ V ⊗3 spanned by
+                               L
+
+                       gij (xi ⊗ xj ⊗ xl + xl ⊗ xi ⊗ xi − 2xi ⊗ xl ⊗ xj ).
+In literature, the above A is also denoted by YM(n).
+   Yang-Mills algebras are 3-Koszul 3-Calabi-Yau. In fact Connes and Dubois-Violette ([11,
+Theorem 1]) proved that Yang-Mills algebras are 3-Koszul, and Berger-Taillefer ([6, Propo-
+sition 4.5]) proved they are 3-Calabi-Yau.
+   We give a brief description of the A∞ operators and the pairing on YM(n)! . For simplicity,
+we take (gij ) to be the identity matrix. Denote V = Spank {x1 , x2 , · · · , xn }, and
+                                   ( n                               )
+                                     X
+                       S = Spank        [xi , [xi , xj ]] : 1 ≤ j ≤ n ⊂ V ⊗3 .
+                                      i=1
+Then
+                                         YM(n) = T V /hSi.
+And the homogeneous dual algebra of YM(n) is given as follows (see Connes and Dubois-
+Violette [11, Proposition 1] and also Herscovich and Solotar [29, Proposition 2.3]):
+                                                                   Ln
+             YM(n)∨ 0 = k1,           YM(n)∨ 1 =V ,
+                                                   ∗  YM(n)∨  2 =
+                                                                             ∗ ∗
+                                                                     i,j=1 kxi xj ,
+                           n
+             YM(n)∨              ∗           ∨      2         ∨
+                          L
+                    3 =    i=1 kxi z, YM(n)4 = kz , YM(n)i = 0 (i > 4),
+
+where z = ni=1 (x∗i )2 . The Koszul dual algebra of YM(n) is thus given taking
+           P
+
+                        YM(n)!0 = YM(n)∨
+                                       0,               YM(n)!1 = YM(n)∨
+                                                                       1,
+                                         KOSZUL CALABI-YAU ALGEBRAS                                         27
+
+
+                                 YM(n)!2 = YM(n)∨
+                                                3,             YM(n)!3 = YM(n)∨
+                                                                              4,
+
+and the A∞ operators (recall that we only have two nontrivial operators µ2 and µ3 in this
+case) are given as follows: denoting the above identification by
+                                                           ∼
+                                                           =
+                                             φ : YM(n)!i → YM(n)∨
+                                                                j,
+
+then for f1 , f2 , f3 ∈ YM(n)! ,
+                              (
+                                                                                  / YM(n)∨
+                                        φ−1 (φ(f1 ) · φ(f2 )), if φ(f1 ) · φ(f2 ) ∈      2,
+                  µ2 (f1 , f2 ) =                                                                        (6.4)
+                                                0,             otherwise,
+and
+                             (
+                                                                                             / YM(n)∨
+                                 φ−1 (φ(f1 ) · φ(f2 ) · φ(f3 )), if φ(f1 ) · φ(f2 ) · φ(f3 ) ∈      2,
+      µ3 (f1 , f2 , f3 ) =                                                                               (6.5)
+                                               0,                otherwise.
+There is a pairing on YM(n)∨ , which is again the scaler of the corresponding product with
+respect to z 2 , and hence induces the pairing on YM(n)! via φ.
+
+                                   7. Derived representation schemes
+
+   As we mentioned in §1, according to the Kontsevich-Rosenberg Principle, any meaningful
+non-commutative geometric structure on an associative algebra A should naturally induce
+its classical counterpart on the representative scheme RepV (A), for all k-vector space V .
+Cuntz and Quillen in [14] first studied the smoothness problem for associative algebras, and
+introduced the notion of smooth algebras. If an algebra is smooth (e.g. cofibrant), then its
+representation scheme is smooth, too. However, in practice, an algebra is rarely smooth, and
+therefore it is really difficult to study the geometry on the representation scheme.
+   In the following, we first briefly recall the derived representation scheme of a DG algebra,
+and then discuss its relations to cyclic homology; most materials are taken from [2, 3]. After
+that, we recall several results on derived non-commutative Poisson structures from [1].
+
+7.1. Derived representation scheme and cyclic homology. We start with the repre-
+sentation scheme of associative algebras. Suppose A is an associative algebra, and V is a
+k-vector space. Consider the following functor
+                   RepV (A) : CommAlgk → Sets, B 7→ HomAlgk (A, End(V ) ⊗ B),
+where CommAlgk is the category of commutative, unital k-algebras and Algk is the category
+of unital k-algebras. This functor is representable, which means there exists a commutative
+algebra, which we denote by k[RepV (A)], such that
+                      HomAlgk (A, End(V ) ⊗ B) ∼
+                                               = HomCommAlgk (k[RepV (A)], B).
+Keeping V fixed, we in fact get a functor
+                                 (−)V : Algk → CommAlgk , A 7→ k[RepV (A)]
+which we call the representation functor in V , and the corresponding scheme is called the
+representation scheme. The representation functor can be extended to the category of DG
+algebras, DGAk , which has a model structure in the sense of Quillen [40]. In [3] the authors
+showed that (−)V defines a left Quillen functor on DGAk and therefore it has a total derived
+functor
+                            L(−)V : Ho(DGAk ) → Ho(CDGAk )
+28        XIAOJUN CHEN, ALIMJON ESHMATOV, FARKHOD ESHMATOV, AND SONG YANG
+
+from the homotopy category of DG algebras to the homotopy category of commutative DG
+algebras. When applied to A, L(A)V is called the derived representation scheme of A, and is
+represented by a commutative DG algebra, which we denote by DRepV (A). The homology of
+DRepV (A), namely H• (DRepV (A)), only depends on A and V , and is called the representation
+homology of A. We have that H0 (DRepV (A)) is exactly k[RepV (A)].
+   Now let us remind some results in model category theory (we recommend the excellent
+survey of Dwyer and Spalinski [19] for an introduction to model categories). Suppose A is a
+model category, then the homotopy category Ho(A) is a category where the objects remain
+the same as A, and the morphisms for two objects, say A and B, are given by
+                  HomHo(A) (A, B) := HomA (QA, QB)/quasi-equivalences,
+where QA and QB are the cofibrant resolutions of A and B respectively (for more details
+see [19, §5]). In the category of non-negatively (or non-positively) graded DG algebras, any
+quasi-free resolution is a cofibrant resolution.
+   Now suppose A is a DG algebra, and R is its cofibrant resolution. Then by definition
+L(A)V can be represented by R 7→ DRepV (A). A key result in [3] is the construction of the
+higher trace map
+                                 Tr : H• (R♮ ) → H• (DRepV (A)).
+Via Feigin-Tsygan’s result H• (R̄♮ ) ∼= HC• (A) (see [20] and also §2, Proposition 2.4) and by
+the fact there is a surjective map HC• (A) → HC• (A), we in fact get a map
+                               Tr : HC• (A) → H• (DRepV (A)),                              (7.1)
+called the derived trace map, which, when restricting to degree zero, is exactly the usual trace
+map A♮ = A/[A, A] → k[RepV (A)].
+   For an associative algebra A, RepV (A) has a natural GL(V ) action, and the covariant
+space RepV (A)GL(V ) classifies the isomorphism classes of representations of A on V . In the
+derived representation case, there is an analogous result, and moreover, the authors of [3]
+showed that there is an isomorphism
+                        H• (DRepV (A)GL(V ) ) ∼
+                                              = H• (DRepV (A))GL(V )
+and the derived trace map (7.1) is GL(V ) invariant, and hence is a map
+                            Tr : HC• (A) → H• (DRepV (A))GL(V ) .
+
+7.2. Derived non-commutative Poisson structures. The above general setting is suc-
+cessfully applied to the study of the derived non-commutative Poisson structures ([1]).
+   Suppose A is an associative algebra, or more generally a DG algebra. A derived non-
+commutative Poisson structure on A, following the Kontsevich-Rosenberg Principle in a
+naive way, is such a structure on its cofibrant resolution QA that naturally induces a DG
+Poisson structure on its derived representation scheme DRepV (A) (or more precisely on
+DRepV (A)GL(V ) ), for all V . In [1], the authors proposed the following:
+
+Definition 7.1 (Derived non-commutative Poisson structure; [1]). Let A be a DG algebra. A
+derived non-commutative Poisson bracket of degree n on A is a DG non-commutative Poisson
+bracket of degree n in the sense of Crawley-Boevey on its cofibrant resolution QA, namely,
+it is a differential graded Lie bracket of degree n on (QA)♮ such that
+                                    [ā, −] : (QA)♮ → (QA)♮
+                               KOSZUL CALABI-YAU ALGEBRAS                                        29
+
+is induced by a derivation da : QA → QA, which commutes with the differential.
+
+  The derived non-commutative Poisson bracket does not depend on the choice of resolutions
+QA up to homotopy, and hence is well defined on the homotopy category of DG algebras.
+The following is the main result proved in [1]:
+
+Theorem 7.2 ([1] Theorem 9). Suppose A is an associative (DG) algebra equipped with a
+derived n-Poisson structure. Then there exists a unique graded n-Poisson algebra structure
+on H• (DRepV (A))GL(V ) for all V such that the derived trace map is a map of graded Lie
+algebras.
+
+                              8. Proof of main theorems
+
+8.1. Proof of Theorems 1.1 and 1.2. Let A be an N -Koszul d-Calabi-Yau algebra. Then
+                                                      ≃
+by Theorem 6.6 there is a cofibrant resolution p : QA ։ A, where QA = Ω∞ (A¡ ) and A¡ is
+a cyclic A∞ coalgebra of degree −d. Next, by Lemma 2.3 and Corollary 2.5, we get
+
+                               HC• (A) ∼
+                                       = HC• (A¡ ) ∼
+                                                   = H• [R̄♮ ],
+
+where R = Ω∞ (Ã¡ ). And by Corollary 2.10, one has
+
+                                        HH• (A) ∼
+                                                = H• [Ω1R,♮ ] .
+
+Proof of Theorem 1.1. By Theorem 5.3, there is a bracket {−, −} making H• [R̄♮ ] a (2 − d)-
+Lie algebra and a bracket {−, −}Ω1 making H• [Ω1R,♮ ] a Lie module over it. Since, the first
+                                 R,♮
+one can be identified with HC• (A) and the second one with HH• (A), we have proved this
+theorem.                                                                                  
+
+Proof of Theorem 1.2. We recall (see (2.2)) that CC• (C) = Ker(1−T ) ∼
+                                                                     = Coker(1−T ). Hence
+from the 2-periodic complex (2.9) one obtains the following exact sequence of complexes
+                                    i                −β           π/
+                 0      / CC• (C)          / Ω1           / R̄         CC• (C)     / 0,       (8.1)
+                                               R,♮
+
+since −β = 1 − T . Note we can identify CC• (C) with R̄♮ which is a Lie module and the inclu-
+sion i is a DG Lie module homorphism. β is a DG Lie module homorphism by Theorem 5.4
+and so is the projection π.
+   From (8.1) we get the Connes long exact sequence for the coalgebra C
+                 / HH• (C)     / HC• (C)             / HC•−2 (C)          / HH•−1 (C)     /
+
+By the above discussion the maps between homologies are Lie module homomorphisms. Fi-
+nally, by Corollary 2.5 and Lemma 2.9, this sequence can be identified with the Connes long
+sequence for the algebra A.                                                               
+
+8.2. Proof of Theorem 1.4. Let us first remind the definition of Hochschild cohomology
+groups.
+
+Definition 8.1 (Hochschild cohomology). Let A be an associative algebra, and M be an A-
+bimodule. The Hochschild cochain complex CH• (A; M ) of A with value in M is the complex
+whose underlying space is
+                                   M
+                                      Hom(A⊗n , M )
+                                         n≥0
+30             XIAOJUN CHEN, ALIMJON ESHMATOV, FARKHOD ESHMATOV, AND SONG YANG
+
+with coboundary δ : Hom(A⊗n , M ) → Hom(A⊗n+1 , M ) defined by
+          (δf )(a0 , a1 , a2 , · · · , an )
+                                 n−1
+                                 X
+     = a0 f (a1 , · · · , an ) +    (−1)i+1 f (a0 , · · · , ai ai+1 , · · · , an ) + (−1)n f (a0 , · · · , an−1 )an .(8.2)
+                                     i=0
+The associated cohomology is called the Hochschild cohomology of A with value in M , and
+is denoted by HH• (A; M ). In particular, if M = A, then HH• (A; A) is called the Hochschild
+cohomology of A.
+
+Definition 8.2. Let A be an associative algebra and let CH• (A; A) be its Hochschild cochain
+complex.
+      (1) The Gerstenhaber cup product on CH• (A; A) is defined as follows: for any f ∈
+          CHn (A; A), g ∈ CHm (A; A), and a1 , . . . , an+m ∈ A,
+                      f ∪ g(a1 , . . . , an+m ) := (−1)nm f (a1 , . . . , an )g(an+1 , . . . , an+m ).
+      (2) For any f ∈ CHn (A; A), g ∈ CHm (A; A), and a1 , . . . , an+m−1 ∈ A, let
+                      f ◦ g(a1 , . . . , an+m−1 )
+                      n−1
+                      X
+               :=           (−1)(m−1)(i−1) f (a1 , . . . , ai−1 , g(ai , . . . , ai+m−1 ), ai+m , . . . , an+m−1 ).
+                      i=1
+
+           The Gerstenhaber bracket on CH• (A; A) is defined to be
+                                        {f, g}G := f ◦ g − (−1)(n−1)(m−1) g ◦ f.
+      (3) For any homogeneous elements f ∈ CHn (A; A) and α = (a0 , a1 , . . . , am ) ∈ CHm (A, A),
+          define the cap product ∩ : CHm (A; A) × CHn (A; A) → CHm−n (A; A) by
+                                      α ∩ f := (a0 f (a1 , . . . , an ), an+1 , . . . , am ),
+           for m ≥ n, and zero otherwise.
+
+   Both the Gerstenhaber product and the Gerstenhaber bracket induce a well-defined prod-
+uct and bracket on Hochschild cohomology HH• (A; A), which makes HH• (A; A) into a Ger-
+stenhaber algebra, and the cap product makes HH• (A) into an (HH• (A), ∪) module. Recall
+that a Gerstenhaber algebra is a graded commutative algebra together with a degree −1 Lie
+bracket {−, −} such that
+                                         a 7→ {a, b}
+are derivations with respect to the product.
+
+Theorem 8.3 (Gerstenhaber). Let A be an algebra. Then the Hochschild cohomology HH• (A; A)
+of A equipped with the Gerstenhaber cup product and the Gerstenhaber bracket forms a Ger-
+stenhaber algebra.
+
+Proof. For a proof, see Gerstenhaber [21, Theorems 3-5].                                                               
+
+   The Gerstenhaber algebra structure is even more interesting in the case of cyclic A∞
+algebra case. Tradler, in his paper [44], showed that for A∞ algebras, one may similarly
+define the Gerstenhaber product and bracket on the Hochschild cochain complex, where
+the Gerstenhaber product is associative up to homotopy, and hence is well-defined on the
+cohomology level. Moreover he showed the following (see [44, Theorem 2]):
+                                             KOSZUL CALABI-YAU ALGEBRAS                                                           31
+
+Lemma 8.4 (Tradler). Suppose C is a cyclic A∞ coalgebra of degree −d, and denote by A
+its dual A∞ algebra. Then there is an isomorphism of graded vector spaces
+
+                                                Φ : HH• (C) ∼
+                                                            = HHd−• (A).
+
+Proof. Since C and hence A are locally finite dimensional, we have an isomorphism
+
+                                                    φ : C −→ A[d]
+                                                        c 7−→ hc, −i
+of A-bimodules, from which we obtain an isomorphism of chain complexes
+
+             Φ:           CH• (C)             −→ CH• (A)
+                    (c1 , c1 , · · · , cn+1 ) 7−→ {(a1 , · · · , an ) 7→ (c1 , a1 ) · · · (cn , an ) · φ(cn+1 )}.
+In other words the isomorphism is given by
+
+                               Φ : (c1 , c2 , · · · , cn+1 ) 7−→ (c1 , c2 , · · · , cn ) ⊗ φ(cn )
+
+where the right hand side is viewed as an element in CHn (A) via the isomorphism
+                                        ∗           ⊗n
+                  Hom(A⊗n , A) = A⊗n ⊗ A = A∗            ⊗ A = C ⊗n ⊗ A.                                                          
+
+Proof of Theorem 1.4. Since A¡ is finite dimensional, from the above lemma any homogeneous
+element f ∈ CH• (A! ) is a linear combination of elements in the form
+
+                                  (u1 , u2 , · · · , un ) ⊗ ū,    where ui ∈ A¡ , ū ∈ A! .
+
+For two elements, say f = (u1 , u2 , · · · , un ) ⊗ ū, g = (v1 , v2 , · · · , vm ) ⊗ v̄,
+
+    {f, g}G (x1 , x2 , · · · , xn+m−1 )
+    X
+  =     (−1)ηi f (x1 , · · · , xi−1 , g(xi , · · · , xi+m−1 ), xi+m , · · · , xn+m−1 )
+         i
+       X
+  −          (−1)(|f |−1)·(|g|−1)+ηj g(x1 , · · · , xj−1 , f (xj , · · · , xj+n−1 ), xj+n , · · · , xn+m−1 )
+        j
+       X
+  =          (−1)ηi u1 (x1 ) · · · ui−1 (xi−1 )v1 (xi ) · · · vm (xi+m−1 )ui (v̄)ui+1 (xi+m ) · · · un (xn+m−1 )ū
+         i
+       X
+  −          (−1)η+ηj v1 (x1 ) · · · vj−1 (xj−1 )u1 (xj ) · · · un (xj+n−1 )vj (ū)vj+1 (xj+n ) · · · vm (xn+m−1 )v̄,
+        j
+
+for any homogeneous element (x1 , x2 , · · · , xn+m−1 ) ∈ (A! )⊗n+m−1 , where ηi = |g|(|x1 | + · · · +
+|xi−1 |), ηj = |f |(|x1 | + · · · + |xj−1 |) and η = (|f | − 1)(|g| − 1). In other words,
+                           X
+           {f, g}G =              (−1)ηi ui (v̄)(u1 , · · · , ui−1 , v1 , · · · , vm , ui+1 , · · · , un ) ⊗ ū
+                                  i
+                                X
+                          −           (−1)η+ηj vj (ū)(v1 , · · · , vj−1 , u1 , · · · , un , vj+1 , · · · , vm ) ⊗ v̄.        (8.3)
+                                 j
+
+  Now let u = [u1 |u2 | · · · |un ], v = [v1 |v2 | · · · |vm ] ∈ Ω∞ (A¡ ) be two homogeneous elements
+where ui ’s and vj ’s are generically different from each other. Viewing them as elements in
+CH• (A¡ ) via the embedding (2.1) or (2.15), we have
+             n
+             X                                                                 m
+                                                                               X
+                         εi
+ B(u) =            (−1) (ui+1 , · · · , un , u1 , · · · , ui ),     B(v) =           (−1)εj (vj+1 , · · · , vm , v1 , · · · , vj ),
+             i=1                                                               j=1
+32             XIAOJUN CHEN, ALIMJON ESHMATOV, FARKHOD ESHMATOV, AND SONG YANG
+
+where εi = (|u1 | + · · · + |ui |)(|ui+1 | + · · · + |un |) and εj = (|v1 | + · · · + |vj |)(|vj+1 | + · · · + |vm |).
+Applying the above lemma to A¡ , we have
+                                         n
+                                         X
+                              Φ ◦ B(u) =   (−1)εi (ui+1 , · · · , un , u1 , · · · , ui−1 ) ⊗ ūi ,                    (8.4)
+                                                i=1
+                                                Xm
+                              Φ ◦ B(v) =               (−1)εj (vj+1 , · · · , vm , v1 , · · · , vj−1 ) ⊗ v̄j ,        (8.5)
+                                                 j=1
+
+where ūi = φ(ui ) and v̄j = φ(vj ). Thus for two summands in Φ ◦ B(u) and Φ ◦ B(v)
+respectively, say
+                                      (u1 , · · · , un−1 ) ⊗ ūn ,     (v1 , · · · , vm−1 ) ⊗ v̄m ,
+by (8.3) we have
+
+                  {(u1 , · · · , un−1 ) ⊗ ūn , (v1 , · · · , vm−1 ) ⊗ v̄m }G                                         (8.6)
+                  X
+                =    (−1)µi hsvm , sui i(u1 , · · · , ui−1 , v1 , · · · , vm−1 , ui+1 , · · · , un−1 ) ⊗ ūn
+                          i
+                  X
+                −  (−1)νj hsun , svj i(v1 , · · · , vj−1 , u1 , · · · , un−1 , vj+1 , · · · , vm−1 ) ⊗ v̄m ,
+                          j
+
+where µi = |vm | + (|v| + d)(|ui+1 | + · · · + |un | + d), νj = |un | + (|u| + d)(|v1 | + · · · + |vj−1 |),
+and h−, −i is the graded symmetric pairing on C.
+  On the other hand, by (4.7) we have
+
+       Φ ◦ B{(u1 , · · · un ), (v1 , · · · , vm )}DNCP
+            X                                                                                                               
+     = Φ◦B        (−1)|ui |+ǫ hsui , svj i · (v1 , · · · , vj−1 , ui+1 , · · · , un , u1 , · · · , ui−1 , vj+1 , · · · , vm ) (8.7)
+                    i,j
+
+where ǫ is given as in (4.7). From this one sees that (8.6) are summands in (8.7). For other
+summands in Φ ◦ B(u) and Φ ◦ B(v), by the same argument, their Gerstenhaber brackets also
+lie in (8.7) as summands.
+   Also, from (8.6) one sees that in the expression
+
+                                                    {Φ ◦ B(u), Φ ◦ B(v)}G
+
+none of the summands literally cancels with any other, and therefore to show
+
+                                      {Φ ◦ B(u), Φ ◦ B(v)}G = Φ ◦ B{u, v}DNCP ,
+
+it is enough to show both sides have the same number of summands.
+   In fact, on one hand, from (8.4) and (8.5) we see that Φ ◦ B(u) and Φ ◦ B(v) have n and
+m summands respectively, and therefore
+
+                                                    {Φ ◦ B(u), Φ ◦ B(v)}G
+
+has mn(m+n−2) summands. On the other hand, from (8.7) we know that {u, v}DNCP has mn
+summands, and each summand contains m+n−2 components, and therefore Φ◦B{u, v}DNCP
+has mn(m + n − 2) summands. The numbers of summands are equal, which proves the
+theorem.                                                                           
+
+     Let us now recall a theorem of Keller [31] (see also Herscovich [28]):
+                                  KOSZUL CALABI-YAU ALGEBRAS                                      33
+
+Theorem 8.5 (Keller). Let A be an N -Koszul algebra, and denote by A! its Koszul dual
+algebra. Then we have isomorphism
+
+                                      Ξ : HH• (A! ) → HH• (A)
+
+of Gerstenhaber algebras.
+
+Proof. For N = 2, this is proved in Keller [31, Theorem 3.5]. For the general case, it is proved
+by Herscovich in [28].                                                                        
+
+Corollary 8.6. Let A be an N -Koszul Calabi-Yau algebra. Then Ξ ◦ Φ ◦ B maps the Leibniz-
+Loday bracket {−, −}DNCP on R̃ = Ω∞ (Ã¡ ) to the Gerstenhaber bracket {−, −}G on HH• (A).
+
+Proof. The claim follows from a combination of Theorem 1.4 and Theorem 8.5 of Keller
+above.                                                                            
+
+   Roughly speaking, the above corollary says that the derived non-commutative Poisson
+bracket of a Koszul Calabi-Yau algebra is naturally mapped to the Gerstenhaber bracket on
+its Hochschild cohomology.
+
+8.3. Proof of Theorem 1.6. Before we proceed to the proof of Theorem 1.6, let us recall
+a Batalin-Vilkovisky algebra structure on the Hochshcild cohomology HH• (A). In order to
+do that, let us first observe that, for an associative algebra A, we have the following two
+structures:
+     − there is the Connes cyclic operator B : HH• (A) → HH•+1 (A) whose square is zero;
+       and
+     − there is a Gerstenhaber algebra structure on (HH• (A), ∪), and HH• (A) is a module
+       over HH• (A). Denote the action by ∩.
+For a d-Calabi-Yau algebra A, these two structures are perfectly matched. Note that there
+is an element ω ∈ HHd (A) such that the following map
+                                                    ≃
+                                 Ψ : HH• (A) −→ HHd−• (A)
+                                                                                               (8.8)
+                                       f     7−→ ιf ω
+
+is an isomorphism, called the non-commutative Van den Bergh-Poincaré duality; for a proof
+of this result see [17, Proposition 5.5].
+
+Definition 8.7 (Batalin-Vilkovisky algebra). Let (V, r) be a graded commutative algebra.
+A Batalin-Vilkovisky operator on V is a degree −1 differential operator
+
+                                     ∆ : Vi → Vi−1 ,     for all i
+
+such that the deviation from being a derivation
+
+           {a, b} := (−1)|a| (∆(a rb) − ∆(a) rb − (−1)|a| a r∆(b)),         for all a, b ∈ V   (8.9)
+
+is a derivation for each component, i.e.
+
+                {a, b rc} = {a, b} rc + (−1)|b|(|a|−1) b r{a, c},    for all a, b, c ∈ V.
+
+The triple (V, r, ∆) is called a Batalin-Vilkoviksy algebra.
+34        XIAOJUN CHEN, ALIMJON ESHMATOV, FARKHOD ESHMATOV, AND SONG YANG
+
+   If (V, r, ∆) is a Batalin-Vilkoviksy algebra, then by definition (V, r, {−, −}), where {−, −}
+is given by (8.9), is a Gerstenhaber algebra. In other words, a Batalin-Vilkovisky algebra is
+a special class of Gerstenhaber algebras.
+   Let A be a d-Calabi-Yau algebra and let
+                          ∆ := Ψ−1 ◦ B ◦ Ψ : HH• (A) → HH•−1 (A) ,
+we have
+
+Theorem 8.8 (Ginzburg [23], Theorem 3.4.3). Suppose that A is an d-Calabi-Yau algebra.
+Then (HH• (A; A), ∪, ∆) is a Batalin-Vilkovisky algebra. Moreover, the bracket (8.9) for this
+triple is exactly the classical Gerstenhaber bracket {−, −}G .
+
+   Recently the first author with the fourth author and G. D. Zhou proved in [10, Theorem
+A] that for Koszul (and more generally, N -Koszul) Calabi-Yau algebras, the isomorphism
+in Theorem 8.5 is in fact an isomorphism of Batalin-Vilkovisky algebras. The key point in
+the proof is that there is a canonical complex (the Koszul complex equipped with an appro-
+priate differential) which computes both HH• (A) and HH• (A¡ ), and we have the following
+commutative diagram
+                                               Ξ
+                                HH• (A! )              / HH• (A)                          (8.10)
+                                    O
+                                        Φ                       Ψ
+                                                            
+                              HHd−• (A¡ )             HHd−• (A).
+
+Proof of Theorem 1.6. Let α, β ∈ HC• (A). Then
+                B(α), B(β) dVV = (−1)|α|+d+1 B ◦ Ψ Ψ−1 (π(B(α)) ∪ Ψ−1 (π(B(β)) (8.11)
+                                                                               
+
+                                 = (−1)|α|+d+1 Ψ ◦ ∆ Ψ−1 (π(B(α)) ∪ Ψ−1 (π(B(β))
+                                                                                
+
+                                 = (−1)|α|+d+1 Ψ ◦ ∆ ∆(Ψ−1 (α)) ∪ ∆(Ψ−1 (β))
+                                                                            
+
+                                 = (−1)|α|+d+1+d−|α|−1 Ψ ∆(Ψ−1 (α)), ∆(Ψ−1 (β)) G
+                                                        
+
+                                 = Ψ Ψ−1 (B(α)), Ψ−1 (B(β)) G
+                                      
+
+                                 = ΨΞ Ξ−1 (Ψ−1 (B(α))), Ξ−1 (Ψ−1 (B(β))) G
+                                        
+
+                                 = Φ−1 Φ ◦ B(α), Φ ◦ B(β) G
+                                         
+
+                                      
+                                 = B α, β DNCP ,
+where the first two equalities follow definitions of {−, −}dVV and ∆ respectively, the third
+one follows from (1.6) and the definition of ∆, the fourth equality follows from applying
+(8.9), the fifth equality follows again from the definition of ∆, the sixth equality holds due to
+Theorem 8.5, the seventh equality follows from (8.10), and finally the eighth equality follows
+from Theorem 1.4.                                                                              
+Proof of Corollary 1.5. It follows from (8.11) that
+                B{α, β}DNCP = (−1)|α|+d+1 B ◦ Ψ Ψ−1 (B(α)) ∪ Ψ−1 (B(β)) .
+                                                                       
+
+Since A is a graded algebra the Connes operator B is injective (see e.g. [47, Theorem 9.9.1])
+and hence
+                  {α, β}DNCP = (−1)|α|+d+1 Ψ Ψ−1 (B(α)) ∪ Ψ−1 (B(β)) .
+                                                                         
+                                         KOSZUL CALABI-YAU ALGEBRAS                                                    35
+
+Note that by (8.8) the RHS of the above identity
+
+                       Ψ Ψ−1 (B(α)) ∪ Ψ−1 (B(β)) = ιΨ−1 (B(α))∪Ψ−1 (B(β)) ω
+                                                
+
+                                                                = ιΨ−1 (B(α)) ιΨ−1 (B(β)) ω
+                                                                = ιΨ−1 (B(α)) B(β),
+
+and the result follows.                                                                                                
+
+
+                               9. Example: the polynomial algebra
+
+   Let A be the symmetric algebra Sym(V ) where V is a vector space of dimension m ≥ 1
+concentrated in homological degree 0. This is a quadratic Koszul, Calabi-Yau algebra of
+dimension m. By the well-known result of Hochschild-Kostant-Rosenberg, we can identify
+HH• (A) ∼= Ω• (V ) and HH• (A) ∼  = Θ• (V ), where Ω• (V ) is the vector spaces of differential
+forms and Θ• (V ) is that of polyvector fields on V . Moreover, HC• (A) can be identified with
+⊕n Ωn (V )/d(Ωn−1 (V )), where d is the de Rham differential. Using Corollary 8.6 we will give
+an geometric description of {−, −}DNCP (to simplify the notation in the following we write
+{−, −}DNCP as {−, −}).
+
+
+9.1. Koszul dual coalgebra. We recall that A is a quadratic Koszul algebra defined by the
+quadratic data (V, S) with S ⊂ V ⊗ V spanned by the vectors of the form v ⊗ u − u ⊗ v, which
+has a minimal semi-free resolution R := Ω(C) given by the cobar construction of the Koszul
+dual coalgebra C := A¡ = C(sV, s2 S). The coalgebra C is an exterior coalgebra whose degree
+n elements we denote by
+
+                               µ(v1 , v2 , · · · , vn ) := (sv1 ∧ sv2 ∧ · · · ∧ svn ) .
+
+We can always assume that v1 , · · · , vn are linearly independent. The coproduct △ : C →
+C ⊗ C is given by
+                                     n
+                                     X     X
+    △(µ(v1 , v2 , · · · , vn )) :=                   sgn(σ) µ(vσ(1) , · · · , vσ(p) ) ⊗ µ(vσ(p+1) , · · · , vσ(n) ),
+                                     p=0 σ∈Shp,n−p
+
+
+where Shp,n−p ⊂ Sn is the subset of (p, n − p) shuffles. We denote counit in C by e. For
+example, we have
+
+          △(µ(v1 , v2 )) = e ⊗ µ(v1 , v2 ) + µ(v1 , v2 ) ⊗ e + µ(v1 ) ⊗ µ(v2 ) − µ(v2 ) ⊗ µ(v1 ) .
+
+We recall that a symmetric bilinear form of degree −d on C is a pairing h , i : C ⊗ C → k[d]
+such that
+
+                                 ha, bi = (−1)|a||b| hb, ai       for all a, b ∈ C .                              (9.1)
+
+It is cyclic if
+
+                                ha, b2 i · b1 = ha1 , bi · a2 ,    for all a, b ∈ C ,                             (9.2)
+
+                      a1 ⊗ a2 and △(b) =              b1 ⊗ b2 using Sweedler’s notation.
+                  P                             P
+where △(a) =
+36             XIAOJUN CHEN, ALIMJON ESHMATOV, FARKHOD ESHMATOV, AND SONG YANG
+
+9.2. Cyclic forms on C. First we show
+
+Proposition 9.1. Let h−, −i be a cyclic form on C. Then
+       (1) he, µ(v1 , v2 , · · · , vn )i = 0 for n ≤ m − 1.
+       (2) hµ(v1 , v2 , · · · , vn ), µ(w1 , · · · , wl )i = 0 for l ≤ m − 1 if each vi ∈ Span{w1 , · · · , wl }.
+
+Proof. (1) Since n ≤ m − 1 we can choose v ∈ V such that v is not in Span{v1 , · · · , vn }. Let
+a = µ(v) and b = µ(v1 , v2 , · · · , vk ). Then
+
+          △(a) = e ⊗ µ(v) + µ(v) ⊗ e , △(b) = e ⊗ µ(v1 , · · · , vn ) + µ(v1 , · · · , vn ) ⊗ e + · · · .
+
+Using (9.2) we get
+
+                               hµ(v), µ(v1 , · · · , vn )i · e + hµ(v), ei · µ(v1 , · · · , vn ) + · · ·
+                          = hµ(v), µ(v1 , · · · , vn )i · e + he, µ(v1 , · · · , vn )i · µ(v).
+
+Since the left hand side does not contain the term with µ(v) we can conclude this statement.
+  (2) Due to linearity of the form it suffices to show it in the case when each vi is of one wj ’s
+and after reordering we can also assume that v1 = w1 , · · · , vn = wn . So we only need to show
+
+                                      hµ(w1 , w2 , · · · , wn ), µ(w1 , · · · , wl )i = 0 .
+
+                                   / Span{w1 , · · · , wl }. Second, let a = µ(w1 , · · · , wn ) and
+First, we choose v ∈ V such that v ∈
+b = µ(w1 , · · · , wl , v). Then
+
+                    △(a) = e ⊗ µ(w1 , · · · , wn ) + µ(w1 , · · · , wn ) ⊗ e + · · · ,
+                    △(b) = · · · + µ(w1 , · · · , wl ) ⊗ µ(v) + (−1)l µ(v) ⊗ µ(w1 , · · · , wl ) + · · · .
+
+Now using (9.2) we get
+
+          (−1)l hµ(w1 , · · · , wn ), µ(v)i · µ(w1 , · · · , wl ) + hµ(w1 , · · · , wn ), µ(w1 , · · · , wl )i · µ(v) + · · ·
+     = he, µ(w1 , · · · , wl , v)i · µ(w1 , · · · , wn ) + hµ(w1 , · · · , wn ), µ(w1 , · · · , wl , v)i · e + · · ·
+
+Left side has no term with µ(v) while right side has only one term with µ(v) and therefore
+coefficient in front of this term must vanish.                                          
+
+     Next, we prove the following statement
+
+                      / Span{v1 , · · · , vn , w1 , · · · , wl } then
+Proposition 9.2. If v ∈
+
+              hµ(v1 , v2 , · · · , vn , v), µ(w1 , · · · , wl )i = hµ(v1 , v2 , · · · , vn ), µ(v, w1 , · · · , wl )i .
+
+Proof. For a = µ(v1 , v2 , · · · , vn , v) and b = µ(v, w1 , · · · , wl ):
+
+                        △(a) = µ(v1 , · · · , vn ) ⊗ µ(v) + (−1)n µ(v) ⊗ µ(v1 , · · · , vn ) + · · ·
+                        △(b) = µ(v) ⊗ µ(w1 , · · · , wl ) + (−1)l µ(w1 , · · · , wl ) ⊗ µ(v) + · · ·
+
+        / Span{v1 , · · · , vn , w1 , · · · , wl }, the above terms in coproducts of a and b are the only
+Since v ∈
+terms containing µ(v). By (9.2) we have
+
+hµ(v1 , v2 , · · · , vn , v), µ(w1 , · · · , wl )iµ(v) + · · · = hµ(v1 , v2 , · · · , vn ), µ(v, w1 , · · · , wl )iµ(v) + · · ·
+
+This finishes our proof.                                                                                                     
+
+     The next corollary follows immediately from Propositions 9.1 and 9.2.
+                                         KOSZUL CALABI-YAU ALGEBRAS                                                 37
+
+Corollary 9.3. We have
+
+                                     hµ(v1 , v2 , · · · , vn ), µ(w1 , · · · , wl )i = 0
+
+unless W := Span{v1 , v2 , · · · , vn , w1 , · · · , wl } = V .
+
+Proof. Let W 6= V . First, we consider the case when none of vi ’s in W . Then using Propo-
+sition 9.2 we obtain
+
+              hµ(v1 , v2 , · · · , vn ), µ(w1 , · · · , wl )i = he, µ(v1 , v2 , · · · , vn , w1 , · · · , wl )i .
+
+The RHS is 0 by Proposition 9.1 part (1).
+  Second, we can assume that vi ∈ W for all i = 1, · · · , n. Otherwise, we can repeatedly use
+Proposition 9.2 to move those vi ’s which are not in W to the right. Finally, by Proposition 9.1
+part (2), we have vanishing of the bilinear form in this case.                                
+
+   The above results can be summarized into the following statement
+
+Proposition 9.4. Let V be an m-dimensional vector space and let A := Sym(V ). Then
+the Koszul dual coalgebra C has a unique cyclic form and it is of degree −m. This form is
+completely determined by its value he, µ(v1 , v2 , · · · , vm )i, where {v1 , v2 , · · · , vm } is a basis for
+V.
+
+9.3. Lie bracket on HC• (A). We have an isomorphism Ψ : Θk (V ) → Ωm−k (V ) such that
+Ψ(ξ) = ιξ ω. The space Θ∗ (V ) equipped with BV operator ∆ : Θ∗ (V ) → Θ∗−1 (V ) such that
+the following diagram commutes:
+                                                             ∆
+                                         Θk (V )                      / Θk−1 (V )
+
+                                                  Ψ                               Ψ
+                                                                             
+                                                             d
+                                       Ωn−k (V )                    / Ωm−k+1 (V )
+
+By Corollary 8.6, the bracket {−, −} on Ω∗ (V ) is given by
+
+                                      d{α, β} = Ψ {Ψ−1 (dα), Ψ−1 (dβ)}G
+
+where α, β ∈ Ω∗ (V ) and {−, −}G is the Gerstenbaher bracket of poly-vector fields.
+
+Lemma 9.5. For given forms α and β, their bracket is given by
+
+                     d {α, β} = (−1)m−|α|−1 d ιξ dβ = (−1)(m−|α|−1)(m−|β|) d ιη dα
+
+where Ψ−1 (dα) = ξ and Ψ−1 (dβ) = η.
+
+Proof. Recall for a, b ∈ Θ∗ (V ) their Gerstenbaher bracket can expressed in terms of ∆
+
+                  {a, b}G = (−1)|a| ∆(a ∧ b) − ∆(a) ∧ b − (−1)|a| a ∧ ∆(b) .
+                                                                           
+
+Hence using commutativity above diagram we have
+
+                   {Ψ−1 (dα), Ψ−1 (dβ)}G = (−1)m−|α|−1 ∆(Ψ−1 (dα) ∧ Ψ−1 (dβ)),
+
+and applying Ψ we have
+
+              Ψ{Ψ−1 (dα), Ψ−1 (dβ)}G = (−1)m−|α|−1 Ψ ∆ Ψ−1 (dα) ∧ Ψ−1 (dβ)
+                                                                          
+
+                                                      = (−1)m−|α|−1 d ◦ Ψ Ψ−1 (dα) ∧ Ψ−1 (dβ) .
+                                                                                             
+38            XIAOJUN CHEN, ALIMJON ESHMATOV, FARKHOD ESHMATOV, AND SONG YANG
+
+Now using well-known formula
+
+                                     ιξ∧η ω = ιξ (ιη ω) = (−1)|ξ||η| ιη∧ξ ω
+we obtain
+
+        Ψ Ψ−1 (dα) ∧ Ψ−1 (dβ) = ιΨ−1 (dα)∧Ψ−1 (dβ) ω = ιΨ−1 (dα) (ιΨ−1 (dβ) ω) = ιΨ−1 (dα) dβ,
+                             
+
+from which the result immediately follows.                                                                  
+
+     Since HH• (A) ∼
+                   = Ω• (V ) and HC• (A) ∼
+                                         = ⊕n Ωn (V )/d(Ωn−1 (V )), we have established
+
+Corollary 9.6. The Lie bracket on HC• (A) and the Lie module structure on HH• (A) in
+Theorem 1.1 for A = Sym(V ) is given as follows. For α, β ∈ HC• (A) or β ∈ HH• (A), we
+have
+                         {α, β} = (−1)(m−|α|−1)(m−|β|) ιη dα,
+where η = Ψ−1 (dβ).
+
+Remark 9.7. One can directly check that {−, −} is not a Lie bracket on Ω∗ (V ), since the
+Jacobi identity fails. Thus {−, −} defines only a Lie module structure on HH• (A) not Lie
+algebra.
+   More precisely, let
+                           α = x2 yzdx, β = xyzdy, γ = xzdz,
+and ω = dx ∧ dy ∧ dz, then
+                              ∂        ∂                         ∂      ∂                          ∂
+          Ψ−1 (dα) = −x2 z       + x2 y ,       Ψ−1 (dβ) = yz       − xy ,        Ψ−1 (dγ) = −z       ,
+                              ∂z       ∂y                        ∂z     ∂x                         ∂y
+and we have
+
+                                  {{α, β}, γ} = x2 yz 2 dx − x3 yzdz,
+                                  {α, {β, γ}} = −x3 z 2 dy − x3 yzdz,
+                                  {β, {α, γ}} = 2x2 yz 2 dx + 2x3 yzdz.
+Thus we have
+
+       {{α, β}, γ} − {α, {β, γ}} + {β, {α, γ}} = 3x2 yz 2 dx + x3 z 2 dy + 2x3 yzdz = d(x3 yz 2 ) ,
+
+which is not zero, and therefore HH• (A) with {−, −} above does not form a Lie algebra.
+
+                                                 References
+     [1] Y. Berest, X. Chen, F. Eshmatov and A. Ramadoss, Non-commutative Poisson structures, derived
+         representation schemes and Calabi-Yau algebras, Contemp. Math. 583 (2012), 219-246.
+     [2] Y. Berest, G. Felder and A. Ramadoss, Derived representation schemes and non-commutative geometry,
+         Contemp. Math. 607 (2014), 113-162.
+     [3] Y. Berest, G. Khachatryan and A. Ramadoss, Derived representation schemes and cyclic homology, Adv.
+         Math. 245 (2013), 625-689.
+     [4] R. Berger, Koszulity for nonquadratic algebras, J. Algebra 239 (2001), 705-734.
+     [5] R. Berger and N. Marconnet, Koszul and Gorenstein properties for homogeneous algebras, Algebr. Rep-
+         resent. Theory 9 (2006), 67-97
+     [6] R. Berger and R. Taillefer, Poincaré-Birkhoff-Witt deformations of Calabi-Yau algebras, J. Noncommut.
+         Geom. 1 (2007), 241-270.
+     [7] R. Bocklandt, Graded Calabi-Yau algebras of dimension 3, with an appendix The signs of Serre functor
+         by M. Van den Bergh. J. Pure Appl. Algebra 212 (2008), 14-32.
+                                   KOSZUL CALABI-YAU ALGEBRAS                                            39
+
+ [8] T. Bridgeland and D. Stern, Helices on del Pezzo surfaces and tilting Calabi-Yau algebras, Adv. Math.
+     224 (2010), 1672-1716.
+ [9] X. Chen, Y. Chen, A. Eshmatov and F. Eshmatov, The shifted Poisson structure on derived represen-
+     tation schemes of Koszul Calabi-Yau algebras, in preparation.
+[10] X. Chen, S. Yang and G. D. Zhou, Batalin-Vilkovisky algebras and the non-commutative Poincaré duality
+     of Koszul Calabi-Yau algebras, to appear in J. Pure Appl. Algebra, arXiv:1406.0176.
+[11] A. Connes and M. Dubois-Violette, Yang-Mills Algebra, Lett. Math. Phys. 61 (2002), 149-158.
+[12] W. Crawley-Boevey, Poisson structures on moduli spaces of representations, J. Algebra 325 (2011),
+     205-215.
+[13] W. Crawley-Boevey, P. Etingof and V. Ginzburg, Non-commutative geometry and quiver algebras, Adv.
+     Math. 209 (2007), 274-336.
+[14] J. Cuntz and D. Quillen, Algebra extensions and nonsingularity, J. Amer. Math. Soc. 8 (1995), 251-289.
+[15] J. Cuntz and D. Quillen, Operators on non-commutative differential forms and cyclic homology. Geom-
+     etry, topology, & physics for Raoul Bott, 77-111, Conf. Proc. Lecture Notes Geom. Topology, IV, Int.
+     Press, Cambridge, MA, 1995.
+[16] B. Davison, Superpotential algebras and manifolds, Adv. Math. 231 (2012), 879-912.
+[17] L. de Thanhoffer de Völcsey, M. Van den Bergh, Calabi-Yau Deformations and Negative Cyclic Homology,
+     to appear in Journal of Non-commutative Geometry, arXiv:1201.1520.
+[18] V. Dotsenko and B. Vallette, Higher Koszul duality for associative algebras, Glasg. Math. J. 55 (2013),
+     55-74.
+[19] W.G. Dwyer and J. Spalinski, Homotopy theories and model categories, in: Handbook of Algebraic
+     Topology, Elsevier, 1995, pp. 73-126.
+[20] B. Feigin and B. Tsygan, Additive K-theory and crystalline cohomology, Funct. Anal. Appl. 19 (1985),
+     124-132.
+[21] M. Gerstenhaber, The cohomology structure of an associative ring, Ann. of Math. 78 (1963) 267-288.
+[22] V. Ginzburg, Non-commutative symplectic geometry, quiver varieties, and operads. Math. Res. Lett. 8
+     (2001), 377-400.
+[23] V. Ginzburg, Calabi-Yau algebras, Preprint (2006), arXiv:0612139.
+[24] W. Greub, S. Halperin and R. Vanstone, Connections, curvature, and cohomology, Vol. III. Academic
+     Press, 1976.
+[25] J.-W. He and D.-M. Lu, Higher Koszul algebras and A-infinity algebras, J. Algebra 293 (2005), 335-362.
+[26] J.-W. He, F. Van Oystaeyen and Y. Zhang, Cocommutative Calabi-Yau Hopf algebras and deformations,
+     J. Algebra 324 (2010), 1921-1939.
+[27] J.-W. He, F. Van Oystaeyen and Y. Zhang, Hopf algebra actions on differential graded algebras and
+     applications, Bulletin of Belgian Math. Soc. 18 (2011), 99-111.
+[28] E. Herscovich, Hochschild (co)homology and Koszul duality, arXiv:1405.2247.
+[29] E. Herscovich and A. Solotar, Hochschild and cyclic homology of Yang-Mills algebras, J. Reine Angew.
+     Math. 665 (2012), 73-156.
+[30] J. D. S. Jones, J. McCleary, Hochschild homology, cyclic homology, and the cobar construction, Adams
+     Memorial Symposium on Algebraic Topology, Cambridge University Press 1 (1992), 53-65.
+[31] B. Keller, Derived invariance of higher structures on the Hochschild complex, available at
+     http://www.math.jussieu.fr/∼keller/publ/index.html.
+[32] B. Keller, Deformed Calabi-Yau completions, With an appendix by Michel Van den Bergh. J. Reine
+     Angew. Math. 654 (2011), 125-180.
+[33] M. Kontsevich, Feynman diagrams and low-dimensional topology, First European Congress of Mathe-
+     matics, Vol. II (Paris, 1992), 97-121, Progr. Math., 120, Birkhäuser, Basel, 1994.
+[34] M. Kontsevich and A. Rosenberg, Non-commutative smooth spaces, The Gelfand Mathematical Seminars
+     1996-1999, Birkhäuser 2000, 85-108.
+[35] J.-L. Loday, Cyclic homology, Grundl. Math. Wiss, 301, 2nd edition, Springer-Verlag, Berlin, 1998.
+[36] J.-L. Loday and B. Vallette, Algebraic operads, Grundl. Math. Wiss, 346, Springer-Verlag (2012).
+[37] D.-M. Lu, J.H. Palmieri, Q.-S. Wu and J.J. Zhang, Regular algebras of dimension 4 and their A∞ -Ext-
+     algebras, Duke Math. J. 137 (2007), 537-584.
+40          XIAOJUN CHEN, ALIMJON ESHMATOV, FARKHOD ESHMATOV, AND SONG YANG
+
+ [38] D.-M. Lu, J.H. Palmieri, Q.-S. Wu and J.J. Zhang, A∞ structure on Ext-algebras, J. Pure Appl. Algebra
+      213 (2009), 2017-2037.
+ [39] A. Prouté, A∞ -structues: Modèles Minimaux de Baues-Lemaire et Kadeishvili et Homologie des Fibra-
+      tions, Reprints in Theory and Applications of Categories, No. 21, 2011, pp. 1–99.
+ [40] D. Quillen, Homotopical algebra, Lecture Notes in Mathematics, No. 43 Springer-Verlag, Berlin-New
+      York 1967.
+ [41] D. Quillen, Algebra cochains and cyclic cohomology, Inst. Hautes Études Sci. Publ. Math. 68 (1989),
+      139-174.
+ [42] S.P. Smith, Some finite dimensional algebras related to elliptic curves, in Representation Theory of
+      Algebras and Related Topics (Mexico City, 1994), CMS Conf. Proc. 19, Amer. Math. Soc., Providence,
+      1996, 315-348.
+ [43] S.P. Smith and J.T. Stafford, Regularity of the four dimensional Sklyanin algebra. Compositio Math. 83
+      (1992), 259-289.
+ [44] T. Tradler, The Batalin-Vilkovisky algebra on Hochschild cohomology induced by infinity inner products,
+      Ann. Inst. Fourier (Grenoble) 58 (2008) 2351-2379.
+ [45] M. Van den Bergh, Double Poisson algebras, Trans. Amer. Math. Soc. 360 (2008), 5711-5769.
+ [46] M. Van den Bergh, Calabi-Yau algebras and superpotentials, Selecta Mathematica, DOI 10.1007/s00029-
+      014-0166-6.
+ [47] C. Weibel, An introduction to homological algebra, Cambridge Studies in Adv. Math. 38, Cambridge
+      University Press, 1994.
+ [48] Q.-S. Wu and C. Zhu, Skew group algebras of Calabi-Yau algebras, J. Algebra 340 (2011), 53-76.
+
+  Department of Mathematics, Sichuan University, Chengdu, Sichuan Province 610064 P. R.
+China
+  E-mail address: xjchen@scu.edu.cn
+
+     Department of Mathematics, University of Western Ontario, London, Ontario N6A5B7 Canada
+     E-mail address: aeshmato@uwo.ca
+
+  Department of Mathematics, Sichuan University, Chengdu, Sichuan Province 610064 P. R.
+China
+  E-mail address: olimjon55@hotmail.com
+
+  Department of Mathematics, Sichuan University, Chengdu, Sichuan Province 610064 P. R.
+China
+  E-mail address: syang.math@gmail.com
+

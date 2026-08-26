@@ -1,0 +1,53 @@
+{
+  "schema": "CodexAIGC.f2-2225-tensor-orbits.manifest.v1",
+  "generated_at": "2026-08-26T12:19:10.2016446+08:00",
+  "scope": "isolated exact F2 profile (2,2,2,5) strict tensor-orbit census/counting classification; no queryable 801184-row representative table; no root or frozen-package writes",
+  "environment": {
+    "primary_language": "C# 5",
+    "compiler": "Microsoft C# Compiler 4.8.9232.0",
+    "target": "x64 .NET Framework executable",
+    "independent_verifier": "Python 3.11 standard library only",
+    "external_dependencies": []
+  },
+  "result": {
+    "raw_tensors": 134217728,
+    "strict_orbits": 801184,
+    "decomposable_orbits": 52,
+    "atomic_orbits": 801132,
+    "burnside_fixed_point_sum": 134598912,
+    "independent_subgroup_lattice_count": 179,
+    "orbit_record_stream_sha256": "0215a7934b9089f96baf6b7d38a9f1a80284a5c1051bc1b852c7238c08ab58f9",
+    "saved_orbit_representative_rows": 0,
+    "queryable_representative_table_retained": false,
+    "mathematical_payload_sha256": "5ec7ddb73102ca5a6d2e9bc4670b19be473fc1acf58aadc076563fae8f97acfa"
+  },
+  "files": {
+    "CodexAIGC.enumerate_f2_2225.cs": {
+      "bytes": 30114,
+      "sha256": "66422f6eb3cd196e786c7e5e515b99020edfbf7f98104eae0a7a3ea694095002"
+    },
+    "CodexAIGC.f2_2225_tensor_orbits_certificate.json": {
+      "bytes": 3448,
+      "sha256": "90185dca478b4eb94a22edb347fb95e8b1bce72b9a43cd07aaec3a12fc36c97b"
+    },
+    "CodexAIGC.f2_2225_tensor_orbits_theorem.zh-CN.md": {
+      "bytes": 15312,
+      "sha256": "a7b8f0ab13f62bcceba83a7527332b4eca96504b7328b0dc9c11ff865c424bb2"
+    },
+    "CodexAIGC.f2_2225_tensor_orbits.exe": {
+      "bytes": 22528,
+      "sha256": "2d617e03e9a1c5f687cb92c9d7f2a7bbe565a9f6f2d89b3a3b4ea64d5362ea87"
+    },
+    "CodexAIGC.verify_f2_2225_independent.py": {
+      "bytes": 18168,
+      "sha256": "fccea57380d38176ec8ccc70ce09d1ee028f13b2e1c256c467cb4e60f12ce368"
+    }
+  },
+  "build": "& 'C:\\Windows\\Microsoft.NET\\Framework64\\v4.0.30319\\csc.exe' /nologo /optimize+ /platform:x64 /r:System.Web.Extensions.dll /out:CodexAIGC.f2_2225_tensor_orbits.exe CodexAIGC.enumerate_f2_2225.cs",
+  "replay": [
+    ".\\CodexAIGC.f2_2225_tensor_orbits.exe --check-only --output CodexAIGC.f2_2225_tensor_orbits_certificate.json",
+    "python -B CodexAIGC.verify_f2_2225_independent.py --check-only"
+  ],
+  "quantifier_boundary": "F2, strict degree-preserving DG isomorphism, exactly one degree-5 and three degree-2 generators. Completeness means an exhaustive orbit census/counting classification and exact histograms, not a retained or queryable representative catalogue. The capped m<=3 factor census is factor-hereditary but not coproduct-closed. R045 already supplies ambient cancellation for the full generator-separated support {2,5}; no general Q002 inference is made.",
+  "manifest_self_hash": "excluded by design"
+}
