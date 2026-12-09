@@ -1,0 +1,11 @@
+import DGFreeFormalization
+
+#print MaoLuDerivedObstruction.paper_counterexample
+#print axioms MaoLuDerivedObstruction.paper_counterexample
+#print axioms MaoLuDerivedObstruction.paper_derived_nonequivalence
+#print MaoLuPaperStatements.proposition2_1
+#print MaoLuPaperStatements.proposition2_2
+#print MaoLuPaperStatements.proposition3_1
+#print MaoLuPaperStatements.proposition3_2
+#print MaoLuPaperStatements.proposition4_1
+#print MaoLuPaperStatements.mainCounterexample

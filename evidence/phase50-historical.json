@@ -1,0 +1,24 @@
+{
+  "status": "verified_actual_original_unconditional_derived_nonequivalence_and_paper_counterexample",
+  "checked_at_utc": "2026-11-04T06:00:03.776742+00:00",
+  "accepted_increment_scope_complete": true,
+  "new_modules_built": 10,
+  "new_declarations_audited": 105,
+  "joint_transitive_constants_audited": 41481,
+  "verified_targets": 27,
+  "actual_calls": 35,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "lean": "Lean (version 4.22.0, x86_64-w64-windows-gnu, commit ba2cbbf09d4978f416e0ebd1fceeebc2c4138c05, Release)",
+  "mathlib_commit": "79e94a093aff4a60fb1b1f92d9681e407124c2ca",
+  "remaining": [
+    "Actual original-Ai to truncated-Ext DPic bridge retaining both bimodule actions and actual derived tensor unit and inverse comparisons",
+    "Actual original-Ai DPic classification and its full module-action and group coherence",
+    "Complete original Propositions 2.2 and 3.2 including the DPic computations; preserve the independently completed unconditional main counterexample"
+  ],
+  "original_receipt_sha256": "59cb68ccdac126d549b54a4d5b2ea6e68fcfda9113f7127400e10e1620937a20",
+  "evidence_kind": "historical_receipt_metadata"
+}

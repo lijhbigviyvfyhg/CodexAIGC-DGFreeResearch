@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-09",
+  "checked_at_utc": "2026-12-09T12:53:34.291408+00:00",
+  "scope": "Five source modules recompiled and a main theorem/type/axiom audit executed; exact pre-existing compiled dependencies reused. Not a complete cold rebuild.",
+  "lean": "4.22.0",
+  "steps": [
+    {
+      "source": "MaoLuDerivedObstruction/PaperCounterexample.lean",
+      "source_sha256": "74b14ebe30e316686310365ff541d6e979de157f424a060526404a052ef989b2",
+      "exit_code": 0
+    },
+    {
+      "source": "MaoLuDerivedObstruction/Examples.lean",
+      "source_sha256": "e404707a37f7cca8fb01377ce41496755219b15c74c6b898243eebb0597f778d",
+      "exit_code": 0
+    },
+    {
+      "source": "MaoLuDerivedObstruction.lean",
+      "source_sha256": "16e38ca5b3113ed9472493797e2bd03040b6562de290801a819e517a8e4ee217",
+      "exit_code": 0
+    },
+    {
+      "source": "MaoLuPaperStatements.lean",
+      "source_sha256": "08e9e89858ad645101ae56f0895b9fb21c68aa267208621e662f2ee8d3ee911c",
+      "exit_code": 0
+    },
+    {
+      "source": "DGFreeFormalization.lean",
+      "source_sha256": "2c50117b92872df1efa4f001d5a07bb09db037073628dd734f40f2d60e3c4223",
+      "exit_code": 0
+    },
+    {
+      "source": "Verification/Paper.lean",
+      "exit_code": 0
+    }
+  ],
+  "all_requested_targets_passed": true,
+  "full_paper_proof_complete": false,
+  "published_project_directory": "formalization",
+  "layout_note": "The complete Lake project was moved intact into formalization after replay; module bytes and project-internal relative paths are unchanged."
+}

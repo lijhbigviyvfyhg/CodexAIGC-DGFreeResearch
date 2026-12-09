@@ -1,0 +1,24 @@
+{
+  "status": "verified_actual_original_DPic_full_reverse_Hom_bidual_kernel_reconstruction_and_Ext_kernel_injectivity",
+  "checked_at_utc": "2026-11-10T06:29:10.354084+00:00",
+  "accepted_increment_scope_complete": true,
+  "new_modules_built": 17,
+  "new_declarations_audited": 240,
+  "joint_transitive_constants_audited": 44216,
+  "verified_targets": 90,
+  "actual_calls": 54,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "lean": "Lean (version 4.22.0, x86_64-w64-windows-gnu, commit ba2cbbf09d4978f416e0ebd1fceeebc2c4138c05, Release)",
+  "mathlib_commit": "79e94a093aff4a60fb1b1f92d9681e407124c2ca",
+  "remaining": [
+    "Lift arbitrary truncated Ext automorphisms to actual original DG algebra automorphisms or invertible kernels, prove full right-action and class computations, and establish surjectivity",
+    "Prove an actual integer/automorphism Picard parameter group law and bijection with the correct tensor/Hom orientation",
+    "Complete original Propositions 2.2 and 3.2 including actual original DPic group classification; preserve accepted unconditional derived nonequivalence and the main counterexample"
+  ],
+  "original_receipt_sha256": "affd0e7bfdabde382f7546b892af462295fdebc4df252f049c2fe0851217c604",
+  "evidence_kind": "historical_receipt_metadata"
+}

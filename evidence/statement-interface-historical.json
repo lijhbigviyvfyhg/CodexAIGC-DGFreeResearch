@@ -1,0 +1,14 @@
+{
+  "status": "statements_typechecked_and_semantically_reviewed",
+  "formalization_scope": "statements_only",
+  "statement_formalization_complete": true,
+  "proof_execution_started": false,
+  "proof_statistics": {
+    "new_proofs": 0,
+    "new_axioms": 0
+  },
+  "new_statement_definitions": 8,
+  "original_dpic_group_computations_proof_status": "open",
+  "original_dpic_nonisomorphism_proof_status": "open",
+  "main_counterexample_inherited_proof": "MaoLuDerivedObstruction.paper_counterexample"
+}

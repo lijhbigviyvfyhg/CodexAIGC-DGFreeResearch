@@ -1,0 +1,92 @@
+$ lake --packages=.lake/package-overrides.json env lean --trust=0 -o .lake/build/lib/lean/MaoLuDerivedObstruction/PaperCounterexample.olean MaoLuDerivedObstruction/PaperCounterexample.lean
+MaoLuDerivedObstruction/PaperCounterexample.lean:9:0: warning: automatically included section variable(s) unused in theorem 'MaoLuDerivedObstruction.original_graded_components_equal':
+  [IsAlgClosed k]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsAlgClosed k] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MaoLuDerivedObstruction/PaperCounterexample.lean:12:0: warning: automatically included section variable(s) unused in theorem 'MaoLuDerivedObstruction.original_graded_multiplications_equal':
+  [IsAlgClosed k]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsAlgClosed k] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MaoLuDerivedObstruction/PaperCounterexample.lean:16:0: warning: automatically included section variable(s) unused in theorem 'MaoLuDerivedObstruction.original_graded_unit_components_equal':
+  [IsAlgClosed k]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsAlgClosed k] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+
+
+$ lake --packages=.lake/package-overrides.json env lean --trust=0 -o .lake/build/lib/lean/MaoLuDerivedObstruction/Examples.olean MaoLuDerivedObstruction/Examples.lean
+
+
+$ lake --packages=.lake/package-overrides.json env lean --trust=0 -o .lake/build/lib/lean/MaoLuDerivedObstruction.olean MaoLuDerivedObstruction.lean
+
+
+$ lake --packages=.lake/package-overrides.json env lean --trust=0 -o .lake/build/lib/lean/MaoLuPaperStatements.olean MaoLuPaperStatements.lean
+
+
+$ lake --packages=.lake/package-overrides.json env lean --trust=0 -o .lake/build/lib/lean/DGFreeFormalization.olean DGFreeFormalization.lean
+
+
+$ lake --packages=.lake/package-overrides.json env lean --trust=0 Verification/Paper.lean
+theorem MaoLuDerivedObstruction.paper_counterexample : ∀ (k : Type) [inst : Field k] [IsAlgClosed k] [CharZero k],
+  (∀ (q : ℤ), (MaoLuExt.dgAlgebra (MaoLuDG.data1 k)).X.X q = (MaoLuExt.dgAlgebra (MaoLuDG.data2 k)).X.X q) ∧
+    (∀ (i j q : ℤ) (h : i + j = q),
+        (MaoLuExt.algebraProduct (MaoLuDG.data1 k)).component i j q h =
+          (MaoLuExt.algebraProduct (MaoLuDG.data2 k)).component i j q h) ∧
+      DGAlgebra.algebraUnitComponent (MaoLuExt.dgAlgebra (MaoLuDG.data1 k)) =
+          DGAlgebra.algebraUnitComponent (MaoLuExt.dgAlgebra (MaoLuDG.data2 k)) ∧
+        (∃ e,
+            ∀ (n : ℕ) (x : MaoLuDG.CohomologyRing (MaoLuDG.data1 k)),
+              x ∈ MaoLuDG.cohomologyDegree (MaoLuDG.data1 k) n ↔ e x ∈ MaoLuDG.cohomologyDegree (MaoLuDG.data2 k) n) ∧
+          ¬MaoLuDerivedObstruction.AdditiveShiftDerivedEquivalent k :=
+fun k [Field k] [IsAlgClosed k] [CharZero k] =>
+  ⟨MaoLuDerivedObstruction.original_graded_components_equal k,
+    ⟨MaoLuDerivedObstruction.original_graded_multiplications_equal k,
+      ⟨MaoLuDerivedObstruction.original_graded_unit_components_equal k,
+        ⟨Exists.intro (MaoLuDG.cohomologyRingsEquiv k) (MaoLuDG.cohomologyRingsEquiv_graded k),
+          MaoLuDerivedObstruction.paper_derived_nonequivalence k⟩⟩⟩⟩
+'MaoLuDerivedObstruction.paper_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaoLuDerivedObstruction.paper_derived_nonequivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MaoLuPaperStatements.proposition2_1 : (k : Type) → [inst : Field k] → [CharZero k] → [IsAlgClosed k] → Prop :=
+fun k [Field k] [CharZero k] [IsAlgClosed k] =>
+  ∃ e,
+    e (MaoLuDG.presentationZ k) = MaoLuDG.zClass (MaoLuDG.generators1 k) ∧
+      e (MaoLuDG.presentationC k) = MaoLuDG.cClass (MaoLuDG.generators1 k) ∧
+        ∀ (n : ℕ) (x : MaoLuDG.PaperCohomologyPresentation k),
+          x ∈ MaoLuDG.presentationDegree k n ↔ e x ∈ MaoLuDG.cohomologyDegree (MaoLuDG.data1 k) n
+def MaoLuPaperStatements.proposition2_2 : (k : Type) → [inst : Field k] → [CharZero k] → [IsAlgClosed k] → Prop :=
+fun k [Field k] [CharZero k] [IsAlgClosed k] =>
+  Nonempty (MaoLuInvariants.FiniteKoszulResolution (MaoLuDG.data1 k)) ∧
+    MaoLuCompact.ZeroCalabiYau (MaoLuExt.dgAlgebra (MaoLuDG.data1 k)) ∧ MaoLuPaperStatements.dpicCalculation1 k
+def MaoLuPaperStatements.proposition3_1 : (k : Type) → [inst : Field k] → [CharZero k] → [IsAlgClosed k] → Prop :=
+fun k [Field k] [CharZero k] [IsAlgClosed k] =>
+  ∃ e,
+    e (MaoLuDG.presentationZ k) = MaoLuDG.zClass (MaoLuDG.generators2 k) ∧
+      e (MaoLuDG.presentationC k) = MaoLuDG.cClass (MaoLuDG.generators2 k) ∧
+        ∀ (n : ℕ) (x : MaoLuDG.PaperCohomologyPresentation k),
+          x ∈ MaoLuDG.presentationDegree k n ↔ e x ∈ MaoLuDG.cohomologyDegree (MaoLuDG.data2 k) n
+def MaoLuPaperStatements.proposition3_2 : (k : Type) → [inst : Field k] → [CharZero k] → [IsAlgClosed k] → Prop :=
+fun k [Field k] [CharZero k] [IsAlgClosed k] =>
+  Nonempty (MaoLuInvariants.FiniteKoszulResolution (MaoLuDG.data2 k)) ∧
+    MaoLuCompact.ZeroCalabiYau (MaoLuExt.dgAlgebra (MaoLuDG.data2 k)) ∧ MaoLuPaperStatements.dpicCalculation2 k
+def MaoLuPaperStatements.proposition4_1 : (k : Type) → [inst : Field k] → [CharZero k] → [IsAlgClosed k] → Prop :=
+fun k [Field k] [CharZero k] [IsAlgClosed k] =>
+  ¬Nonempty
+      (MaoLuDerivedTensor.DPic (MaoLuExt.dgAlgebra (MaoLuDG.data1 k)) ≃*
+        MaoLuDerivedTensor.DPic (MaoLuExt.dgAlgebra (MaoLuDG.data2 k)))
+def MaoLuPaperStatements.mainCounterexample : (k : Type) → [inst : Field k] → [CharZero k] → [IsAlgClosed k] → Prop :=
+fun k [Field k] [CharZero k] [IsAlgClosed k] =>
+  (∀ (q : ℤ), (MaoLuExt.dgAlgebra (MaoLuDG.data1 k)).X.X q = (MaoLuExt.dgAlgebra (MaoLuDG.data2 k)).X.X q) ∧
+    (∀ (i j q : ℤ) (h : i + j = q),
+        (MaoLuExt.algebraProduct (MaoLuDG.data1 k)).component i j q h =
+          (MaoLuExt.algebraProduct (MaoLuDG.data2 k)).component i j q h) ∧
+      DGAlgebra.algebraUnitComponent (MaoLuExt.dgAlgebra (MaoLuDG.data1 k)) =
+          DGAlgebra.algebraUnitComponent (MaoLuExt.dgAlgebra (MaoLuDG.data2 k)) ∧
+        (∃ e,
+            ∀ (n : ℕ) (x : MaoLuDG.CohomologyRing (MaoLuDG.data1 k)),
+              x ∈ MaoLuDG.cohomologyDegree (MaoLuDG.data1 k) n ↔ e x ∈ MaoLuDG.cohomologyDegree (MaoLuDG.data2 k) n) ∧
+          ¬MaoLuDerivedObstruction.AdditiveShiftDerivedEquivalent k

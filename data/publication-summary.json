@@ -1,0 +1,19 @@
+{
+  "selected_modules": 1333,
+  "source_lines": 85423,
+  "source_bytes": 4129196,
+  "library_names": 65,
+  "exact_compiled_dependencies_available": 1332,
+  "unaccepted_stage": "phase59",
+  "same_module_conflicts": 0,
+  "mathlib_commit": "79e94a093aff4a60fb1b1f92d9681e407124c2ca",
+  "lean": "4.22.0",
+  "full_paper_proof_complete": false,
+  "main_counterexample_historically_proved": true,
+  "targeted_replay_passed": true,
+  "main_theorem_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

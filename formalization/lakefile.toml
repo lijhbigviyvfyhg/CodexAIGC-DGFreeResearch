@@ -1,0 +1,210 @@
+name = "dg_free_formalization"
+version = "0.1.0"
+defaultTargets = ["DGFreeFormalization"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "79e94a093aff4a60fb1b1f92d9681e407124c2ca"
+
+[[lean_lib]]
+name = "DGFreeFormalization"
+
+[[lean_lib]]
+name = "CodexAIGC"
+
+[[lean_lib]]
+name = "DGAlgebra"
+
+[[lean_lib]]
+name = "MaoLu41"
+
+[[lean_lib]]
+name = "MaoLuA1Diagonal"
+
+[[lean_lib]]
+name = "MaoLuBimod"
+
+[[lean_lib]]
+name = "MaoLuBimoduleBidual"
+
+[[lean_lib]]
+name = "MaoLuBimoduleNormalForms"
+
+[[lean_lib]]
+name = "MaoLuCY"
+
+[[lean_lib]]
+name = "MaoLuCentralBimod"
+
+[[lean_lib]]
+name = "MaoLuCoherence"
+
+[[lean_lib]]
+name = "MaoLuCompact"
+
+[[lean_lib]]
+name = "MaoLuConstantModules"
+
+[[lean_lib]]
+name = "MaoLuDG"
+
+[[lean_lib]]
+name = "MaoLuDGSupport"
+
+[[lean_lib]]
+name = "MaoLuDPicTwists"
+
+[[lean_lib]]
+name = "MaoLuDerivedObstruction"
+
+[[lean_lib]]
+name = "MaoLuDerivedPairs"
+
+[[lean_lib]]
+name = "MaoLuDerivedTensor"
+
+[[lean_lib]]
+name = "MaoLuDoubleCentralizer"
+
+[[lean_lib]]
+name = "MaoLuDual"
+
+[[lean_lib]]
+name = "MaoLuEnvelope"
+
+[[lean_lib]]
+name = "MaoLuExact"
+
+[[lean_lib]]
+name = "MaoLuExactModels"
+
+[[lean_lib]]
+name = "MaoLuExplicitLifts"
+
+[[lean_lib]]
+name = "MaoLuExt"
+
+[[lean_lib]]
+name = "MaoLuExtKernelGraphs"
+
+[[lean_lib]]
+name = "MaoLuFieldModels"
+
+[[lean_lib]]
+name = "MaoLuFiniteCells"
+
+[[lean_lib]]
+name = "MaoLuFiniteCohomology"
+
+[[lean_lib]]
+name = "MaoLuFiniteHom"
+
+[[lean_lib]]
+name = "MaoLuFreeDiagonal"
+
+[[lean_lib]]
+name = "MaoLuFullEvaluation"
+
+[[lean_lib]]
+name = "MaoLuInvariants"
+
+[[lean_lib]]
+name = "MaoLuKernelRecovery"
+
+[[lean_lib]]
+name = "MaoLuKoszulAdjunction"
+
+[[lean_lib]]
+name = "MaoLuKoszulBidual"
+
+[[lean_lib]]
+name = "MaoLuKoszulBimodules"
+
+[[lean_lib]]
+name = "MaoLuKoszulCoalgebras"
+
+[[lean_lib]]
+name = "MaoLuKoszulDual"
+
+[[lean_lib]]
+name = "MaoLuKoszulEvaluation"
+
+[[lean_lib]]
+name = "MaoLuKoszulExact"
+
+[[lean_lib]]
+name = "MaoLuKoszulFunctors"
+
+[[lean_lib]]
+name = "MaoLuKoszulGenerators"
+
+[[lean_lib]]
+name = "MaoLuKoszulPerfect"
+
+[[lean_lib]]
+name = "MaoLuKoszulRestricted"
+
+[[lean_lib]]
+name = "MaoLuKoszulShift"
+
+[[lean_lib]]
+name = "MaoLuLocalPicard"
+
+[[lean_lib]]
+name = "MaoLuLocalTilting"
+
+[[lean_lib]]
+name = "MaoLuMinimalization"
+
+[[lean_lib]]
+name = "MaoLuPaperStatements"
+
+[[lean_lib]]
+name = "MaoLuPicardTransport"
+
+[[lean_lib]]
+name = "MaoLuQuasiIsoPicard"
+
+[[lean_lib]]
+name = "MaoLuResidueOrbits"
+
+[[lean_lib]]
+name = "MaoLuResidueParameters"
+
+[[lean_lib]]
+name = "MaoLuResolution"
+
+[[lean_lib]]
+name = "MaoLuRetracts"
+
+[[lean_lib]]
+name = "MaoLuRightActions"
+
+[[lean_lib]]
+name = "MaoLuScalar"
+
+[[lean_lib]]
+name = "MaoLuScalarSupport"
+
+[[lean_lib]]
+name = "MaoLuShiftTwists"
+
+[[lean_lib]]
+name = "MaoLuTensorAction"
+
+[[lean_lib]]
+name = "MaoLuTensorShift"
+
+[[lean_lib]]
+name = "MaoLuTensorSupport"
+
+[[lean_lib]]
+name = "MaoLuTiltingAction"
+
+[[lean_lib]]
+name = "MaoLuTwistFaithful"
+
