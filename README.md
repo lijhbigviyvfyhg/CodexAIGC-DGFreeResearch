@@ -1,29 +1,31 @@
-# Mao–Lu DG free algebra formalization
+# Mao–Lu DG Free Algebra Formalization
 
-**这是 Mao–Lu（X.-F. Mao 与 R.-K. Lu）论文《Derived equivalences of DG algebras are not governed by their cohomology rings》的 Lean 4 形式化工程。**
+**English** | [简体中文](README.zh-CN.md)
 
-论文：[arXiv:2508.17574v1](https://arxiv.org/abs/2508.17574v1)。本仓库将本机 phase1–phase59 及论文陈述包的完整源码整理成一个固定依赖的工程，保留实际 DG 代数、上同调、半自由分解、Ext、导出范畴及双模基础。
+**This is a Lean 4 formalization project for the paper _Derived equivalences of DG algebras are not governed by their cohomology rings_ by X.-F. Mao and R.-K. Lu.**
 
-**主反例的形式证明已完成；整篇论文各编号命题的全部证明尚未完成。** 原始代数的两项 DPic 计算以及 Proposition 4.1 的完整证明仍有缺口。`def … : Prop` 表示已写出陈述，不能单凭类型检查视为已证明。
+Paper: [arXiv:2508.17574v1](https://arxiv.org/abs/2508.17574v1). The repository brings together the source dependency closure from local phases 1–59 and the paper statement package in a project with pinned dependencies. It includes the concrete DG algebras, cohomology, semifree resolutions, Ext algebras, derived categories, and bimodule infrastructure.
 
-## 结果与完成情况
+**The paper’s main counterexample has been formally proved under its field hypotheses. Proofs of all numbered propositions are not yet complete.** The two DPic computations for the original DG algebras and the full proof of Proposition 4.1 still have outstanding obligations. A `def … : Prop` records a statement; typechecking that definition is not a proof of the proposition.
 
-| 论文结果 | 当前范围 | 状态 |
+## Proof status
+
+| Paper result | Current scope | Status |
 |---|---|---|
-| Proposition 2.1 | A₁ 的实际上同调分次代数及生成元对应 | 已有证明 |
-| Proposition 2.2 | Koszul、零维 Calabi–Yau 等分项已证明；原始 DPic 群完整计算待补 | 部分完成 |
-| Proposition 3.1 | A₂ 的实际上同调分次代数及生成元对应 | 已有证明 |
-| Proposition 3.2 | Koszul、零维 Calabi–Yau 等分项已证明；原始 DPic 群完整计算待补 | 部分完成 |
-| Proposition 4.1 | 矩阵群模型及整数直积不同构已证明；原始 DPic 比较仍待补 | 部分完成 |
-| 第 4 节主反例 | 相同底分次代数、分次同构的上同调代数、无加性且相容整数平移的导出等价 | 已有无条件证明 |
-| 后续 phase51–58 | 实际 Ext-DPic 核、双对偶恢复与核函数单射等部分结果 | 按分项验收 |
-| phase59 | 显式自同构提升等最新工作源码 | 未有正式完整验收 |
+| Proposition 2.1 | The graded cohomology algebra of A₁, including the generator correspondence | Proved |
+| Proposition 2.2 | Koszul and zero-dimensional Calabi–Yau components proved; the DPic computation for the original algebra remains open | Partial |
+| Proposition 3.1 | The graded cohomology algebra of A₂, including the generator correspondence | Proved |
+| Proposition 3.2 | Koszul and zero-dimensional Calabi–Yau components proved; the DPic computation for the original algebra remains open | Partial |
+| Proposition 4.1 | Nonisomorphism of the matrix-group models and their products with ℤ proved; the original DPic-group comparison remains open | Partial |
+| Main counterexample in Section 4 | Identical underlying graded algebras, isomorphic graded cohomology algebras, and no additive derived equivalence compatible with integer shifts | Proved without assuming the outstanding DPic computations |
+| Phases 51–58 | Individual results on concrete Ext–DPic kernels, bidual recovery, and injectivity | Historically verified within their stated scopes |
+| Phase 59 | Latest work on explicit automorphism lifts and related constructions | Awaiting complete formal acceptance |
 
-主反例入口：[`MaoLuDerivedObstruction.paper_counterexample`](formalization/MaoLuDerivedObstruction/PaperCounterexample.lean)。它直接给出论文反例，不假设尚未完成的原始 DPic 计算。完整编号陈述接口见 [`MaoLuPaperStatements.lean`](formalization/MaoLuPaperStatements.lean)。
+The main theorem is [`MaoLuDerivedObstruction.paper_counterexample`](formalization/MaoLuDerivedObstruction/PaperCounterexample.lean). Its proof does not assume the unfinished DPic computations. The paper’s field hypotheses still apply. The complete numbered statement interface is in [`MaoLuPaperStatements.lean`](formalization/MaoLuPaperStatements.lean).
 
-## 构建
+## Build
 
-环境固定为 **Lean 4.22.0** 与 Mathlib **`79e94a093aff4a60fb1b1f92d9681e407124c2ca`**。
+The environment is pinned to **Lean 4.22.0** and Mathlib commit **`79e94a093aff4a60fb1b1f92d9681e407124c2ca`**.
 
 ```sh
 git clone https://github.com/lijhbigviyvfyhg/CodexAIGC-DGFreeResearch.git
@@ -33,17 +35,24 @@ lake build DGFreeFormalization
 lake env lean --trust=0 Verification/Paper.lean
 ```
 
-默认入口汇集主反例及论文陈述。`lake build MaoLuKernelRecovery` 可继续构建 phase58 的已验收部分结果；`MaoLuExplicitLifts` 是 phase59 工作入口，单独保留，未提升为完成状态。依赖不需要原机器的 package-overrides.json，完整方法见 [BUILD.md](docs/BUILD.md)。
+The default entry point imports the main counterexample and the paper statements. Use `lake build MaoLuKernelRecovery` for the accepted partial results through phase 58. `MaoLuExplicitLifts` is the separate phase 59 work target; its inclusion does not imply completed verification. The public dependency configuration does not require the original machine’s `package-overrides.json`. See the [build guide (Chinese)](docs/BUILD.md).
 
-本次已重编译主反例及相关入口的 5 个源模块，并通过 `--trust=0` 的主结论及声明/公理审计；两个主结论只依赖 `propext`、`Classical.choice`、`Quot.sound`。此次复用匹配的已编译依赖，并非完整冷构建。详见 [本次重放记录](evidence/publication-replay.json)。
+## Verification
 
-## 代码与关系
+During publication, five source modules covering the main counterexample and related entry points were recompiled, followed by a `--trust=0` audit of the principal conclusions and statement interfaces. Both principal conclusions depend only on `propext`, `Classical.choice`, and `Quot.sound`.
 
-- [阶段导航](docs/STAGES.md)与 [证明状态](docs/PROOF_STATUS.md)。
-- [源码来源与哈希](data/source-provenance.json)、[模块导入关系](data/import-relations.json)。
-- [历史覆盖记录](data/paper-coverage.json)和 [验证证据](evidence/README.md)。
-- [旧研究材料归档](archive/research-session-010)：保留重整前的研究快照，不参与当前论文工程构建。
+This targeted replay reused matching compiled dependencies; it was not a full clean rebuild. The commands, scope, and exit codes are recorded in the [publication replay report](evidence/publication-replay.json). Historical verification records are distinguished from these publication checks.
 
-本次整理将不同阶段的同名同内容源码合并，保留模块名和证明正文，去除默认目录中的缓存、重复副本、管理回执和临时打包产物。旧研究材料移入单独目录；原 Git 历史保留。论文 PDF、TeX、Mathlib 源码与编译缓存不随本形式化工程重新分发。
+## Source layout and references
 
-原创形式化代码及本次整理资料按 [MIT License](LICENSE) 公开。论文的作者署名、数学论证与第三方依赖各自保留其权利和归属，见 [NOTICE.md](NOTICE.md)。
+- [`formalization/`](formalization/): the Lean project, source modules, pinned dependencies, and verification entry point.
+- [Stage guide (Chinese)](docs/STAGES.md) and [proof status notes (Chinese)](docs/PROOF_STATUS.md).
+- [Source provenance and hashes](data/source-provenance.json) and [module import relations](data/import-relations.json).
+- [Historical paper coverage](data/paper-coverage.json) and [evidence notes (Chinese)](evidence/README.md).
+- [`archive/research-session-010/`](archive/research-session-010): the earlier research snapshot, excluded from the current paper project’s build.
+
+Identical source files with the same module name were consolidated across stages while preserving module names and proof bodies. Build caches, duplicate copies, management receipts, and temporary packaging artifacts were removed from the active project layout. Earlier research materials were moved to the archive, and Git history was retained. Paper PDFs, TeX sources, Mathlib sources, and compiled caches are not redistributed with the current formalization project.
+
+## License and attribution
+
+Original formalization code and the publication materials are available under the [MIT License](LICENSE). Attribution and rights for the paper, third-party dependencies, and archived materials remain separate; see [NOTICE.md (Chinese)](NOTICE.md).
